@@ -3,31 +3,47 @@
 A row asks something every school can answer; the cell's colour is its answer, so the eye sees who stands
 with whom. Under the answer: the school's own term (never mapped onto another school's), the basis it rests on
 (the school's own name for its relied-upon view), and a mark when the school holds other views as well.
+
+Compare: all four schools, or two of them — the other two fade, and "agree / differ" is then about the pair.
+Keys: ↑ ↓ move between rows, Esc closes the row, Ctrl+D saves it.
 """
 
-from PySide6.QtCore import Qt, Signal
+from itertools import combinations
+from urllib.parse import quote
+
+from PySide6.QtCore import Qt, QUrl, Signal
+from PySide6.QtGui import QDesktopServices, QGuiApplication
 from PySide6.QtWidgets import (
+    QComboBox,
+    QFileDialog,
     QFrame,
+    QGraphicsOpacityEffect,
     QGridLayout,
     QHBoxLayout,
     QLabel,
+    QMenu,
+    QPushButton,
     QScrollArea,
     QSplitter,
+    QToolButton,
     QVBoxLayout,
     QWidget,
 )
 
-from fiqhboard.core import compare
+from fiqhboard.core import bookmarks, compare, export
 from fiqhboard.core.data import SCHOOL_IDS, Data, Position, Question, Topic, checked, cite, pick
+from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
 from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label, small
 
-FILTERS = [("all", "All"), ("agree", "Four agree"), ("differ", "Differ")]
-LANGS = [("en", "EN"), ("tr", "TR"), ("ar", "عربي")]
+ISNADY_SEARCH = "https://isnady.net/search?q={q}&book={book}"
+HADITH_BOOKS = {"bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "ahmad", "darimi"}
 
-WORDS = {   # the few words of the page that belong to the content language
+WORDS = {   # the few words of a row that belong to the content language
     "agree": {"en": "the four agree", "tr": "dördü aynı", "ar": "اتفق الأربعة"},
     "differ": {"en": "they differ", "tr": "ayrılıyorlar", "ar": "اختلفوا"},
+    "pair_agree": {"en": "same answer", "tr": "aynı cevap", "ar": "جواب واحد"},
+    "pair_differ": {"en": "different answers", "tr": "farklı cevap", "ar": "جوابان مختلفان"},
     "other": {"en": "+{n} other view", "tr": "+{n} diğer görüş", "ar": "+{n} قول آخر"},
     "draft": {"en": "DRAFT", "tr": "TASLAK", "ar": "مسوَّدة"},
 }
@@ -39,7 +55,7 @@ def word(key: str, lang: str, **kw) -> str:
 
 def badge(text: str, index: int, lang: str, size: float = 9.5, ordered: bool = False) -> QLabel:
     strong, soft = theme.scale_color(index) if ordered else theme.answer_color(index)
-    lab = label(text)
+    lab = label(text, wrap=True)          # a long answer wraps inside its column instead of widening the row
     lab.setStyleSheet(f"QLabel {{ background: {soft}; color: {strong}; border-radius: 8px; padding: 3px 10px; "
                       f"{content_css(lang, size, bold=True)} }}")
     return lab
@@ -59,25 +75,64 @@ def basis_text(data: Data, basis_id: str, lang: str) -> str:
     return b["ar"] if lang == "ar" else b["latin"]
 
 
+def pair_agreement(q: Question, pair: tuple[str, str] | None) -> str:
+    if not pair:
+        return compare.agreement(q)
+    a, b = pair
+    return compare.AGREE if q.positions[a].answer == q.positions[b].answer else compare.DIFFER
+
+
+def plain_text(data: Data, topic: Topic, q: Question, lang: str) -> str:
+    """One question as text for the clipboard: the four answers with their terms and sources, and the evidence."""
+    lines = [pick(q.text, lang), ""]
+    for s in SCHOOL_IDS:
+        p = q.positions[s]
+        bits = [pick(q.answer(p.answer).label, lang), term_text(data, p.term, lang), basis_text(data, p.basis, lang)]
+        lines.append(f"{pick(data.school(s)['name'], lang)}: " + " · ".join(b for b in bits if b))
+        if p.note:
+            lines.append(f"    {pick(p.note, lang)}")
+        source = cite(data, p.sources)
+        if source:
+            lines.append(f"    {source}" + ("" if checked(p) else f" ({export.w('unchecked', lang)})"))
+    for ev in q.evidence:
+        e = data.evidence[ev]
+        lines += ["", f"{pick(e['ref'], lang)}: {e['ar']}"]
+        if lang != "ar" and e.get("text"):
+            lines.append(f"    {pick(e['text'], lang)}")
+    lines += ["", f"— fiqhboard · {pick(topic.title, lang)} · " + export.w("footer", lang, v="").split(". ", 1)[-1]]
+    return "\n".join(lines)
+
+
 class Row(QFrame):
     clicked = Signal(str)
+    star_toggled = Signal(str, bool)
 
-    def __init__(self, data: Data, question: Question, lang: str) -> None:
+    def __init__(self, data: Data, topic: Topic, question: Question, lang: str,
+                 pair: tuple[str, str] | None) -> None:
         super().__init__()
         self.setObjectName("Row")
         self.setCursor(Qt.CursorShape.PointingHandCursor)
         self.question = question
         outer = QVBoxLayout(self)
-        outer.setContentsMargins(16, 12, 16, 14)
+        outer.setContentsMargins(16, 12, 12, 14)
         outer.setSpacing(10)
 
         head = QHBoxLayout()
         text = label(pick(question.text, lang), "Question", wrap=True)
         text.setStyleSheet(f"QLabel#Question {{ {content_css(lang, 10.5, bold=True)} }}")
         head.addWidget(text, 1)
-        state = compare.agreement(question)
-        tag = small(word(state, lang), "Agree" if state == compare.AGREE else "Differ", lang, 8.5, bold=True)
+        state = pair_agreement(question, pair)
+        key = ("pair_" if pair else "") + state
+        tag = small(word(key, lang), "Agree" if state == compare.AGREE else "Differ", lang, 8.5, bold=True)
         head.addWidget(tag, 0, Qt.AlignmentFlag.AlignTop)
+        self.star = QPushButton("★" if bookmarks.has(topic.id, question.id) else "☆")
+        self.star.setObjectName("Star")
+        self.star.setCheckable(True)
+        self.star.setChecked(bookmarks.has(topic.id, question.id))
+        self.star.setToolTip(t("Save this question (Ctrl+D)"))
+        self.star.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.star.toggled.connect(self._starred)
+        head.addWidget(self.star, 0, Qt.AlignmentFlag.AlignTop)
         outer.addLayout(head)
 
         grid = QGridLayout()
@@ -86,9 +141,17 @@ class Row(QFrame):
         index = {a.id: i for i, a in enumerate(question.answers)}
         for col, school in enumerate(SCHOOL_IDS):
             grid.setColumnStretch(col, 1)
-            grid.addWidget(self._cell(data, question, question.positions[school], index, lang), 0, col,
-                           Qt.AlignmentFlag.AlignTop)
+            cell = self._cell(data, question, question.positions[school], index, lang)
+            if pair and school not in pair:
+                fade = QGraphicsOpacityEffect(cell)
+                fade.setOpacity(0.28)
+                cell.setGraphicsEffect(fade)
+            grid.addWidget(cell, 0, col, Qt.AlignmentFlag.AlignTop)
         outer.addLayout(grid)
+
+    def _starred(self, on: bool) -> None:
+        self.star.setText("★" if on else "☆")
+        self.star_toggled.emit(self.question.id, on)
 
     @staticmethod
     def _cell(data: Data, question: Question, p: Position, index: dict, lang: str) -> QWidget:
@@ -131,12 +194,15 @@ class Drawer(QScrollArea):
     """The evidence drawer: each school's position with its note, basis, source and other views; then the
     evidence and the terms the row uses."""
 
+    open_term = Signal(str)
+    star_toggled = Signal(str, bool)
+
     def __init__(self) -> None:
         super().__init__()
         self.setWidgetResizable(True)
         self.setFrameShape(QFrame.Shape.NoFrame)
         self.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
-        self.setMinimumWidth(320)
+        self.setMinimumWidth(340)
         self.body = QFrame()
         self.body.setObjectName("Drawer")
         self.box = QVBoxLayout(self.body)
@@ -146,11 +212,14 @@ class Drawer(QScrollArea):
 
     def empty(self) -> None:
         clear(self.box)
-        self.box.addWidget(label("Choose a row to see each school's position in its own words, the book it comes "
-                                 "from, other views within the school, and the evidence.", "DrawerMuted", wrap=True))
+        hint = label(t("Choose a row to see each school's position in its own words, the book it comes from, other "
+                       "views within the school, and the evidence."), "DrawerMuted", wrap=True)
+        self.box.addSpacing(30)
+        self.box.addWidget(hint)
+        self.box.addWidget(label(t("↑ ↓ move between rows · Esc closes · Ctrl+D saves"), "Hint", wrap=True))
         self.box.addStretch(1)
 
-    def show_question(self, data: Data, q: Question, lang: str) -> None:
+    def show_question(self, data: Data, topic: Topic, q: Question, lang: str) -> None:
         clear(self.box)
         self.body.setLayoutDirection(direction(lang))
         title = label(pick(q.text, lang), "DrawerTitle", wrap=True)
@@ -169,28 +238,49 @@ class Drawer(QScrollArea):
             summary = "  ·  ".join(parts)
         self.box.addWidget(small(summary, "DrawerMuted", lang, 9, wrap=True))
 
-        self.box.addWidget(label("THE FOUR SCHOOLS", "DrawerHeading"))
+        actions = QHBoxLayout()
+        actions.setSpacing(6)
+        copy = QPushButton(t("Copy"))
+        copy.setObjectName("Ghost")
+        copy.setToolTip(t("Copy the four answers, their sources and the evidence as text"))
+        copy.clicked.connect(lambda: self._copy(copy, plain_text(data, topic, q, lang)))
+        actions.addWidget(copy)
+        saved = bookmarks.has(topic.id, q.id)
+        star = QPushButton(t("Saved") if saved else t("Save"))
+        star.setObjectName("Ghost")
+        star.setCheckable(True)
+        star.setChecked(saved)
+        star.toggled.connect(lambda on: (star.setText(t("Saved") if on else t("Save")),
+                                         self.star_toggled.emit(q.id, on)))
+        actions.addWidget(star)
+        actions.addStretch(1)
+        self.box.addLayout(actions)
+
+        self.box.addWidget(label(t("THE FOUR SCHOOLS"), "DrawerHeading"))
         for school in SCHOOL_IDS:
             self.box.addWidget(self._school_card(data, q, school, index, lang))
 
         if q.evidence:
-            self.box.addWidget(label("EVIDENCE", "DrawerHeading"))
+            self.box.addWidget(label(t("EVIDENCE"), "DrawerHeading"))
             for ev_id in q.evidence:
                 self.box.addWidget(self._evidence(data.evidence[ev_id], lang))
 
-        terms = [t for t in q.terms if t in data.glossary]
+        terms = [x for x in q.terms if x in data.glossary]
         if terms:
-            self.box.addWidget(label("TERMS", "DrawerHeading"))
-            for t in terms:
-                g = data.glossary[t]
-                head = label(term_text(data, t, lang), "DrawerText")
-                head.setStyleSheet(f"QLabel#DrawerText {{ {content_css(lang, 10, bold=True)} }}")
+            self.box.addWidget(label(t("TERMS"), "DrawerHeading"))
+            for term in terms:
+                g = data.glossary[term]
+                head = QPushButton(term_text(data, term, lang))
+                head.setObjectName("Link")
+                head.setCursor(Qt.CursorShape.PointingHandCursor)
+                head.setToolTip(t("Open in the glossary"))
+                head.clicked.connect(lambda _=False, x=term: self.open_term.emit(x))
                 self.box.addWidget(head)
                 definition = label(pick(g["def"], lang), "DrawerMuted", wrap=True)
                 definition.setStyleSheet(f"QLabel#DrawerMuted {{ {content_css(lang, 9)} }}")
                 self.box.addWidget(definition)
                 for school in SCHOOL_IDS:          # each school's own sense of the word, from its own dictionary
-                    own = data.school_terms[school].get(t)
+                    own = data.school_terms[school].get(term)
                     if own:
                         line = label(f"{pick(data.school(school)['name'], lang)}: {pick(own, lang)}", "DrawerText",
                                      wrap=True)
@@ -199,10 +289,15 @@ class Drawer(QScrollArea):
                         self.box.addWidget(line)
 
         self.box.addSpacing(10)
-        self.box.addWidget(label("For learning, not fatwa: for your own situation, ask a qualified scholar.",
+        self.box.addWidget(label(t("For learning, not fatwa: for your own situation, ask a qualified scholar."),
                                  "DrawerMuted", wrap=True))
         self.box.addStretch(1)
         self.verticalScrollBar().setValue(0)
+
+    @staticmethod
+    def _copy(button: QPushButton, text: str) -> None:
+        QGuiApplication.clipboard().setText(text)
+        button.setText(t("Copied"))
 
     def _school_card(self, data: Data, q: Question, school: str, index: dict, lang: str) -> QFrame:
         p = q.positions[school]
@@ -235,7 +330,7 @@ class Drawer(QScrollArea):
         source = cite(data, p.sources)
         if source:
             if not checked(p):
-                source += "  —  volume and page to be checked"
+                source += "  —  " + t("volume and page to be checked")
             src = label(source, "DrawerMuted", wrap=True)
             src.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
             box.addWidget(src)
@@ -254,21 +349,39 @@ class Drawer(QScrollArea):
         box.addWidget(text)
         if lang != "ar" and ev.get("text"):
             box.addWidget(label(pick(ev["text"], lang), "DrawerText", wrap=True))
+        foot = QHBoxLayout()
         ref = label(pick(ev["ref"], lang), "DrawerMuted")
         ref.setStyleSheet(f"QLabel#DrawerMuted {{ {content_css(lang, 8.5)} }}")
-        box.addWidget(ref)
+        foot.addWidget(ref)
+        foot.addStretch(1)
+        book = ev["id"].split(":")[0]
+        if ev["kind"] == "hadith" and book in HADITH_BOOKS:
+            words = " ".join(ev["ar"].replace("،", " ").split()[:5])
+            link = QPushButton(t("Find in isnady ↗"))
+            link.setObjectName("Link")
+            link.setCursor(Qt.CursorShape.PointingHandCursor)
+            link.setToolTip(t("Search this hadith on isnady.net, with its chains and narrators"))
+            url = ISNADY_SEARCH.format(q=quote(words), book=book)
+            link.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(url)))
+            foot.addWidget(link)
+        box.addLayout(foot)
         return frame
 
 
 class TopicPage(QWidget):
     language_requested = Signal(str)
+    selection_changed = Signal(str, str)        # topic, question ("" when none)
+    open_term = Signal(str)
+    bookmarks_changed = Signal()
 
     def __init__(self, data: Data, lang: str) -> None:
         super().__init__()
         self.setObjectName("Page")
+        self.setFocusPolicy(Qt.FocusPolicy.StrongFocus)
         self.data, self.lang = data, lang
         self.topic: Topic | None = data.topics[0] if data.topics else None
         self.filter = "all"
+        self.pair: tuple[str, str] | None = None
         self.selected: str | None = None
         self.rows: dict[str, Row] = {}
 
@@ -283,14 +396,16 @@ class TopicPage(QWidget):
         self.body = QWidget()
         self.body.setObjectName("ScrollBody")
         self.box = QVBoxLayout(self.body)
-        self.box.setContentsMargins(32, 26, 32, 28)
+        self.box.setContentsMargins(32, 22, 28, 28)
         self.box.setSpacing(10)
         self.scroll.setWidget(self.body)
         self.drawer = Drawer()
+        self.drawer.open_term.connect(self.open_term.emit)
+        self.drawer.star_toggled.connect(self._star)
         split.addWidget(self.scroll)
         split.addWidget(self.drawer)
         split.setStretchFactor(0, 1)
-        split.setSizes([860, 400])
+        split.setSizes([860, 410])
         self.split = split
 
         lay = QVBoxLayout(self)
@@ -299,29 +414,101 @@ class TopicPage(QWidget):
         self.render()
 
     # ---------------------------------------------------------------- state
-    def set_topic(self, topic_id: str) -> None:
+    def set_topic(self, topic_id: str, question: str | None = None) -> None:
         topic = self.data.topic(topic_id)
-        if topic and topic is not self.topic:
+        if not topic:
+            return
+        if topic is not self.topic:
             self.topic, self.selected, self.filter = topic, None, "all"
             self.render()
+        if question:
+            self.select(question)
+            row = self.rows.get(question)
+            if row:
+                self.scroll.ensureWidgetVisible(row, 0, 40)
 
     def set_language(self, lang: str) -> None:
         self.lang = lang
         self.render()
 
     def select(self, question_id: str | None) -> None:
-        self.selected = question_id
+        if question_id and question_id not in self.rows:       # filtered away: show every row again
+            self.filter = "all"
+            self.render()
+        self.selected = question_id if question_id in self.rows else None
         for qid, row in self.rows.items():
-            row.set_selected(qid == question_id)
-        q = next((q for q in self.topic.questions if q.id == question_id), None) if self.topic else None
+            row.set_selected(qid == self.selected)
+        q = next((q for q in self.topic.questions if q.id == self.selected), None) if self.topic else None
         if q:
-            self.drawer.show_question(self.data, q, self.lang)
+            self.drawer.show_question(self.data, self.topic, q, self.lang)
+            self.setFocus()
         else:
             self.drawer.empty()
+        self.selection_changed.emit(self.topic.id if self.topic else "", self.selected or "")
 
     def _set_filter(self, key: str) -> None:
         self.filter = key
         self.render()
+
+    def _set_pair(self, index: int) -> None:
+        self.pair = self._pairs[index]
+        self.render()
+
+    def _star(self, question_id: str, on: bool) -> None:
+        if not self.topic:
+            return
+        if on:
+            bookmarks.add(self.topic.id, question_id)
+        else:
+            bookmarks.remove(self.topic.id, question_id)
+        row = self.rows.get(question_id)
+        if row and row.star.isChecked() != on:
+            row.star.blockSignals(True)
+            row.star.setChecked(on)
+            row.star.setText("★" if on else "☆")
+            row.star.blockSignals(False)
+        if self.selected == question_id and self.sender() is not self.drawer:
+            self.select(question_id)
+        self.bookmarks_changed.emit()
+
+    def toggle_star(self) -> None:
+        if self.selected and self.selected in self.rows:
+            self.rows[self.selected].star.toggle()
+
+    def keyPressEvent(self, event) -> None:      # noqa: N802
+        ids = list(self.rows)
+        if event.key() in (Qt.Key.Key_Down, Qt.Key.Key_Up) and ids:
+            i = ids.index(self.selected) if self.selected in ids else -1
+            i = min(len(ids) - 1, i + 1) if event.key() == Qt.Key.Key_Down else max(0, i - 1)
+            self.select(ids[i])
+            self.scroll.ensureWidgetVisible(self.rows[ids[i]], 0, 40)
+            return
+        if event.key() == Qt.Key.Key_Escape and self.selected:
+            self.select(None)
+            return
+        super().keyPressEvent(event)
+
+    # ---------------------------------------------------------------- export
+    def export(self, fmt: str, question: str | None = None) -> None:
+        if not self.topic:
+            return
+        name = self.topic.id + (f"-{question}" if question else "")
+        ext = {"md": "Markdown (*.md)", "pdf": "PDF (*.pdf)", "html": "HTML (*.html)"}[fmt]
+        path, _ = QFileDialog.getSaveFileName(self, t("Export"), f"{name}.{fmt}", ext)
+        if not path:
+            return
+        if fmt == "md":
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(export.markdown(self.data, self.topic, self.lang, question))
+        elif fmt == "html":
+            with open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(export.page_html(self.data, self.topic, self.lang, question))
+        else:
+            from fiqhboard.gui.pdf import html_to_pdf
+
+            html_to_pdf(export.page_html(self.data, self.topic, self.lang, question), path,
+                        pick(self.topic.title, self.lang))
+        self.window().statusBar().showMessage(t("Exported to {path}", path=path), 6000)
 
     # ---------------------------------------------------------------- drawing
     def render(self) -> None:
@@ -330,30 +517,38 @@ class TopicPage(QWidget):
         lang = self.lang
         self.body.setLayoutDirection(direction(lang))
         if not self.topic:
-            self.box.addWidget(label("No topics yet.", "Lead"))
+            self.box.addWidget(label(t("No topics yet."), "Lead"))
             return
-        t = self.topic
+        tp = self.topic
 
         top = QHBoxLayout()
-        crumbs = label("  ›  ".join(pick(t.path, lang)).upper() if lang != "ar" else "  ›  ".join(pick(t.path, lang)),
+        crumbs = label("  ›  ".join(pick(tp.path, lang)).upper() if lang != "ar" else "  ›  ".join(pick(tp.path, lang)),
                        "Crumbs")
         top.addWidget(crumbs)
         top.addStretch(1)
-        top.addWidget(label("CONTENT", "FilterTitle"))
-        langs = Segments(LANGS, lang)
-        langs.changed.connect(self.language_requested.emit)
-        top.addWidget(langs)
+        menu_button = QToolButton()
+        menu_button.setObjectName("Ghost")
+        menu_button.setText(t("Export") + "  ▾")
+        menu_button.setPopupMode(QToolButton.ToolButtonPopupMode.InstantPopup)
+        menu = QMenu(menu_button)
+        menu.addAction(t("This topic as PDF…"), lambda: self.export("pdf"))
+        menu.addAction(t("This topic as Markdown…"), lambda: self.export("md"))
+        menu.addAction(t("This topic as HTML…"), lambda: self.export("html"))
+        menu_button.setMenu(menu)
+        top.addWidget(menu_button)
         self.box.addLayout(top)
+
         title_row = QHBoxLayout()
-        title = label(pick(t.title, lang), "PageTitle")
-        title.setStyleSheet(f"QLabel#PageTitle {{ {content_css(lang, 19, bold=True)} }}")
+        title = label(pick(tp.title, lang), "PageTitle")
+        if lang == "ar":
+            title.setStyleSheet(f"QLabel#PageTitle {{ {content_css(lang, 20, bold=True)} }}")
         title_row.addWidget(title)
         title_row.addStretch(1)
         if lang != "ar":
-            title_row.addWidget(arabic(pick(t.title, "ar"), 19, color=theme.current().gold))
+            title_row.addWidget(arabic(pick(tp.title, "ar"), 20, color=theme.current().gold))
         self.box.addLayout(title_row)
-        if t.lead:
-            lead = label(pick(t.lead, lang), "Lead", wrap=True)
+        if tp.lead:
+            lead = label(pick(tp.lead, lang), "Lead", wrap=True)
             lead.setStyleSheet(f"QLabel#Lead {{ {content_css(lang, 10.5)} }}")
             self.box.addWidget(lead)
 
@@ -369,22 +564,39 @@ class TopicPage(QWidget):
 
         controls = QHBoxLayout()
         controls.setSpacing(10)
-        controls.addWidget(label("SHOW", "FilterTitle"))
-        filters = Segments(FILTERS, self.filter)
+        controls.addWidget(label(t("SHOW"), "FilterTitle"))
+        filters = Segments([("all", t("All")), ("agree", t("Same answer") if self.pair else t("Four agree")),
+                            ("differ", t("Differ"))], self.filter)
         filters.changed.connect(self._set_filter)
         controls.addWidget(filters)
-        controls.addSpacing(8)
-        questions = t.questions
-        agree = sum(1 for q in questions if compare.agreement(q) == compare.AGREE)
-        controls.addWidget(label(f"{len(questions)} questions · {agree} the four agree · "
-                                 f"{len(questions) - agree} differ", "Summary"))
+        controls.addSpacing(12)
+        controls.addWidget(label(t("COMPARE"), "FilterTitle"))
+        self._pairs = [None] + list(combinations(SCHOOL_IDS, 2))
+        names = {s: pick(self.data.school(s)["name"], lang) for s in SCHOOL_IDS}
+        pairs = QComboBox()
+        pairs.addItem(t("All four schools"))
+        for a, b in self._pairs[1:]:
+            pairs.addItem(f"{names[a]}  ↔  {names[b]}")
+        pairs.setCurrentIndex(self._pairs.index(self.pair))
+        pairs.currentIndexChanged.connect(self._set_pair)
+        controls.addWidget(pairs)
         controls.addStretch(1)
-        self.box.addSpacing(6)
+        self.box.addSpacing(4)
         self.box.addLayout(controls)
-        self.box.addSpacing(6)
+
+        questions = tp.questions
+        agree = sum(1 for q in questions if pair_agreement(q, self.pair) == compare.AGREE)
+        if self.pair:
+            summary = t("{n} questions · {same} with the same answer · {diff} different",
+                        n=len(questions), same=agree, diff=len(questions) - agree)
+        else:
+            summary = t("{n} questions · {agree} the four agree · {differ} differ",
+                        n=len(questions), agree=agree, differ=len(questions) - agree)
+        self.box.addWidget(label(summary, "Summary"))
+        self.box.addSpacing(4)
 
         heads = QGridLayout()
-        heads.setContentsMargins(17, 0, 17, 0)
+        heads.setContentsMargins(17, 0, 13 + 34, 0)
         heads.setHorizontalSpacing(12)
         for col, school in enumerate(SCHOOL_IDS):
             s = self.data.school(school)
@@ -399,16 +611,25 @@ class TopicPage(QWidget):
                 sub = arabic(s["name"]["ar"], 11, color=theme.current().gold)
                 sub.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignAbsolute)
                 cell.addWidget(sub)
-            heads.addLayout(cell, 0, col)
+            holder = QWidget()
+            holder.setLayout(cell)
+            if self.pair and school not in self.pair:
+                fade = QGraphicsOpacityEffect(holder)
+                fade.setOpacity(0.35)
+                holder.setGraphicsEffect(fade)
+            heads.addWidget(holder, 0, col)
         self.box.addLayout(heads)
 
-        shown = [q for q in questions if self.filter == "all" or compare.agreement(q) == self.filter]
+        shown = [q for q in questions if self.filter == "all" or pair_agreement(q, self.pair) == self.filter]
         for q in shown:
-            row = Row(self.data, q, lang)
+            row = Row(self.data, tp, q, lang, self.pair)
             row.clicked.connect(self.select)
+            row.star_toggled.connect(self._star)
             self.rows[q.id] = row
             self.box.addWidget(row)
         if not shown:
-            self.box.addWidget(label("No question in this topic matches the filter.", "Lead"))
+            self.box.addWidget(label(t("No question in this topic matches the filter."), "Lead"))
+        else:
+            self.box.addWidget(label(n_("{n} row shown", "{n} rows shown", len(shown)), "Hint"))
         self.box.addStretch(1)
         self.select(self.selected if self.selected in self.rows else None)

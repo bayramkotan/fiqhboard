@@ -241,7 +241,9 @@ def stylesheet(t: Tokens) -> str:
 
     /* page head */
     QLabel#Crumbs {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; font-weight: 600; letter-spacing: 0.4px; }}
-    QLabel#PageTitle {{ color: {t.ink}; }}
+    QLabel#PageTitle {{ color: {t.ink}; font-family: '{ARABIC_FAMILY}'; font-size: {24 * s:.1f}pt; font-weight: 700; }}
+    QLabel#Section {{ color: {t.ink}; font-family: '{ARABIC_FAMILY}'; font-size: {15 * s:.1f}pt; font-weight: 700; }}
+    QLabel#Hint {{ color: {t.muted}; font-size: {9 * s:.1f}pt; }}
     QLabel#PageTitleArabic {{ color: {t.gold}; }}
     QLabel#Lead {{ color: {t.muted}; font-size: {10.5 * s:.1f}pt; }}
     QFrame#Draft {{ background: {t.gilt}; border: 1px solid {t.gold}; border-radius: 9px; }}
@@ -300,6 +302,57 @@ def stylesheet(t: Tokens) -> str:
     QLabel#CardTitle {{ color: {t.lapis}; font-weight: 700; font-size: {11 * s:.1f}pt; }}
     QLabel#CardText {{ color: {t.ink}; font-size: {10 * s:.1f}pt; }}
     QLabel#Pill {{ background: {t.pill}; color: {t.ink}; border-radius: 7px; padding: 2px 10px; font-size: 8.5pt; }}
+
+    /* the top bar */
+    QFrame#TopBar {{ background: {t.window}; border: none; border-bottom: 1px solid {t.border}; }}
+    QLineEdit#SearchField {{ background: {t.surface}; border: 1.5px solid {t.border}; border-radius: 12px;
+                             padding: 9px 14px; font-size: {11 * s:.1f}pt; }}
+    QLineEdit#SearchField:focus {{ border-color: {t.lapis}; }}
+    QPushButton#Primary {{ background: {t.lapis}; color: {on_lapis}; border: none; border-radius: 11px;
+                           padding: 9px 20px; font-weight: 700; }}
+    QPushButton#Primary:hover {{ background: {t.gold}; }}
+    QPushButton#Ghost {{ background: {t.surface}; color: {t.ink}; border: 1px solid {t.border}; border-radius: 9px;
+                         padding: 6px 12px; font-weight: 600; }}
+    QPushButton#Ghost:hover {{ border-color: {t.lapis}; color: {t.lapis}; }}
+    QPushButton#Ghost:disabled {{ color: {t.muted}; border-color: {t.border}; }}
+    QToolButton#Ghost {{ background: {t.surface}; color: {t.ink}; border: 1px solid {t.border}; border-radius: 9px;
+                         padding: 6px 12px; font-weight: 600; }}
+    QToolButton#Ghost:hover {{ border-color: {t.lapis}; color: {t.lapis}; }}
+    QToolButton#Ghost::menu-indicator {{ image: none; width: 0; }}
+    QPushButton#Star {{ background: transparent; border: none; color: {t.muted}; font-size: {14 * s:.1f}pt;
+                        padding: 0 4px; }}
+    QPushButton#Star:hover {{ color: {t.gold}; }}
+    QPushButton#Star:checked {{ color: {t.gold}; }}
+
+    /* sidebar: history and language pickers */
+    QPushButton#NavArrow {{ background: transparent; color: {t.sidebar_ink}; border: 1px solid {t.sidebar_selected};
+                            border-radius: 9px; padding: 3px 14px; font-size: 11pt; }}
+    QPushButton#NavArrow:hover {{ background: {t.sidebar_selected}; }}
+    QPushButton#NavArrow:disabled {{ color: {t.sidebar_muted}; border-color: transparent; }}
+    QComboBox#SideCombo {{ background: transparent; color: {t.sidebar_ink}; border: 1px solid {t.sidebar_selected};
+                           border-radius: 9px; padding: 4px 10px; font-size: 8.5pt; }}
+    QComboBox#SideCombo QAbstractItemView {{ background: {t.surface}; color: {t.ink};
+                                             selection-background-color: {t.lapis_soft}; }}
+    QLabel#SideLabel {{ color: {t.sidebar_muted}; font-size: 8pt; }}
+
+    /* the start page */
+    QFrame#Tile {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 14px; }}
+    QFrame#Tile QLabel {{ background: transparent; }}
+    QLabel#TileValue {{ color: {t.lapis}; font-family: '{ARABIC_FAMILY}'; font-size: {24 * s:.1f}pt; font-weight: 700; }}
+    QLabel#TileLabel {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; font-weight: 600; }}
+    QFrame#TopicCard {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 14px; }}
+    QFrame#TopicCard:hover {{ border-color: {t.gold}; }}
+    QFrame#TopicCard QLabel {{ background: transparent; }}
+    QLabel#CardPath {{ color: {t.muted}; font-size: {8 * s:.1f}pt; font-weight: 700; letter-spacing: 0.5px; }}
+
+    /* search results and saved questions */
+    QFrame#Hit {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 12px; }}
+    QFrame#Hit:hover {{ border-color: {t.lapis}; }}
+    QFrame#Hit QLabel {{ background: transparent; }}
+    QLabel#Kind {{ color: {t.gold}; font-size: {7.5 * s:.1f}pt; font-weight: 800; letter-spacing: 0.7px; }}
+    QLineEdit#Note {{ background: {t.window}; border: 1px dashed {t.border}; border-radius: 8px; padding: 5px 10px; }}
+    QLineEdit#Note:focus {{ border: 1.5px solid {t.lapis}; background: {t.surface}; }}
+    QLabel#Empty {{ color: {t.muted}; font-size: {11 * s:.1f}pt; }}
 
     QSplitter::handle {{ background: {t.border}; }}
     QScrollBar:vertical {{ background: transparent; width: 11px; margin: 2px; }}

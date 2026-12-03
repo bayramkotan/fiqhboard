@@ -130,5 +130,27 @@
    "ar": "ما يُبطل الوضوء ويرفع حكمه."
   },
   "kind": "concept"
+ },
+ {
+  "id": "ghusl",
+  "latin": "ghusl",
+  "ar": "غسل",
+  "kind": "concept",
+  "def": {
+   "en": "The full ritual bath: water reaching the whole body, after major impurity (janāba), menstruation or childbirth bleeding.",
+   "tr": "Boy abdesti: büyük hadesten (cünüplük), hayız ve nifastan sonra suyun bütün bedene ulaştırılması.",
+   "ar": "تعميم البدن بالماء بنية، من الجنابة والحيض والنفاس."
+  }
+ },
+ {
+  "id": "khuff",
+  "latin": "khuff (pl. khifāf)",
+  "ar": "خف (خفاف)",
+  "kind": "concept",
+  "def": {
+   "en": "A leather sock covering the foot to the ankles; wiping over it in wudu is a concession (rukhṣa) in place of washing the feet.",
+   "tr": "Ayağı topuklara kadar örten deri çorap (mest); abdestte üzerine meshetmek, ayak yıkamanın yerine geçen bir ruhsattır.",
+   "ar": "ما يُلبس في الرجل من جلد ساترًا للكعبين، والمسح عليه في الوضوء رخصة بدل غسل الرجلين."
+  }
  }
 ]

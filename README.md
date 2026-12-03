@@ -35,7 +35,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha.** The window works end to end — the matrix, the evidence drawer, the glossary, the sources, seven themes, English, Turkish and Arabic content — on **pilot data**: two topics on wudu, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
+> **Pre-alpha.** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, search, saved questions with notes, export to PDF and Markdown, the glossary and the sources; the interface and the content in English, Turkish and Arabic — on **pilot data**: four topics of purity, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
 
 ---
 
@@ -52,17 +52,25 @@ Comparing the four schools usually means reading four books, each in its own voc
 
 ## 🖥️ The window
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/home.png" alt="The start page: the topics as cards, how often two schools give the same answer, which school stands alone">
+</p>
+
 | | |
 |---|---|
-| ![Nullifiers of wudu, Lapis Night theme](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-dark.png) | ![The same matrix in Arabic, right to left](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-arabic.png) |
-| **Lapis Night.** Each answer has its own colour, so the eye sees who stands with whom; the words are always written too. | **Arabic, right to left.** The content switches between English, Turkish and Arabic with one click; Arabic is set in Amiri. |
-| ![Turkish content, Paper theme](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-turkish.png) | ![The glossary](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/glossary.png) |
-| **Turkish, Paper theme.** Seven themes: Lapis, Lapis Night, Paper, Slate, Emerald, Midnight and High Contrast — or follow the system. | **The glossary.** Every term with its definition; where the schools use a word differently, each use is defined. |
+| ![Comparing two schools](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-compare.png) | ![The same matrix in Arabic, right to left](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-arabic.png) |
+| **Compare two schools.** Choose a pair — Maliki ↔ Hanbali here — and the other two fade; *same answer / different* is then about the pair. A scale (how much of the sock is wiped) is shaded light to deep. | **Arabic, right to left.** The interface and the content each in English, Turkish or Arabic; in Arabic the whole window turns right to left, set in Amiri. |
+| ![Turkish, Paper theme](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-turkish.png) | ![Lapis Night](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-dark.png) |
+| **Turkish, Paper theme.** Seven themes — Lapis, Lapis Night, Paper, Slate, Emerald, Midnight, High Contrast — or follow the system. | **Lapis Night.** Each answer has its own colour, so the eye sees who stands with whom; the words are always written too. |
+| ![Search](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/search.png) | ![Saved questions](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/saved.png) |
+| **Search** everything at once: questions, topics, terms, evidence, books. Arabic diacritics and letter forms are ignored (النية finds النِّيَّة), and so are case and accents (wajib finds wājib). | **Saved questions** with your own notes: the star on a row, or <kbd>Ctrl</kbd> <kbd>D</kbd>. |
 
-- **The matrix** — one row per question, the four schools in the columns. *Show: All · Four agree · Differ* filters the rows.
-- **The evidence drawer** — click a row: each school's answer, its own term, its basis, its note, its other views and its source; then the verses and hadith, in Arabic with a translation; then the terms the row uses.
-- **The glossary** and **the sources** — the works each school's positions are taken from, with the author's death year (hijri), and the name each school gives its relied-upon view.
-- **View menu** — theme, text size (<kbd>Ctrl</kbd> <kbd>+</kbd> / <kbd>Ctrl</kbd> <kbd>−</kbd> / <kbd>Ctrl</kbd> <kbd>0</kbd>), content language; <kbd>Ctrl</kbd> <kbd>1</kbd>–<kbd>3</kbd> go to Topics, Glossary, Sources.
+- **The start page** — the topics as cards with their share of agreement, the totals, a 4 × 4 grid of how often two schools give the same answer, and which school stands alone how often.
+- **The matrix** — one row per question, the four schools in the columns; *Show: All · Four agree · Differ*; *Compare:* all four or any two. <kbd>↑</kbd> <kbd>↓</kbd> move between rows, <kbd>Esc</kbd> closes one.
+- **The evidence drawer** — each school's answer, its own term, its basis, its note, its other views and its source; the verses and hadith in Arabic with a translation, each hadith one click from [isnady.net](https://isnady.net) with its chains and narrators; the terms of the row, each with what it means in each school. **Copy** puts the whole row on the clipboard with its sources.
+- **Export** a topic or a question as PDF (Arabic joined and right to left, as on the screen), Markdown or HTML.
+- **The glossary** — each term's general definition, then its sense in each school, from that school's own dictionary. **The sources** — the works by school, with the author's death year, and every row that cites each work, one click away.
+- **Back and forward** through everything visited (<kbd>Alt</kbd> <kbd>←</kbd> / <kbd>Alt</kbd> <kbd>→</kbd>), search with <kbd>Ctrl</kbd> <kbd>K</kbd>, the pages with <kbd>Ctrl</kbd> <kbd>1</kbd>–<kbd>5</kbd>, all shortcuts with <kbd>F1</kbd>.
 
 ## 🧩 How a row is built
 
@@ -98,7 +106,7 @@ topics/taharah/wudu.obligatory.json   a topic: its questions and the four positi
 
 ```text
 $ fqb validate
-  2 topics, 14 questions, 56 positions, 12 terms, 11 works, 6 pieces of evidence
+  4 topics, 23 questions, 92 positions, 14 terms, 11 works, 10 pieces of evidence
   0 error(s), 0 warning(s): the data loads
 ```
 
@@ -126,8 +134,12 @@ Everything the window shows, the command line shows too — from the same core, 
 | `fqb topic wudu.obligatory niyya` | One question in full: notes, other views, sources, evidence |
 | `fqb term wajib` | Glossary terms (all of them without a word) |
 | `fqb sources` | The works the positions come from |
+| `fqb search النية` | Search questions, topics, terms, evidence and works (`--kind term`, …) |
+| `fqb stats` | How often two schools give the same answer; who stands alone; each topic |
+| `fqb export khuff.wiping -f pdf` | A topic (or one question) as Markdown, HTML or PDF (`-o FILE`, `-o -` for the screen) |
+| `fqb bookmark add wudu.obligatory niyya --note "…"` | Saved questions: `list`, `add`, `remove`, `note` — the window's star |
 | `fqb validate [FOLDER]` | Check a data folder (without one: the bundled data); exit code 1 on an error |
-| `fqb config view.theme dark` | Show or change a setting (`view.theme`, `view.text_scale`, `content.language`) |
+| `fqb config view.ui_language tr` | Show or change a setting (`view.theme`, `view.text_scale`, `view.ui_language`, `content.language`) |
 | `fqb -V` | The version (`-v`, `-V`, `--version`, `version`) |
 
 `--lang en|tr|ar` chooses the content language and `--json` gives machine-readable output, for every data command. `fiqhboard` is the long name of `fqb`.
@@ -146,10 +158,10 @@ niyya: Is wudu valid without an intention?   (they differ)
 - [x] **0.0.1** — the name, the package, a welcome window
 - [x] The interface on pilot data: the matrix, the evidence drawer, the glossary, the sources, themes, English / Turkish / Arabic content, the command line
 - [x] The data format and its validator (`fqb validate`), each school with its own term dictionary
-- [ ] The data repository; every cell of wudu sourced to volume and page; the SQLite cache
-- [ ] Interface languages (English, Turkish, Arabic first); portable applications
+- [x] The start page, comparing two schools, search, saved questions, export to PDF / Markdown / HTML, the interface in English, Turkish and Arabic; four topics of purity
+- [ ] The data repository; every cell sourced to volume and page; the SQLite cache
+- [ ] Portable applications (Windows exe, Linux AppImage, macOS)
 - [ ] Decision diagrams, one per school (the prostration of forgetfulness first)
-- [ ] Export to PDF, PNG and Markdown
 - [ ] Purity (*ṭahāra*) and prayer (*ṣalāt*) in full
 
 ## 📄 License

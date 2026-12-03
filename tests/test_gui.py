@@ -1,0 +1,65 @@
+"""The window, offscreen: every page opens, history goes back and forth, the languages and themes switch, a row
+is saved. Skipped where PySide6 is not installed (the release's check job tests the core only)."""
+
+import os
+
+import pytest
+
+pytest.importorskip("PySide6")
+os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+
+
+@pytest.fixture(scope="module")
+def app():
+    from PySide6.QtWidgets import QApplication
+
+    from fiqhboard.gui import theme
+
+    application = QApplication.instance() or QApplication([])
+    theme.load_fonts()
+    theme.apply(application)
+    return application
+
+
+@pytest.fixture
+def window(app, tmp_path, monkeypatch):
+    monkeypatch.setenv("FIQHBOARD_DATA_DIR", str(tmp_path))
+    from fiqhboard.gui.main_window import MainWindow, apply_interface_language
+
+    apply_interface_language(app)
+    w = MainWindow()
+    w.show()
+    yield w
+    w.close()
+
+
+def test_pages_and_history(app, window):
+    window.navigate(("topic", "wudu.obligatory", "niyya"))
+    assert window.topics.selected == "niyya"
+    window.navigate(("glossary", "wajib"))
+    window.navigate(("search", "khuff"))
+    assert window.stack.currentWidget() is window.results
+    window.back()
+    assert window.stack.currentWidget() is window.glossary
+    window.back()
+    assert window.state == ("topic", "wudu.obligatory", "niyya")
+    window.forward()
+    assert window.stack.currentWidget() is window.glossary
+
+
+def test_save_compare_and_languages(app, window):
+    from fiqhboard.core import bookmarks
+
+    window.navigate(("topic", "khuff.wiping", "part"))
+    window.topics.toggle_star()
+    assert bookmarks.has("khuff.wiping", "part")
+    window.topics._set_pair(1)
+    assert window.topics.pair is not None
+    window.set_ui_language("ar")
+    window.set_language("tr")
+    assert window.state[:2] == ("topic", "khuff.wiping") and window.topics.pair is not None
+    window.set_theme("midnight")
+    window.change_text_size(1)
+    window.change_text_size(0)
+    window.navigate(("bookmarks",))
+    window.set_ui_language("en")

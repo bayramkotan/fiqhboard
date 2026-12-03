@@ -8,6 +8,10 @@ The window and the command line give the same answer, both from fiqhboard.core:
     fqb term wajib                          glossary terms (all of them without a word)
     fqb sources                             the works the positions come from
     fqb validate [FOLDER]                   check a data folder: no source, no publication
+    fqb search niyya                        questions, topics, terms, evidence and works (Arabic folded)
+    fqb stats                               how often two schools agree; who stands alone; each topic
+    fqb export wudu.obligatory -f pdf       a topic (or one question) as Markdown, HTML or PDF
+    fqb bookmark [add|remove|note] …        the saved questions, the same as the window's star
     fqb config [KEY [VALUE]]                the settings the window uses
 """
 
@@ -41,6 +45,9 @@ def build_parser() -> argparse.ArgumentParser:
             f"  {prog} topic wudu.obligatory niyya --lang tr\n"
             f"  {prog} term wajib\n"
             f"  {prog} validate ~/Github/fiqhboard-data\n"
+            f"  {prog} search النية\n"
+            f"  {prog} export khuff.wiping --format pdf -o khuff.pdf\n"
+            f"  {prog} bookmark add wudu.obligatory niyya --note \"compare with ghusl\"\n"
             f"  {prog} config view.theme dark\n"
             "\n"
             "The data in this version is a pilot: every position is a draft whose volume and page\n"
@@ -70,6 +77,27 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("word", nargs="?", help="a term id or any word in it (all terms without one)")
     lang_and_json(p)
     p = sub.add_parser("sources", help="the works the positions come from")
+    lang_and_json(p)
+    p = sub.add_parser("search", help="search questions, topics, terms, evidence and works")
+    p.add_argument("query", nargs="+", help="words in English, Turkish or Arabic (diacritics and accents ignored)")
+    p.add_argument("--kind", choices=["question", "topic", "term", "evidence", "work"], action="append",
+                   help="only these kinds (repeatable)")
+    p.add_argument("--limit", type=int, default=30)
+    lang_and_json(p)
+    p = sub.add_parser("stats", help="how often two schools give the same answer, who stands alone, each topic")
+    p.add_argument("--topic", action="append", help="only these topics (repeatable)")
+    lang_and_json(p)
+    p = sub.add_parser("export", help="a topic, or one of its questions, as Markdown, HTML or PDF")
+    p.add_argument("topic", help="topic id (see: topics)")
+    p.add_argument("question", nargs="?", help="only this question")
+    p.add_argument("-f", "--format", choices=["md", "html", "pdf"], default="md")
+    p.add_argument("-o", "--output", help="the file (default: TOPIC[-QUESTION].FORMAT; md and html: - for the screen)")
+    p.add_argument("--lang", choices=config.CONTENT_LANGUAGES, default=config.get("content.language"))
+    p = sub.add_parser("bookmark", help="saved questions: list, add, remove, note")
+    p.add_argument("action", nargs="?", default="list", choices=["list", "add", "remove", "note"])
+    p.add_argument("topic", nargs="?")
+    p.add_argument("question", nargs="?")
+    p.add_argument("--note", default="", help="your note (add, note)")
     lang_and_json(p)
     p = sub.add_parser("validate", help="check a data folder (without one: the bundled data)")
     p.add_argument("folder", nargs="?", help="a data folder in format 1 (catalog.json, works.json, …)")
@@ -296,8 +324,138 @@ def cmd_validate(args) -> int:
     return 0 if report.ok else 1
 
 
+def cmd_search(args) -> int:
+    from fiqhboard.core.data import load
+    from fiqhboard.core.search import KINDS, search
+
+    data = load()
+    hits = search(data, " ".join(args.query), args.lang, kinds=tuple(args.kind or KINDS), limit=args.limit)
+    if args.json:
+        _dump([h.__dict__ for h in hits])
+        return 0 if hits else 1
+    if not hits:
+        print("nothing found", file=sys.stderr)
+        return 1
+    for h in hits:
+        where = f"{h.topic} {h.question}" if h.kind == "question" else h.id
+        print(f"{h.kind:<9} {h.title}")
+        print(f"          {where}")
+        if h.snippet:
+            print(f"          {h.snippet[:160]}")
+    print(f"\n{len(hits)} result(s)   open one:  fqb topic TOPIC QUESTION  ·  fqb term TERM")
+    return 0
+
+
+def cmd_stats(args) -> int:
+    from fiqhboard.core import stats
+    from fiqhboard.core.data import SCHOOL_IDS, load, pick
+
+    data = load()
+    topics = set(args.topic) if args.topic else None
+    pairs = stats.pairwise(data, topics)
+    alone = stats.alone(data, topics)
+    per_topic = [c for c in stats.by_topic(data) if topics is None or c.topic in topics]
+    if args.json:
+        _dump({"totals": stats.totals(data),
+               "pairs": {f"{a}/{b}": {"same": v[0], "of": v[1]} for (a, b), v in pairs.items() if a < b},
+               "alone": alone,
+               "topics": [{"topic": c.topic, "questions": c.questions, "agree": c.agree} for c in per_topic]})
+        return 0
+    names = {s: pick(data.school(s)["name"], args.lang) for s in SCHOOL_IDS}
+    w = max(len(n) for n in names.values()) + 2
+    print("How often two schools give the same answer (relied-upon views)\n")
+    print(" " * w + "".join(f"{names[s]:>{w}}" for s in SCHOOL_IDS))
+    for a in SCHOOL_IDS:
+        cells = []
+        for b in SCHOOL_IDS:
+            same, total = pairs[(a, b)]
+            cells.append(f"{'—':>{w}}" if a == b else f"{(same / total if total else 0):>{w}.0%}")
+        print(f"{names[a]:<{w}}" + "".join(cells))
+    print("\nStanding alone (one school against the other three)\n")
+    for s in SCHOOL_IDS:
+        print(f"  {names[s]:<{w}}{'█' * alone[s]} {alone[s]}")
+    print("\nTopics\n")
+    for c in per_topic:
+        print(f"  {c.topic:<20} {c.questions:>3} questions   {c.agree:>3} the four agree   {c.differ:>3} differ")
+    return 0
+
+
+def cmd_export(args) -> int:
+    from fiqhboard.core import export
+    from fiqhboard.core.data import load, pick
+
+    data = load()
+    topic = data.topic(args.topic)
+    if not topic:
+        print(f"no topic {args.topic!r}; the topics: {', '.join(t.id for t in data.topics)}", file=sys.stderr)
+        return 2
+    if args.question and args.question not in [q.id for q in topic.questions]:
+        print(f"no question {args.question!r} in {topic.id}", file=sys.stderr)
+        return 2
+    out = args.output or f"{topic.id}{'-' + args.question if args.question else ''}.{args.format}"
+    if args.format == "pdf":
+        if out == "-":
+            print("a PDF goes to a file: -o FILE.pdf", file=sys.stderr)
+            return 2
+        try:
+            from fiqhboard.gui.pdf import html_to_pdf
+        except ImportError:
+            print("PDF needs PySide6:  pip install PySide6", file=sys.stderr)
+            return 1
+        html_to_pdf(export.page_html(data, topic, args.lang, args.question), out, pick(topic.title, args.lang))
+    else:
+        text = (export.markdown if args.format == "md" else export.page_html)(data, topic, args.lang, args.question)
+        if out == "-":
+            print(text)
+            return 0
+        with open(out, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+    print(f"wrote {out}")
+    return 0
+
+
+def cmd_bookmark(args) -> int:
+    from fiqhboard.core import bookmarks
+    from fiqhboard.core.data import load, pick
+
+    if args.action != "list":
+        if not (args.topic and args.question):
+            print(f"fqb bookmark {args.action} TOPIC QUESTION", file=sys.stderr)
+            return 2
+        data = load()
+        topic = data.topic(args.topic)
+        if args.action in ("add", "note") and (not topic or args.question not in [q.id for q in topic.questions]):
+            print(f"no question {args.topic} {args.question} (see: fqb topics)", file=sys.stderr)
+            return 2
+        if args.action == "add":
+            new = bookmarks.add(args.topic, args.question, args.note)
+            print("saved" if new else "already saved" + (" (note updated)" if args.note else ""))
+        elif args.action == "remove":
+            print("removed" if bookmarks.remove(args.topic, args.question) else "it was not saved")
+        else:
+            bookmarks.set_note(args.topic, args.question, args.note)
+            print("note saved")
+        return 0
+    items = bookmarks.items()
+    if args.json:
+        _dump([b.__dict__ for b in items])
+        return 0
+    if not items:
+        print("nothing saved yet:  fqb bookmark add TOPIC QUESTION")
+        return 0
+    data = load()
+    for b in items:
+        topic = data.topic(b.topic)
+        q = next((x for x in topic.questions if x.id == b.question), None) if topic else None
+        text = pick(q.text, args.lang) if q else "(no longer in the data)"
+        print(f"{b.topic} {b.question}   {text}" + (f"\n    note: {b.note}" if b.note else ""))
+    print(f"\n(kept in {config.bookmarks_path()})")
+    return 0
+
+
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
-            "config": cmd_config, "validate": cmd_validate}
+            "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats,
+            "export": cmd_export, "bookmark": cmd_bookmark}
 
 
 def main(argv=None) -> int:

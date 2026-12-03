@@ -1,15 +1,23 @@
-"""The main window: the sidebar (pages and the topic tree), the pages, and the menus."""
+"""The main window, laid out as isnady's: the sidebar (pages, the topic tree, back and forward, the interface and
+content languages), a search field across the top, the pages, and the menus.
+
+Pages: Home · Topics (the matrix and its drawer) · Glossary · Sources · Saved · Search results.
+History: every page and row visited, Alt+← and Alt+→ (the arrows in the sidebar).
+"""
 
 from PySide6.QtCore import QSize, Qt, QUrl
-from PySide6.QtGui import QAction, QActionGroup, QDesktopServices, QGuiApplication, QKeySequence
+from PySide6.QtGui import QAction, QActionGroup, QDesktopServices, QGuiApplication, QKeySequence, QShortcut
 from PySide6.QtWidgets import (
     QApplication,
+    QComboBox,
     QFrame,
     QHBoxLayout,
+    QLineEdit,
     QListWidget,
     QListWidgetItem,
     QMainWindow,
     QMessageBox,
+    QPushButton,
     QStackedWidget,
     QTreeWidget,
     QTreeWidgetItem,
@@ -18,94 +26,173 @@ from PySide6.QtWidgets import (
 )
 
 from fiqhboard import APP_NAME, __version__, config
+from fiqhboard.core import bookmarks, i18n
 from fiqhboard.core import data as core_data
 from fiqhboard.core.data import pick
+from fiqhboard.core.i18n import N_, t
 from fiqhboard.gui import theme
+from fiqhboard.gui.bookmarks_page import BookmarksPage
+from fiqhboard.gui.home_page import HomePage
 from fiqhboard.gui.reference_pages import GlossaryPage, SourcesPage
+from fiqhboard.gui.search_page import SearchPage
 from fiqhboard.gui.topic_page import TopicPage
 from fiqhboard.gui.widgets import arabic, label
 
 HOME = "https://github.com/bayramkotan/fiqhboard"
-PAGES = [("topics", "Topics"), ("glossary", "Glossary"), ("sources", "Sources")]
-LANG_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
+ISNADY = "https://isnady.net"
+PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("glossary", "📖", N_("Glossary")),
+         ("sources", "📚", N_("Sources")), ("bookmarks", "⭐", N_("Saved"))]
+STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search"]
+CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
+THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
+               "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
+               "contrast": N_("High Contrast")}
+
+
+def apply_interface_language(app: QApplication) -> str:
+    code = config.ui_language()
+    i18n.set_language(code)
+    app.setLayoutDirection(Qt.LayoutDirection.RightToLeft if i18n.rtl(code) else Qt.LayoutDirection.LeftToRight)
+    return code
 
 
 class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
         self.setWindowTitle(APP_NAME)
-        self.resize(1360, 860)
+        self.resize(1440, 900)
         self.data = core_data.load()
         self.lang = config.get("content.language")
-        self.page_key = "topics"
+        self.history: list[tuple] = []
+        self.position = -1
+        self.state: tuple = ("home",)
+        self._restoring = False
         self._build_menus()
         self._build()
+        self.navigate(("home",))
+        for keys, slot in ((QKeySequence("Ctrl+K"), self.focus_search), (QKeySequence.StandardKey.Find, self.focus_search),
+                           (QKeySequence("Alt+Left"), self.back), (QKeySequence("Alt+Right"), self.forward),
+                           (QKeySequence("Ctrl+D"), lambda: self.topics.toggle_star())):
+            QShortcut(keys, self, activated=slot)
         hints = QGuiApplication.styleHints()
         if hasattr(hints, "colorSchemeChanged"):
             hints.colorSchemeChanged.connect(lambda _s: theme.theme_mode() == "system" and self.retheme())
 
     # ---------------------------------------------------------------- layout
-    def _build(self, topic_id: str | None = None, selected: str | None = None, flt: str = "all") -> None:
+    def _build(self) -> None:
         root = QWidget()
         row = QHBoxLayout(root)
         row.setContentsMargins(0, 0, 0, 0)
         row.setSpacing(0)
         row.addWidget(self._sidebar())
 
+        right = QWidget()
+        rbox = QVBoxLayout(right)
+        rbox.setContentsMargins(0, 0, 0, 0)
+        rbox.setSpacing(0)
+        rbox.addWidget(self._top_bar())
         self.stack = QStackedWidget()
+        self.home = HomePage(self.data, self.lang)
         self.topics = TopicPage(self.data, self.lang)
-        if topic_id:
-            self.topics.topic = self.data.topic(topic_id) or self.topics.topic
-            self.topics.filter, self.topics.selected = flt, selected
-            self.topics.render()
         self.glossary = GlossaryPage(self.data, self.lang)
         self.sources = SourcesPage(self.data, self.lang)
-        for page in (self.topics, self.glossary, self.sources):
-            page.language_requested.connect(self.set_language)
+        self.saved = BookmarksPage(self.data, self.lang)
+        self.results = SearchPage(self.data, self.lang)
+        for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results):
             self.stack.addWidget(page)
-        row.addWidget(self.stack, 1)
+        self.home.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
+        self.home.search_requested.connect(self.run_search)
+        self.topics.selection_changed.connect(self._row_selected)
+        self.topics.open_term.connect(lambda term: self.navigate(("glossary", term)))
+        self.topics.bookmarks_changed.connect(self._bookmarks_changed)
+        self.sources.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
+        self.saved.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
+        self.saved.changed.connect(self._bookmarks_changed)
+        self.results.open_hit.connect(self._open_hit)
+        rbox.addWidget(self.stack, 1)
+        row.addWidget(right, 1)
         self.setCentralWidget(root)
-        self.show_page(self.page_key)
+        self.statusBar().showMessage(t("{n} questions in {topics} topics · every position a draft",
+                                       n=sum(len(tp.questions) for tp in self.data.topics),
+                                       topics=len(self.data.topics)))
+
+    def _top_bar(self) -> QFrame:
+        bar = QFrame()
+        bar.setObjectName("TopBar")
+        lay = QHBoxLayout(bar)
+        lay.setContentsMargins(28, 14, 28, 14)
+        lay.setSpacing(10)
+        self.search_field = QLineEdit()
+        self.search_field.setObjectName("SearchField")
+        self.search_field.setClearButtonEnabled(True)
+        self.search_field.setPlaceholderText(t("Search questions, terms, evidence and books — in English, Turkish or "
+                                               "Arabic   (Ctrl+K)"))
+        self.search_field.returnPressed.connect(lambda: self.run_search(self.search_field.text()))
+        lay.addWidget(self.search_field, 1)
+        go = QPushButton(t("Search"))
+        go.setObjectName("Primary")
+        go.setCursor(Qt.CursorShape.PointingHandCursor)
+        go.clicked.connect(lambda: self.run_search(self.search_field.text()))
+        lay.addWidget(go)
+        return bar
 
     def _sidebar(self) -> QFrame:
         side = QFrame()
         side.setObjectName("Sidebar")
-        side.setFixedWidth(250)
+        side.setFixedWidth(258)
         box = QVBoxLayout(side)
-        box.setContentsMargins(0, 22, 0, 16)
+        box.setContentsMargins(0, 22, 0, 14)
         box.setSpacing(6)
 
-        mark = QHBoxLayout()
-        mark.setContentsMargins(26, 0, 22, 8)
+        mark = QVBoxLayout()
+        mark.setContentsMargins(26, 0, 22, 4)
+        mark.setSpacing(0)
         word = label(APP_NAME, "Wordmark")
-        word.setStyleSheet(f"QLabel#Wordmark {{ font-size: 17pt; font-weight: 700; color: {theme.current().sidebar_ink}; }}")
+        word.setStyleSheet(f"QLabel#Wordmark {{ font-family: '{theme.ARABIC_FAMILY}'; font-size: 25pt; "
+                           f"font-weight: 700; color: {theme.current().sidebar_ink}; }}")
         mark.addWidget(word)
-        mark.addStretch(1)
-        mark.addWidget(arabic("فقه", 20, bold=True, color=theme.current().gold))
+        sub = arabic("الفقه المقارن", 15, color=theme.current().gold)
+        sub.setAlignment(Qt.AlignmentFlag.AlignLeading)
+        mark.addWidget(sub)
         box.addLayout(mark)
+
+        arrows = QHBoxLayout()
+        arrows.setContentsMargins(22, 6, 22, 8)
+        arrows.setSpacing(6)
+        rtl = i18n.rtl()
+        self.back_button = QPushButton("▶" if rtl else "◀")
+        self.forward_button = QPushButton("◀" if rtl else "▶")
+        for b, tip, slot in ((self.back_button, t("Back (Alt+←)"), self.back),
+                             (self.forward_button, t("Forward (Alt+→)"), self.forward)):
+            b.setObjectName("NavArrow")
+            b.setToolTip(tip)
+            b.setCursor(Qt.CursorShape.PointingHandCursor)
+            b.clicked.connect(slot)
+            arrows.addWidget(b)
+        arrows.addStretch(1)
+        box.addLayout(arrows)
 
         self.nav = QListWidget()
         self.nav.setObjectName("Nav")
-        self.nav.setFixedHeight(3 * 42 + 8)
+        self.nav.setFixedHeight(len(PAGES) * 44 + 8)
         self.nav.setCursor(Qt.CursorShape.PointingHandCursor)
-        for key, text in PAGES:
-            item = QListWidgetItem(text)
+        for key, sign, text in PAGES:
+            item = QListWidgetItem(f"{sign}   {t(text)}")
             item.setData(Qt.ItemDataRole.UserRole, key)
-            item.setSizeHint(QSize(200, 40))
+            item.setSizeHint(QSize(200, 42))
             self.nav.addItem(item)
-        self.nav.currentItemChanged.connect(
-            lambda item, _old: item and self.show_page(item.data(Qt.ItemDataRole.UserRole)))
+        self.nav.itemClicked.connect(self._nav_clicked)
         box.addWidget(self.nav)
+        self._update_saved_count()
 
-        box.addSpacing(10)
-        box.addWidget(label("TOPICS", "SidebarHeading"))
+        box.addSpacing(8)
+        box.addWidget(label(t("TOPICS"), "SidebarHeading"))
         self.tree = QTreeWidget()
         self.tree.setObjectName("Topics")
         self.tree.setHeaderHidden(True)
         self.tree.setIndentation(14)
         self.tree.setRootIsDecorated(False)
         self.tree.setCursor(Qt.CursorShape.PointingHandCursor)
-        self.tree.setContentsMargins(0, 0, 0, 0)
         self.tree.setStyleSheet("QTreeWidget#Topics { margin-left: 18px; margin-right: 12px; }")
         parents: dict[tuple, QTreeWidgetItem] = {}
         for topic in self.data.topics:
@@ -123,98 +210,282 @@ class MainWindow(QMainWindow):
         self.tree.itemClicked.connect(self._topic_clicked)
         box.addWidget(self.tree, 1)
 
-        foot = label(f"Version {__version__}\nPilot data · every cell a draft", "SidebarFooter")
-        foot.setContentsMargins(26, 0, 16, 0)
+        for title, items, current, slot in (
+                (t("Interface"), [(c, own) for c, (own, _e, _r) in i18n.LANGUAGES.items()],
+                 config.get("view.ui_language"), self.set_ui_language),
+                (t("Content"), list(CONTENT_NAMES.items()), self.lang, self.set_language)):
+            combo = QComboBox()
+            combo.setObjectName("SideCombo")
+            if title == t("Interface"):
+                combo.addItem(f"{title}:  {t('System')}", "system")
+            for code, name in items:
+                combo.addItem(f"{title}:  {name}", code)
+            combo.setCurrentIndex(max(0, combo.findData(current)))
+            combo.currentIndexChanged.connect(lambda _i, c=combo, s=slot: s(c.currentData()))
+            holder = QHBoxLayout()
+            holder.setContentsMargins(18, 0, 18, 0)
+            holder.addWidget(combo)
+            box.addLayout(holder)
+
+        foot = label(t("{n} questions · version {v}", n=sum(len(tp.questions) for tp in self.data.topics),
+                       v=__version__), "SidebarFooter")
+        foot.setContentsMargins(26, 4, 16, 0)
         box.addWidget(foot)
         return side
+
+    def _update_saved_count(self) -> None:
+        n = len(bookmarks.items())
+        for i in range(self.nav.count()):
+            item = self.nav.item(i)
+            if item.data(Qt.ItemDataRole.UserRole) == "bookmarks":
+                item.setText(f"⭐   {t('Saved')}" + (f"  ({n})" if n else ""))
+
+    def _bookmarks_changed(self) -> None:
+        self._update_saved_count()
+        if self.state[0] == "bookmarks":
+            self.saved.render()
+
+    # ---------------------------------------------------------------- navigation
+    def navigate(self, state: tuple, push: bool = True) -> None:
+        """Show a state: ("home",) ("topic", id, question) ("glossary", term) ("sources",) ("bookmarks",)
+        ("search", query)."""
+        kind = state[0]
+        self._restoring = True
+        try:
+            if kind == "topic":
+                self.topics.set_topic(state[1], state[2] or None)
+                if not state[2]:
+                    self.topics.select(self.topics.selected)
+                page = "topics"
+            elif kind == "glossary":
+                self.glossary.search.setText(state[1] if len(state) > 1 else "")
+                page = "glossary"
+            elif kind == "search":
+                self.search_field.setText(state[1])
+                self.results.set_query(state[1])
+                page = "search"
+            elif kind == "bookmarks":
+                self.saved.render()
+                page = "bookmarks"
+            else:
+                page = kind
+        finally:
+            self._restoring = False
+        self.stack.setCurrentIndex(STACK.index(page))
+        nav_key = "topics" if page == "topics" else page
+        for i in range(self.nav.count()):
+            self.nav.item(i).setSelected(self.nav.item(i).data(Qt.ItemDataRole.UserRole) == nav_key)
+        if self.nav.selectedItems():
+            self.nav.setCurrentItem(self.nav.selectedItems()[0])
+        else:
+            self.nav.clearSelection()
+        self._sync_tree()
+        if kind == "topic":
+            state = ("topic", self.topics.topic.id if self.topics.topic else "", self.topics.selected or "")
+        self.state = state
+        if push and (self.position < 0 or self.history[self.position] != state):
+            del self.history[self.position + 1:]
+            self.history.append(state)
+            self.position = len(self.history) - 1
+        self._update_arrows()
+
+    def _row_selected(self, topic: str, question: str) -> None:
+        if self._restoring or self.stack.currentWidget() is not self.topics:
+            return
+        state = ("topic", topic, question)
+        if state == self.state:
+            return
+        self.state = state
+        if self.position >= 0 and self.history[self.position][:2] == state[:2] and \
+                not self.history[self.position][2]:
+            self.history[self.position] = state            # choosing a row on a topic just opened: one step
+        else:
+            del self.history[self.position + 1:]
+            self.history.append(state)
+            self.position = len(self.history) - 1
+        self._update_arrows()
+
+    def back(self) -> None:
+        if self.position > 0:
+            self.position -= 1
+            self.navigate(self.history[self.position], push=False)
+
+    def forward(self) -> None:
+        if self.position < len(self.history) - 1:
+            self.position += 1
+            self.navigate(self.history[self.position], push=False)
+
+    def _update_arrows(self) -> None:
+        self.back_button.setEnabled(self.position > 0)
+        self.forward_button.setEnabled(self.position < len(self.history) - 1)
+
+    def _nav_clicked(self, item: QListWidgetItem) -> None:
+        key = item.data(Qt.ItemDataRole.UserRole)
+        if key == "topics":
+            tp = self.topics.topic
+            self.navigate(("topic", tp.id if tp else "", self.topics.selected or ""))
+        elif key == "glossary":
+            self.navigate(("glossary", ""))
+        else:
+            self.navigate((key,))
 
     def _topic_clicked(self, item: QTreeWidgetItem, _col: int) -> None:
         topic_id = item.data(0, Qt.ItemDataRole.UserRole)
         if topic_id:
-            self.topics.set_topic(topic_id)
-            self.show_page("topics")
+            self.navigate(("topic", topic_id, ""))
 
     def _sync_tree(self) -> None:
-        current = self.topics.topic.id if self.topics.topic else None
+        current = self.topics.topic.id if self.topics.topic and self.state[0] == "topic" else None
         for i in range(self.tree.topLevelItemCount()):
             parent = self.tree.topLevelItem(i)
             for j in range(parent.childCount()):
                 child = parent.child(j)
-                child.setSelected(self.page_key == "topics" and child.data(0, Qt.ItemDataRole.UserRole) == current)
+                child.setSelected(child.data(0, Qt.ItemDataRole.UserRole) == current
+                                  and self.stack.currentWidget() is self.topics)
 
     def show_page(self, key: str) -> None:
-        self.page_key = key
-        index = [k for k, _ in PAGES].index(key)
-        self.stack.setCurrentIndex(index)
-        if self.nav.currentRow() != index:
-            self.nav.blockSignals(True)
-            self.nav.setCurrentRow(index)
-            self.nav.blockSignals(False)
-        self._sync_tree()
+        """Kept for tools/make_screenshots.py: the page by its key."""
+        if key == "topics":
+            tp = self.topics.topic
+            self.navigate(("topic", tp.id if tp else "", self.topics.selected or ""))
+        elif key == "glossary":
+            self.navigate(("glossary", ""))
+        else:
+            self.navigate((key,))
+
+    def focus_search(self) -> None:
+        self.search_field.setFocus()
+        self.search_field.selectAll()
+
+    def run_search(self, query: str) -> None:
+        if query.strip():
+            self.navigate(("search", query.strip()))
+
+    def _open_hit(self, hit) -> None:
+        if hit.kind == "question":
+            self.navigate(("topic", hit.topic, hit.question))
+        elif hit.kind == "topic":
+            self.navigate(("topic", hit.id, ""))
+        elif hit.kind == "term":
+            self.navigate(("glossary", hit.id))
+        elif hit.kind == "work":
+            self.navigate(("sources",))
+        elif hit.kind == "evidence":
+            for tp in self.data.topics:
+                for q in tp.questions:
+                    if hit.id in q.evidence:
+                        self.navigate(("topic", tp.id, q.id))
+                        return
 
     # ---------------------------------------------------------------- menus
     def _build_menus(self) -> None:
         bar = self.menuBar()
-        file_menu = bar.addMenu("&File")
-        quit_action = QAction("&Quit", self)
+        bar.clear()
+        file_menu = bar.addMenu(t("&File"))
+        for text, fmt in ((t("Export the topic as PDF…"), "pdf"), (t("Export the topic as Markdown…"), "md"),
+                          (t("Export the topic as HTML…"), "html")):
+            action = QAction(text, self)
+            action.triggered.connect(lambda _=False, f=fmt: self.topics.export(f))
+            file_menu.addAction(action)
+        file_menu.addSeparator()
+        quit_action = QAction(t("&Quit"), self)
         quit_action.setShortcut(QKeySequence.StandardKey.Quit)
         quit_action.triggered.connect(self.close)
         file_menu.addAction(quit_action)
 
-        view = bar.addMenu("&View")
-        go = view.addMenu("&Go to")
-        for i, (key, text) in enumerate(PAGES, start=1):
-            action = QAction(text, self)
+        edit = bar.addMenu(t("&Edit"))
+        find = QAction(t("Search…"), self)
+        find.setShortcut(QKeySequence("Ctrl+K"))
+        find.triggered.connect(self.focus_search)
+        edit.addAction(find)
+        save = QAction(t("Save the selected question"), self)
+        save.setShortcut(QKeySequence("Ctrl+D"))
+        save.triggered.connect(lambda: self.topics.toggle_star())
+        edit.addAction(save)
+
+        view = bar.addMenu(t("&View"))
+        go = view.addMenu(t("&Go to"))
+        for i, (key, _sign, text) in enumerate(PAGES, start=1):
+            action = QAction(t(text), self)
             action.setShortcut(QKeySequence(f"Ctrl+{i}"))
             action.triggered.connect(lambda _=False, k=key: self.show_page(k))
             go.addAction(action)
+        go.addSeparator()
+        for text, keys, slot in ((t("Back"), "Alt+Left", self.back), (t("Forward"), "Alt+Right", self.forward)):
+            action = QAction(text, self)
+            action.setShortcut(QKeySequence(keys))
+            action.triggered.connect(slot)
+            go.addAction(action)
         view.addSeparator()
 
-        themes = view.addMenu("&Theme")
+        themes = view.addMenu(t("&Theme"))
         group = QActionGroup(self)
-        modes = [("system", "Follow the system")] + [(k, v[0]) for k, v in theme.THEMES.items()]
-        for key, text in modes:
-            action = QAction(text, self, checkable=True)
+        for key in ("system", *theme.THEMES):
+            action = QAction(t(THEME_NAMES[key]), self, checkable=True)
             action.setChecked(theme.theme_mode() == key)
-            if key in theme.THEMES:
-                action.setToolTip(theme.THEMES[key][1])
             action.triggered.connect(lambda _=False, k=key: self.set_theme(k))
             group.addAction(action)
             themes.addAction(action)
             if key == "system":
                 themes.addSeparator()
 
-        size = view.addMenu("Text &size")
-        for text, keys, step in (("Larger", QKeySequence.StandardKey.ZoomIn, 1),
-                                 ("Smaller", QKeySequence.StandardKey.ZoomOut, -1),
-                                 ("Reset", QKeySequence("Ctrl+0"), 0)):
+        size = view.addMenu(t("Text &size"))
+        for text, keys, step in ((t("Larger"), QKeySequence.StandardKey.ZoomIn, 1),
+                                 (t("Smaller"), QKeySequence.StandardKey.ZoomOut, -1),
+                                 (t("Reset"), QKeySequence("Ctrl+0"), 0)):
             action = QAction(text, self)
             action.setShortcut(keys)
             action.triggered.connect(lambda _=False, s=step: self.change_text_size(s))
             size.addAction(action)
 
-        langs = view.addMenu("&Content language")
+        ui = view.addMenu(t("&Interface language"))
+        ui_group = QActionGroup(self)
+        for code in config.UI_LANGUAGES:
+            name = t("System") if code == "system" else i18n.LANGUAGES[code][0]
+            action = QAction(name, self, checkable=True)
+            action.setChecked(config.get("view.ui_language") == code)
+            action.triggered.connect(lambda _=False, c=code: self.set_ui_language(c))
+            ui_group.addAction(action)
+            ui.addAction(action)
+
+        langs = view.addMenu(t("&Content language"))
         self.lang_group = QActionGroup(self)
         for code in config.CONTENT_LANGUAGES:
-            action = QAction(LANG_NAMES[code], self, checkable=True)
+            action = QAction(CONTENT_NAMES[code], self, checkable=True)
             action.setData(code)
             action.setChecked(code == config.get("content.language"))
             action.triggered.connect(lambda _=False, c=code: self.set_language(c))
             self.lang_group.addAction(action)
             langs.addAction(action)
 
-        help_menu = bar.addMenu("&Help")
-        page = QAction("Project page", self)
-        page.triggered.connect(lambda: QDesktopServices.openUrl(QUrl(HOME)))
-        help_menu.addAction(page)
-        about = QAction(f"About {APP_NAME}", self)
+        help_menu = bar.addMenu(t("&Help"))
+        keys = QAction(t("Keyboard shortcuts"), self)
+        keys.setShortcut(QKeySequence("F1"))
+        keys.triggered.connect(self.shortcuts)
+        help_menu.addAction(keys)
+        help_menu.addSeparator()
+        for text, url in ((t("Project page"), HOME), (t("isnady — the hadith behind the evidence"), ISNADY)):
+            action = QAction(text, self)
+            action.triggered.connect(lambda _=False, u=url: QDesktopServices.openUrl(QUrl(u)))
+            help_menu.addAction(action)
+        about = QAction(t("About {app}", app=APP_NAME), self)
         about.triggered.connect(self.about)
         help_menu.addAction(about)
 
     # ---------------------------------------------------------------- actions
     def rebuild(self) -> None:
-        t = self.topics
-        self._build(t.topic.id if t.topic else None, t.selected, t.filter)
+        """Make the window again (a theme, a text size or a language changed), keeping where the reader is."""
+        t_ = self.topics
+        keep = (t_.topic.id if t_.topic else None, t_.selected, t_.filter, t_.pair)
+        state, history, position = self.state, self.history, self.position
+        self._build_menus()
+        self._build()
+        if keep[0]:
+            self.topics.topic = self.data.topic(keep[0]) or self.topics.topic
+            self.topics.filter, self.topics.pair, self.topics.selected = keep[2], keep[3], keep[1]
+            self.topics.render()
+        self.history, self.position = history, position
+        self.navigate(state, push=False)
 
     def retheme(self) -> None:
         theme.apply(QApplication.instance())
@@ -230,20 +501,33 @@ class MainWindow(QMainWindow):
         self.retheme()
 
     def set_language(self, lang: str) -> None:
-        if lang not in config.CONTENT_LANGUAGES:
+        if lang not in config.CONTENT_LANGUAGES or lang == self.lang:
             return
         config.set("content.language", lang)
         self.lang = lang
-        for action in self.lang_group.actions():
-            action.setChecked(action.data() == lang)
         self.rebuild()
+
+    def set_ui_language(self, code: str) -> None:
+        if code not in config.UI_LANGUAGES or code == config.get("view.ui_language"):
+            return
+        config.set("view.ui_language", code)
+        apply_interface_language(QApplication.instance())
+        self.rebuild()
+
+    def shortcuts(self) -> None:
+        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+5", t("Home, Compare, Glossary, Sources, Saved")),
+                ("Alt+← / Alt+→", t("Back / Forward")), ("↑ / ↓", t("The previous / next row of a topic")),
+                ("Esc", t("Close the row")), ("Ctrl+D", t("Save the selected question")),
+                ("Ctrl + / Ctrl − / Ctrl+0", t("Text size")), ("F1", t("This list"))]
+        html = "".join(f"<tr><td style='padding:3px 14px 3px 0'><b>{k}</b></td><td>{v}</td></tr>" for k, v in rows)
+        QMessageBox.information(self, t("Keyboard shortcuts"), f"<table>{html}</table>")
 
     def about(self) -> None:
         QMessageBox.about(
-            self, f"About {APP_NAME}",
+            self, t("About {app}", app=APP_NAME),
             f"<h3>{APP_NAME} {__version__}</h3>"
-            "<p>Comparative fiqh of the four Sunni schools: one question per row, each school in its own terms, "
-            "every position with its source and its evidence.</p>"
-            "<p>The data in this version is a pilot: every cell is a draft whose volume and page are still to be "
-            "checked. For learning, not fatwa.</p>"
-            f'<p><a href="{HOME}">{HOME}</a><br>MIT License · Amiri font: SIL Open Font License</p>')
+            + "<p>" + t("Comparative fiqh of the four Sunni schools: one question per row, each school in its own "
+                        "terms, every position with its source and its evidence.") + "</p>"
+            + "<p>" + t("The data in this version is a pilot: every cell is a draft whose volume and page are still "
+                        "to be checked. For learning, not fatwa.") + "</p>"
+            + f'<p><a href="{HOME}">{HOME}</a><br>' + t("MIT License · Amiri font: SIL Open Font License") + "</p>")

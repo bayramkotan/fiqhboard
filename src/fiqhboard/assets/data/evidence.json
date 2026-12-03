@@ -82,5 +82,61 @@
    "en": "Is it anything but a piece of him?",
    "tr": "O, onun bir parçasından başka nedir ki?"
   }
+ },
+ {
+  "id": "bukhari:206",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 206 (al-Mughira ibn Shu'ba)",
+   "tr": "Buhârî, 206 (Muğîre b. Şu'be)",
+   "ar": "صحيح البخاري ٢٠٦ (المغيرة بن شعبة)"
+  },
+  "ar": "دَعْهُمَا فَإِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ، فَمَسَحَ عَلَيْهِمَا",
+  "text": {
+   "en": "\"Leave them, for I put them on when they were pure\" — and he wiped over them.",
+   "tr": "\"Bırak onları, ben onları temiz olarak giydim\" buyurdu ve üzerlerine meshetti."
+  }
+ },
+ {
+  "id": "muslim:276",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 276 ('Ali ibn Abi Talib)",
+   "tr": "Müslim, 276 (Ali b. Ebî Tâlib)",
+   "ar": "صحيح مسلم ٢٧٦ (علي بن أبي طالب)"
+  },
+  "ar": "جَعَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثَلَاثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ، وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ",
+  "text": {
+   "en": "The Messenger of God ﷺ set three days and their nights for the traveller, and a day and a night for the resident.",
+   "tr": "Resûlullah ﷺ yolcu için üç gün üç gece, mukim için bir gün bir gece belirledi."
+  }
+ },
+ {
+  "id": "abudawud:162",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 162 ('Ali ibn Abi Talib)",
+   "tr": "Ebû Dâvûd, 162 (Ali b. Ebî Tâlib)",
+   "ar": "سنن أبي داود ١٦٢ (علي بن أبي طالب)"
+  },
+  "ar": "لَوْ كَانَ الدِّينُ بِالرَّأْيِ لَكَانَ أَسْفَلُ الْخُفِّ أَوْلَى بِالْمَسْحِ مِنْ أَعْلَاهُ، وَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ عَلَى ظَاهِرِ خُفَّيْهِ",
+  "text": {
+   "en": "Were religion by opinion, the underside of the sock would be more fitting to wipe than its top; but I saw the Messenger of God ﷺ wipe the top of his socks.",
+   "tr": "Din görüşle olsaydı, mestin altını meshetmek üstünü meshetmekten daha uygun olurdu; ama Resûlullah'ı ﷺ mestlerinin üstünü meshederken gördüm."
+  }
+ },
+ {
+  "id": "bukhari:248",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 248 ('A'isha)",
+   "tr": "Buhârî, 248 (Âişe)",
+   "ar": "صحيح البخاري ٢٤٨ (عائشة)"
+  },
+  "ar": "كَانَ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ بَدَأَ فَغَسَلَ يَدَيْهِ، ثُمَّ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلَاةِ، … ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ",
+  "text": {
+   "en": "When he bathed after major impurity he began by washing his hands, then performed wudu as for prayer, … then poured water over all his skin.",
+   "tr": "Cünüplükten yıkandığında önce ellerini yıkar, sonra namaz abdesti gibi abdest alır, … sonra suyu bütün bedenine dökerdi."
+  }
  }
 ]

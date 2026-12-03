@@ -1,0 +1,394 @@
+{
+ "id": "khuff.wiping",
+ "path": {
+  "en": [
+   "Purity",
+   "Wiping over socks"
+  ],
+  "tr": [
+   "Taharet",
+   "Mest üzerine mesh"
+  ],
+  "ar": [
+   "الطهارة",
+   "المسح على الخفين"
+  ]
+ },
+ "title": {
+  "en": "Wiping over leather socks",
+  "tr": "Mestler üzerine mesh",
+  "ar": "المسح على الخفين"
+ },
+ "lead": {
+  "en": "A concession: in wudu, leather socks (khuffs) put on in purity are wiped instead of the feet being washed. The four allow it; they part over its time, its conditions and how much is wiped.",
+  "tr": "Bir ruhsat: abdestli giyilen mestler, abdestte ayak yıkamak yerine meshedilir. Dördü de caiz görür; süresinde, şartlarında ve ne kadarının meshedileceğinde ayrılırlar.",
+  "ar": "رخصة: يُمسح في الوضوء على الخفين الملبوسين على طهارة بدل غسل الرجلين. أجازها الأربعة، واختلفوا في مدتها وشروطها وقدر الممسوح."
+ },
+ "questions": [
+  {
+   "id": "allowed",
+   "text": {
+    "en": "May one who is not travelling wipe over leather socks instead of washing the feet?",
+    "tr": "Yolcu olmayan kişi ayaklarını yıkamak yerine mestleri üzerine meshedebilir mi?",
+    "ar": "هل يجوز للمقيم المسح على الخفين بدل غسل الرجلين؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [
+    "khuff"
+   ],
+   "evidence": [
+    "bukhari:206"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft"
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft"
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "purity",
+   "text": {
+    "en": "Is the wiping valid if the socks were put on after the feet were washed but before the wudu was complete?",
+    "tr": "Mestler ayaklar yıkandıktan sonra ama abdest tamamlanmadan giyildiyse mesh geçerli midir?",
+    "ar": "هل يصح المسح إذا لُبس الخفان بعد غسل الرجلين وقبل تمام الوضوء؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "khuff"
+   ],
+   "evidence": [
+    "bukhari:206"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "What counts is that the purification is complete when it is first broken, not when the socks are put on.",
+      "tr": "Önemli olan, taharetin giyildiği anda değil, ilk bozulduğu anda tam olmasıdır.",
+      "ar": "المعتبر كمال الطهارة وقت الحدث لا وقت اللبس."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft"
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "time_limit",
+   "text": {
+    "en": "Is there a time limit on wiping over leather socks?",
+    "tr": "Mest üzerine meshin bir süresi var mıdır?",
+    "ar": "هل للمسح على الخفين مدة؟"
+   },
+   "answers": [
+    {
+     "id": "limit",
+     "label": {
+      "en": "limited",
+      "tr": "süreli",
+      "ar": "مؤقت"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "unlimited",
+      "tr": "süresiz",
+      "ar": "غير مؤقت"
+     }
+    }
+   ],
+   "terms": [
+    "khuff"
+   ],
+   "evidence": [
+    "muslim:276"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "limit",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "A day and a night for one at home, three days and nights for a traveller.",
+      "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
+      "ar": "يوم وليلة للمقيم، وثلاثة أيام بلياليهن للمسافر."
+     }
+    },
+    "maliki": {
+     "answer": "none",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "No limit; removing them once a week, on Friday, is recommended.",
+      "tr": "Süre yoktur; haftada bir, cuma günü çıkarmak müstehaptır.",
+      "ar": "لا توقيت، ويُندب نزعهما كل جمعة."
+     }
+    },
+    "shafii": {
+     "answer": "limit",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "A day and a night for one at home, three days and nights for a traveller.",
+      "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
+      "ar": "يوم وليلة للمقيم، وثلاثة أيام بلياليهن للمسافر."
+     }
+    },
+    "hanbali": {
+     "answer": "limit",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "A day and a night for one at home, three days and nights for a traveller.",
+      "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
+      "ar": "يوم وليلة للمقيم، وثلاثة أيام بلياليهن للمسافر."
+     }
+    }
+   }
+  },
+  {
+   "id": "part",
+   "text": {
+    "en": "How much of the top of the sock must be wiped?",
+    "tr": "Mestin üst yüzünün ne kadarı meshedilmelidir?",
+    "ar": "ما القدر الواجب مسحه من ظاهر الخف؟"
+   },
+   "answers": [
+    {
+     "id": "part",
+     "label": {
+      "en": "any part",
+      "tr": "bir kısmı",
+      "ar": "بعضه"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "three fingers' width",
+      "tr": "üç parmak miktarı",
+      "ar": "قدر ثلاثة أصابع"
+     }
+    },
+    {
+     "id": "most",
+     "label": {
+      "en": "most of it",
+      "tr": "çoğu",
+      "ar": "أكثره"
+     }
+    },
+    {
+     "id": "whole",
+     "label": {
+      "en": "all of it",
+      "tr": "tamamı",
+      "ar": "جميعه"
+     }
+    }
+   ],
+   "ordered": true,
+   "terms": [
+    "fard",
+    "khuff"
+   ],
+   "evidence": [
+    "abudawud:162"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "The width of three of the hand's fingers, on each sock.",
+      "tr": "Her mest için elin üç parmağı genişliği.",
+      "ar": "قدر ثلاثة أصابع من أصابع اليد على كل خف."
+     }
+    },
+    "maliki": {
+     "answer": "whole",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "The top in full; wiping the underside is recommended.",
+      "tr": "Üst yüzün tamamı; alt yüzü meshetmek müstehaptır.",
+      "ar": "ظاهره كله، ويُستحب مسح أسفله."
+     }
+    },
+    "shafii": {
+     "answer": "part",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "most",
+     "term": "fard",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  }
+ ]
+}

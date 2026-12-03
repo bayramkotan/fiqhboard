@@ -45,6 +45,12 @@ jobs:
         run: python tools/sync_readme.py --check
       - name: The bundled data passes the validator
         run: PYTHONPATH=src python -m fiqhboard validate
+      - name: The interface is translated (Turkish, Arabic)
+        run: python tools/i18n.py check
+      - name: The core's tests
+        run: |
+          python -m pip install pytest
+          PYTHONPATH=src python -m pytest -q tests/test_core.py
       - uses: actions/upload-artifact@v7
         with:
           name: release-notes

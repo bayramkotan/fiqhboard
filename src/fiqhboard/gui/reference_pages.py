@@ -1,60 +1,64 @@
-"""The glossary (every term with its definition, and where the schools use it differently) and the sources
-(the works each position is taken from, by school, with the author's death year)."""
+"""The glossary (every term with its definition, and what it means in each school) and the sources (the works
+each position is taken from, by school, with the author's death year and where each is cited)."""
 
 from PySide6.QtCore import Qt, Signal
-from PySide6.QtWidgets import QFrame, QHBoxLayout, QLineEdit, QScrollArea, QVBoxLayout, QWidget
+from PySide6.QtWidgets import QFrame, QHBoxLayout, QLineEdit, QPushButton, QScrollArea, QVBoxLayout, QWidget
 
+from fiqhboard.core import stats
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
+from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
-from fiqhboard.gui.topic_page import LANGS
-from fiqhboard.gui.widgets import Segments, arabic, clear, content_css, direction, label
+from fiqhboard.gui.widgets import arabic, clear, content_css, direction, label
 
 
 class _Page(QWidget):
-    language_requested = Signal(str)
-    TITLE = ("", "")
-    LEAD = ""
+    language_requested = Signal(str)        # kept for the main window's wiring; the sidebar changes the language
+    open_question = Signal(str, str)        # topic, question
+
+    def title(self) -> tuple[str, str]:
+        return "", ""
+
+    def lead(self) -> str:
+        return ""
 
     def __init__(self, data: Data, lang: str) -> None:
         super().__init__()
         self.setObjectName("Page")
         self.data, self.lang = data, lang
-        scroll = QScrollArea()
-        scroll.setObjectName("Scroll")
-        scroll.setWidgetResizable(True)
-        scroll.setFrameShape(QFrame.Shape.NoFrame)
+        self.scroll = QScrollArea()
+        self.scroll.setObjectName("Scroll")
+        self.scroll.setWidgetResizable(True)
+        self.scroll.setFrameShape(QFrame.Shape.NoFrame)
+        self.scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
         self.body = QWidget()
         self.body.setObjectName("ScrollBody")
         outer = QVBoxLayout(self.body)
-        outer.setContentsMargins(32, 26, 32, 28)
+        outer.setContentsMargins(40, 26, 40, 30)
         outer.setSpacing(10)
 
         title_row = QHBoxLayout()
-        title = label(self.TITLE[0], "PageTitle")
-        title.setStyleSheet(f"QLabel#PageTitle {{ font-size: {theme.pt(19):.1f}pt; font-weight: 700; }}")
-        title_row.addWidget(title)
+        latin, ar = self.title()
+        title_row.addWidget(label(latin, "PageTitle"))
         title_row.addStretch(1)
-        title_row.addWidget(arabic(self.TITLE[1], 19, color=theme.current().gold))
+        title_row.addWidget(arabic(ar, 20, color=theme.current().gold))
         outer.addLayout(title_row)
-        outer.addWidget(label(self.LEAD, "Lead", wrap=True))
+        lead = label(self.lead(), "Lead", wrap=True)
+        lead.setMaximumWidth(900)
+        outer.addWidget(lead)
 
         controls = QHBoxLayout()
         self.add_controls(controls)
         controls.addStretch(1)
-        controls.addWidget(label("CONTENT", "FilterTitle"))
-        self.langs = Segments(LANGS, lang)
-        self.langs.changed.connect(self.language_requested.emit)
-        controls.addWidget(self.langs)
         outer.addLayout(controls)
 
         self.list = QVBoxLayout()
         self.list.setSpacing(10)
         outer.addLayout(self.list)
         outer.addStretch(1)
-        scroll.setWidget(self.body)
+        self.scroll.setWidget(self.body)
         lay = QVBoxLayout(self)
         lay.setContentsMargins(0, 0, 0, 0)
-        lay.addWidget(scroll)
+        lay.addWidget(self.scroll)
         self.render()
 
     def add_controls(self, row: QHBoxLayout) -> None:
@@ -62,7 +66,6 @@ class _Page(QWidget):
 
     def set_language(self, lang: str) -> None:
         self.lang = lang
-        self.langs.set_current(lang)
         self.render()
 
     def render(self) -> None:
@@ -73,7 +76,7 @@ class _Page(QWidget):
         frame = QFrame()
         frame.setObjectName("Card")
         box = QVBoxLayout(frame)
-        box.setContentsMargins(18, 14, 18, 14)
+        box.setContentsMargins(20, 14, 20, 16)
         box.setSpacing(6)
         return frame, box
 
@@ -87,28 +90,36 @@ KINDS = {
 
 
 class GlossaryPage(_Page):
-    TITLE = ("Glossary", "المصطلحات")
-    LEAD = ("Each term with a general definition, then — from each school's own dictionary — what the word means "
-            "in that school. A word that means one thing in one school and another in the next, wājib above all, is "
-            "never mapped from one school onto another; a ruling of obligation (taklīfī) is kept apart from a "
-            "declaratory one (waḍʿī) such as a condition.")
+    def title(self) -> tuple[str, str]:
+        return t("Glossary"), "المصطلحات"
+
+    def lead(self) -> str:
+        return t("Each term with a general definition, then — from each school's own dictionary — what the word means "
+                 "in that school. A word that means one thing in one school and another in the next, wājib above all, "
+                 "is never mapped from one school onto another; a ruling of obligation (taklīfī) is kept apart from a "
+                 "declaratory one (waḍʿī) such as a condition.")
 
     def add_controls(self, row: QHBoxLayout) -> None:
         self.search = QLineEdit()
-        self.search.setPlaceholderText("Filter terms…")
+        self.search.setPlaceholderText(t("Filter terms…"))
         self.search.setClearButtonEnabled(True)
-        self.search.setMaximumWidth(320)
+        self.search.setMaximumWidth(340)
         self.search.textChanged.connect(lambda _t: self.render())
         row.addWidget(self.search)
 
+    def show_term(self, term_id: str) -> None:
+        self.search.setText(term_id)
+
     def render(self) -> None:
+        from fiqhboard.core.normalize import normalize
+
         clear(self.list)
         lang = self.lang
-        needle = self.search.text().strip().casefold() if hasattr(self, "search") else ""
+        needle = normalize(self.search.text().strip()) if hasattr(self, "search") else ""
         shown = 0
         for g in self.data.glossary.values():
             senses = [v for st in self.data.school_terms.values() for v in (st.get(g["id"]) or {}).values()]
-            haystack = " ".join([g["id"], g["latin"], g["ar"], *g["def"].values(), *senses]).casefold()
+            haystack = normalize(" ".join([g["id"], g["latin"], g["ar"], *g["def"].values(), *senses]))
             if needle and needle not in haystack:
                 continue
             frame, box = self.card()
@@ -131,7 +142,6 @@ class GlossaryPage(_Page):
                 name = label(pick(self.data.school(school)["name"], lang), "CardTitle")
                 name.setStyleSheet(f"QLabel#CardTitle {{ {content_css(lang, 9, bold=True)} }}")
                 name.setFixedWidth(90)
-                name.setAlignment(Qt.AlignmentFlag.AlignTop)
                 row.addWidget(name, 0, Qt.AlignmentFlag.AlignTop)
                 sense = label(pick(own, lang), "CardText", wrap=True)
                 sense.setStyleSheet(f"QLabel#CardText {{ {content_css(lang, 9.5)} }}")
@@ -140,18 +150,22 @@ class GlossaryPage(_Page):
             self.list.addWidget(frame)
             shown += 1
         if not shown:
-            self.list.addWidget(label("No term matches.", "Lead"))
+            self.list.addWidget(label(t("No term matches."), "Empty"))
 
 
 class SourcesPage(_Page):
-    TITLE = ("Sources", "المصادر")
-    LEAD = ("The works the positions are taken from: for each school its relied-upon texts and their commentaries, "
-            "and two works of comparative fiqh. Death years are hijri. A position names the work, the volume and "
-            "the page; in this pilot data the pages are still to be checked.")
+    def title(self) -> tuple[str, str]:
+        return t("Sources"), "المصادر"
+
+    def lead(self) -> str:
+        return t("The works the positions are taken from: for each school its relied-upon texts and their "
+                 "commentaries, and two works of comparative fiqh. Death years are hijri. A position names the work, "
+                 "the volume and the page; in this pilot data the pages are still to be checked.")
 
     def render(self) -> None:
         clear(self.list)
         lang = self.lang
+        cited = stats.citations(self.data)
         groups = [(s, [w for w in self.data.works.values() if w["school"] == s]) for s in SCHOOL_IDS]
         groups.append((None, [w for w in self.data.works.values() if not w["school"]]))
         for school, works in groups:
@@ -164,20 +178,59 @@ class SourcesPage(_Page):
                 name, name_ar = pick(s["name"], lang), s["name"]["ar"]
                 relied = next((b for b in self.data.bases.values() if b.get("school") == school), None)
             else:
-                name, name_ar, relied = {"en": "Comparative", "tr": "Mukayeseli", "ar": "الفقه المقارن"}[lang], \
-                    "الخلاف العالي", None
+                name, name_ar, relied = t("Comparative fiqh"), "الفقه المقارن", None
             title = label(name, "CardTitle")
-            title.setStyleSheet(f"QLabel#CardTitle {{ {content_css(lang, 11, bold=True)} }}")
+            title.setStyleSheet(f"QLabel#CardTitle {{ {content_css(lang, 12, bold=True)} }}")
             head.addWidget(title)
             if relied:
-                head.addWidget(label(f"relied-upon view: {relied['latin']} · {relied['ar']}", "Pill"))
+                head.addWidget(label(t("relied-upon view: {latin} · {ar}", latin=relied["latin"], ar=relied["ar"]),
+                                     "Pill"))
             head.addStretch(1)
             head.addWidget(arabic(name_ar, 14, bold=True, color=theme.current().gold))
             box.addLayout(head)
             for w in sorted(works, key=lambda w: w["died"]):
                 row = QHBoxLayout()
-                row.addWidget(label(f"{w['title']}  —  {w['author']}  (d. {w['died']})", "CardText"))
+                row.addWidget(label(t("{title} — {author} (d. {died} AH)", title=w["title"], author=w["author"],
+                                      died=w["died"]), "CardText"))
                 row.addStretch(1)
                 row.addWidget(arabic(f"{w['title_ar']} — {w['author_ar']}", 12.5, color=theme.current().ink))
                 box.addLayout(row)
+                places = cited.get(w["id"], [])
+                if places:
+                    box.addWidget(self._citations(w["id"], places))
+                else:
+                    box.addWidget(label(t("not cited yet"), "Hint"))
             self.list.addWidget(frame)
+
+    def _citations(self, work: str, places: list) -> QWidget:
+        """'cited in 9 positions ▸' — opens to the questions, each a link to its row."""
+        holder = QWidget()
+        lay = QVBoxLayout(holder)
+        lay.setContentsMargins(0, 0, 0, 6)
+        lay.setSpacing(2)
+        questions = []
+        for topic, question, _school in places:
+            if (topic, question) not in questions:
+                questions.append((topic, question))
+        toggle = QPushButton(n_("cited in {n} position ▸", "cited in {n} positions ▸", len(places)))
+        toggle.setObjectName("Link")
+        toggle.setCursor(Qt.CursorShape.PointingHandCursor)
+        links = QWidget()
+        ll = QVBoxLayout(links)
+        ll.setContentsMargins(14, 0, 0, 0)
+        ll.setSpacing(0)
+        for topic, question in questions:
+            tp = self.data.topic(topic)
+            q = next(x for x in tp.questions if x.id == question)
+            schools = ", ".join(pick(self.data.school(s)["name"], self.lang) for tt, qq, s in places
+                                if tt == topic and qq == question)
+            b = QPushButton(f"{pick(tp.title, self.lang)} › {pick(q.text, self.lang)}   ({schools})")
+            b.setObjectName("Link")
+            b.setCursor(Qt.CursorShape.PointingHandCursor)
+            b.clicked.connect(lambda _=False, a=topic, c=question: self.open_question.emit(a, c))
+            ll.addWidget(b)
+        links.setVisible(False)
+        toggle.clicked.connect(lambda: links.setVisible(not links.isVisible()))
+        lay.addWidget(toggle)
+        lay.addWidget(links)
+        return holder

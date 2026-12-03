@@ -46,6 +46,9 @@ def gui_main() -> int:
 
     theme.load_fonts()
     theme.apply(app)
+    from fiqhboard.gui.main_window import apply_interface_language
+
+    apply_interface_language(app)
     app.setWindowIcon(icon.app_icon())
     from fiqhboard.core.data import DataError
 

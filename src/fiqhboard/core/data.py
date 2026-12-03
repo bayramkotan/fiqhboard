@@ -70,7 +70,7 @@ class Topic:
     questions: tuple = field(default_factory=tuple)
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, eq=False)       # compared and hashed by identity: one loaded folder, cached by search
 class Data:
     status: str
     note: dict
