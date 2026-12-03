@@ -47,7 +47,16 @@ def gui_main() -> int:
     theme.load_fonts()
     theme.apply(app)
     app.setWindowIcon(icon.app_icon())
-    window = MainWindow()
+    from fiqhboard.core.data import DataError
+
+    try:
+        window = MainWindow()
+    except DataError as error:          # the data did not pass the validator: say why, do not crash
+        from PySide6.QtWidgets import QMessageBox
+
+        print(error, file=sys.stderr)
+        QMessageBox.critical(None, APP_NAME, f"The data cannot be read.\n\n{error}")
+        return 2
     window.show()
     return app.exec()
 

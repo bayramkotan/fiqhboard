@@ -1,0 +1,86 @@
+[
+ {
+  "id": "quran:5:6",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ma'ida 5:6",
+   "tr": "Kur'ân, Mâide 5:6",
+   "ar": "المائدة ٥: ٦"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ",
+  "text": {
+   "en": "O you who believe, when you rise to pray, wash your faces and your hands up to the elbows, wipe over your heads, and wash your feet up to the ankles.",
+   "tr": "Ey iman edenler! Namaza kalktığınızda yüzlerinizi ve dirseklere kadar ellerinizi yıkayın, başlarınızı meshedin ve topuklara kadar ayaklarınızı yıkayın."
+  }
+ },
+ {
+  "id": "quran:4:43",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisa' 4:43",
+   "tr": "Kur'ân, Nisâ 4:43",
+   "ar": "النساء ٤: ٤٣"
+  },
+  "ar": "أَوْ لَامَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  "text": {
+   "en": "…or you have touched women and find no water, then seek clean earth.",
+   "tr": "…yahut kadınlara dokunmuşsanız ve su bulamamışsanız, temiz bir toprakla teyemmüm edin."
+  }
+ },
+ {
+  "id": "bukhari:1",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1",
+   "tr": "Buhârî, 1",
+   "ar": "صحيح البخاري ١"
+  },
+  "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+  "text": {
+   "en": "Actions are only by intentions, and every person has only what he intended.",
+   "tr": "Ameller ancak niyetlere göredir; herkese ancak niyet ettiği vardır."
+  }
+ },
+ {
+  "id": "muslim:360",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 360",
+   "tr": "Müslim, 360",
+   "ar": "صحيح مسلم ٣٦٠"
+  },
+  "ar": "أَأَتَوَضَّأُ مِنْ لُحُومِ الْإِبِلِ؟ قَالَ: نَعَمْ، فَتَوَضَّأْ مِنْ لُحُومِ الْإِبِلِ",
+  "text": {
+   "en": "\"Shall I perform wudu after eating camel meat?\" He said: \"Yes, perform wudu after camel meat.\"",
+   "tr": "\"Deve etinden dolayı abdest alayım mı?\" Buyurdu ki: \"Evet, deve etinden dolayı abdest al.\""
+  }
+ },
+ {
+  "id": "abudawud:181",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 181 (Busra bint Safwan)",
+   "tr": "Ebû Dâvûd, 181 (Büsre bt. Safvân)",
+   "ar": "سنن أبي داود ١٨١ (بسرة بنت صفوان)"
+  },
+  "ar": "مَنْ مَسَّ ذَكَرَهُ فَلْيَتَوَضَّأْ",
+  "text": {
+   "en": "Whoever touches his private part, let him perform wudu.",
+   "tr": "Kim tenasül uzvuna dokunursa abdest alsın."
+  }
+ },
+ {
+  "id": "abudawud:182",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 182 (Talq ibn 'Ali)",
+   "tr": "Ebû Dâvûd, 182 (Talk b. Ali)",
+   "ar": "سنن أبي داود ١٨٢ (طلق بن علي)"
+  },
+  "ar": "هَلْ هُوَ إِلَّا مُضْغَةٌ مِنْهُ، أَوْ بَضْعَةٌ مِنْهُ",
+  "text": {
+   "en": "Is it anything but a piece of him?",
+   "tr": "O, onun bir parçasından başka nedir ki?"
+  }
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "id": "fard",
+  "latin": "farḍ",
+  "ar": "فرض",
+  "def": {
+   "en": "An act whose omission makes the act it belongs to invalid, or whose omission is sinful. The Hanafis reserve farḍ for what is proven by decisive evidence; the other three schools use farḍ and wājib as one.",
+   "tr": "Terk edilmesi, ait olduğu ibadeti geçersiz kılan ya da terki günah olan fiil. Hanefîler farzı kesin delille sabit olana ayırır; diğer üç mezhep farz ile vâcibi aynı anlamda kullanır.",
+   "ar": "ما يبطل العمل بتركه أو يأثم تاركه. خصّه الحنفية بما ثبت بدليل قطعي، والجمهور على أن الفرض والواجب بمعنى واحد."
+  },
+  "kind": "taklifi"
+ },
+ {
+  "id": "wajib",
+  "latin": "wājib",
+  "ar": "واجب",
+  "def": {
+   "en": "For the Hanafis, a duty proven by evidence that is not decisive, between farḍ and sunna. For the Malikis, Shafi'is and Hanbalis, the same as farḍ. The word is never mapped from one school to another.",
+   "tr": "Hanefîlerde kesin olmayan delille sabit, farz ile sünnet arasındaki yükümlülük. Mâlikî, Şâfiî ve Hanbelîlerde farzla aynı. Kelime bir mezhepten diğerine aktarılmaz.",
+   "ar": "عند الحنفية: ما ثبت بدليل ظني، وهو بين الفرض والسنة. وعند المالكية والشافعية والحنابلة: مرادف للفرض."
+  },
+  "kind": "taklifi"
+ },
+ {
+  "id": "sunna",
+  "latin": "sunna",
+  "ar": "سنة",
+  "def": {
+   "en": "A practice of the Prophet ﷺ that is rewarded when done and not sinful when left; its omission does not invalidate the act.",
+   "tr": "Peygamber'in ﷺ uygulaması; yapana sevap vardır, terki günah değildir ve ibadeti geçersiz kılmaz.",
+   "ar": "ما واظب عليه النبي ﷺ، يُثاب فاعله ولا يأثم تاركه، ولا يبطل العمل بتركه."
+  },
+  "kind": "taklifi"
+ },
+ {
+  "id": "shart",
+  "latin": "sharṭ",
+  "ar": "شرط",
+  "def": {
+   "en": "A condition outside the act on which its validity depends, such as purity for prayer. A ruling of the declaratory kind (waḍʿī), not a duty (taklīfī).",
+   "tr": "İbadetin dışında olup sıhhati ona bağlı olan şart; namaz için taharet gibi. Teklîfî değil vaz'î bir hükümdür.",
+   "ar": "ما يتوقف عليه وجود الحكم وليس جزءًا من ماهيته، كالطهارة للصلاة. وهو من الحكم الوضعي لا التكليفي."
+  },
+  "kind": "wadi"
+ },
+ {
+  "id": "rukn",
+  "latin": "rukn",
+  "ar": "ركن",
+  "def": {
+   "en": "An integral part of the act itself; without it the act does not exist.",
+   "tr": "İbadetin kendi içindeki asli parçası; o olmadan ibadet var olmaz.",
+   "ar": "جزء الماهية الذي لا يقوم الشيء إلا به."
+  },
+  "kind": "wadi"
+ },
+ {
+  "id": "niyya",
+  "latin": "niyya",
+  "ar": "نية",
+  "def": {
+   "en": "The intention: the heart's resolve to do an act for God.",
+   "tr": "Niyet: bir fiili Allah için yapmaya kalbin yönelmesi.",
+   "ar": "قصد القلب فعلَ العبادة تقربًا إلى الله."
+  },
+  "kind": "concept"
+ },
+ {
+  "id": "tartib",
+  "latin": "tartīb",
+  "ar": "ترتيب",
+  "def": {
+   "en": "Order: washing the limbs in the sequence of the verse.",
+   "tr": "Tertip: uzuvları ayetteki sıraya göre yıkamak.",
+   "ar": "غسل الأعضاء على الترتيب الوارد في الآية."
+  },
+  "kind": "concept"
+ },
+ {
+  "id": "muwalat",
+  "latin": "muwālāt",
+  "ar": "موالاة",
+  "def": {
+   "en": "Continuity: washing each limb before the previous one dries. The Malikis call it fawr.",
+   "tr": "Muvâlât: bir uzuv kurumadan diğerini yıkamak. Mâlikîler buna fevr der.",
+   "ar": "ألا يؤخر غسل عضو حتى يجف الذي قبله، ويسميه المالكية الفور."
+  },
+  "kind": "concept"
+ },
+ {
+  "id": "dalk",
+  "latin": "dalk",
+  "ar": "دلك",
+  "def": {
+   "en": "Rubbing: passing the hand over the limb with the water.",
+   "tr": "Delk: suyla birlikte elle uzvu ovmak.",
+   "ar": "إمرار اليد على العضو مع الماء."
+  },
+  "kind": "concept"
+ },
+ {
+  "id": "mutamad",
+  "latin": "muʿtamad",
+  "ar": "المعتمد",
+  "def": {
+   "en": "The relied-upon position of a school, the one its later authorities give fatwa by. Each school names it in its own way: al-muftā bihi, al-mashhūr, al-aṣaḥḥ, al-madhhab.",
+   "tr": "Mezhebin itimat edilen, sonraki otoritelerinin fetva verdiği görüşü. Her mezhep kendi adıyla anar: müftâ bih, meşhur, esah, mezheb.",
+   "ar": "القول الذي عليه الفتوى في المذهب، ولكل مذهب اصطلاحه: المفتى به، المشهور، الأصح، المذهب."
+  },
+  "kind": "method"
+ },
+ {
+  "id": "ijma",
+  "latin": "ijmāʿ",
+  "ar": "إجماع",
+  "def": {
+   "en": "The agreement of the mujtahids of an age on a ruling. The agreement of the four schools is not by itself ijmāʿ; fiqhboard shows ijmāʿ only where a source claims it.",
+   "tr": "Bir asrın müçtehitlerinin bir hükümde birleşmesi. Dört mezhebin aynı görüşte olması tek başına icmâ değildir; fiqhboard icmâyı yalnızca bir kaynak iddia ediyorsa gösterir.",
+   "ar": "اتفاق مجتهدي عصرٍ على حكم شرعي. واتفاق المذاهب الأربعة ليس إجماعًا بذاته، ولا يُذكر الإجماع إلا منسوبًا إلى من حكاه."
+  },
+  "kind": "method"
+ },
+ {
+  "id": "naqid",
+  "latin": "nāqiḍ (pl. nawāqiḍ)",
+  "ar": "ناقض (نواقض)",
+  "def": {
+   "en": "A nullifier: what ends a state of wudu.",
+   "tr": "Nâkız: abdesti bozan şey.",
+   "ar": "ما يُبطل الوضوء ويرفع حكمه."
+  },
+  "kind": "concept"
+ }
+]

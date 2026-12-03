@@ -81,7 +81,28 @@ source       │ al-Qudūrī     │ Khalīl        │ al-Nawawī     │ al-Bu
 evidence     al-Bukhari 1  ·  Qur'an 5:6
 ```
 
-A position that is not a draft must give a page; a term, a basis, a work or a piece of evidence that does not exist stops the data from loading. The data will move to its own repository with a validator, and be read into SQLite so the application works offline. Hadith evidence uses the same references as [isnady](https://github.com/bayramkotan/isnady).
+### The data, and its validator
+
+The data is a folder of JSON files — the shape the `fiqhboard-data` repository will have:
+
+```text
+catalog.json                    format, status, the four schools, the bases, the list of topics
+works.json                      the books positions are taken from (author, death year)
+evidence.json                   verses, hadith, reports, principles — in Arabic, with a translation
+terms/general.json              every term: transliteration, Arabic, kind, a general definition
+terms/hanafi.json … hanbali.json  the terms each school uses, each with that school's own definition
+topics/taharah/wudu.obligatory.json   a topic: its questions and the four positions of each
+```
+
+`fqb validate` checks a folder before anything reads it, and the window and the command line do not load data that fails. It refuses a position whose answer is not one of the question's answers, a term that is not in **its own school's** dictionary, another school's basis, a position without a source, a *reviewed* position without a page, an unknown work or piece of evidence, a misspelt key. It warns when a row is not phrased as a question, and when a note mentions ijmāʿ — which fiqhboard gives only attributed to the source that claims it.
+
+```text
+$ fqb validate
+  2 topics, 14 questions, 56 positions, 12 terms, 11 works, 6 pieces of evidence
+  0 error(s), 0 warning(s): the data loads
+```
+
+A question whose answers form a scale (*any part · a quarter · the whole head*) is marked `ordered` and shaded in one hue, light to deep; other answers each get their own colour. Hadith evidence uses the same references as [isnady](https://github.com/bayramkotan/isnady).
 
 ## 📦 Install
 
@@ -105,6 +126,7 @@ Everything the window shows, the command line shows too — from the same core, 
 | `fqb topic wudu.obligatory niyya` | One question in full: notes, other views, sources, evidence |
 | `fqb term wajib` | Glossary terms (all of them without a word) |
 | `fqb sources` | The works the positions come from |
+| `fqb validate [FOLDER]` | Check a data folder (without one: the bundled data); exit code 1 on an error |
 | `fqb config view.theme dark` | Show or change a setting (`view.theme`, `view.text_scale`, `content.language`) |
 | `fqb -V` | The version (`-v`, `-V`, `--version`, `version`) |
 
@@ -123,7 +145,8 @@ niyya: Is wudu valid without an intention?   (they differ)
 
 - [x] **0.0.1** — the name, the package, a welcome window
 - [x] The interface on pilot data: the matrix, the evidence drawer, the glossary, the sources, themes, English / Turkish / Arabic content, the command line
-- [ ] The data format and its validator; the data repository; every cell of wudu sourced to volume and page
+- [x] The data format and its validator (`fqb validate`), each school with its own term dictionary
+- [ ] The data repository; every cell of wudu sourced to volume and page; the SQLite cache
 - [ ] Interface languages (English, Turkish, Arabic first); portable applications
 - [ ] Decision diagrams, one per school (the prostration of forgetfulness first)
 - [ ] Export to PDF, PNG and Markdown

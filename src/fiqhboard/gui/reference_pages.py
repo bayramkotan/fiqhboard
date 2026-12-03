@@ -1,7 +1,7 @@
 """The glossary (every term with its definition, and where the schools use it differently) and the sources
 (the works each position is taken from, by school, with the author's death year)."""
 
-from PySide6.QtCore import Signal
+from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import QFrame, QHBoxLayout, QLineEdit, QScrollArea, QVBoxLayout, QWidget
 
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
@@ -78,10 +78,20 @@ class _Page(QWidget):
         return frame, box
 
 
+KINDS = {
+    "taklifi": {"en": "ruling · taklīfī", "tr": "teklîfî hüküm", "ar": "حكم تكليفي"},
+    "wadi": {"en": "ruling · waḍʿī", "tr": "vaz'î hüküm", "ar": "حكم وضعي"},
+    "concept": {"en": "concept", "tr": "kavram", "ar": "مفهوم"},
+    "method": {"en": "method", "tr": "usul", "ar": "منهج"},
+}
+
+
 class GlossaryPage(_Page):
     TITLE = ("Glossary", "المصطلحات")
-    LEAD = ("Each term as the schools use it. A word that means one thing in one school and another in the next "
-            "— wājib above all — is defined for each, and never mapped from one school onto another.")
+    LEAD = ("Each term with a general definition, then — from each school's own dictionary — what the word means "
+            "in that school. A word that means one thing in one school and another in the next, wājib above all, is "
+            "never mapped from one school onto another; a ruling of obligation (taklīfī) is kept apart from a "
+            "declaratory one (waḍʿī) such as a condition.")
 
     def add_controls(self, row: QHBoxLayout) -> None:
         self.search = QLineEdit()
@@ -97,19 +107,36 @@ class GlossaryPage(_Page):
         needle = self.search.text().strip().casefold() if hasattr(self, "search") else ""
         shown = 0
         for g in self.data.glossary.values():
-            haystack = " ".join([g["latin"], g["ar"], *g["def"].values()]).casefold()
+            senses = [v for st in self.data.school_terms.values() for v in (st.get(g["id"]) or {}).values()]
+            haystack = " ".join([g["id"], g["latin"], g["ar"], *g["def"].values(), *senses]).casefold()
             if needle and needle not in haystack:
                 continue
             frame, box = self.card()
             frame.setLayoutDirection(direction(lang))
             head = QHBoxLayout()
             head.addWidget(label(g["latin"], "CardTitle"))
+            head.addWidget(label(pick(KINDS[g["kind"]], lang), "Pill"))
             head.addStretch(1)
             head.addWidget(arabic(g["ar"], 15, bold=True, color=theme.current().gold))
             box.addLayout(head)
             text = label(pick(g["def"], lang), "CardText", wrap=True)
             text.setStyleSheet(f"QLabel#CardText {{ {content_css(lang, 10)} }}")
             box.addWidget(text)
+            for school in SCHOOL_IDS:          # the school's own sense, from its own dictionary
+                own = self.data.school_terms[school].get(g["id"])
+                if not own:
+                    continue
+                row = QHBoxLayout()
+                row.setSpacing(10)
+                name = label(pick(self.data.school(school)["name"], lang), "CardTitle")
+                name.setStyleSheet(f"QLabel#CardTitle {{ {content_css(lang, 9, bold=True)} }}")
+                name.setFixedWidth(90)
+                name.setAlignment(Qt.AlignmentFlag.AlignTop)
+                row.addWidget(name, 0, Qt.AlignmentFlag.AlignTop)
+                sense = label(pick(own, lang), "CardText", wrap=True)
+                sense.setStyleSheet(f"QLabel#CardText {{ {content_css(lang, 9.5)} }}")
+                row.addWidget(sense, 1)
+                box.addLayout(row)
             self.list.addWidget(frame)
             shown += 1
         if not shown:

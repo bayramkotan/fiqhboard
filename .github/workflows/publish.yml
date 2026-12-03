@@ -43,6 +43,8 @@ jobs:
           EOF
       - name: The npm README is made from README.md
         run: python tools/sync_readme.py --check
+      - name: The bundled data passes the validator
+        run: PYTHONPATH=src python -m fiqhboard validate
       - uses: actions/upload-artifact@v7
         with:
           name: release-notes

@@ -1,0 +1,98 @@
+{
+ "format": 1,
+ "status": "draft",
+ "note": {
+  "en": "Pilot data to shape the interface. Every position is a draft: the works are named, the volume and page are not yet checked. Do not cite.",
+  "tr": "Arayüzü şekillendirmek için pilot veri. Her görüş taslaktır: eser adı verildi, cilt ve sayfa henüz doğrulanmadı. Kaynak olarak kullanmayın.",
+  "ar": "بيانات تجريبية لتشكيل الواجهة. كل قول هنا مسوَّدة: ذُكر الكتاب ولم يُتحقَّق بعدُ من الجزء والصفحة. لا يُعتمد عليها."
+ },
+ "schools": [
+  {
+   "id": "hanafi",
+   "name": {
+    "en": "Hanafi",
+    "tr": "Hanefî",
+    "ar": "الحنفية"
+   },
+   "eponym": {
+    "en": "Abu Hanifa (d. 150)",
+    "tr": "Ebû Hanîfe (ö. 150)",
+    "ar": "أبو حنيفة (ت ١٥٠)"
+   }
+  },
+  {
+   "id": "maliki",
+   "name": {
+    "en": "Maliki",
+    "tr": "Mâlikî",
+    "ar": "المالكية"
+   },
+   "eponym": {
+    "en": "Malik ibn Anas (d. 179)",
+    "tr": "Mâlik b. Enes (ö. 179)",
+    "ar": "مالك بن أنس (ت ١٧٩)"
+   }
+  },
+  {
+   "id": "shafii",
+   "name": {
+    "en": "Shafi'i",
+    "tr": "Şâfiî",
+    "ar": "الشافعية"
+   },
+   "eponym": {
+    "en": "al-Shafi'i (d. 204)",
+    "tr": "İmam Şâfiî (ö. 204)",
+    "ar": "الشافعي (ت ٢٠٤)"
+   }
+  },
+  {
+   "id": "hanbali",
+   "name": {
+    "en": "Hanbali",
+    "tr": "Hanbelî",
+    "ar": "الحنابلة"
+   },
+   "eponym": {
+    "en": "Ahmad ibn Hanbal (d. 241)",
+    "tr": "Ahmed b. Hanbel (ö. 241)",
+    "ar": "أحمد بن حنبل (ت ٢٤١)"
+   }
+  }
+ ],
+ "bases": {
+  "mufta_bihi": {
+   "latin": "al-muftā bihi",
+   "ar": "المفتى به",
+   "school": "hanafi"
+  },
+  "mashhur": {
+   "latin": "al-mashhūr",
+   "ar": "المشهور",
+   "school": "maliki"
+  },
+  "asahh": {
+   "latin": "al-aṣaḥḥ",
+   "ar": "الأصح",
+   "school": "shafii"
+  },
+  "madhhab": {
+   "latin": "al-madhhab",
+   "ar": "المذهب",
+   "school": "hanbali"
+  },
+  "qadim": {
+   "latin": "al-qawl al-qadīm",
+   "ar": "القول القديم",
+   "school": "shafii"
+  },
+  "riwaya": {
+   "latin": "riwāya",
+   "ar": "رواية"
+  }
+ },
+ "topics": [
+  "topics/taharah/wudu.obligatory.json",
+  "topics/taharah/wudu.nullifiers.json"
+ ]
+}

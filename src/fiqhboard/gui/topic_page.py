@@ -18,7 +18,7 @@ from PySide6.QtWidgets import (
 )
 
 from fiqhboard.core import compare
-from fiqhboard.core.data import SCHOOL_IDS, Data, Position, Question, Topic, cite, pick
+from fiqhboard.core.data import SCHOOL_IDS, Data, Position, Question, Topic, checked, cite, pick
 from fiqhboard.gui import theme
 from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label, small
 
@@ -37,8 +37,8 @@ def word(key: str, lang: str, **kw) -> str:
     return pick(WORDS[key], lang).format(**kw)
 
 
-def badge(text: str, index: int, lang: str, size: float = 9.5) -> QLabel:
-    strong, soft = theme.answer_color(index)
+def badge(text: str, index: int, lang: str, size: float = 9.5, ordered: bool = False) -> QLabel:
+    strong, soft = theme.scale_color(index) if ordered else theme.answer_color(index)
     lab = label(text)
     lab.setStyleSheet(f"QLabel {{ background: {soft}; color: {strong}; border-radius: 8px; padding: 3px 10px; "
                       f"{content_css(lang, size, bold=True)} }}")
@@ -98,7 +98,7 @@ class Row(QFrame):
         box.setSpacing(4)
         answer = question.answer(p.answer)
         line = QHBoxLayout()
-        line.addWidget(badge(pick(answer.label, lang), index[p.answer], lang))
+        line.addWidget(badge(pick(answer.label, lang), index[p.answer], lang, ordered=question.ordered))
         line.addStretch(1)
         box.addLayout(line)
         if p.term:
@@ -189,6 +189,14 @@ class Drawer(QScrollArea):
                 definition = label(pick(g["def"], lang), "DrawerMuted", wrap=True)
                 definition.setStyleSheet(f"QLabel#DrawerMuted {{ {content_css(lang, 9)} }}")
                 self.box.addWidget(definition)
+                for school in SCHOOL_IDS:          # each school's own sense of the word, from its own dictionary
+                    own = data.school_terms[school].get(t)
+                    if own:
+                        line = label(f"{pick(data.school(school)['name'], lang)}: {pick(own, lang)}", "DrawerText",
+                                     wrap=True)
+                        line.setStyleSheet(f"QLabel#DrawerText {{ {content_css(lang, 9)} }}")
+                        line.setContentsMargins(10, 0, 0, 0)
+                        self.box.addWidget(line)
 
         self.box.addSpacing(10)
         self.box.addWidget(label("For learning, not fatwa: for your own situation, ask a qualified scholar.",
@@ -209,7 +217,7 @@ class Drawer(QScrollArea):
         name.setStyleSheet(f"QLabel#DrawerText {{ {content_css(lang, 10, bold=True)} }}")
         head.addWidget(name)
         head.addStretch(1)
-        head.addWidget(badge(pick(q.answer(p.answer).label, lang), index[p.answer], lang, 9))
+        head.addWidget(badge(pick(q.answer(p.answer).label, lang), index[p.answer], lang, 9, ordered=q.ordered))
         box.addLayout(head)
         for view_i, view in enumerate((p, *p.other)):
             if view_i:
@@ -224,9 +232,9 @@ class Drawer(QScrollArea):
                 note = label(pick(view.note, lang), "DrawerText", wrap=True)
                 note.setStyleSheet(f"QLabel#DrawerText {{ {content_css(lang, 9.5)} }}")
                 box.addWidget(note)
-        source = cite(data, p.source)
+        source = cite(data, p.sources)
         if source:
-            if p.status == "draft" and not p.source.get("page"):
+            if not checked(p):
                 source += "  —  volume and page to be checked"
             src = label(source, "DrawerMuted", wrap=True)
             src.setLayoutDirection(Qt.LayoutDirection.LeftToRight)

@@ -1,0 +1,21 @@
+{
+ "school": "maliki",
+ "terms": [
+  {
+   "id": "fard",
+   "def": {
+    "en": "Farḍ and wājib are one. In wudu some obligations bind only one who remembers and is able (farḍ maʿa al-dhikr wa-l-qudra), such as continuity (fawr).",
+    "tr": "Farz ile vâcib aynıdır. Abdestte bazı farzlar yalnız hatırlayan ve gücü yetene yöneliktir (fevr gibi).",
+    "ar": "الفرض والواجب مترادفان. ومن فرائض الوضوء ما يجب مع الذكر والقدرة دون النسيان والعجز، كالفور."
+   }
+  },
+  {
+   "id": "sunna",
+   "def": {
+    "en": "An act the Prophet ﷺ did, showed and kept to, above the merely recommended (mandūb, faḍīla). Leaving it does not invalidate the act.",
+    "tr": "Peygamber'in ﷺ yapıp gösterdiği ve devam ettiği fiil; mendub (fazîlet) derecesinin üstündedir. Terki ibadeti geçersiz kılmaz.",
+    "ar": "ما فعله النبي ﷺ وأظهره وداوم عليه، وهي فوق المندوب (الفضيلة)، ولا يبطل العمل بتركها."
+   }
+  }
+ ]
+}

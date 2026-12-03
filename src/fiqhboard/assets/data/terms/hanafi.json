@@ -1,0 +1,29 @@
+{
+ "school": "hanafi",
+ "terms": [
+  {
+   "id": "fard",
+   "def": {
+    "en": "What is established by decisive evidence (a text certain in transmission and in meaning). Leaving it invalidates the act; denying it is disbelief.",
+    "tr": "Kesin delille (sübûtu ve delâleti kat'î nasla) sabit olan. Terki ibadeti geçersiz kılar; inkârı küfürdür.",
+    "ar": "ما ثبت بدليل قطعي الثبوت والدلالة، يبطل العمل بتركه، ويكفر جاحده."
+   }
+  },
+  {
+   "id": "wajib",
+   "def": {
+    "en": "What is established by evidence that is not decisive. Leaving it is sinful but does not invalidate the act; in prayer an omission by forgetfulness is made up by the prostration of forgetfulness.",
+    "tr": "Kesin olmayan delille sabit olan. Terki günahtır ama ibadeti geçersiz kılmaz; namazda unutarak terk edilirse sehiv secdesiyle telafi edilir.",
+    "ar": "ما ثبت بدليل ظني، يأثم تاركه ولا يبطل العمل بتركه، ويُجبر في الصلاة إن تُرك سهوًا بسجود السهو."
+   }
+  },
+  {
+   "id": "sunna",
+   "def": {
+    "en": "A practice of the Prophet ﷺ: the emphasised sunna (muʾakkada), which he kept to, and the unemphasised (ghayr muʾakkada). Leaving it does not invalidate the act.",
+    "tr": "Peygamber'in ﷺ uygulaması: devam ettiği müekked sünnet ve gayr-i müekked sünnet. Terki ibadeti geçersiz kılmaz.",
+    "ar": "ما واظب عليه النبي ﷺ، وهي مؤكدة وغير مؤكدة، ولا يبطل العمل بتركها."
+   }
+  }
+ ]
+}

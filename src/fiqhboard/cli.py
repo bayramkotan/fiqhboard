@@ -7,6 +7,7 @@ The window and the command line give the same answer, both from fiqhboard.core:
     fqb topic wudu.obligatory niyya         one question in full: notes, other views, sources, evidence
     fqb term wajib                          glossary terms (all of them without a word)
     fqb sources                             the works the positions come from
+    fqb validate [FOLDER]                   check a data folder: no source, no publication
     fqb config [KEY [VALUE]]                the settings the window uses
 """
 
@@ -39,6 +40,7 @@ def build_parser() -> argparse.ArgumentParser:
             f"  {prog} topic wudu.obligatory --differ\n"
             f"  {prog} topic wudu.obligatory niyya --lang tr\n"
             f"  {prog} term wajib\n"
+            f"  {prog} validate ~/Github/fiqhboard-data\n"
             f"  {prog} config view.theme dark\n"
             "\n"
             "The data in this version is a pilot: every position is a draft whose volume and page\n"
@@ -69,6 +71,10 @@ def build_parser() -> argparse.ArgumentParser:
     lang_and_json(p)
     p = sub.add_parser("sources", help="the works the positions come from")
     lang_and_json(p)
+    p = sub.add_parser("validate", help="check a data folder (without one: the bundled data)")
+    p.add_argument("folder", nargs="?", help="a data folder in format 1 (catalog.json, works.json, …)")
+    p.add_argument("--errors-only", action="store_true", help="hide the warnings")
+    p.add_argument("--json", action="store_true", help="machine-readable output")
     p = sub.add_parser("config", help="show or change a setting")
     p.add_argument("key", nargs="?", help=", ".join(config.DEFAULTS))
     p.add_argument("value", nargs="?")
@@ -117,12 +123,12 @@ def _position_json(data, q, p, lang) -> dict:
     return {"answer": p.answer, "label": pick(q.answer(p.answer).label, lang),
             "term": {"id": p.term, "latin": term["latin"], "ar": term["ar"]} if term else None,
             "basis": {"id": p.basis, "latin": basis.get("latin"), "ar": basis.get("ar")},
-            "note": pick(p.note, lang) or None, "source": {**p.source, "cite": cite(data, p.source)},
+            "note": pick(p.note, lang) or None, "sources": [{**x, "cite": cite(data, x)} for x in p.sources],
             "status": p.status, "other": [_position_json(data, q, o, lang) for o in p.other]}
 
 
 def cmd_topic(args) -> int:
-    from fiqhboard.core.data import SCHOOL_IDS, cite, load, pick
+    from fiqhboard.core.data import SCHOOL_IDS, checked, cite, load, pick
     from fiqhboard.core import compare
 
     data = load()
@@ -181,9 +187,9 @@ def cmd_topic(args) -> int:
                 b = data.bases.get(o.basis, {}).get("latin", "")
                 lines.append(f"other view ({b}): {pick(q.answer(o.answer).label, lang)}"
                              + (f" — {pick(o.note, lang)}" if o.note else ""))
-            source = cite(data, p.source)
+            source = cite(data, p.sources)
             if source:
-                lines.append(source + ("  (volume and page to be checked)" if not p.source.get("page") else ""))
+                lines.append(source + ("" if checked(p) else "  (volume and page to be checked)"))
             print(f"\n  {names[s]}")
             for line in lines:
                 print(f"    {line}")
@@ -201,7 +207,7 @@ def cmd_topic(args) -> int:
 
 
 def cmd_term(args) -> int:
-    from fiqhboard.core.data import load, pick
+    from fiqhboard.core.data import SCHOOL_IDS, load, pick
 
     data = load()
     terms = list(data.glossary.values())
@@ -210,16 +216,23 @@ def cmd_term(args) -> int:
         exact = [g for g in terms if g["id"] == w]
         terms = exact or [g for g in terms
                           if w in " ".join([g["id"], g["latin"], g["ar"], *g["def"].values()]).casefold()]
+    def senses(g):
+        return {s: pick(data.school_terms[s][g["id"]], args.lang) for s in SCHOOL_IDS
+                if g["id"] in data.school_terms[s]}
+
     if args.json:
-        _dump([{"id": g["id"], "latin": g["latin"], "ar": g["ar"], "definition": pick(g["def"], args.lang)}
-               for g in terms])
+        _dump([{"id": g["id"], "latin": g["latin"], "ar": g["ar"], "kind": g["kind"],
+                "definition": pick(g["def"], args.lang), "schools": senses(g)} for g in terms])
         return 0 if terms else 1
     if not terms:
         print(f"no term matches {args.word!r}", file=sys.stderr)
         return 1
     for g in terms:
-        print(f"{g['latin']}  {g['ar']}   [{g['id']}]")
-        print(f"    {pick(g['def'], args.lang)}\n")
+        print(f"{g['latin']}  {g['ar']}   [{g['id']}, {g['kind']}]")
+        print(f"    {pick(g['def'], args.lang)}")
+        for school, text in senses(g).items():
+            print(f"    {pick(data.school(school)['name'], args.lang)}: {text}")
+        print()
     return 0
 
 
@@ -260,8 +273,31 @@ def cmd_config(args) -> int:
     return 0
 
 
+def cmd_validate(args) -> int:
+    from fiqhboard.core.data import DATA_DIR
+    from fiqhboard.core.validate import validate
+
+    folder = args.folder or str(DATA_DIR)
+    report = validate(folder)
+    shown = report.errors if args.errors_only else report.issues
+    if args.json:
+        _dump({"folder": folder, "ok": report.ok, "counts": report.counts,
+               "issues": [i.__dict__ for i in shown]})
+        return 0 if report.ok else 1
+    for issue in shown:
+        print(issue)
+    c = report.counts
+    if shown:
+        print()
+    print(f"{folder}\n  {c['topics']} topics, {c['questions']} questions, {c['positions']} positions, "
+          f"{c['terms']} terms, {c['works']} works, {c['evidence']} pieces of evidence")
+    print(f"  {len(report.errors)} error(s), {len(report.warnings)} warning(s): "
+          + ("the data loads" if report.ok else "the data does NOT load"))
+    return 0 if report.ok else 1
+
+
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
-            "config": cmd_config}
+            "config": cmd_config, "validate": cmd_validate}
 
 
 def main(argv=None) -> int:
@@ -275,6 +311,11 @@ def main(argv=None) -> int:
     if args.command in COMMANDS:
         try:
             return COMMANDS[args.command](args)
+        except ValueError as error:      # DataError: the data folder did not pass the validator
+            if type(error).__name__ != "DataError":
+                raise
+            print(error, file=sys.stderr)
+            return 2
         except BrokenPipeError:          # `fqb topics | head`: the reader left early, which is fine
             os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
             return 0

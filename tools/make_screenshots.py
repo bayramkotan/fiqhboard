@@ -24,7 +24,7 @@ from fiqhboard.gui import icon, theme  # noqa: E402
 from fiqhboard.gui.main_window import MainWindow  # noqa: E402
 
 SHOTS = [   # file, theme, language, page, topic, selected row
-    ("matrix-light.png", "light", "en", "topics", "wudu.obligatory", "niyya"),
+    ("matrix-light.png", "light", "en", "topics", "wudu.obligatory", "mash"),
     ("matrix-dark.png", "dark", "en", "topics", "wudu.nullifiers", "touch_private"),
     ("matrix-arabic.png", "light", "ar", "topics", "wudu.obligatory", "muwalat"),
     ("matrix-turkish.png", "paper", "tr", "topics", "wudu.nullifiers", "camel"),

@@ -1,0 +1,29 @@
+{
+ "school": "shafii",
+ "terms": [
+  {
+   "id": "fard",
+   "def": {
+    "en": "Farḍ and wājib are one (outside the pilgrimage, where the school separates a pillar from a wājib). Leaving it invalidates the act.",
+    "tr": "Farz ile vâcib aynıdır (mezhebin rükün ile vâcibi ayırdığı hac hariç). Terki ibadeti geçersiz kılar.",
+    "ar": "الفرض والواجب مترادفان إلا في الحج حيث يُفرَّق بين الركن والواجب، ويبطل العمل بترك الفرض."
+   }
+  },
+  {
+   "id": "wajib",
+   "def": {
+    "en": "The same as farḍ. Used here for the old school (al-qadīm), which made continuity in wudu obligatory.",
+    "tr": "Farzla aynıdır. Burada abdestte muvâlâtı gerekli sayan kadîm görüş için kullanılır.",
+    "ar": "مرادف للفرض، ويُذكر هنا للقول القديم في وجوب الموالاة."
+   }
+  },
+  {
+   "id": "sunna",
+   "def": {
+    "en": "Sunna, mandūb, mustaḥabb and taṭawwuʿ are one: rewarded when done, not sinful when left.",
+    "tr": "Sünnet, mendub, müstehab ve tatavvu aynı anlamdadır: yapana sevap vardır, terki günah değildir.",
+    "ar": "السنة والمندوب والمستحب والتطوع بمعنى واحد: يُثاب فاعله ولا يُعاقب تاركه."
+   }
+  }
+ ]
+}

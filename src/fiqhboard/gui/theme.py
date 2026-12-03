@@ -100,6 +100,13 @@ ANSWER_COLORS = {
     True: [("#7FD0A8", "#173328"), ("#EE9A8B", "#3A1F1B"), ("#E5C46A", "#3A2F12"), ("#AFA4F0", "#26223F")],
 }
 
+# A question whose answers form a scale (any part < a quarter < the whole head) is shaded in one hue, light to deep,
+# so the eye reads "more" and not "another".
+SCALE_COLORS = {
+    False: [("#2F6299", "#E8EFF8"), ("#1D4777", "#D2DFEE"), ("#FFFFFF", "#1D4777"), ("#FFFFFF", "#0E2742")],
+    True: [("#A9CBEF", "#1B2939"), ("#D6E6F7", "#2A4566"), ("#0D1A29", "#7FAEE0"), ("#0D1A29", "#B8D4F2")],
+}
+
 _current: Tokens = LIGHT
 TEXT_SCALE_MIN, TEXT_SCALE_MAX, TEXT_SCALE_STEP = 0.8, 1.6, 0.1
 
@@ -111,6 +118,11 @@ def current() -> Tokens:
 def answer_color(index: int) -> tuple[str, str]:
     palette = ANSWER_COLORS[_current.dark]
     return palette[index % len(palette)]
+
+
+def scale_color(index: int) -> tuple[str, str]:
+    palette = SCALE_COLORS[_current.dark]
+    return palette[min(index, len(palette) - 1)]
 
 
 def theme_mode() -> str:
