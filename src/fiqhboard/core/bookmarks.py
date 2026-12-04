@@ -94,3 +94,39 @@ def set_note(topic: str, question: str, note: str) -> None:
         data.append({"topic": topic, "question": question, "note": note,
                      "added": datetime.date.today().isoformat()})
     _write(data)
+
+
+def export_to(path) -> int:
+    """Write every saved question (with its note) to a file anyone can import; returns how many."""
+    from pathlib import Path
+
+    data = _read()
+    Path(path).write_text(json.dumps({"format": 1, "app": "fiqhboard", "items": data}, ensure_ascii=False, indent=2),
+                          encoding="utf-8")
+    return len(data)
+
+
+def import_from(path) -> tuple[int, int]:
+    """Add the saved questions of an exported file; a question already saved keeps its note unless it had none.
+    Returns (added, updated)."""
+    from pathlib import Path
+
+    raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    incoming = raw.get("items") if isinstance(raw, dict) else None
+    if not isinstance(incoming, list):
+        raise ValueError("not a fiqhboard bookmarks file (no \"items\" list)")
+    data = _read()
+    added = updated = 0
+    for i in incoming:
+        if not (isinstance(i, dict) and i.get("topic") and i.get("question")):
+            continue
+        mine = next((m for m in data if m["topic"] == i["topic"] and m["question"] == i["question"]), None)
+        if mine is None:
+            data.append({"topic": i["topic"], "question": i["question"], "note": i.get("note", ""),
+                         "added": i.get("added") or datetime.date.today().isoformat()})
+            added += 1
+        elif i.get("note") and not mine.get("note"):
+            mine["note"] = i["note"]
+            updated += 1
+    _write(data)
+    return added, updated

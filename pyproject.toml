@@ -47,4 +47,4 @@ path = "src/fiqhboard/__init__.py"
 packages = ["src/fiqhboard"]
 
 [tool.hatch.build.targets.sdist]
-exclude = ["FiqhBoard_Handoff.md", "FIQHBOARD_TODO.md", "js/", "tools/", "assets/screenshots/"]
+exclude = ["FiqhBoard_Handoff.md", "FIQHBOARD_TODO.md", "js/", "tools/", "assets/screenshots/", "packaging/"]

@@ -2,7 +2,7 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
-## [Unreleased]
+## [0.0.2] — 2026-12-05
 
 The interface, on pilot data.
 
@@ -12,6 +12,17 @@ The interface, on pilot data.
 - **Content in English, Turkish and Arabic** (right to left, in the bundled Amiri typeface), switched with one click or from View → Content language.
 - **Seven themes** (Lapis, Lapis Night, Paper, Slate, Emerald, Midnight, High Contrast) or follow the system; text size with Ctrl + / Ctrl − / Ctrl 0. Settings are kept in `settings.json` in the data folder (`FIQHBOARD_DATA_DIR` to move it).
 - **Pilot data**: two topics — the obligatory acts of wudu and what nullifies it, 14 questions — every position a draft whose volume and page are still to be checked. The loader refuses a position that is not a draft without a page, and any term, basis, work or evidence that does not exist.
+- **Decision diagrams** (a new page, Ctrl+3): the prostration of forgetfulness as four trees, one per school, each asking in its own terms (a Hanafi wājib, a Maliki emphasised sunna, a Shafi'i abʿāḍ sunna, a Hanbali wājib); the rulings coloured by what they ask for (before or after the salam, make it up, pray again, nothing). Drawn with QGraphicsView, right to left in Arabic, Ctrl + wheel zooms; the layout is in the core (`core/diagram.py`), checked by the validator (`diagrams/<id>.json`), printed by `fqb diagram`. Every branch is a draft.
+- **Portable applications** in the release: Windows portable exe, Linux AppImage, macOS (Apple silicon and Intel) zip, built by `packaging/build_app.py` with PyInstaller (as isnady's); a `fiqhboard-portable` folder beside the file keeps the settings there. The application icon in .ico, .icns and .png (`packaging/make_icons.py`).
+- **The release check** moved to `tools/release_check.py` (one version everywhere, README status line and badges, the npm README, the CHANGELOG section, the bundled data valid, the interface translated); the release notes carry a download table. The Actions run is titled `vX.Y.Z: release`.
+- **`fqb doctor` and `fqb update`** (isnady's `doctor.py`): every copy of fiqhboard on the computer, which one each command starts, and bringing each up to date where it is; Help → Check the installation.
+- **Another data folder**: `data.folder` (File → Open a data folder…, `fqb config data.folder PATH`) — a clone of fiqhboard-data, say; it must pass the validator. `tools/build_data_repo.py` writes that repository (data, README with the rules, CONTRIBUTING, a validate workflow).
+- **The data as SQLite**: `fqb db build` writes one file with every table and a full-text index folded as isnady folds Arabic (`core/db.py`), for the web and mobile versions and other programs.
+- **Tayammum**, a fifth topic (the intention — the four agree, the Hanafis calling it a condition here; dust or any earth; one strike or two; to the wrists or the elbows; how many prayers one tayammum carries). 5 topics, 28 questions.
+- **The glossary grows** to 29 terms: method (qiyās, istiḥsān, maṣlaḥa mursala, ʿurf, istiṣḥāb, sadd al-dharāʾiʿ, the practice of Medina, the Companion's view), the ranks (ẓāhir al-riwāya, al-mashhūr, al-aṣaḥḥ, riwāya), rukhṣa, janāba, tayammum; each with its Arabic root and related terms, and the schools' own senses (al-Shafi'i's rejection of istiḥsān, the Maliki use of maṣlaḥa and Medina's practice…). A filter by kind: rulings, concepts, method and ranks.
+- **A school's term explained where it is read**: hover over it in a cell for its definition and its sense in that school.
+- **Export to PNG** (the whole matrix, without the controls; `fqb export … -f png`); every export now ends with the list of the works it cites and the note that the agreement of the four is not ijmāʿ.
+- **Saved questions to and from a file**: Export… / Import… on the Saved page, `fqb bookmark export|import FILE`.
 - **A start page**: the totals, the topics as cards with their share of agreement, a 4 × 4 grid of how often two schools give the same answer, and which school stands alone how often (`fqb stats` prints the same).
 - **The window laid out as isnady's**: a search field across the top; in the sidebar back and forward (Alt+← / Alt+→), the pages (Home, Compare, Glossary, Sources, Saved), the topic tree, and the interface and content languages.
 - **The interface in English, Turkish and Arabic** (isnady's i18n: the English text is the key, one catalog per language; Arabic turns the whole window right to left); `view.ui_language` (default: the computer's language), separate from `content.language`. `tools/i18n.py extract|check`; the release checks that both languages are complete.

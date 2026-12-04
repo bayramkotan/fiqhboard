@@ -1,8 +1,9 @@
-# One release, everywhere at once. A tag v* → check → build → PyPI → GitHub Release.
-# Nothing is published unless the check and the build succeed, so GitHub and PyPI never differ.
-# The file name (publish.yml) and the "pypi" environment are what PyPI's trusted publishing is tied to: keep them.
-# (The desktop applications — portable exe, AppImage, macOS — join this pipeline in P1.)
+# One release, everywhere at once. A tag v* → check → build (Python package + desktop applications) → PyPI →
+# GitHub Release. Nothing is published unless the check and every build succeed, so GitHub, PyPI and the
+# applications never differ. The file name (publish.yml) and the "pypi" environment are what PyPI's trusted
+# publishing is tied to: keep them. npm is published by hand after the release (cd js && npm publish).
 name: Release
+run-name: "${{ github.ref_name }}: release"
 
 on:
   push:
@@ -20,33 +21,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: One version everywhere, and its CHANGELOG section
-        run: |
-          python - "${GITHUB_REF_NAME}" <<'EOF'
-          import json, re, sys, pathlib
-          tag = sys.argv[1]
-          want = tag[1:] if tag.startswith("v") else tag
-          found = {
-              "src/fiqhboard/__init__.py": re.search(r'__version__ = "([^"]+)"', pathlib.Path("src/fiqhboard/__init__.py").read_text()).group(1),
-              "js/package.json": json.loads(pathlib.Path("js/package.json").read_text())["version"],
-              "js/index.js": re.search(r'export const version = "([^"]+)"', pathlib.Path("js/index.js").read_text()).group(1),
-          }
-          bad = {k: v for k, v in found.items() if v != want}
-          if bad:
-              sys.exit(f"tag {tag} but: {bad}")
-          text = pathlib.Path("CHANGELOG.md").read_text(encoding="utf-8")
-          m = re.search(r"^## \[" + re.escape(want) + r"\][^\n]*\n(.*?)(?=^## \[|\Z)", text, re.S | re.M)
-          if not m:
-              sys.exit(f"CHANGELOG.md has no section ## [{want}]")
-          pathlib.Path("release-notes.md").write_text(m.group(1).strip() + "\n", encoding="utf-8")
-          print(f"one version everywhere: {want}; CHANGELOG.md has the {want} section")
-          EOF
-      - name: The npm README is made from README.md
-        run: python tools/sync_readme.py --check
-      - name: The bundled data passes the validator
-        run: PYTHONPATH=src python -m fiqhboard validate
-      - name: The interface is translated (Turkish, Arabic)
-        run: python tools/i18n.py check
+      - name: One version everywhere, npm README in step, CHANGELOG ready, data valid, interface translated
+        run: python tools/release_check.py "${GITHUB_REF_NAME}" --notes release-notes.md
       - name: The core's tests
         run: |
           python -m pip install pytest
@@ -72,8 +48,37 @@ jobs:
           name: dist
           path: dist/
 
+  desktop:
+    needs: check
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - os: windows-latest
+            kind: windows
+          - os: ubuntu-22.04          # an older glibc: the AppImage then runs on older and newer Linux alike
+            kind: linux
+          - os: macos-15              # Apple silicon
+            kind: macos
+          - os: macos-15-intel        # Intel
+            kind: macos
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: fiqhboard and PyInstaller
+        run: python -m pip install . pyinstaller
+      - name: Build the application
+        run: python packaging/build_app.py ${{ matrix.kind }} ${{ github.ref_name }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: app-${{ matrix.os }}
+          path: dist-app/*
+
   publish:
-    needs: python
+    needs: [python, desktop]
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
@@ -97,7 +102,7 @@ jobs:
       - name: Gather the files and their checksums
         run: |
           mkdir release
-          find artifacts -type f \( -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
+          find artifacts -type f \( -name '*.exe' -o -name '*.AppImage' -o -name '*-macos-*.zip' -o -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
           cd release && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
       - name: Create the GitHub Release
         env:

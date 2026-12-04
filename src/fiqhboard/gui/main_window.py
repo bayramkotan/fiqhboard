@@ -32,6 +32,7 @@ from fiqhboard.core.data import pick
 from fiqhboard.core.i18n import N_, t
 from fiqhboard.gui import theme
 from fiqhboard.gui.bookmarks_page import BookmarksPage
+from fiqhboard.gui.diagram_page import DiagramPage
 from fiqhboard.gui.home_page import HomePage
 from fiqhboard.gui.reference_pages import GlossaryPage, SourcesPage
 from fiqhboard.gui.search_page import SearchPage
@@ -40,9 +41,9 @@ from fiqhboard.gui.widgets import arabic, label
 
 HOME = "https://github.com/bayramkotan/fiqhboard"
 ISNADY = "https://isnady.net"
-PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("glossary", "📖", N_("Glossary")),
-         ("sources", "📚", N_("Sources")), ("bookmarks", "⭐", N_("Saved"))]
-STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search"]
+PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("diagrams", "🌳", N_("Diagrams")),
+         ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")), ("bookmarks", "⭐", N_("Saved"))]
+STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams"]
 CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
 THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
                "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
@@ -98,7 +99,8 @@ class MainWindow(QMainWindow):
         self.sources = SourcesPage(self.data, self.lang)
         self.saved = BookmarksPage(self.data, self.lang)
         self.results = SearchPage(self.data, self.lang)
-        for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results):
+        self.diagrams = DiagramPage(self.data, self.lang)
+        for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results, self.diagrams):
             self.stack.addWidget(page)
         self.home.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
         self.home.search_requested.connect(self.run_search)
@@ -108,10 +110,14 @@ class MainWindow(QMainWindow):
         self.sources.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
         self.saved.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
         self.saved.changed.connect(self._bookmarks_changed)
+        self.glossary.open_term.connect(lambda term: self.navigate(("glossary", term)))
         self.results.open_hit.connect(self._open_hit)
         rbox.addWidget(self.stack, 1)
         row.addWidget(right, 1)
         self.setCentralWidget(root)
+        if self.data.folder != str(core_data.DATA_DIR):
+            self.statusBar().showMessage(t("Reading the data in {folder}", folder=self.data.folder))
+            return
         self.statusBar().showMessage(t("{n} questions in {topics} topics · every position a draft",
                                        n=sum(len(tp.questions) for tp in self.data.topics),
                                        topics=len(self.data.topics)))
@@ -267,6 +273,8 @@ class MainWindow(QMainWindow):
             elif kind == "bookmarks":
                 self.saved.render()
                 page = "bookmarks"
+            elif kind == "diagrams":
+                page = "diagrams"
             else:
                 page = kind
         finally:
@@ -387,6 +395,18 @@ class MainWindow(QMainWindow):
             action = QAction(text, self)
             action.triggered.connect(lambda _=False, f=fmt: self.topics.export(f))
             file_menu.addAction(action)
+        png = QAction(t("Export the topic as an image (PNG)…"), self)
+        png.triggered.connect(lambda: self.topics.export("png"))
+        file_menu.addAction(png)
+        file_menu.addSeparator()
+        folder = QAction(t("Open a data folder…"), self)
+        folder.setToolTip(t("Read the comparison from another folder — a clone of fiqhboard-data, say"))
+        folder.triggered.connect(self.choose_data_folder)
+        file_menu.addAction(folder)
+        bundled = QAction(t("Use the bundled data"), self)
+        bundled.triggered.connect(lambda: self.use_data_folder(""))
+        bundled.setEnabled(bool(config.get("data.folder")))
+        file_menu.addAction(bundled)
         file_menu.addSeparator()
         quit_action = QAction(t("&Quit"), self)
         quit_action.setShortcut(QKeySequence.StandardKey.Quit)
@@ -405,7 +425,7 @@ class MainWindow(QMainWindow):
 
         view = bar.addMenu(t("&View"))
         go = view.addMenu(t("&Go to"))
-        for i, (key, _sign, text) in enumerate(PAGES, start=1):
+        for i, (key, _sign, text) in enumerate(PAGES, start=1):     # Ctrl+1 … Ctrl+6
             action = QAction(t(text), self)
             action.setShortcut(QKeySequence(f"Ctrl+{i}"))
             action.triggered.connect(lambda _=False, k=key: self.show_page(k))
@@ -463,6 +483,9 @@ class MainWindow(QMainWindow):
         keys.setShortcut(QKeySequence("F1"))
         keys.triggered.connect(self.shortcuts)
         help_menu.addAction(keys)
+        check = QAction(t("Check the installation…"), self)
+        check.triggered.connect(self.check_installation)
+        help_menu.addAction(check)
         help_menu.addSeparator()
         for text, url in ((t("Project page"), HOME), (t("isnady — the hadith behind the evidence"), ISNADY)):
             action = QAction(text, self)
@@ -477,15 +500,19 @@ class MainWindow(QMainWindow):
         """Make the window again (a theme, a text size or a language changed), keeping where the reader is."""
         t_ = self.topics
         keep = (t_.topic.id if t_.topic else None, t_.selected, t_.filter, t_.pair)
+        school = self.diagrams.school if hasattr(self, "diagrams") else "all"
         state, history, position = self.state, self.history, self.position
         self._build_menus()
         self._build()
+        if school != "all":
+            self.diagrams.school = school
+            self.diagrams.render()
         if keep[0]:
             self.topics.topic = self.data.topic(keep[0]) or self.topics.topic
             self.topics.filter, self.topics.pair, self.topics.selected = keep[2], keep[3], keep[1]
             self.topics.render()
         self.history, self.position = history, position
-        self.navigate(state, push=False)
+        self.navigate(state, push=not history)
 
     def retheme(self) -> None:
         theme.apply(QApplication.instance())
@@ -514,8 +541,44 @@ class MainWindow(QMainWindow):
         apply_interface_language(QApplication.instance())
         self.rebuild()
 
+    def choose_data_folder(self) -> None:
+        from PySide6.QtWidgets import QFileDialog
+
+        path = QFileDialog.getExistingDirectory(self, t("Open a data folder"), config.get("data.folder") or "")
+        if path:
+            self.use_data_folder(path)
+
+    def use_data_folder(self, path: str) -> None:
+        """Read the comparison from another folder (it must pass the validator), or "" for the bundled data."""
+        previous = config.get("data.folder")
+        try:
+            config.set("data.folder", path)
+            self.data = core_data.load()
+        except (config.ConfigError, core_data.DataError) as error:
+            config.set("data.folder", previous)
+            QMessageBox.warning(self, t("Open a data folder"), str(error))
+            return
+        self.history, self.position, self.state = [], -1, ("home",)
+        self.rebuild()
+
+    def check_installation(self) -> None:
+        from fiqhboard import doctor
+
+        QApplication.setOverrideCursor(Qt.CursorShape.WaitCursor)
+        try:
+            report = doctor.diagnose(check_pypi=True)
+        finally:
+            QApplication.restoreOverrideCursor()
+        box = QMessageBox(self)
+        box.setWindowTitle(t("Check the installation"))
+        box.setText(t("Every copy of fiqhboard on this computer, and which one each command starts.")
+                    + ("\n\n" + t("To bring every copy up to date where it is, run:  fqb update") if report.fixes else ""))
+        box.setDetailedText(doctor.as_text(report))
+        box.setInformativeText(doctor.as_text(report).split("\n")[0])
+        box.exec()
+
     def shortcuts(self) -> None:
-        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+5", t("Home, Compare, Glossary, Sources, Saved")),
+        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+6", t("Home, Compare, Diagrams, Glossary, Sources, Saved")),
                 ("Alt+← / Alt+→", t("Back / Forward")), ("↑ / ↓", t("The previous / next row of a topic")),
                 ("Esc", t("Close the row")), ("Ctrl+D", t("Save the selected question")),
                 ("Ctrl + / Ctrl − / Ctrl+0", t("Text size")), ("F1", t("This list"))]

@@ -23,6 +23,13 @@ WORDS = {
     "differ": {"en": "The schools differ.", "tr": "Mezhepler ayrılıyor.", "ar": "اختلفت المذاهب."},
     "unchecked": {"en": "volume and page to be checked", "tr": "cilt ve sayfa doğrulanacak",
                   "ar": "يُتحقق من الجزء والصفحة"},
+    "sources": {"en": "Sources", "tr": "Kaynaklar", "ar": "المصادر"},
+    "died": {"en": "d. {y} AH", "tr": "ö. {y} h.", "ar": "ت {y} هـ"},
+    "ijma": {"en": "Where the four schools agree, that is the agreement of the four schools — not ijmāʿ, which is "
+                   "named only where a source claims it.",
+             "tr": "Dört mezhebin aynı görüşte olduğu yerde bu, dört mezhebin ittifakıdır — icmâ değildir; icmâ "
+                   "yalnızca bir kaynak onu iddia ediyorsa anılır.",
+             "ar": "اتفاق المذاهب الأربعة ليس إجماعًا؛ لا يُذكر الإجماع إلا حيث حكاه مصدر."},
     "footer": {"en": "From fiqhboard {v}. For learning, not fatwa: for your own situation, ask a qualified scholar.",
                "tr": "fiqhboard {v} ile hazırlandı. Öğrenmek içindir, fetva değildir: kendi durumunuz için ehil bir "
                      "âlime danışın.",
@@ -44,6 +51,19 @@ def _term(data: Data, term_id, lang: str) -> str:
 def _basis(data: Data, basis_id: str, lang: str) -> str:
     b = data.bases.get(basis_id) or {}
     return b.get("ar", "") if lang == "ar" else b.get("latin", "")
+
+
+def cited_works(data: Data, topic: Topic, question: str | None = None) -> list[dict]:
+    """The works the exported rows cite, oldest author first."""
+    ids = []
+    for q in _questions(topic, question):
+        for s in SCHOOL_IDS:
+            p = q.positions[s]
+            for view in (p, *p.other):
+                for src in view.sources:
+                    if src.get("work") in data.works and src["work"] not in ids:
+                        ids.append(src["work"])
+    return sorted((data.works[i] for i in ids), key=lambda w_: w_["died"])
 
 
 def _questions(topic: Topic, question: str | None):
@@ -89,7 +109,11 @@ def markdown(data: Data, topic: Topic, lang: str = "en", question: str | None = 
                     line += f" — “{pick(e['text'], lang)}”"
                 out.append(line)
         out.append("")
-    out += ["---", "", f"*{w('footer', lang, v=__version__)}*", ""]
+    out += [f"## {w('sources', lang)}", ""]
+    for work in cited_works(data, topic, question):
+        out.append(f"- {work['author']}, *{work['title']}* ({work['author_ar']}، {work['title_ar']}), "
+                   f"{w('died', lang, y=work['died'])}")
+    out += ["", f"> {w('ijma', lang)}", "", "---", "", f"*{w('footer', lang, v=__version__)}*", ""]
     return "\n".join(out)
 
 
@@ -147,6 +171,11 @@ def page_html(data: Data, topic: Topic, lang: str = "en", question: str | None =
             tr = f"<br>{_e(pick(e['text'], lang))}" if lang != "ar" and e.get("text") else ""
             body.append(f"<div class='ev'><span class='ar' dir='rtl'>{_e(e['ar'])}</span>{tr}<br>"
                         f"<small>{_e(pick(e['ref'], lang))}</small></div>")
+    body.append(f"<h2>{_e(w('sources', lang))}</h2><ul>")
+    for work in cited_works(data, topic, question):
+        body.append(f"<li>{_e(work['author'])}, <i>{_e(work['title'])}</i> — <span class='ar'>{_e(work['title_ar'])}"
+                    f"</span>, {_e(w('died', lang, y=work['died']))}</li>")
+    body.append(f"</ul><p class='lead'>{_e(w('ijma', lang))}</p>")
     body.append(f"<p class='foot'>{_e(w('footer', lang, v=__version__))}</p>")
     direction = "rtl" if rtl else "ltr"
     return (f"<!doctype html><html lang='{lang}' dir='{direction}'><head><meta charset='utf-8'>"

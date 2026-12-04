@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=fiqhboard
+GenericName=Comparative fiqh of the four schools
+Comment=Hanafi, Maliki, Shafi'i and Hanbali side by side, with sources and evidence
+Exec=fiqhboard %F
+Icon=fiqhboard
+Terminal=false
+Categories=Education;
+Keywords=fiqh;madhhab;Islamic law;Arabic;

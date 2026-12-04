@@ -63,3 +63,18 @@ def test_save_compare_and_languages(app, window):
     window.change_text_size(0)
     window.navigate(("bookmarks",))
     window.set_ui_language("en")
+
+
+def test_diagrams_glossary_and_export(app, window, tmp_path):
+    window.navigate(("diagrams",))
+    assert window.stack.currentWidget() is window.diagrams
+    assert window.diagrams.scene.items()
+    window.diagrams._school("maliki")
+    window.navigate(("glossary", ""))
+    window.glossary._kind("method")
+    window.set_language("ar")
+    window.navigate(("diagrams",))
+    from fiqhboard.gui.snapshot import topic_png
+
+    out = topic_png("tayammum", tmp_path / "t.png", "tr")
+    assert out.stat().st_size > 10_000

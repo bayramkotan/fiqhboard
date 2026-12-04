@@ -24,6 +24,30 @@
     "tr": "Peygamber'in ﷺ uygulaması: devam ettiği müekked sünnet ve gayr-i müekked sünnet. Terki ibadeti geçersiz kılmaz.",
     "ar": "ما واظب عليه النبي ﷺ، وهي مؤكدة وغير مؤكدة، ولا يبطل العمل بتركها."
    }
+  },
+  {
+   "id": "shart",
+   "def": {
+    "en": "A condition outside the act on which its validity depends. The intention is a sunna in wudu but a condition in tayammum, because earth does not purify by itself.",
+    "tr": "İbadetin dışında olup sıhhati ona bağlı olan şart. Niyet abdestte sünnet, teyemmümde ise şarttır; çünkü toprak kendiliğinden temizlemez.",
+    "ar": "ما تتوقف عليه صحة العبادة وهو خارج عنها. والنية سنة في الوضوء شرط في التيمم، لأن التراب ليس مطهِّرًا بنفسه."
+   }
+  },
+  {
+   "id": "istihsan",
+   "def": {
+    "en": "A source of the school: Abu Hanifa's companions report he used it often, by text, consensus, necessity or a hidden analogy.",
+    "tr": "Mezhebin delillerinden: Ebû Hanîfe'nin onu nas, icmâ, zaruret ya da gizli kıyasla sıkça kullandığı nakledilir.",
+    "ar": "من أصول المذهب، وكان أبو حنيفة كثير الاستحسان بالنص والإجماع والضرورة والقياس الخفي."
+   }
+  },
+  {
+   "id": "zahir_riwaya",
+   "def": {
+    "en": "The school gives fatwa by the zāhir al-riwāya unless its authorities chose otherwise (al-muftā bihi).",
+    "tr": "Mezhep, otoriteleri başkasını seçmedikçe (müftâ bih) zâhirü'r-rivâye ile fetva verir.",
+    "ar": "الفتوى على ظاهر الرواية ما لم يصحح المشايخ غيرها (المفتى به)."
+   }
   }
  ]
 }

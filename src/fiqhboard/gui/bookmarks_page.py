@@ -2,7 +2,17 @@
 same list as `fqb bookmark`)."""
 
 from PySide6.QtCore import Qt, Signal
-from PySide6.QtWidgets import QFrame, QHBoxLayout, QLineEdit, QPushButton, QScrollArea, QVBoxLayout, QWidget
+from PySide6.QtWidgets import (
+    QFileDialog,
+    QFrame,
+    QHBoxLayout,
+    QLineEdit,
+    QMessageBox,
+    QPushButton,
+    QScrollArea,
+    QVBoxLayout,
+    QWidget,
+)
 
 from fiqhboard.core import bookmarks
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
@@ -46,6 +56,12 @@ class BookmarksPage(QWidget):
         head = QHBoxLayout()
         head.addWidget(label(t("Saved questions"), "PageTitle"))
         head.addStretch(1)
+        for text, slot in ((t("Export…"), self._export), (t("Import…"), self._import)):
+            b = QPushButton(text)
+            b.setObjectName("Ghost")
+            b.clicked.connect(slot)
+            head.addWidget(b)
+        head.addSpacing(10)
         head.addWidget(arabic("المحفوظات", 20, color=theme.current().gold))
         self.box.addLayout(head)
         items = bookmarks.items()
@@ -59,6 +75,28 @@ class BookmarksPage(QWidget):
         for b in items:
             self.box.addWidget(self._card(b, lang))
         self.box.addStretch(1)
+
+    def _export(self) -> None:
+        path, _ = QFileDialog.getSaveFileName(self, t("Export the saved questions"), "fiqhboard-saved.json",
+                                              "JSON (*.json)")
+        if path:
+            n = bookmarks.export_to(path)
+            QMessageBox.information(self, t("Export the saved questions"),
+                                    t("{n} saved questions written to {path}", n=n, path=path))
+
+    def _import(self) -> None:
+        path, _ = QFileDialog.getOpenFileName(self, t("Import saved questions"), "", "JSON (*.json)")
+        if not path:
+            return
+        try:
+            added, updated = bookmarks.import_from(path)
+        except (OSError, ValueError) as error:
+            QMessageBox.warning(self, t("Import saved questions"), str(error))
+            return
+        QMessageBox.information(self, t("Import saved questions"),
+                                t("{added} added, {updated} notes filled in", added=added, updated=updated))
+        self.render()
+        self.changed.emit()
 
     def _card(self, b: bookmarks.Bookmark, lang: str) -> QFrame:
         frame = QFrame()

@@ -99,7 +99,7 @@ def test_export_markdown_and_html(data):
     md = export.markdown(data, topic, "tr")
     assert md.startswith("# Mestler üzerine mesh") and "| Mezhep |" in md
     page = export.page_html(data, topic, "ar", "part")
-    assert "dir='rtl'" in page and page.count("<h2>") == 1
+    assert "dir='rtl'" in page and page.count("<h2>") == 2     # the question, then the sources
 
 
 def test_interface_catalogs_are_complete():
@@ -128,3 +128,60 @@ def test_command_line(capsys):
     assert "niyya" in capsys.readouterr().out
     assert cli.main(["export", "wudu.obligatory", "-o", "-"]) == 0
     assert cli.main(["topic", "no.such"]) == 2
+
+
+def test_diagrams(data, tmp_path):
+    from fiqhboard.core import diagram
+
+    d = data.diagram("sahw")
+    assert set(d.trees) == set(SCHOOL_IDS)
+    for s in SCHOOL_IDS:
+        cols, rows = diagram.layout(d.trees[s])
+        leaves = [n for n in diagram.walk(d.trees[s]) if n.leaf]
+        assert rows == len(leaves) and cols >= 2
+        assert all(n.kind in diagram.KINDS for n in leaves)
+    assert "AFTER THE SALAM" in diagram.text(d.trees["hanafi"])
+    folder = tmp_path / "data"
+    shutil.copytree(DATA_DIR, folder)
+    f = folder / "diagrams/sahw.json"
+    raw = json.loads(f.read_text(encoding="utf-8"))
+    raw["trees"]["maliki"]["root"]["options"][0]["to"]["kind"] = "maybe"
+    del raw["trees"]["hanbali"]
+    f.write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
+    text = "\n".join(str(i) for i in validate(folder).errors)
+    assert "kind must be one of" in text and "trees/hanbali" in text
+
+
+def test_sqlite_and_bookmark_files(data, tmp_path):
+    from fiqhboard.core import db
+
+    path = tmp_path / "f.db"
+    counts = db.build(data, path)
+    assert counts["questions"] == stats.totals(data)["questions"] and counts["schema"] == db.SCHEMA
+    assert ("question", "wudu.obligatory/niyya") in db.search(path, "النية")
+    bookmarks.add("tayammum", "earth", "dust")
+    out = tmp_path / "saved.json"
+    assert bookmarks.export_to(out) == 1
+    bookmarks.remove("tayammum", "earth")
+    assert bookmarks.import_from(out) == (1, 0)
+    assert bookmarks.items()[0].note == "dust"
+
+
+def test_data_folder_setting(tmp_path):
+    from fiqhboard import config
+    from fiqhboard.core.data import data_folder
+
+    folder = tmp_path / "clone"
+    shutil.copytree(DATA_DIR, folder)
+    config.set("data.folder", str(folder))
+    assert data_folder() == folder.resolve()
+    assert load().folder == str(folder.resolve())
+    with pytest.raises(config.ConfigError):
+        config.set("data.folder", str(tmp_path / "nothing"))
+    config.set("data.folder", "")
+    assert data_folder() == DATA_DIR
+
+
+def test_export_lists_sources(data):
+    md = export.markdown(data, data.topic("tayammum"), "en")
+    assert "## Sources" in md and "al-Buhūtī" in md and "not ijmāʿ" in md

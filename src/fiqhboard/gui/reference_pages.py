@@ -8,7 +8,7 @@ from fiqhboard.core import stats
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
 from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
-from fiqhboard.gui.widgets import arabic, clear, content_css, direction, label
+from fiqhboard.gui.widgets import Segments, arabic, clear, content_css, direction, label
 
 
 class _Page(QWidget):
@@ -90,6 +90,9 @@ KINDS = {
 
 
 class GlossaryPage(_Page):
+    open_term = Signal(str)
+    kind = "all"
+
     def title(self) -> tuple[str, str]:
         return t("Glossary"), "المصطلحات"
 
@@ -106,6 +109,15 @@ class GlossaryPage(_Page):
         self.search.setMaximumWidth(340)
         self.search.textChanged.connect(lambda _t: self.render())
         row.addWidget(self.search)
+        row.addSpacing(10)
+        kinds = Segments([("all", t("All")), ("rulings", t("Rulings")), ("concept", t("Concepts")),
+                          ("method", t("Method and ranks"))], self.kind)
+        kinds.changed.connect(self._kind)
+        row.addWidget(kinds)
+
+    def _kind(self, kind: str) -> None:
+        self.kind = kind
+        self.render()
 
     def show_term(self, term_id: str) -> None:
         self.search.setText(term_id)
@@ -122,11 +134,18 @@ class GlossaryPage(_Page):
             haystack = normalize(" ".join([g["id"], g["latin"], g["ar"], *g["def"].values(), *senses]))
             if needle and needle not in haystack:
                 continue
+            group = "rulings" if g["kind"] in ("taklifi", "wadi") else g["kind"]
+            if self.kind != "all" and group != self.kind:
+                continue
             frame, box = self.card()
             frame.setLayoutDirection(direction(lang))
             head = QHBoxLayout()
             head.addWidget(label(g["latin"], "CardTitle"))
             head.addWidget(label(pick(KINDS[g["kind"]], lang), "Pill"))
+            if g.get("root"):
+                root = label(t("root") + "  \u202b" + g["root"] + "\u202c", "Pill")   # the letters right to left
+                root.setToolTip(t("The Arabic root of the word"))
+                head.addWidget(root)
             head.addStretch(1)
             head.addWidget(arabic(g["ar"], 15, bold=True, color=theme.current().gold))
             box.addLayout(head)
@@ -147,6 +166,21 @@ class GlossaryPage(_Page):
                 sense.setStyleSheet(f"QLabel#CardText {{ {content_css(lang, 9.5)} }}")
                 row.addWidget(sense, 1)
                 box.addLayout(row)
+            if g.get("see"):
+                see = QHBoxLayout()
+                see.setSpacing(4)
+                see.addWidget(label(t("See also:"), "Hint"))
+                for other in g["see"]:
+                    o = self.data.glossary.get(other)
+                    if not o:
+                        continue
+                    b = QPushButton(o["latin"])
+                    b.setObjectName("Link")
+                    b.setCursor(Qt.CursorShape.PointingHandCursor)
+                    b.clicked.connect(lambda _=False, x=other: self.open_term.emit(x))
+                    see.addWidget(b)
+                see.addStretch(1)
+                box.addLayout(see)
             self.list.addWidget(frame)
             shown += 1
         if not shown:

@@ -24,6 +24,30 @@
     "tr": "Sünnet, mendub, müstehab ve tatavvu aynı anlamdadır: yapana sevap vardır, terki günah değildir.",
     "ar": "السنة والمندوب والمستحب والتطوع بمعنى واحد: يُثاب فاعله ولا يُعاقب تاركه."
    }
+  },
+  {
+   "id": "istihsan",
+   "def": {
+    "en": "Rejected by al-Shafi'i: 'whoever uses istiḥsān has legislated' — the school reasons by analogy instead.",
+    "tr": "İmam Şâfiî reddeder: \"İstihsan eden şeriat koymuş olur\" — mezhep bunun yerine kıyasla akıl yürütür.",
+    "ar": "ردّه الشافعي وقال: من استحسن فقد شرّع، والمذهب على القياس."
+   }
+  },
+  {
+   "id": "qawl_sahabi",
+   "def": {
+    "en": "Not binding in the new school (al-jadīd); the old school took it.",
+    "tr": "Yeni mezhepte (cedîd) bağlayıcı değildir; kadîm mezhep onu alırdı.",
+    "ar": "ليس بحجة في الجديد، وكان حجة في القديم."
+   }
+  },
+  {
+   "id": "asahh",
+   "def": {
+    "en": "The relied-upon view when the school's authorities differ strongly; al-Nawawi's mark in the Minhaj.",
+    "tr": "Mezhep otoriteleri güçlü biçimde ayrıldığında muteber görüş; Nevevî'nin Minhâc'taki işareti.",
+    "ar": "المعتمد عند قوة الخلاف بين الأصحاب، وهو اصطلاح النووي في المنهاج."
+   }
   }
  ]
 }

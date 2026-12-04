@@ -3,7 +3,8 @@
 Kept as settings.json in the data folder; only values that differ from the
 default are written.
 
-Data folder: FIQHBOARD_DATA_DIR if set, otherwise
+Data folder: FIQHBOARD_DATA_DIR if set; for the desktop applications a folder named fiqhboard-portable beside
+them if there is one; otherwise
   Linux    ~/.local/share/fiqhboard   (XDG_DATA_HOME)
   Windows  %LOCALAPPDATA%\\fiqhboard
   macOS    ~/Library/Application Support/fiqhboard
@@ -23,6 +24,7 @@ DEFAULTS = {
     "view.text_scale": 1.0,
     "view.ui_language": "system",        # the interface: menus, pages, buttons ("system": the computer's language)
     "content.language": "en",            # the content: questions, answers, notes, definitions
+    "data.folder": "",                   # the comparison data: "" = the data bundled with fiqhboard
 }
 
 
@@ -30,10 +32,31 @@ class ConfigError(ValueError):
     pass
 
 
+PORTABLE = "fiqhboard-portable"
+
+
+def portable_dir() -> Path | None:
+    """The desktop applications are portable: a folder named fiqhboard-portable beside the .exe, the AppImage or
+    the .app keeps the settings and saved questions there (fiqhboard on a USB stick). None when there is none."""
+    if not getattr(sys, "frozen", False):
+        return None
+    exe = Path(os.environ.get("APPIMAGE") or sys.executable).resolve()
+    base = exe.parent
+    for parent in exe.parents:                      # macOS: beside fiqhboard.app, not inside it
+        if parent.suffix == ".app":
+            base = parent.parent
+            break
+    folder = base / PORTABLE
+    return folder if folder.is_dir() else None
+
+
 def data_dir() -> Path:
     env = os.environ.get("FIQHBOARD_DATA_DIR")
+    portable = portable_dir()
     if env:
         path = Path(env).expanduser()
+    elif portable:
+        path = portable
     elif sys.platform == "win32":
         path = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local")) / "fiqhboard"
     elif sys.platform == "darwin":
@@ -82,6 +105,13 @@ def validate(key: str, value):
         if value not in UI_LANGUAGES:
             raise ConfigError(f"{key} must be one of: {', '.join(UI_LANGUAGES)}")
         return value
+    if key == "data.folder":
+        if value in ("", None, "default"):
+            return ""
+        path = Path(str(value)).expanduser()
+        if not (path / "catalog.json").is_file():
+            raise ConfigError(f"{key}: {path} has no catalog.json (a fiqhboard data folder has one)")
+        return str(path.resolve())
     if key == "content.language":
         if value not in CONTENT_LANGUAGES:
             raise ConfigError(f"{key} must be one of: {', '.join(CONTENT_LANGUAGES)}")

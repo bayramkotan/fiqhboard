@@ -40,12 +40,17 @@ EVIDENCE_ID = {
 IJMA = re.compile(r"ijm[aā]ʿ?|icm[aâ]|إجماع", re.IGNORECASE)
 
 KEYS = {   # allowed keys per object (a misspelt key is an error, not a silently ignored field)
-    "catalog": {"format", "status", "note", "schools", "bases", "topics"},
+    "catalog": {"format", "status", "note", "schools", "bases", "topics", "diagrams"},
+    "diagram": {"id", "title", "lead", "status", "trees", "evidence"},
+    "tree": {"sources", "root"},
+    "dnode_ask": {"id", "ask", "options"},
+    "dnode_leaf": {"id", "kind", "ruling", "note"},
+    "doption": {"label", "to"},
     "school": {"id", "name", "eponym"},
     "basis": {"latin", "ar", "school"},
     "work": {"id", "school", "title", "title_ar", "author", "author_ar", "died", "openiti", "edition"},
     "evidence": {"id", "kind", "ref", "ar", "text"},
-    "term": {"id", "latin", "ar", "kind", "def"},
+    "term": {"id", "latin", "ar", "kind", "def", "root", "see"},
     "school_term": {"id", "def"},
     "topic": {"id", "path", "title", "lead", "questions"},
     "question": {"id", "text", "answers", "ordered", "terms", "evidence", "positions"},
@@ -72,7 +77,8 @@ class Report:
     def __init__(self, root: Path) -> None:
         self.root = root
         self.issues: list[Issue] = []
-        self.counts = {"topics": 0, "questions": 0, "positions": 0, "terms": 0, "works": 0, "evidence": 0}
+        self.counts = {"topics": 0, "questions": 0, "positions": 0, "terms": 0, "works": 0, "evidence": 0,
+                       "diagrams": 0}
 
     def error(self, file: str, where: str, message: str) -> None:
         self.issues.append(Issue("error", file, where, message))
@@ -243,6 +249,11 @@ def _terms(report: Report) -> tuple[set, dict]:
                 report.error(f, where, f"kind must be one of: {', '.join(TERM_KINDS)} "
                                        "(taklifi and wadi rulings are never mixed)")
             _text(report, f, f"{where}/def", t.get("def"))
+        for t in general:          # related terms must exist (checked once every id is known)
+            if isinstance(t, dict):
+                for other in t.get("see", []):
+                    if other not in ids:
+                        report.error(f, f"terms/{t.get('id')}/see", f"unknown related term {other!r}")
     elif general is not None:
         report.error(f, "", "expected a list of terms")
     by_school: dict = {}
@@ -372,6 +383,69 @@ def _topic(report, rel, ctx_common, topic_ids) -> None:
                 _view(report, rel, f"{pw}/other_views[{i}]", o, "view", ctx)
 
 
+DIAGRAM_KINDS = ("before", "after", "make_up", "repeat", "none")
+
+
+def _dnode(report, f, where, n, ids: set) -> None:
+    if not isinstance(n, dict):
+        report.error(f, where, "expected a node: {id, ask, options} or {id, kind, ruling}")
+        return
+    nid = n.get("id")
+    w = f"{where}/{nid or '?'}"
+    if not isinstance(nid, str) or not nid:
+        report.error(f, where, "a node without an id")
+    elif nid in ids:
+        report.error(f, w, f"node id {nid!r} appears twice in this tree")
+    ids.add(nid)
+    if "options" in n:
+        if not _keys(report, f, w, n, "dnode_ask", ("id", "ask", "options")):
+            return
+        _text(report, f, f"{w}/ask", n.get("ask"))
+        if len(n.get("options") or []) < 2:
+            report.error(f, w, "a question needs at least two options")
+        for i, o in enumerate(n.get("options") or []):
+            if _keys(report, f, f"{w}/options[{i}]", o, "doption", ("label", "to")):
+                _text(report, f, f"{w}/options[{i}]/label", o.get("label"))
+                _dnode(report, f, w, o.get("to"), ids)
+    else:
+        if not _keys(report, f, w, n, "dnode_leaf", ("id", "kind", "ruling")):
+            return
+        if n.get("kind") not in DIAGRAM_KINDS:
+            report.error(f, w, f"kind must be one of: {', '.join(DIAGRAM_KINDS)}")
+        _text(report, f, f"{w}/ruling", n.get("ruling"))
+        if "note" in n:
+            _text(report, f, f"{w}/note", n.get("note"))
+
+
+def _diagram(report, rel, works, evidence) -> None:
+    d = _read(report, rel)
+    if d is None or not _keys(report, rel, "", d, "diagram", ("id", "title", "trees")):
+        return
+    if Path(rel).stem != d.get("id"):
+        report.error(rel, "id", f"the diagram id ({d.get('id')!r}) must be the file name ({Path(rel).stem!r})")
+    _text(report, rel, "title", d.get("title"))
+    if "lead" in d:
+        _text(report, rel, "lead", d.get("lead"))
+    if d.get("status", "draft") not in STATUSES:
+        report.error(rel, "status", f"status must be one of: {', '.join(STATUSES)}")
+    for ev in d.get("evidence", []):
+        if ev not in evidence:
+            report.error(rel, "evidence", f"unknown evidence {ev!r} (see evidence.json)")
+    trees = d.get("trees") or {}
+    for school in SCHOOLS:
+        tree = trees.get(school)
+        if tree is None:
+            report.error(rel, f"trees/{school}", "no tree: a diagram has all four schools")
+            continue
+        if not _keys(report, rel, f"trees/{school}", tree, "tree", ("sources", "root")):
+            continue
+        _sources(report, rel, f"trees/{school}", tree.get("sources"), works, d.get("status", "draft"))
+        _dnode(report, rel, f"trees/{school}", tree.get("root"), set())
+    for s in sorted(set(trees) - set(SCHOOLS)):
+        report.error(rel, "trees", f"unknown school {s!r}")
+    report.counts["diagrams"] += 1
+
+
 def validate(folder: str | Path) -> Report:
     report = Report(Path(folder))
     if not report.root.is_dir():
@@ -389,6 +463,11 @@ def validate(folder: str | Path) -> Report:
             report.error("catalog.json", "topics", f"{rel!r} is not a topics/…/<id>.json path")
             continue
         _topic(report, rel, (works, evidence, cat.get("bases") or {}, terms, school_terms), topic_ids)
+    for rel in cat.get("diagrams") or []:
+        if not isinstance(rel, str) or not rel.startswith("diagrams/") or not rel.endswith(".json"):
+            report.error("catalog.json", "diagrams", f"{rel!r} is not a diagrams/<id>.json path")
+            continue
+        _diagram(report, rel, works, evidence)
     listed = {r for r in cat.get("topics") or [] if isinstance(r, str)}
     for path in sorted((report.root / "topics").rglob("*.json")) if (report.root / "topics").is_dir() else ():
         rel = path.relative_to(report.root).as_posix()

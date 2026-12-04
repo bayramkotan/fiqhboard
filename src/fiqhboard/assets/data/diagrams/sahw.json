@@ -1,0 +1,518 @@
+{
+ "id": "sahw",
+ "title": {
+  "en": "The prostration of forgetfulness",
+  "tr": "Sehiv secdesi",
+  "ar": "سجود السهو"
+ },
+ "lead": {
+  "en": "What a person does who forgot something in the prayer, school by school. Follow the questions from the left; each school asks in its own terms — a Hanafi wājib is not a Shafi'i abʿāḍ sunna.",
+  "tr": "Namazda bir şeyi unutan kişinin ne yapacağı, mezhep mezhep. Soruları soldan izleyin; her mezhep kendi terimleriyle sorar — Hanefî vâcibi, Şâfiî eb'âd sünneti değildir.",
+  "ar": "ما يفعله من سها في صلاته، مذهبًا مذهبًا. تتبّع الأسئلة من اليمين؛ كل مذهب يسأل بمصطلحه، فواجب الحنفية ليس أبعاض الشافعية."
+ },
+ "status": "draft",
+ "trees": {
+  "hanafi": {
+   "sources": [
+    {
+     "work": "quduri"
+    },
+    {
+     "work": "radd"
+    }
+   ],
+   "root": {
+    "id": "h1",
+    "ask": {
+     "en": "What was done by forgetfulness?",
+     "tr": "Unutarak ne oldu?",
+     "ar": "ماذا وقع سهوًا؟"
+    },
+    "options": [
+     {
+      "label": {
+       "en": "a farḍ (a pillar) was left",
+       "tr": "bir farz (rükün) terk edildi",
+       "ar": "ترك فرضًا (ركنًا)"
+      },
+      "to": {
+       "id": "h2",
+       "ask": {
+        "en": "Can it still be made up within the prayer?",
+        "tr": "Namaz içinde hâlâ telafi edilebilir mi?",
+        "ar": "هل يمكن تداركه في الصلاة؟"
+       },
+       "options": [
+        {
+         "label": {
+          "en": "yes",
+          "tr": "evet",
+          "ar": "نعم"
+         },
+         "to": {
+          "id": "h3",
+          "kind": "make_up",
+          "ruling": {
+           "en": "Make it up, then prostrate for forgetfulness after the salam.",
+           "tr": "Telafi et, sonra selamdan sonra sehiv secdesi yap.",
+           "ar": "يتداركه ثم يسجد للسهو بعد السلام."
+          }
+         }
+        },
+        {
+         "label": {
+          "en": "no — the prayer is over",
+          "tr": "hayır — namaz bitti",
+          "ar": "لا — انتهت الصلاة"
+         },
+         "to": {
+          "id": "h4",
+          "kind": "repeat",
+          "ruling": {
+           "en": "The prayer is not valid: pray it again.",
+           "tr": "Namaz geçerli değildir: yeniden kıl.",
+           "ar": "بطلت الصلاة فيعيدها."
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "label": {
+       "en": "a wājib was left (the first sitting, al-Fātiḥa, the qunūt of witr…)",
+       "tr": "bir vâcib terk edildi (ilk oturuş, Fâtiha, vitirde kunût…)",
+       "ar": "ترك واجبًا (القعدة الأولى، الفاتحة، قنوت الوتر…)"
+      },
+      "to": {
+       "id": "h5",
+       "kind": "after",
+       "ruling": {
+        "en": "Prostrate twice after one salam, then the tashahhud and the salam. The prostration is wājib.",
+        "tr": "Tek selamdan sonra iki secde, sonra teşehhüd ve selam. Secde vâcibdir.",
+        "ar": "يسجد سجدتين بعد تسليمة واحدة ثم يتشهد ويسلّم، وسجود السهو واجب."
+       },
+       "note": {
+        "en": "Left on purpose, the prayer is to be repeated; the prostration of forgetfulness does not mend it.",
+        "tr": "Kasten terk edilirse namaz iade edilir; sehiv secdesi onu onarmaz.",
+        "ar": "إن تركه عمدًا وجبت الإعادة، ولا يجبره سجود السهو."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "something was added (an extra rak'a, bowing, prostration)",
+       "tr": "bir şey eklendi (fazladan rekât, rükû, secde)",
+       "ar": "زيادة (ركعة أو ركوع أو سجود)"
+      },
+      "to": {
+       "id": "h6",
+       "kind": "after",
+       "ruling": {
+        "en": "Prostrate twice after one salam, then the tashahhud and the salam. The prostration is wājib.",
+        "tr": "Tek selamdan sonra iki secde, sonra teşehhüd ve selam. Secde vâcibdir.",
+        "ar": "يسجد سجدتين بعد تسليمة واحدة ثم يتشهد ويسلّم، وسجود السهو واجب."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "in doubt how many rak'as were prayed",
+       "tr": "kaç rekât kılındığında şüphe",
+       "ar": "شك في عدد الركعات"
+      },
+      "to": {
+       "id": "h7",
+       "ask": {
+        "en": "Is this the first time it has happened to you?",
+        "tr": "Bu sana ilk kez mi oluyor?",
+        "ar": "هل هذا أول ما عرض لك؟"
+       },
+       "options": [
+        {
+         "label": {
+          "en": "yes",
+          "tr": "evet",
+          "ar": "نعم"
+         },
+         "to": {
+          "id": "h8",
+          "kind": "repeat",
+          "ruling": {
+           "en": "Start the prayer again.",
+           "tr": "Namaza yeniden başla.",
+           "ar": "يستأنف الصلاة."
+          }
+         }
+        },
+        {
+         "label": {
+          "en": "no, it happens often",
+          "tr": "hayır, sık oluyor",
+          "ar": "لا، يكثر"
+         },
+         "to": {
+          "id": "h9",
+          "ask": {
+           "en": "Do you lean to one number?",
+           "tr": "Bir sayıya ağır basan kanaatin var mı?",
+           "ar": "هل يغلب على ظنك عدد؟"
+          },
+          "options": [
+           {
+            "label": {
+             "en": "yes",
+             "tr": "evet",
+             "ar": "نعم"
+            },
+            "to": {
+             "id": "h10",
+             "kind": "after",
+             "ruling": {
+              "en": "Go by what you think most likely, then prostrate after the salam.",
+              "tr": "Galip zannına göre tamamla, sonra selamdan sonra secde et.",
+              "ar": "يعمل بغالب ظنه ثم يسجد بعد السلام."
+             }
+            }
+           },
+           {
+            "label": {
+             "en": "no",
+             "tr": "hayır",
+             "ar": "لا"
+            },
+            "to": {
+             "id": "h11",
+             "kind": "after",
+             "ruling": {
+              "en": "Build on the smaller number, then prostrate after the salam.",
+              "tr": "Az olanı esas al, sonra selamdan sonra secde et.",
+              "ar": "يبني على الأقل ثم يسجد بعد السلام."
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "maliki": {
+   "sources": [
+    {
+     "work": "khalil"
+    },
+    {
+     "work": "sharh_kabir"
+    }
+   ],
+   "root": {
+    "id": "m1",
+    "ask": {
+     "en": "What was done by forgetfulness?",
+     "tr": "Unutarak ne oldu?",
+     "ar": "ماذا وقع سهوًا؟"
+    },
+    "options": [
+     {
+      "label": {
+       "en": "a farḍ (a pillar) was left",
+       "tr": "bir farz (rükün) terk edildi",
+       "ar": "ترك فرضًا (ركنًا)"
+      },
+      "to": {
+       "id": "m2",
+       "kind": "make_up",
+       "ruling": {
+        "en": "Go back and do it if the next rak'a's bowing has not yet been reached; otherwise that rak'a is void and another is added. Then prostrate for forgetfulness.",
+        "tr": "Sonraki rekâtın rükûuna varılmadıysa dön ve yap; varıldıysa o rekât bâtıldır ve bir rekât eklenir. Sonra sehiv secdesi yap.",
+        "ar": "يرجع إليه ما لم يعقد ركوع الركعة التالية، وإلا بطلت تلك الركعة وأتى بركعة بدلها، ثم يسجد للسهو."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "an emphasised sunna was left (the first tashahhud, two takbīrs…)",
+       "tr": "müekked bir sünnet terk edildi (ilk teşehhüd, iki tekbir…)",
+       "ar": "ترك سنة مؤكدة (التشهد الأول، تكبيرتين…)"
+      },
+      "to": {
+       "id": "m3",
+       "kind": "before",
+       "ruling": {
+        "en": "Prostrate twice before the salam: a prostration for omission (qablī). It is a sunna.",
+        "tr": "Selamdan önce iki secde: eksiklik secdesi (kablî). Sünnettir.",
+        "ar": "يسجد سجدتين قبل السلام للنقص (القبلي)، وهو سنة."
+       },
+       "note": {
+        "en": "A single light sunna needs no prostration.",
+        "tr": "Tek bir hafif sünnet için secde gerekmez.",
+        "ar": "لا سجود لترك سنة خفيفة واحدة."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "something was added (an extra rak'a, bowing, prostration)",
+       "tr": "bir şey eklendi (fazladan rekât, rükû, secde)",
+       "ar": "زيادة (ركعة أو ركوع أو سجود)"
+      },
+      "to": {
+       "id": "m4",
+       "kind": "after",
+       "ruling": {
+        "en": "Prostrate twice after the salam: a prostration for addition (baʿdī), then the tashahhud and the salam.",
+        "tr": "Selamdan sonra iki secde: fazlalık secdesi (ba'dî), sonra teşehhüd ve selam.",
+        "ar": "يسجد سجدتين بعد السلام للزيادة (البعدي)، ثم يتشهد ويسلّم."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "something was both left and added",
+       "tr": "hem eksik hem fazla oldu",
+       "ar": "اجتمع نقص وزيادة"
+      },
+      "to": {
+       "id": "m5",
+       "kind": "before",
+       "ruling": {
+        "en": "Prostrate before the salam: omission prevails.",
+        "tr": "Selamdan önce secde et: eksiklik ağır basar.",
+        "ar": "يسجد قبل السلام تغليبًا للنقص."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "in doubt how many rak'as were prayed",
+       "tr": "kaç rekât kılındığında şüphe",
+       "ar": "شك في عدد الركعات"
+      },
+      "to": {
+       "id": "m6",
+       "kind": "after",
+       "ruling": {
+        "en": "Build on certainty — the smaller number — complete the prayer and prostrate after the salam.",
+        "tr": "Yakîne — az olana — göre tamamla ve selamdan sonra secde et.",
+        "ar": "يبني على اليقين وهو الأقل، ويتم صلاته ويسجد بعد السلام."
+       }
+      }
+     }
+    ]
+   }
+  },
+  "shafii": {
+   "sources": [
+    {
+     "work": "minhaj"
+    },
+    {
+     "work": "tuhfa"
+    }
+   ],
+   "root": {
+    "id": "s1",
+    "ask": {
+     "en": "What was done by forgetfulness?",
+     "tr": "Unutarak ne oldu?",
+     "ar": "ماذا وقع سهوًا؟"
+    },
+    "options": [
+     {
+      "label": {
+       "en": "a pillar (rukn) was left",
+       "tr": "bir rükün terk edildi",
+       "ar": "ترك ركنًا"
+      },
+      "to": {
+       "id": "s2",
+       "kind": "make_up",
+       "ruling": {
+        "en": "Go back and do it; what was done after it does not count until it is done. Then prostrate before the salam.",
+        "tr": "Dön ve yap; ondan sonra yapılanlar o yapılana kadar sayılmaz. Sonra selamdan önce secde et.",
+        "ar": "يعود إليه ولا يُعتدّ بما فعله بعده حتى يأتي به، ثم يسجد قبل السلام."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "an abʿāḍ sunna was left (the first tashahhud, the qunūt of the dawn prayer)",
+       "tr": "eb'âd sünnetinden biri terk edildi (ilk teşehhüd, sabah namazında kunût)",
+       "ar": "ترك بعضًا من الأبعاض (التشهد الأول، قنوت الصبح)"
+      },
+      "to": {
+       "id": "s3",
+       "kind": "before",
+       "ruling": {
+        "en": "Prostrate twice before the salam. The prostration is a sunna.",
+        "tr": "Selamdan önce iki secde et. Secde sünnettir.",
+        "ar": "يسجد سجدتين قبل السلام، وهو سنة."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "another sunna (a hayʾa) was left",
+       "tr": "başka bir sünnet (hey'et) terk edildi",
+       "ar": "ترك سنة من الهيئات"
+      },
+      "to": {
+       "id": "s4",
+       "kind": "none",
+       "ruling": {
+        "en": "No prostration.",
+        "tr": "Secde gerekmez.",
+        "ar": "لا يسجد."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "something was added that would break the prayer if done on purpose",
+       "tr": "kasten yapılsa namazı bozacak bir şey eklendi",
+       "ar": "زاد ما يُبطل عمدُه الصلاة"
+      },
+      "to": {
+       "id": "s5",
+       "kind": "before",
+       "ruling": {
+        "en": "Prostrate twice before the salam.",
+        "tr": "Selamdan önce iki secde et.",
+        "ar": "يسجد سجدتين قبل السلام."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "in doubt how many rak'as were prayed",
+       "tr": "kaç rekât kılındığında şüphe",
+       "ar": "شك في عدد الركعات"
+      },
+      "to": {
+       "id": "s6",
+       "kind": "before",
+       "ruling": {
+        "en": "Build on the smaller number, complete the prayer and prostrate before the salam.",
+        "tr": "Az olanı esas al, namazı tamamla ve selamdan önce secde et.",
+        "ar": "يبني على الأقل ويتم ويسجد قبل السلام."
+       }
+      }
+     }
+    ]
+   }
+  },
+  "hanbali": {
+   "sources": [
+    {
+     "work": "umda"
+    },
+    {
+     "work": "kashshaf"
+    }
+   ],
+   "root": {
+    "id": "b1",
+    "ask": {
+     "en": "What was done by forgetfulness?",
+     "tr": "Unutarak ne oldu?",
+     "ar": "ماذا وقع سهوًا؟"
+    },
+    "options": [
+     {
+      "label": {
+       "en": "a pillar (rukn) was left",
+       "tr": "bir rükün terk edildi",
+       "ar": "ترك ركنًا"
+      },
+      "to": {
+       "id": "b2",
+       "kind": "make_up",
+       "ruling": {
+        "en": "Go back and do it before reading in the next rak'a; once it is begun, that rak'a takes the place of the one with the gap. Then prostrate before the salam.",
+        "tr": "Sonraki rekâtta kıraate başlamadan dön ve yap; başlandıysa bu rekât eksik olanın yerine geçer. Sonra selamdan önce secde et.",
+        "ar": "يرجع إليه ما لم يشرع في قراءة الركعة التالية، فإن شرع قامت مقام التي تركه منها، ثم يسجد قبل السلام."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "a wājib was left (the first tashahhud, a takbīr of moving…)",
+       "tr": "bir vâcib terk edildi (ilk teşehhüd, intikal tekbiri…)",
+       "ar": "ترك واجبًا (التشهد الأول، تكبير الانتقال…)"
+      },
+      "to": {
+       "id": "b3",
+       "kind": "before",
+       "ruling": {
+        "en": "Prostrate twice before the salam. The prostration is wājib.",
+        "tr": "Selamdan önce iki secde et. Secde vâcibdir.",
+        "ar": "يسجد سجدتين قبل السلام، وسجود السهو واجب."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "the salam was given before the prayer was complete",
+       "tr": "namaz tamamlanmadan selam verildi",
+       "ar": "سلّم قبل إتمام صلاته"
+      },
+      "to": {
+       "id": "b4",
+       "kind": "after",
+       "ruling": {
+        "en": "Complete the prayer, then prostrate after the salam.",
+        "tr": "Namazı tamamla, sonra selamdan sonra secde et.",
+        "ar": "يتم صلاته ثم يسجد بعد السلام."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "something was added (an extra rak'a, bowing, prostration)",
+       "tr": "bir şey eklendi (fazladan rekât, rükû, secde)",
+       "ar": "زيادة (ركعة أو ركوع أو سجود)"
+      },
+      "to": {
+       "id": "b5",
+       "kind": "before",
+       "ruling": {
+        "en": "Prostrate twice before the salam.",
+        "tr": "Selamdan önce iki secde et.",
+        "ar": "يسجد سجدتين قبل السلام."
+       }
+      }
+     },
+     {
+      "label": {
+       "en": "in doubt how many rak'as were prayed",
+       "tr": "kaç rekât kılındığında şüphe",
+       "ar": "شك في عدد الركعات"
+      },
+      "to": {
+       "id": "b6",
+       "kind": "before",
+       "ruling": {
+        "en": "Build on the smaller number and prostrate before the salam.",
+        "tr": "Az olanı esas al ve selamdan önce secde et.",
+        "ar": "يبني على الأقل ويسجد قبل السلام."
+       },
+       "note": {
+        "en": "One leading the prayer may go by what he thinks most likely.",
+        "tr": "İmam galip zannıyla amel edebilir.",
+        "ar": "وللإمام أن يبني على غالب ظنه."
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "evidence": [
+  "bukhari:1229",
+  "muslim:571"
+ ]
+}

@@ -32,6 +32,30 @@
     "tr": "Sünnet, mendub ve müstehab aynı anlamdadır: yapana sevap vardır, terki günah değildir.",
     "ar": "السنة والمندوب والمستحب بمعنى واحد: يُثاب فاعله ولا يُعاقب تاركه."
    }
+  },
+  {
+   "id": "sadd_dharai",
+   "def": {
+    "en": "Applied widely: what leads to the forbidden is forbidden.",
+    "tr": "Geniş uygulanır: harama götüren de haramdır.",
+    "ar": "معمول به على نطاق واسع: وسيلة المحرم محرمة."
+   }
+  },
+  {
+   "id": "qawl_sahabi",
+   "def": {
+    "en": "An evidence of the school, after the texts and before analogy.",
+    "tr": "Mezhebin delillerinden; nastan sonra, kıyastan önce gelir.",
+    "ar": "حجة في المذهب، يُقدَّم على القياس."
+   }
+  },
+  {
+   "id": "riwaya",
+   "def": {
+    "en": "The school often records several reports from Ahmad; al-Mardawi's al-Inṣāf names which is al-madhhab.",
+    "tr": "Mezhep çoğu kez Ahmed'den birkaç rivayet kaydeder; Merdâvî'nin el-İnsâf'ı hangisinin mezheb olduğunu belirtir.",
+    "ar": "تتعدد الروايات عن أحمد، ويبيّن المرداوي في الإنصاف ما هو المذهب منها."
+   }
   }
  ]
 }

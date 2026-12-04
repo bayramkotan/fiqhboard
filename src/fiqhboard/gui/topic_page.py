@@ -68,6 +68,16 @@ def term_text(data: Data, term_id: str | None, lang: str) -> str:
     return g["ar"] if lang == "ar" else f"{g['latin']} · {g['ar']}"
 
 
+def term_tip(data: Data, term_id: str, school: str, lang: str) -> str:
+    """The tooltip of a term in a cell: its general definition, then what it means in this school."""
+    g = data.glossary[term_id]
+    own = data.school_terms[school].get(term_id)
+    tip = f"<b>{g['latin']}  {g['ar']}</b><br>{pick(g['def'], lang)}"
+    if own:
+        tip += f"<br><br><b>{pick(data.school(school)['name'], lang)}:</b> {pick(own, lang)}"
+    return f"<div style='max-width: 380px'>{tip}</div>"
+
+
 def basis_text(data: Data, basis_id: str, lang: str) -> str:
     b = data.bases.get(basis_id)
     if not b:
@@ -165,7 +175,10 @@ class Row(QFrame):
         line.addStretch(1)
         box.addLayout(line)
         if p.term:
-            box.addWidget(small(term_text(data, p.term, lang), "Term", lang, 9, wrap=True))
+            term = small(term_text(data, p.term, lang), "Term", lang, 9, wrap=True)
+            term.setToolTip(term_tip(data, p.term, p.school, lang))    # the word explained where it is read
+            term.setCursor(Qt.CursorShape.WhatsThisCursor)
+            box.addWidget(term)
         basis = basis_text(data, p.basis, lang)
         if basis:
             box.addWidget(small(basis, "Basis", lang, 8))
@@ -493,11 +506,15 @@ class TopicPage(QWidget):
         if not self.topic:
             return
         name = self.topic.id + (f"-{question}" if question else "")
-        ext = {"md": "Markdown (*.md)", "pdf": "PDF (*.pdf)", "html": "HTML (*.html)"}[fmt]
+        ext = {"md": "Markdown (*.md)", "pdf": "PDF (*.pdf)", "html": "HTML (*.html)", "png": "PNG (*.png)"}[fmt]
         path, _ = QFileDialog.getSaveFileName(self, t("Export"), f"{name}.{fmt}", ext)
         if not path:
             return
-        if fmt == "md":
+        if fmt == "png":
+            from fiqhboard.gui.snapshot import topic_png
+
+            topic_png(self.topic.id, path, self.lang, question, self.pair, self.filter)
+        elif fmt == "md":
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(export.markdown(self.data, self.topic, self.lang, question))
         elif fmt == "html":
@@ -534,6 +551,8 @@ class TopicPage(QWidget):
         menu.addAction(t("This topic as PDF…"), lambda: self.export("pdf"))
         menu.addAction(t("This topic as Markdown…"), lambda: self.export("md"))
         menu.addAction(t("This topic as HTML…"), lambda: self.export("html"))
+        menu.addAction(t("This topic as an image (PNG)…"), lambda: self.export("png"))
+        menu_button.setProperty("export", True)
         menu_button.setMenu(menu)
         top.addWidget(menu_button)
         self.box.addLayout(top)

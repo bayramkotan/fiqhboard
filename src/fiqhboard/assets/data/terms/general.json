@@ -8,7 +8,13 @@
    "tr": "Terk edilmesi, ait olduğu ibadeti geçersiz kılan ya da terki günah olan fiil. Hanefîler farzı kesin delille sabit olana ayırır; diğer üç mezhep farz ile vâcibi aynı anlamda kullanır.",
    "ar": "ما يبطل العمل بتركه أو يأثم تاركه. خصّه الحنفية بما ثبت بدليل قطعي، والجمهور على أن الفرض والواجب بمعنى واحد."
   },
-  "kind": "taklifi"
+  "kind": "taklifi",
+  "root": "ف ر ض",
+  "see": [
+   "wajib",
+   "rukn",
+   "shart"
+  ]
  },
  {
   "id": "wajib",
@@ -19,7 +25,12 @@
    "tr": "Hanefîlerde kesin olmayan delille sabit, farz ile sünnet arasındaki yükümlülük. Mâlikî, Şâfiî ve Hanbelîlerde farzla aynı. Kelime bir mezhepten diğerine aktarılmaz.",
    "ar": "عند الحنفية: ما ثبت بدليل ظني، وهو بين الفرض والسنة. وعند المالكية والشافعية والحنابلة: مرادف للفرض."
   },
-  "kind": "taklifi"
+  "kind": "taklifi",
+  "root": "و ج ب",
+  "see": [
+   "fard",
+   "sunna"
+  ]
  },
  {
   "id": "sunna",
@@ -30,7 +41,12 @@
    "tr": "Peygamber'in ﷺ uygulaması; yapana sevap vardır, terki günah değildir ve ibadeti geçersiz kılmaz.",
    "ar": "ما واظب عليه النبي ﷺ، يُثاب فاعله ولا يأثم تاركه، ولا يبطل العمل بتركه."
   },
-  "kind": "taklifi"
+  "kind": "taklifi",
+  "root": "س ن ن",
+  "see": [
+   "fard",
+   "wajib"
+  ]
  },
  {
   "id": "shart",
@@ -41,7 +57,12 @@
    "tr": "İbadetin dışında olup sıhhati ona bağlı olan şart; namaz için taharet gibi. Teklîfî değil vaz'î bir hükümdür.",
    "ar": "ما يتوقف عليه وجود الحكم وليس جزءًا من ماهيته، كالطهارة للصلاة. وهو من الحكم الوضعي لا التكليفي."
   },
-  "kind": "wadi"
+  "kind": "wadi",
+  "root": "ش ر ط",
+  "see": [
+   "rukn",
+   "fard"
+  ]
  },
  {
   "id": "rukn",
@@ -52,7 +73,12 @@
    "tr": "İbadetin kendi içindeki asli parçası; o olmadan ibadet var olmaz.",
    "ar": "جزء الماهية الذي لا يقوم الشيء إلا به."
   },
-  "kind": "wadi"
+  "kind": "wadi",
+  "root": "ر ك ن",
+  "see": [
+   "shart",
+   "fard"
+  ]
  },
  {
   "id": "niyya",
@@ -63,7 +89,11 @@
    "tr": "Niyet: bir fiili Allah için yapmaya kalbin yönelmesi.",
    "ar": "قصد القلب فعلَ العبادة تقربًا إلى الله."
   },
-  "kind": "concept"
+  "kind": "concept",
+  "root": "ن و ي",
+  "see": [
+   "shart"
+  ]
  },
  {
   "id": "tartib",
@@ -74,7 +104,11 @@
    "tr": "Tertip: uzuvları ayetteki sıraya göre yıkamak.",
    "ar": "غسل الأعضاء على الترتيب الوارد في الآية."
   },
-  "kind": "concept"
+  "kind": "concept",
+  "root": "ر ت ب",
+  "see": [
+   "muwalat"
+  ]
  },
  {
   "id": "muwalat",
@@ -85,7 +119,11 @@
    "tr": "Muvâlât: bir uzuv kurumadan diğerini yıkamak. Mâlikîler buna fevr der.",
    "ar": "ألا يؤخر غسل عضو حتى يجف الذي قبله، ويسميه المالكية الفور."
   },
-  "kind": "concept"
+  "kind": "concept",
+  "root": "و ل ي",
+  "see": [
+   "tartib"
+  ]
  },
  {
   "id": "dalk",
@@ -96,7 +134,8 @@
    "tr": "Delk: suyla birlikte elle uzvu ovmak.",
    "ar": "إمرار اليد على العضو مع الماء."
   },
-  "kind": "concept"
+  "kind": "concept",
+  "root": "د ل ك"
  },
  {
   "id": "mutamad",
@@ -107,7 +146,13 @@
    "tr": "Mezhebin itimat edilen, sonraki otoritelerinin fetva verdiği görüşü. Her mezhep kendi adıyla anar: müftâ bih, meşhur, esah, mezheb.",
    "ar": "القول الذي عليه الفتوى في المذهب، ولكل مذهب اصطلاحه: المفتى به، المشهور، الأصح، المذهب."
   },
-  "kind": "method"
+  "kind": "method",
+  "root": "ع م د",
+  "see": [
+   "mashhur",
+   "asahh",
+   "zahir_riwaya"
+  ]
  },
  {
   "id": "ijma",
@@ -118,7 +163,11 @@
    "tr": "Bir asrın müçtehitlerinin bir hükümde birleşmesi. Dört mezhebin aynı görüşte olması tek başına icmâ değildir; fiqhboard icmâyı yalnızca bir kaynak iddia ediyorsa gösterir.",
    "ar": "اتفاق مجتهدي عصرٍ على حكم شرعي. واتفاق المذاهب الأربعة ليس إجماعًا بذاته، ولا يُذكر الإجماع إلا منسوبًا إلى من حكاه."
   },
-  "kind": "method"
+  "kind": "method",
+  "root": "ج م ع",
+  "see": [
+   "qiyas"
+  ]
  },
  {
   "id": "naqid",
@@ -129,7 +178,8 @@
    "tr": "Nâkız: abdesti bozan şey.",
    "ar": "ما يُبطل الوضوء ويرفع حكمه."
   },
-  "kind": "concept"
+  "kind": "concept",
+  "root": "ن ق ض"
  },
  {
   "id": "ghusl",
@@ -140,7 +190,11 @@
    "en": "The full ritual bath: water reaching the whole body, after major impurity (janāba), menstruation or childbirth bleeding.",
    "tr": "Boy abdesti: büyük hadesten (cünüplük), hayız ve nifastan sonra suyun bütün bedene ulaştırılması.",
    "ar": "تعميم البدن بالماء بنية، من الجنابة والحيض والنفاس."
-  }
+  },
+  "root": "غ س ل",
+  "see": [
+   "janaba"
+  ]
  },
  {
   "id": "khuff",
@@ -151,6 +205,239 @@
    "en": "A leather sock covering the foot to the ankles; wiping over it in wudu is a concession (rukhṣa) in place of washing the feet.",
    "tr": "Ayağı topuklara kadar örten deri çorap (mest); abdestte üzerine meshetmek, ayak yıkamanın yerine geçen bir ruhsattır.",
    "ar": "ما يُلبس في الرجل من جلد ساترًا للكعبين، والمسح عليه في الوضوء رخصة بدل غسل الرجلين."
-  }
+  },
+  "root": "خ ف ف",
+  "see": [
+   "rukhsa"
+  ]
+ },
+ {
+  "id": "qiyas",
+  "latin": "qiyās",
+  "ar": "قياس",
+  "kind": "method",
+  "root": "ق ي س",
+  "def": {
+   "en": "Analogy: giving a case without a text the ruling of a case with one, because they share the ruling's effective cause ('illa). The fourth source after the Qur'an, the Sunna and ijmāʿ for all four schools.",
+   "tr": "Kıyas: hakkında nas bulunmayan bir meseleye, hükmün illetini paylaştığı nasla sabit bir meselenin hükmünü vermek. Dört mezhepte de Kur'an, Sünnet ve icmâdan sonra dördüncü delil.",
+   "ar": "إلحاق فرع بأصل في حكمه لعلة جامعة بينهما، وهو الدليل الرابع بعد الكتاب والسنة والإجماع عند الأربعة."
+  },
+  "see": [
+   "istihsan",
+   "ijma"
+  ]
+ },
+ {
+  "id": "istihsan",
+  "latin": "istiḥsān",
+  "ar": "استحسان",
+  "kind": "method",
+  "root": "ح س ن",
+  "def": {
+   "en": "Juristic preference: leaving the ruling an analogy gives for a stronger consideration — a text, consensus, necessity or a subtler analogy. Used widely by the Hanafis and Malikis, sparingly by the Hanbalis; rejected by al-Shafi'i.",
+   "tr": "İstihsan: daha güçlü bir sebeple — nas, icmâ, zaruret ya da daha ince bir kıyasla — kıyasın verdiği hükümden vazgeçmek. Hanefî ve Mâlikîler geniş, Hanbelîler sınırlı kullanır; İmam Şâfiî reddeder.",
+   "ar": "العدول بالمسألة عن حكم نظائرها لدليل أقوى من نص أو إجماع أو ضرورة أو قياس خفي. أخذ به الحنفية والمالكية، وبعض الحنابلة، وردّه الشافعي."
+  },
+  "see": [
+   "qiyas",
+   "maslaha"
+  ]
+ },
+ {
+  "id": "maslaha",
+  "latin": "maṣlaḥa mursala",
+  "ar": "المصلحة المرسلة",
+  "kind": "method",
+  "root": "ص ل ح",
+  "def": {
+   "en": "An unstated public interest: a benefit the Law neither affirms nor rejects by a particular text, but which serves its purposes. A source in its own right for the Malikis; the other schools take it in narrower ways.",
+   "tr": "Mesâlih-i mürsele: Şâriin özel bir nasla ne kabul ne de reddettiği, ama maksatlarına hizmet eden fayda. Mâlikîlerde başlı başına delil; diğer mezhepler daha dar biçimde alır.",
+   "ar": "المصلحة التي لم يشهد لها الشرع باعتبار ولا إلغاء بنص خاص، وهي ملائمة لمقاصده؛ أصل عند المالكية، وأخذ بها غيرهم على تفصيل."
+  },
+  "see": [
+   "istihsan",
+   "sadd_dharai"
+  ]
+ },
+ {
+  "id": "urf",
+  "latin": "ʿurf",
+  "ar": "عرف",
+  "kind": "method",
+  "root": "ع ر ف",
+  "def": {
+   "en": "Custom: what people commonly do or say, taken into account where it does not contradict a text — in contracts, oaths and the meaning of words.",
+   "tr": "Örf: insanların yaygın olarak yaptığı ya da söylediği; bir nassa aykırı olmadıkça — akitlerde, yeminlerde, sözlerin anlamında — dikkate alınır.",
+   "ar": "ما تعارفه الناس من قول أو فعل، ويُعتبر ما لم يخالف نصًا، في العقود والأيمان ودلالات الألفاظ."
+  },
+  "see": [
+   "istihsan"
+  ]
+ },
+ {
+  "id": "istishab",
+  "latin": "istiṣḥāb",
+  "ar": "استصحاب",
+  "kind": "method",
+  "root": "ص ح ب",
+  "def": {
+   "en": "The presumption of continuity: what is established stays so until something shows it has changed — certainty is not removed by doubt.",
+   "tr": "İstishâb: sabit olan şey, değiştiğini gösteren bir delil gelene kadar öyle kabul edilir — yakîn şekle zail olmaz.",
+   "ar": "استدامة إثبات ما كان ثابتًا أو نفي ما كان منفيًا حتى يقوم دليل على تغيّره؛ اليقين لا يزول بالشك."
+  },
+  "see": [
+   "qiyas"
+  ]
+ },
+ {
+  "id": "sadd_dharai",
+  "latin": "sadd al-dharāʾiʿ",
+  "ar": "سد الذرائع",
+  "kind": "method",
+  "root": "ذ ر ع",
+  "def": {
+   "en": "Blocking the means: forbidding what is in itself permitted when it leads to what is forbidden. Used most by the Malikis and Hanbalis.",
+   "tr": "Sedd-i zerâi: kendisi mubah olsa da harama götüren yolu kapatmak. En çok Mâlikî ve Hanbelîler kullanır.",
+   "ar": "منع المباح إذا كان وسيلة إلى محرم، وأكثر من أعمله المالكية والحنابلة."
+  },
+  "see": [
+   "maslaha"
+  ]
+ },
+ {
+  "id": "amal_madina",
+  "latin": "ʿamal ahl al-Madīna",
+  "ar": "عمل أهل المدينة",
+  "kind": "method",
+  "root": "ع م ل",
+  "def": {
+   "en": "The practice of the people of Medina: for the Malikis an evidence in its own right, as the living transmission of the Prophet's Sunna, weighed even against a single-narrator report.",
+   "tr": "Medine ehlinin ameli: Mâlikîlerde Peygamber'in sünnetinin yaşayan nakli olarak başlı başına delil; haber-i vâhide karşı bile tartılır.",
+   "ar": "ما جرى عليه العمل في المدينة، وهو عند المالكية حجة لأنه نقل للسنة بالعمل، ويُقدَّم على خبر الآحاد عند التعارض في الجملة."
+  },
+  "see": [
+   "urf"
+  ]
+ },
+ {
+  "id": "qawl_sahabi",
+  "latin": "qawl al-ṣaḥābī",
+  "ar": "قول الصحابي",
+  "kind": "method",
+  "root": "ق و ل",
+  "def": {
+   "en": "The view of a Companion where no text settles the matter: taken as evidence by the Hanafis, Malikis and Hanbalis (with differences); not binding in al-Shafi'i's new school.",
+   "tr": "Sahâbî kavli: nassın bulunmadığı yerde bir sahâbînin görüşü; Hanefî, Mâlikî ve Hanbelîler (farklarla) delil sayar; Şâfiî'nin yeni mezhebinde bağlayıcı değildir.",
+   "ar": "مذهب الصحابي فيما لا نص فيه؛ حجة عند الحنفية والمالكية والحنابلة على تفصيل، وليس بحجة في الجديد عند الشافعي."
+  },
+  "see": [
+   "ijma"
+  ]
+ },
+ {
+  "id": "zahir_riwaya",
+  "latin": "ẓāhir al-riwāya",
+  "ar": "ظاهر الرواية",
+  "kind": "method",
+  "root": "ر و ي",
+  "def": {
+   "en": "The Hanafi school's first rank of reports: the six books of Muhammad al-Shaybani, transmitted by many — the base of the school's relied-upon view.",
+   "tr": "Zâhirü'r-rivâye: Hanefî mezhebinde rivayetlerin ilk tabakası — İmam Muhammed'in çok kişiyle nakledilen altı kitabı; mezhebin muteber görüşünün temeli.",
+   "ar": "مسائل كتب محمد بن الحسن الستة المروية بالتواتر أو الشهرة، وهي أصل المعتمد في المذهب الحنفي."
+  },
+  "see": [
+   "mutamad"
+  ]
+ },
+ {
+  "id": "mashhur",
+  "latin": "al-mashhūr",
+  "ar": "المشهور",
+  "kind": "method",
+  "root": "ش ه ر",
+  "def": {
+   "en": "In the Maliki school, the view most widely held, or the view of Ibn al-Qasim in the Mudawwana; Khalil's Mukhtasar states it.",
+   "tr": "Mâlikî mezhebinde en çok benimsenen görüş ya da İbn Kâsım'ın Müdevvene'deki görüşü; Halîl'in Muhtasar'ı onu verir.",
+   "ar": "ما كثر قائله، أو قول ابن القاسم في المدونة، عند المالكية، وهو ما يذكره خليل في مختصره."
+  },
+  "see": [
+   "mutamad"
+  ]
+ },
+ {
+  "id": "asahh",
+  "latin": "al-aṣaḥḥ",
+  "ar": "الأصح",
+  "kind": "method",
+  "root": "ص ح ح",
+  "def": {
+   "en": "In the Shafi'i school, the stronger of two views both held by the school's authorities (the other being 'sound'); al-Nawawi marks it in the Minhaj.",
+   "tr": "Şâfiî mezhebinde, mezhep otoritelerinin iki görüşünden daha güçlü olanı (diğeri \"sahih\"); Nevevî Minhâc'ta işaretler.",
+   "ar": "أقوى الوجهين من أوجه الأصحاب عند الشافعية إذا قوي الخلاف، ويقابله الصحيح، كما في اصطلاح النووي في المنهاج."
+  },
+  "see": [
+   "mutamad"
+  ]
+ },
+ {
+  "id": "riwaya",
+  "latin": "riwāya",
+  "ar": "رواية",
+  "kind": "method",
+  "root": "ر و ي",
+  "def": {
+   "en": "A report of the founder's view. The Hanbali school often records several reports from Ahmad; one of them is the school's view (al-madhhab).",
+   "tr": "Rivayet: mezhep imamından nakledilen görüş. Hanbelî mezhebi Ahmed'den çoğu kez birkaç rivayet kaydeder; biri mezhebin görüşüdür (el-mezheb).",
+   "ar": "ما نُقل عن إمام المذهب من قول، وكثيرًا ما تتعدد الروايات عن أحمد، وأحدها هو المذهب."
+  },
+  "see": [
+   "mutamad"
+  ]
+ },
+ {
+  "id": "rukhsa",
+  "latin": "rukhṣa",
+  "ar": "رخصة",
+  "kind": "wadi",
+  "root": "ر خ ص",
+  "def": {
+   "en": "A concession: a ruling made easier for an excuse, against the ordinary rule (ʿazīma) — wiping over socks, tayammum, shortening prayer on a journey.",
+   "tr": "Ruhsat: bir mazeret sebebiyle asıl hükme (azîmet) göre kolaylaştırılmış hüküm — mest üzerine mesh, teyemmüm, yolculukta namazı kısaltma.",
+   "ar": "ما شُرع لعذر على خلاف الدليل الأصلي (العزيمة)، كالمسح على الخفين والتيمم وقصر الصلاة في السفر."
+  },
+  "see": [
+   "khuff"
+  ]
+ },
+ {
+  "id": "janaba",
+  "latin": "janāba",
+  "ar": "جنابة",
+  "kind": "concept",
+  "root": "ج ن ب",
+  "def": {
+   "en": "Major ritual impurity after intercourse or emission; it is lifted by ghusl, or by tayammum when water cannot be used.",
+   "tr": "Cünüplük: cinsel ilişki ya da inzalden sonraki büyük hades; gusülle, su kullanılamıyorsa teyemmümle kalkar.",
+   "ar": "حدث أكبر يكون بالجماع أو الإنزال، ويرتفع بالغسل، أو بالتيمم عند العجز عن الماء."
+  },
+  "see": [
+   "ghusl"
+  ]
+ },
+ {
+  "id": "tayammum",
+  "latin": "tayammum",
+  "ar": "تيمم",
+  "kind": "concept",
+  "root": "ي م م",
+  "def": {
+   "en": "Purifying with clean earth when water cannot be had or cannot be used: the face and hands are wiped.",
+   "tr": "Teyemmüm: su bulunamadığında ya da kullanılamadığında temiz toprakla temizlenme; yüz ve eller meshedilir.",
+   "ar": "مسح الوجه واليدين بالصعيد الطيب بنية عند العجز عن الماء."
+  },
+  "see": [
+   "rukhsa",
+   "niyya"
+  ]
  }
 ]

@@ -16,6 +16,38 @@
     "tr": "Peygamber'in ﷺ yapıp gösterdiği ve devam ettiği fiil; mendub (fazîlet) derecesinin üstündedir. Terki ibadeti geçersiz kılmaz.",
     "ar": "ما فعله النبي ﷺ وأظهره وداوم عليه، وهي فوق المندوب (الفضيلة)، ولا يبطل العمل بتركها."
    }
+  },
+  {
+   "id": "amal_madina",
+   "def": {
+    "en": "An evidence of the school, preferred over a single-narrator report that contradicts it.",
+    "tr": "Mezhebin delillerinden; kendisine aykırı haber-i vâhide tercih edilir.",
+    "ar": "حجة عند المالكية، يُقدَّم في الجملة على خبر الواحد المخالف له."
+   }
+  },
+  {
+   "id": "maslaha",
+   "def": {
+    "en": "A source of the school in its own right, within the purposes of the Law.",
+    "tr": "Şâriin maksatları içinde mezhebin başlı başına delili.",
+    "ar": "أصل مستقل عند المالكية في حدود مقاصد الشرع."
+   }
+  },
+  {
+   "id": "istihsan",
+   "def": {
+    "en": "Used by the school; Malik is reported to have called it nine-tenths of knowledge.",
+    "tr": "Mezhep kullanır; İmam Mâlik'in onu ilmin onda dokuzu saydığı nakledilir.",
+    "ar": "معمول به، ويُروى عن مالك: الاستحسان تسعة أعشار العلم."
+   }
+  },
+  {
+   "id": "mashhur",
+   "def": {
+    "en": "The school gives fatwa by the mashhūr, Khalil's base in the Mukhtasar.",
+    "tr": "Mezhep meşhur görüşle fetva verir; Halîl'in Muhtasar'daki esası budur.",
+    "ar": "الفتوى بالمشهور، وهو ما بنى عليه خليل مختصره."
+   }
   }
  ]
 }

@@ -138,5 +138,61 @@
    "en": "When he bathed after major impurity he began by washing his hands, then performed wudu as for prayer, … then poured water over all his skin.",
    "tr": "Cünüplükten yıkandığında önce ellerini yıkar, sonra namaz abdesti gibi abdest alır, … sonra suyu bütün bedenine dökerdi."
   }
+ },
+ {
+  "id": "bukhari:338",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 338 ('Ammar ibn Yasir)",
+   "tr": "Buhârî, 338 (Ammâr b. Yâsir)",
+   "ar": "صحيح البخاري ٣٣٨ (عمار بن ياسر)"
+  },
+  "ar": "إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا، فَضَرَبَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِكَفَّيْهِ الْأَرْضَ وَنَفَخَ فِيهِمَا، ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ",
+  "text": {
+   "en": "\"This would have been enough for you\" — and the Prophet ﷺ struck the earth with his palms, blew on them, then wiped his face and his hands with them.",
+   "tr": "\"Sana şöyle yapman yeterdi\" buyurdu; Peygamber ﷺ avuçlarını yere vurdu, onlara üfledi, sonra onlarla yüzünü ve ellerini meshetti."
+  }
+ },
+ {
+  "id": "muslim:522",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 522 (Hudhayfa)",
+   "tr": "Müslim, 522 (Huzeyfe)",
+   "ar": "صحيح مسلم ٥٢٢ (حذيفة)"
+  },
+  "ar": "وَجُعِلَتْ لَنَا الْأَرْضُ كُلُّهَا مَسْجِدًا، وَجُعِلَتْ تُرْبَتُهَا لَنَا طَهُورًا إِذَا لَمْ نَجِدِ الْمَاءَ",
+  "text": {
+   "en": "The whole earth was made a place of prayer for us, and its soil was made purifying for us when we find no water.",
+   "tr": "Yeryüzünün tamamı bize mescit kılındı, su bulamadığımızda toprağı da bize temizleyici kılındı."
+  }
+ },
+ {
+  "id": "bukhari:1229",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1229 (Abu Hurayra — Dhu al-Yadayn)",
+   "tr": "Buhârî, 1229 (Ebû Hüreyre — Zü'l-yedeyn)",
+   "ar": "صحيح البخاري ١٢٢٩ (أبو هريرة — ذو اليدين)"
+  },
+  "ar": "فَصَلَّى رَكْعَتَيْنِ ثُمَّ سَلَّمَ، ثُمَّ كَبَّرَ فَسَجَدَ مِثْلَ سُجُودِهِ أَوْ أَطْوَلَ",
+  "text": {
+   "en": "He prayed the two rak'as he had left, gave the salam, then said Allahu akbar and prostrated as he prostrates, or longer.",
+   "tr": "Kalan iki rekâtı kıldı, selam verdi, sonra tekbir alıp secdesi gibi ya da daha uzun secde etti."
+  }
+ },
+ {
+  "id": "muslim:571",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 571 (Abu Sa'id al-Khudri)",
+   "tr": "Müslim, 571 (Ebû Saîd el-Hudrî)",
+   "ar": "صحيح مسلم ٥٧١ (أبو سعيد الخدري)"
+  },
+  "ar": "إِذَا شَكَّ أَحَدُكُمْ فِي صَلَاتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلَاثًا أَمْ أَرْبَعًا، فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ، ثُمَّ يَسْجُدُ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ",
+  "text": {
+   "en": "When one of you is in doubt in his prayer and does not know whether he prayed three or four, let him cast off the doubt and build on what he is certain of, then prostrate twice before the salam.",
+   "tr": "Biriniz namazında şüpheye düşer de üç mü dört mü kıldığını bilemezse, şüpheyi atsın ve yakînen bildiğinin üzerine bina etsin, sonra selam vermeden önce iki secde yapsın."
+  }
  }
 ]

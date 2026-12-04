@@ -82,9 +82,13 @@ class Data:
     school_terms: dict        # school → {term id → the school's own definition}
     topics: tuple
     folder: str = ""
+    diagrams: tuple = ()      # core.diagram.Diagram, in catalog order
 
     def topic(self, topic_id: str) -> Topic | None:
         return next((t for t in self.topics if t.id == topic_id), None)
+
+    def diagram(self, diagram_id: str):
+        return next((d for d in self.diagrams if d.id == diagram_id), None)
 
     def school(self, school_id: str) -> dict:
         return next(s for s in self.schools if s["id"] == school_id)
@@ -109,9 +113,24 @@ def _position(school: str, raw: dict, status: str) -> Position:
                     other=tuple(_position(school, o, status) for o in raw.get("other_views", ())))
 
 
-@lru_cache(maxsize=4)
+def data_folder() -> Path:
+    """The data the window and the command line read: the setting data.folder (a fiqhboard-data clone, say),
+    else the data bundled with the application."""
+    from fiqhboard import config
+
+    chosen = config.get("data.folder")
+    return Path(chosen).expanduser() if chosen else DATA_DIR
+
+
 def load(folder: str | None = None) -> Data:
-    root = Path(folder) if folder else DATA_DIR
+    return _load(str(Path(folder).expanduser() if folder else data_folder()))
+
+
+@lru_cache(maxsize=4)
+def _load(folder: str) -> Data:
+    from fiqhboard.core import diagram as _diagram
+
+    root = Path(folder)
     report = validate(root)
     if not report.ok:
         raise DataError(report)
@@ -133,7 +152,8 @@ def load(folder: str | None = None) -> Data:
                 bases=cat.get("bases", {}), works={w["id"]: w for w in _read(root, "works.json")},
                 evidence={e["id"]: e for e in _read(root, "evidence.json")},
                 glossary={g["id"]: g for g in _read(root, "terms/general.json")},
-                school_terms=school_terms, topics=tuple(topics), folder=str(root))
+                school_terms=school_terms, topics=tuple(topics), folder=str(root),
+                diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams", ())))
 
 
 def cite(data: Data, sources) -> str:

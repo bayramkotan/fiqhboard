@@ -95,6 +95,10 @@
   "topics/taharah/wudu.obligatory.json",
   "topics/taharah/wudu.nullifiers.json",
   "topics/taharah/ghusl.obligatory.json",
-  "topics/taharah/khuff.wiping.json"
+  "topics/taharah/khuff.wiping.json",
+  "topics/taharah/tayammum.json"
+ ],
+ "diagrams": [
+  "diagrams/sahw.json"
  ]
 }

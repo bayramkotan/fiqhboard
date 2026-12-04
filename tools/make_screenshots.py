@@ -31,6 +31,8 @@ SHOTS = [   # file, theme, interface, content, state, compare pair
     ("matrix-compare.png", "light", "en", "en", ("topic", "khuff.wiping", "part"), ("maliki", "hanbali")),
     ("matrix-arabic.png", "light", "ar", "ar", ("topic", "wudu.obligatory", "muwalat"), None),
     ("matrix-turkish.png", "paper", "tr", "tr", ("topic", "ghusl.obligatory", "madmada"), None),
+    ("diagram.png", "light", "en", "en", ("diagrams",), None),
+    ("diagram-arabic.png", "dark", "ar", "ar", ("diagrams",), None),
     ("search.png", "light", "en", "en", ("search", "niyya"), None),
     ("glossary.png", "light", "en", "en", ("glossary", ""), None),
     ("saved.png", "emerald", "en", "en", ("bookmarks",), None),

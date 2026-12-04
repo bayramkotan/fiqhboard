@@ -1,0 +1,462 @@
+{
+ "id": "tayammum",
+ "path": {
+  "en": [
+   "Purity",
+   "Tayammum"
+  ],
+  "tr": [
+   "Taharet",
+   "Teyemmüm"
+  ],
+  "ar": [
+   "الطهارة",
+   "التيمم"
+  ]
+ },
+ "title": {
+  "en": "Tayammum: purifying with earth",
+  "tr": "Teyemmüm: toprakla temizlenme",
+  "ar": "التيمم"
+ },
+ "lead": {
+  "en": "When water cannot be had or cannot be used, the face and hands are wiped with clean earth. The four agree on the concession and on its intention; they part over what counts as earth, how many strikes, how far up the arms, and how many prayers one tayammum carries.",
+  "tr": "Su bulunamadığında ya da kullanılamadığında yüz ve eller temiz toprakla meshedilir. Dördü ruhsatta ve niyette birleşir; neyin toprak sayıldığında, kaç vuruş yapıldığında, kolların nereye kadar meshedildiğinde ve bir teyemmümle kaç farz kılındığında ayrılırlar.",
+  "ar": "إذا تعذّر الماء أو تعذّر استعماله مُسح الوجه واليدان بالصعيد الطيب. اتفق الأربعة على الرخصة وعلى النية، واختلفوا فيما يُتيمم به، وعدد الضربات، وحدّ المسح في اليدين، وكم فرضًا يُصلّى بالتيمم الواحد."
+ },
+ "questions": [
+  {
+   "id": "niyya",
+   "text": {
+    "en": "Is tayammum valid without an intention?",
+    "tr": "Niyetsiz teyemmüm geçerli midir?",
+    "ar": "هل يصح التيمم بلا نية؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "niyya",
+    "shart",
+    "fard"
+   ],
+   "evidence": [
+    "bukhari:1",
+    "quran:4:43"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": "shart",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Unlike wudu: earth does not purify by itself, so the intention is a condition here.",
+      "tr": "Abdestin aksine: toprak kendiliğinden temizlemez, bu yüzden niyet burada şarttır.",
+      "ar": "بخلاف الوضوء: التراب ليس مطهِّرًا بنفسه، فكانت النية شرطًا فيه."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft"
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "earth",
+   "text": {
+    "en": "May tayammum be made with stone or sand that has no dust on it?",
+    "tr": "Üzerinde toz olmayan taş ya da kumla teyemmüm edilebilir mi?",
+    "ar": "هل يجوز التيمم بالحجر أو الرمل الذي لا غبار عليه؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: anything of the earth",
+      "tr": "evet: yer cinsinden her şey",
+      "ar": "نعم: كل ما كان من جنس الأرض"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: only dust",
+      "tr": "hayır: yalnız toz toprak",
+      "ar": "لا: بالتراب ذي الغبار فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:43",
+    "muslim:522"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft"
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft"
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Only pure dust that rises (turāb lahu ghubār).",
+      "tr": "Yalnız tozu kalkan temiz toprak.",
+      "ar": "بتراب طهور له غبار."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "strikes",
+   "text": {
+    "en": "How many times are the hands struck on the earth?",
+    "tr": "Eller toprağa kaç kez vurulur?",
+    "ar": "كم ضربة في التيمم؟"
+   },
+   "answers": [
+    {
+     "id": "one",
+     "label": {
+      "en": "once",
+      "tr": "bir kez",
+      "ar": "ضربة واحدة"
+     }
+    },
+    {
+     "id": "two",
+     "label": {
+      "en": "twice",
+      "tr": "iki kez",
+      "ar": "ضربتان"
+     }
+    }
+   ],
+   "ordered": true,
+   "terms": [],
+   "evidence": [
+    "bukhari:338"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "two",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "One for the face, one for the arms.",
+      "tr": "Biri yüz, biri kollar için.",
+      "ar": "ضربة للوجه وضربة لليدين."
+     }
+    },
+    "maliki": {
+     "answer": "one",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "One is obligatory; a second, for the arms, is a sunna.",
+      "tr": "Biri farzdır; kollar için ikincisi sünnettir.",
+      "ar": "الأولى فرض، والثانية لليدين سنة."
+     }
+    },
+    "shafii": {
+     "answer": "two",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "one",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "arms",
+   "text": {
+    "en": "How far up the arms are they wiped?",
+    "tr": "Kollar nereye kadar meshedilir?",
+    "ar": "إلى أين يُمسح من اليدين؟"
+   },
+   "answers": [
+    {
+     "id": "wrists",
+     "label": {
+      "en": "to the wrists",
+      "tr": "bileklere kadar",
+      "ar": "إلى الكوعين"
+     }
+    },
+    {
+     "id": "elbows",
+     "label": {
+      "en": "to the elbows",
+      "tr": "dirseklere kadar",
+      "ar": "إلى المرفقين"
+     }
+    }
+   ],
+   "ordered": true,
+   "terms": [
+    "fard"
+   ],
+   "evidence": [
+    "bukhari:338",
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "elbows",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft"
+    },
+    "maliki": {
+     "answer": "wrists",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "To the elbows is a sunna.",
+      "tr": "Dirseklere kadarı sünnettir.",
+      "ar": "وإلى المرفقين سنة."
+     }
+    },
+    "shafii": {
+     "answer": "elbows",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "wrists",
+     "term": "fard",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "prayers",
+   "text": {
+    "en": "How many obligatory prayers may one tayammum be used for?",
+    "tr": "Bir teyemmümle kaç farz namaz kılınabilir?",
+    "ar": "كم فرضًا يُصلّى بالتيمم الواحد؟"
+   },
+   "answers": [
+    {
+     "id": "one",
+     "label": {
+      "en": "one obligatory prayer",
+      "tr": "bir farz",
+      "ar": "فرض واحد"
+     }
+    },
+    {
+     "id": "time",
+     "label": {
+      "en": "until the prayer's time ends",
+      "tr": "vakit çıkana kadar",
+      "ar": "إلى خروج الوقت"
+     }
+    },
+    {
+     "id": "any",
+     "label": {
+      "en": "any number, until it is broken",
+      "tr": "bozulana kadar istediği kadar",
+      "ar": "ما شاء حتى ينتقض"
+     }
+    }
+   ],
+   "ordered": true,
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "any",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Tayammum stands in for wudu fully: it lasts until something breaks it or water is found.",
+      "tr": "Teyemmüm abdestin tam yerine geçer: bir şey onu bozana ya da su bulunana kadar sürer.",
+      "ar": "التيمم بدل مطلق عن الوضوء، يبقى حتى ينتقض أو يُقدر على الماء."
+     }
+    },
+    "maliki": {
+     "answer": "one",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft"
+    },
+    "shafii": {
+     "answer": "one",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft"
+    },
+    "hanbali": {
+     "answer": "time",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "It ends when the time of the prayer ends; within it, obligatory prayers made up or joined may be prayed with it.",
+      "tr": "Namazın vakti çıkınca biter; vakit içinde kaza ve cem edilen farzlar onunla kılınabilir.",
+      "ar": "يبطل بخروج الوقت، ويصلي به في الوقت ما شاء من فوائت وفرض مجموع."
+     }
+    }
+   }
+  }
+ ]
+}

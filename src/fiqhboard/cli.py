@@ -12,6 +12,9 @@ The window and the command line give the same answer, both from fiqhboard.core:
     fqb stats                               how often two schools agree; who stands alone; each topic
     fqb export wudu.obligatory -f pdf       a topic (or one question) as Markdown, HTML or PDF
     fqb bookmark [add|remove|note] …        the saved questions, the same as the window's star
+    fqb diagram sahw [--school hanafi]      decision diagrams, one tree per school
+    fqb db build -o fiqhboard.db            the data as one SQLite file with a full-text index
+    fqb doctor · fqb update                 every installed copy, and bringing each up to date where it is
     fqb config [KEY [VALUE]]                the settings the window uses
 """
 
@@ -90,16 +93,34 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("export", help="a topic, or one of its questions, as Markdown, HTML or PDF")
     p.add_argument("topic", help="topic id (see: topics)")
     p.add_argument("question", nargs="?", help="only this question")
-    p.add_argument("-f", "--format", choices=["md", "html", "pdf"], default="md")
+    p.add_argument("-f", "--format", choices=["md", "html", "pdf", "png"], default="md")
     p.add_argument("-o", "--output", help="the file (default: TOPIC[-QUESTION].FORMAT; md and html: - for the screen)")
     p.add_argument("--lang", choices=config.CONTENT_LANGUAGES, default=config.get("content.language"))
-    p = sub.add_parser("bookmark", help="saved questions: list, add, remove, note")
-    p.add_argument("action", nargs="?", default="list", choices=["list", "add", "remove", "note"])
-    p.add_argument("topic", nargs="?")
+    p = sub.add_parser("bookmark", help="saved questions: list, add, remove, note, export, import")
+    p.add_argument("action", nargs="?", default="list", choices=["list", "add", "remove", "note", "export", "import"])
+    p.add_argument("topic", nargs="?", help="a topic id (add, remove, note), or the FILE (export, import)")
     p.add_argument("question", nargs="?")
     p.add_argument("--note", default="", help="your note (add, note)")
     lang_and_json(p)
-    p = sub.add_parser("validate", help="check a data folder (without one: the bundled data)")
+    p = sub.add_parser("diagram", help="decision diagrams, one tree per school (the prostration of forgetfulness)")
+    p.add_argument("diagram", nargs="?", help="diagram id (without one: the list)")
+    p.add_argument("--school", choices=["hanafi", "maliki", "shafii", "hanbali"], action="append",
+                   help="only this school (repeatable)")
+    lang_and_json(p)
+    p = sub.add_parser("db", help="the data as one SQLite file (with a full-text index): build, info, search")
+    p.add_argument("action", choices=["build", "info", "search"])
+    p.add_argument("arg", nargs="?", help="info: the FILE; search: the words")
+    p.add_argument("-o", "--output", default="fiqhboard.db", help="build: the file (default fiqhboard.db); "
+                                                                   "search: the file to search")
+    p = sub.add_parser("doctor", help="every fiqhboard installation, which one each command starts, what is out of date")
+    p.add_argument("--fix", action="store_true", help="update the copies that are behind, where they are")
+    p.add_argument("--yes", action="store_true", help="with --fix: do not ask")
+    p.add_argument("--offline", action="store_true", help="do not ask PyPI for the latest version")
+    p = sub.add_parser("update", help="update every copy of fiqhboard where it is installed (system, user, venv, pipx, "
+                                      "clone)")
+    p.add_argument("--yes", action="store_true", help="do not ask before using sudo / the administrator prompt")
+    p.add_argument("--check", action="store_true", help="only look: the installed and the latest version")
+    p = sub.add_parser("validate", help="check a data folder (without one: the data in use)")
     p.add_argument("folder", nargs="?", help="a data folder in format 1 (catalog.json, works.json, …)")
     p.add_argument("--errors-only", action="store_true", help="hide the warnings")
     p.add_argument("--json", action="store_true", help="machine-readable output")
@@ -302,10 +323,10 @@ def cmd_config(args) -> int:
 
 
 def cmd_validate(args) -> int:
-    from fiqhboard.core.data import DATA_DIR
+    from fiqhboard.core.data import data_folder
     from fiqhboard.core.validate import validate
 
-    folder = args.folder or str(DATA_DIR)
+    folder = args.folder or str(data_folder())
     report = validate(folder)
     shown = report.errors if args.errors_only else report.issues
     if args.json:
@@ -393,7 +414,17 @@ def cmd_export(args) -> int:
         print(f"no question {args.question!r} in {topic.id}", file=sys.stderr)
         return 2
     out = args.output or f"{topic.id}{'-' + args.question if args.question else ''}.{args.format}"
-    if args.format == "pdf":
+    if args.format == "png":
+        if out == "-":
+            print("an image goes to a file: -o FILE.png", file=sys.stderr)
+            return 2
+        try:
+            from fiqhboard.gui.snapshot import topic_png
+        except ImportError:
+            print("PNG needs PySide6:  pip install PySide6", file=sys.stderr)
+            return 1
+        topic_png(topic.id, out, args.lang, args.question)
+    elif args.format == "pdf":
         if out == "-":
             print("a PDF goes to a file: -o FILE.pdf", file=sys.stderr)
             return 2
@@ -418,6 +449,20 @@ def cmd_bookmark(args) -> int:
     from fiqhboard.core import bookmarks
     from fiqhboard.core.data import load, pick
 
+    if args.action in ("export", "import"):
+        if not args.topic:
+            print(f"fqb bookmark {args.action} FILE", file=sys.stderr)
+            return 2
+        if args.action == "export":
+            print(f"{bookmarks.export_to(args.topic)} saved question(s) written to {args.topic}")
+        else:
+            try:
+                added, updated = bookmarks.import_from(args.topic)
+            except (OSError, ValueError) as error:
+                print(error, file=sys.stderr)
+                return 2
+            print(f"{added} added, {updated} note(s) filled in")
+        return 0
     if args.action != "list":
         if not (args.topic and args.question):
             print(f"fqb bookmark {args.action} TOPIC QUESTION", file=sys.stderr)
@@ -453,9 +498,130 @@ def cmd_bookmark(args) -> int:
     return 0
 
 
+def cmd_diagram(args) -> int:
+    from fiqhboard.core import diagram
+    from fiqhboard.core.data import SCHOOL_IDS, cite, load, pick
+
+    data = load()
+    if not args.diagram:
+        for d in data.diagrams:
+            print(f"{d.id:<10} {pick(d.title, args.lang)}")
+        print("\none diagram:  fqb diagram ID [--school hanafi]")
+        return 0
+    d = data.diagram(args.diagram)
+    if not d:
+        print(f"no diagram {args.diagram!r}; the diagrams: {', '.join(x.id for x in data.diagrams)}", file=sys.stderr)
+        return 2
+    schools = args.school or list(SCHOOL_IDS)
+    if args.json:
+        def as_dict(n):
+            return ({"id": n.id, "kind": n.kind, "ruling": pick(n.text, args.lang), "note": pick(n.note, args.lang)}
+                    if n.leaf else {"id": n.id, "ask": pick(n.text, args.lang),
+                                    "options": [{"label": pick(c.edge, args.lang), "to": as_dict(c)}
+                                                for c in n.children]})
+        _dump({"id": d.id, "title": pick(d.title, args.lang), "status": d.status,
+               "trees": {s: as_dict(d.trees[s]) for s in schools}})
+        return 0
+    print(pick(d.title, args.lang))
+    print("=" * len(pick(d.title, args.lang)))
+    if d.lead:
+        print(pick(d.lead, args.lang))
+    for s in schools:
+        print(f"\n— {pick(data.school(s)['name'], args.lang)} —   ({cite(data, d.sources[s])})")
+        print(diagram.text(d.trees[s], args.lang))
+    print("\nFor learning, not fatwa: for your own situation, ask a qualified scholar."
+          + ("  Every branch is a draft." if d.status == "draft" else ""))
+    return 0
+
+
+def cmd_db(args) -> int:
+    from fiqhboard.core import db
+    from fiqhboard.core.data import load
+
+    if args.action == "build":
+        counts = db.build(load(), args.output)
+        print(f"wrote {args.output}: " + ", ".join(f"{v} {k}" for k, v in counts.items() if k not in ("version",)))
+        return 0
+    if args.action == "info":
+        path = args.arg or args.output
+        if not os.path.exists(path):
+            print(f"no such file: {path}", file=sys.stderr)
+            return 2
+        for k, v in db.info(path).items():
+            print(f"{k:<10} {v}")
+        return 0
+    if not args.arg:
+        print("fqb db search WORDS [-o FILE]", file=sys.stderr)
+        return 2
+    rows = db.search(args.output, args.arg)
+    for kind, key in rows:
+        print(f"{kind:<9} {key}")
+    return 0 if rows else 1
+
+
+def _run_plan(plan: list, yes: bool) -> None:
+    import subprocess
+
+    for argv in plan:
+        shown = " ".join(argv)
+        if argv[0] in ("sudo", "powershell") and not yes:
+            how = "a Windows prompt will ask for administrator rights" if argv[0] == "powershell" else "sudo"
+            answer = input(f"Update a copy that needs administrator rights ({how})?\n  {shown}\n[y/N] ").strip().lower()
+            if answer not in ("y", "yes", "e", "evet"):
+                print("  skipped")
+                continue
+        print(f"$ {shown}")
+        code = subprocess.run(getattr(argv, "run", argv), check=False).returncode
+        if code != 0:
+            print(f"  ended with code {code}")
+
+
+def cmd_doctor(args) -> int:
+    from fiqhboard import doctor
+
+    report = doctor.diagnose(check_pypi=not args.offline)
+    print(doctor.as_text(report))
+    if not args.fix or not report.fixes:
+        return 1 if report.problems else 0
+    print()
+    _run_plan(report.fixes, args.yes)
+    after = doctor.diagnose(check_pypi=not args.offline)
+    print("\nAfter updating:\n" + doctor.as_text(after))
+    note = doctor.lag_note(after)
+    if note:
+        print("\n" + note)
+    return 1 if after.problems else 0
+
+
+def cmd_update(args) -> int:
+    """Every copy of fiqhboard updated where it is installed; nothing removed or moved."""
+    from fiqhboard import doctor
+
+    report = doctor.diagnose(check_pypi=True)
+    if args.check:
+        print(f"fiqhboard {report.running_version}"
+              + (f" → {report.latest} on PyPI" if report.latest and report.fixes else
+                 (" (up to date)" if report.latest else " (PyPI could not be reached)")))
+        return 0
+    if not report.fixes:
+        print(f"fiqhboard {report.running_version} is up to date"
+              + (f" (latest on PyPI: {report.latest})." if report.latest else " (PyPI could not be reached)."))
+        return 0
+    print("Updating every copy of fiqhboard where it is installed:")
+    _run_plan(report.fixes, args.yes)
+    after = doctor.diagnose(check_pypi=True)
+    print("\n" + doctor.as_text(after))
+    note = doctor.lag_note(after)
+    if note:
+        print("\n" + note)
+    print("\nIf the shell still starts an old copy, open a new terminal (or run: hash -r).")
+    return 1 if after.problems else 0
+
+
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
             "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats,
-            "export": cmd_export, "bookmark": cmd_bookmark}
+            "export": cmd_export, "bookmark": cmd_bookmark, "diagram": cmd_diagram, "db": cmd_db,
+            "doctor": cmd_doctor, "update": cmd_update}
 
 
 def main(argv=None) -> int:
