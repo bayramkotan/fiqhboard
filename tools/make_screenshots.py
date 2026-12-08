@@ -28,11 +28,14 @@ SHOTS = [   # file, theme, interface, content, state, compare pair
     ("home.png", "light", "en", "en", ("home",), None),
     ("matrix-light.png", "light", "en", "en", ("topic", "wudu.obligatory", "niyya"), None),
     ("matrix-dark.png", "dark", "en", "en", ("topic", "wudu.nullifiers", "touch_private"), None),
+    ("matrix-prayer.png", "light", "en", "en", ("topic", "salat.recitation", "follower"), None),
     ("matrix-compare.png", "light", "en", "en", ("topic", "khuff.wiping", "part"), ("maliki", "hanbali")),
     ("matrix-arabic.png", "light", "ar", "ar", ("topic", "wudu.obligatory", "muwalat"), None),
     ("matrix-turkish.png", "paper", "tr", "tr", ("topic", "ghusl.obligatory", "madmada"), None),
     ("diagram.png", "light", "en", "en", ("diagrams",), None),
     ("diagram-arabic.png", "dark", "ar", "ar", ("diagrams",), None),
+    ("schools.png", "light", "en", "en", ("schools",), None),
+    ("usul-turkish.png", "emerald", "tr", "tr", ("schools",), "usul"),
     ("search.png", "light", "en", "en", ("search", "niyya"), None),
     ("glossary.png", "light", "en", "en", ("glossary", ""), None),
     ("saved.png", "emerald", "en", "en", ("bookmarks",), None),
@@ -57,7 +60,10 @@ def main() -> None:
         window = MainWindow()
         window.resize(1440, 900)
         window.show()
-        if pair:
+        if pair == "usul":
+            window.schools.section = "usul"
+            window.schools.render()
+        elif pair:
             window.topics.pair = pair
             window.topics.render()
         window.navigate(state)
@@ -68,6 +74,22 @@ def main() -> None:
         window.close()
         window.deleteLater()
         app.processEvents()
+    config.set("view.theme", "light")
+    config.set("view.ui_language", "en")
+    config.set("content.language", "en")
+    theme.apply(app)
+    apply_interface_language(app)
+    from fiqhboard.gui.preferences import PreferencesDialog
+
+    window = MainWindow()
+    dialog = PreferencesDialog(window)
+    dialog.show()
+    for _ in range(6):
+        app.processEvents()
+    dialog.grab().save(str(out / "preferences.png"))
+    print(f"wrote {out / 'preferences.png'}")
+    dialog.close()
+    window.close()
     icon.pixmap(256).save(str(out / "icon.png"))
     print(f"wrote {out / 'icon.png'}")
 

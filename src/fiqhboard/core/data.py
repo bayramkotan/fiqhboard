@@ -83,6 +83,7 @@ class Data:
     topics: tuple
     folder: str = ""
     diagrams: tuple = ()      # core.diagram.Diagram, in catalog order
+    usul: dict | None = None  # the sources-of-law matrix (usul.json), raw
 
     def topic(self, topic_id: str) -> Topic | None:
         return next((t for t in self.topics if t.id == topic_id), None)
@@ -153,7 +154,8 @@ def _load(folder: str) -> Data:
                 evidence={e["id"]: e for e in _read(root, "evidence.json")},
                 glossary={g["id"]: g for g in _read(root, "terms/general.json")},
                 school_terms=school_terms, topics=tuple(topics), folder=str(root),
-                diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams", ())))
+                diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams", ())),
+                usul=_read(root, cat["usul"]) if cat.get("usul") else None)
 
 
 def cite(data: Data, sources) -> str:

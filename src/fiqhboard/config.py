@@ -25,6 +25,9 @@ DEFAULTS = {
     "view.ui_language": "system",        # the interface: menus, pages, buttons ("system": the computer's language)
     "content.language": "en",            # the content: questions, answers, notes, definitions
     "data.folder": "",                   # the comparison data: "" = the data bundled with fiqhboard
+    "view.arabic_scale": 1.0,            # Arabic text relative to the rest (Amiri reads small at the same size)
+    "view.start": "home",                # what the window opens on: "home" or "last" (the last row read)
+    "state.last": "",                    # the last topic/question read, for view.start = last
 }
 
 
@@ -105,6 +108,20 @@ def validate(key: str, value):
         if value not in UI_LANGUAGES:
             raise ConfigError(f"{key} must be one of: {', '.join(UI_LANGUAGES)}")
         return value
+    if key == "view.arabic_scale":
+        try:
+            number = float(value)
+        except (TypeError, ValueError):
+            raise ConfigError(f"{key} must be a number") from None
+        if not 0.8 <= number <= 1.6:
+            raise ConfigError(f"{key} must be between 0.8 and 1.6")
+        return round(number, 2)
+    if key == "view.start":
+        if value not in ("home", "last"):
+            raise ConfigError(f"{key} must be home or last")
+        return value
+    if key == "state.last":
+        return str(value or "")
     if key == "data.folder":
         if value in ("", None, "default"):
             return ""

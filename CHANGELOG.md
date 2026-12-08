@@ -2,6 +2,16 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.3] — 2026-12-08
+
+The four schools themselves, the prayer, and a Preferences window.
+
+- **The schools page** (Ctrl+4): each imam with his full name, his city, his years, the students who carried the school on and where it is followed today; the four on one timeline of hijri years; and **the sources of law** as a table — the Qur'an, the Sunna, ijmāʿ, the Companion's view, the mursal hadith, qiyās, istiḥsān, maṣlaḥa, ʿurf, the practice of Medina, istiṣḥāb, sadd al-dharāʾiʿ — each school marked *yes · in part · no*, with a note where the school qualifies it (al-Shafi'i's rejection of istiḥsān, the new school on the Companion's view…). From `usul.json`, checked by the validator; `fqb schools` prints the same.
+- **The prayer**, a sixth topic: standing and recitation — whether al-Fātiḥa is a pillar (the Hanafis: wājib, not a pillar), whether the follower recites it, the basmala, raising the hands, where the hands are held, āmīn. 6 topics, 34 questions; 8 more verses and hadith; *makrūh* in the glossary, with the Hanafi two ranks.
+- **Edit → Preferences** (Ctrl+,), as isnady's: the themes as pictures of the window; the text size and, apart from it, the size of the Arabic (`view.arabic_scale`); the interface and content languages; what the window opens on — the start page or the last question read (`view.start`); the data folder, checking it, saving it as SQLite, and where the settings are kept.
+- **Help → Check for updates** (isnady's): asks PyPI and npm, offers whichever copies are installed, shows what is new, and updates each where it is.
+- **The release on another account only builds**: the same tag on a copy of the repository runs the check and every build, and leaves the applications as the run's artifacts — no PyPI, no GitHub Release. The run is titled `vX.Y.Z: build` there.
+
 ## [0.0.2] — 2026-12-05
 
 The interface, on pilot data.

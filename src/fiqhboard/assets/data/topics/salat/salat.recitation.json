@@ -1,0 +1,645 @@
+{
+ "id": "salat.recitation",
+ "path": {
+  "en": [
+   "Prayer",
+   "Standing and recitation"
+  ],
+  "tr": [
+   "Namaz",
+   "Kıyam ve kıraat"
+  ],
+  "ar": [
+   "الصلاة",
+   "القيام والقراءة"
+  ]
+ },
+ "title": {
+  "en": "Standing and recitation in the prayer",
+  "tr": "Namazda kıyam ve kıraat",
+  "ar": "القيام والقراءة في الصلاة"
+ },
+ "lead": {
+  "en": "From the opening takbīr to the end of al-Fātiḥa. The four agree that the prayer opens with the takbīr and that the Qur'an is recited standing; they part over whether al-Fātiḥa is a pillar, whether the follower recites it, how the basmala and āmīn are said, and where the hands go.",
+  "tr": "İftitah tekbirinden Fâtiha'nın sonuna kadar. Dördü namazın tekbirle başladığında ve Kur'an'ın ayakta okunduğunda birleşir; Fâtiha'nın rükün olup olmadığında, cemaatin onu okuyup okumadığında, besmele ve âmînin nasıl söylendiğinde ve ellerin nereye konduğunda ayrılırlar.",
+  "ar": "من تكبيرة الإحرام إلى آخر الفاتحة. اتفق الأربعة على افتتاح الصلاة بالتكبير وعلى القراءة في القيام، واختلفوا في ركنية الفاتحة، وقراءة المأموم، والبسملة والتأمين، وموضع اليدين."
+ },
+ "questions": [
+  {
+   "id": "fatiha",
+   "text": {
+    "en": "Is reciting al-Fātiḥa a pillar of the prayer?",
+    "tr": "Fâtiha okumak namazın rüknü müdür?",
+    "ar": "هل قراءة الفاتحة ركن في الصلاة؟"
+   },
+   "answers": [
+    {
+     "id": "pillar",
+     "label": {
+      "en": "a pillar",
+      "tr": "rükün",
+      "ar": "ركن"
+     }
+    },
+    {
+     "id": "required",
+     "label": {
+      "en": "required, not a pillar",
+      "tr": "vâcip, rükün değil",
+      "ar": "واجب لا ركن"
+     }
+    }
+   ],
+   "terms": [
+    "fard",
+    "wajib",
+    "rukn"
+   ],
+   "evidence": [
+    "bukhari:756",
+    "quran:73:20"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "required",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "What is obligatory (farḍ) is reciting from the Qur'an — 'recite what is easy of it'; al-Fātiḥa itself is wājib, so its omission by forgetfulness is made up by the prostration of forgetfulness.",
+      "tr": "Farz olan Kur'an'dan okumaktır — \"Ondan kolayınıza geleni okuyun\"; Fâtiha'nın kendisi vâciptir, unutularak terki sehiv secdesiyle telafi edilir.",
+      "ar": "المفروض مطلق القراءة: «فاقرءوا ما تيسر من القرآن»، وتعيين الفاتحة واجب، يُجبر تركه سهوًا بسجود السهو."
+     }
+    },
+    "maliki": {
+     "answer": "pillar",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "In every rakʿa, for the imam and the one praying alone.",
+      "tr": "Her rekâtta, imam ve tek başına kılan için.",
+      "ar": "في كل ركعة، على الإمام والفذّ."
+     }
+    },
+    "shafii": {
+     "answer": "pillar",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "In every rakʿa, for everyone — the follower too.",
+      "tr": "Her rekâtta, herkes için — cemaat de dahil.",
+      "ar": "في كل ركعة على كل مصلٍّ، والمأموم أيضًا."
+     }
+    },
+    "hanbali": {
+     "answer": "pillar",
+     "term": "fard",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "In every rakʿa; the imam's recitation stands for the follower's.",
+      "tr": "Her rekâtta; imamın okuması cemaatin yerine geçer.",
+      "ar": "في كل ركعة، وقراءة الإمام تكفي المأموم."
+     }
+    }
+   }
+  },
+  {
+   "id": "follower",
+   "text": {
+    "en": "Does the follower recite al-Fātiḥa behind the imam?",
+    "tr": "İmama uyan Fâtiha'yı okur mu?",
+    "ar": "هل يقرأ المأموم الفاتحة خلف الإمام؟"
+   },
+   "answers": [
+    {
+     "id": "never",
+     "label": {
+      "en": "no, he listens",
+      "tr": "hayır, dinler",
+      "ar": "لا، بل يُنصت"
+     }
+    },
+    {
+     "id": "silent_prayers",
+     "label": {
+      "en": "in the silent prayers",
+      "tr": "sessiz namazlarda",
+      "ar": "في السرية"
+     }
+    },
+    {
+     "id": "always",
+     "label": {
+      "en": "always",
+      "tr": "her zaman",
+      "ar": "دائمًا"
+     }
+    }
+   ],
+   "terms": [
+    "makruh",
+    "sunna",
+    "fard"
+   ],
+   "evidence": [
+    "quran:7:204",
+    "bukhari:756"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "never",
+     "term": "makruh",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Disliked to the point of prohibition (taḥrīman): the imam's recitation is the follower's recitation.",
+      "tr": "Tahrîmen mekruhtur: imamın okuması cemaatin okumasıdır.",
+      "ar": "مكروه تحريمًا؛ قراءة الإمام له قراءة."
+     }
+    },
+    "maliki": {
+     "answer": "silent_prayers",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Recommended in the silent prayers; disliked where the imam recites aloud.",
+      "tr": "Sessiz namazlarda müstehaptır; imamın açıktan okuduğu yerde mekruhtur.",
+      "ar": "يُستحب في السرية، ويُكره في الجهرية."
+     }
+    },
+    "shafii": {
+     "answer": "always",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "The new school (al-jadīd): obligatory for the follower in the loud prayers as well.",
+      "tr": "Yeni mezhep (cedîd): açıktan okunan namazlarda da cemaate farzdır.",
+      "ar": "الجديد: تجب على المأموم في الجهرية أيضًا."
+     }
+    },
+    "hanbali": {
+     "answer": "silent_prayers",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Recommended in the silent prayers and in the imam's pauses; not while he recites aloud and is heard.",
+      "tr": "Sessiz namazlarda ve imamın sustuğu yerlerde müstehaptır; imam açıktan okurken ve duyulurken değil.",
+      "ar": "يُستحب في السرية وفي سكتات الإمام، لا حال جهره وهو يسمعه."
+     }
+    }
+   }
+  },
+  {
+   "id": "basmala",
+   "text": {
+    "en": "In a prayer recited aloud, how is the basmala said before al-Fātiḥa?",
+    "tr": "Açıktan okunan namazda Fâtiha'dan önce besmele nasıl okunur?",
+    "ar": "كيف تُقرأ البسملة قبل الفاتحة في الصلاة الجهرية؟"
+   },
+   "answers": [
+    {
+     "id": "aloud",
+     "label": {
+      "en": "aloud",
+      "tr": "açıktan",
+      "ar": "جهرًا"
+     }
+    },
+    {
+     "id": "silent",
+     "label": {
+      "en": "silently",
+      "tr": "gizlice",
+      "ar": "سرًّا"
+     }
+    },
+    {
+     "id": "left",
+     "label": {
+      "en": "not said",
+      "tr": "okunmaz",
+      "ar": "لا تُقرأ"
+     }
+    }
+   ],
+   "terms": [
+    "sunna",
+    "makruh"
+   ],
+   "evidence": [
+    "bukhari:743"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "silent",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Said silently at the start of every rakʿa.",
+      "tr": "Her rekâtın başında gizlice okunur.",
+      "ar": "يُسرّ بها في أول كل ركعة."
+     }
+    },
+    "maliki": {
+     "answer": "left",
+     "term": "makruh",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Disliked in the obligatory prayer, aloud or silent; the basmala is not a verse of al-Fātiḥa.",
+      "tr": "Farz namazda açıktan da gizlice de mekruhtur; besmele Fâtiha'nın âyeti değildir.",
+      "ar": "تُكره في الفريضة سرًّا وجهرًا، وليست آية من الفاتحة."
+     }
+    },
+    "shafii": {
+     "answer": "aloud",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "A verse of al-Fātiḥa, so recited as al-Fātiḥa is: aloud in the loud prayers.",
+      "tr": "Fâtiha'nın bir âyetidir; Fâtiha nasıl okunuyorsa öyle okunur: açıktan okunan namazlarda açıktan.",
+      "ar": "آية من الفاتحة، فيُجهر بها حيث يُجهر بالفاتحة."
+     }
+    },
+    "hanbali": {
+     "answer": "silent",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Said silently; whether it is a verse of al-Fātiḥa is reported both ways.",
+      "tr": "Gizlice okunur; Fâtiha'dan bir âyet olup olmadığı iki şekilde rivayet edilir.",
+      "ar": "يُسرّ بها، وفي كونها آية من الفاتحة روايتان."
+     }
+    }
+   }
+  },
+  {
+   "id": "raising",
+   "text": {
+    "en": "Are the hands raised anywhere but at the opening takbīr?",
+    "tr": "Eller iftitah tekbirinden başka yerde de kaldırılır mı?",
+    "ar": "هل تُرفع اليدان في غير تكبيرة الإحرام؟"
+   },
+   "answers": [
+    {
+     "id": "opening",
+     "label": {
+      "en": "only at the opening",
+      "tr": "yalnız iftitahta",
+      "ar": "عند الافتتاح فقط"
+     }
+    },
+    {
+     "id": "ruku",
+     "label": {
+      "en": "also going into and rising from rukūʿ",
+      "tr": "rükûa giderken ve kalkarken de",
+      "ar": "وعند الركوع والرفع منه"
+     }
+    }
+   ],
+   "terms": [
+    "sunna"
+   ],
+   "evidence": [
+    "bukhari:735",
+    "tirmidhi:257"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "opening",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft"
+    },
+    "maliki": {
+     "answer": "opening",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Ibn al-Qāsim's report from Mālik; raising at rukūʿ is reported from him as well.",
+      "tr": "İbnü'l-Kâsım'ın Mâlik'ten rivayeti; rükûda kaldırmak da ondan rivayet edilir.",
+      "ar": "رواية ابن القاسم عن مالك، ورُوي عنه الرفع عند الركوع أيضًا."
+     }
+    },
+    "shafii": {
+     "answer": "ruku",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "And on rising from the first tashahhud.",
+      "tr": "Birinci teşehhüdden kalkarken de.",
+      "ar": "وعند القيام من التشهد الأول."
+     }
+    },
+    "hanbali": {
+     "answer": "ruku",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft"
+    }
+   }
+  },
+  {
+   "id": "hands",
+   "text": {
+    "en": "Where are the hands held while standing?",
+    "tr": "Kıyamda eller nerede tutulur?",
+    "ar": "أين توضع اليدان في القيام؟"
+   },
+   "answers": [
+    {
+     "id": "below_navel",
+     "label": {
+      "en": "below the navel",
+      "tr": "göbek altında",
+      "ar": "تحت السرة"
+     }
+    },
+    {
+     "id": "below_chest",
+     "label": {
+      "en": "below the chest, above the navel",
+      "tr": "göğsün altında, göbeğin üstünde",
+      "ar": "تحت الصدر فوق السرة"
+     }
+    },
+    {
+     "id": "sides",
+     "label": {
+      "en": "let down at the sides",
+      "tr": "yanlara salınır",
+      "ar": "يُسدلان"
+     }
+    }
+   ],
+   "terms": [
+    "sunna"
+   ],
+   "evidence": [
+    "bukhari:740"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "below_navel",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "The right hand over the left, for a man.",
+      "tr": "Erkek için sağ el sol elin üstünde.",
+      "ar": "يضع يمينه على يساره، للرجل."
+     }
+    },
+    "maliki": {
+     "answer": "sides",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Letting the hands down (sadl) in the obligatory prayer; holding them is allowed in the voluntary one.",
+      "tr": "Farz namazda elleri salmak (sedl); nafilede bağlamak caizdir.",
+      "ar": "السدل في الفريضة، ويجوز القبض في النافلة."
+     }
+    },
+    "shafii": {
+     "answer": "below_chest",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "The right hand holding the left wrist.",
+      "tr": "Sağ el sol bileği tutar.",
+      "ar": "يقبض بيمينه كوع يساره."
+     }
+    },
+    "hanbali": {
+     "answer": "below_navel",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "The right hand over the left.",
+      "tr": "Sağ el sol elin üstünde.",
+      "ar": "يمينه على يساره."
+     }
+    }
+   }
+  },
+  {
+   "id": "amin",
+   "text": {
+    "en": "In a prayer recited aloud, does the imam say āmīn aloud?",
+    "tr": "Açıktan okunan namazda imam âmîn'i açıktan söyler mi?",
+    "ar": "هل يجهر الإمام بالتأمين في الصلاة الجهرية؟"
+   },
+   "answers": [
+    {
+     "id": "aloud",
+     "label": {
+      "en": "aloud",
+      "tr": "açıktan",
+      "ar": "جهرًا"
+     }
+    },
+    {
+     "id": "silent",
+     "label": {
+      "en": "silently",
+      "tr": "gizlice",
+      "ar": "سرًّا"
+     }
+    },
+    {
+     "id": "followers",
+     "label": {
+      "en": "the imam does not; the followers do, silently",
+      "tr": "imam söylemez; cemaat gizlice söyler",
+      "ar": "لا يؤمّن الإمام، ويؤمّن المأموم سرًّا"
+     }
+    }
+   ],
+   "terms": [
+    "sunna"
+   ],
+   "evidence": [
+    "bukhari:780"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "silent",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Imam and followers alike.",
+      "tr": "İmam da cemaat de.",
+      "ar": "الإمام والمأموم سواء."
+     }
+    },
+    "maliki": {
+     "answer": "followers",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Ibn al-Qāsim's report; in another the imam says it silently.",
+      "tr": "İbnü'l-Kâsım'ın rivayeti; diğerinde imam gizlice söyler.",
+      "ar": "رواية ابن القاسم، وفي رواية يؤمّن الإمام سرًّا."
+     }
+    },
+    "shafii": {
+     "answer": "aloud",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Imam and followers aloud.",
+      "tr": "İmam ve cemaat açıktan.",
+      "ar": "الإمام والمأموم جهرًا."
+     }
+    },
+    "hanbali": {
+     "answer": "aloud",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ],
+     "status": "draft",
+     "note": {
+      "en": "Imam and followers aloud.",
+      "tr": "İmam ve cemaat açıktan.",
+      "ar": "الإمام والمأموم جهرًا."
+     }
+    }
+   }
+  }
+ ]
+}

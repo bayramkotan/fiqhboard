@@ -1,6 +1,6 @@
 """Find every fiqhboard installation on this machine and keep every one of them up to date, IN PLACE.
 
-Rule (Bayram, 2026-09-30): fiqhboard may be installed anywhere — for all users (as administrator), for one
+Rule: fiqhboard may be installed anywhere — for all users (as administrator), for one
 user, in any virtual environment, with pipx, or editable from a clone. Nothing is ever removed or moved;
 updating updates each copy where it is (with sudo or the Windows administrator prompt when needed).
 Once every copy is the same version it no longer matters which one starts first.
@@ -503,3 +503,6 @@ def run_plan(plan: list[list[str]], say, window: bool = False) -> list[tuple[lis
             code = -1
         results.append((argv, code))
     return results
+
+
+# The other fiqhboard (TEK PROJE): fiqhboard-rs, the Rust program, has its own copies (cargo's); each program's report and

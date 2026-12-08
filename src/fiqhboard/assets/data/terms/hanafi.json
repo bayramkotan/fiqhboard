@@ -48,6 +48,14 @@
     "tr": "Mezhep, otoriteleri başkasını seçmedikçe (müftâ bih) zâhirü'r-rivâye ile fetva verir.",
     "ar": "الفتوى على ظاهر الرواية ما لم يصحح المشايخ غيرها (المفتى به)."
    }
+  },
+  {
+   "id": "makruh",
+   "def": {
+    "en": "Two ranks: disliked to the point of prohibition (taḥrīman), the counterpart of wājib — sinful, though less than the forbidden; and mildly disliked (tanzīhan), nearer to the permitted.",
+    "tr": "İki derece: tahrîmen mekruh, vâcibin karşılığı — haramdan hafif de olsa günahtır; tenzîhen mekruh, mubaha daha yakın.",
+    "ar": "قسمان: مكروه تحريمًا، يقابل الواجب، ويأثم فاعله دون إثم الحرام؛ ومكروه تنزيهًا، وهو إلى الحِلّ أقرب."
+   }
   }
  ]
 }

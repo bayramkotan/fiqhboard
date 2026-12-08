@@ -439,5 +439,35 @@
    "rukhsa",
    "niyya"
   ]
+ },
+ {
+  "id": "mursal",
+  "latin": "mursal",
+  "ar": "مرسل",
+  "kind": "concept",
+  "root": "ر س ل",
+  "def": {
+   "en": "A hadith a Successor reports from the Prophet ﷺ without naming the Companion he heard it from.",
+   "tr": "Bir tâbiînin, kimden duyduğu sahâbîyi anmadan Peygamber'den ﷺ naklettiği hadis.",
+   "ar": "ما رفعه التابعي إلى النبي ﷺ دون ذكر الصحابي."
+  },
+  "see": [
+   "qawl_sahabi"
+  ]
+ },
+ {
+  "id": "makruh",
+  "latin": "makrūh",
+  "ar": "مكروه",
+  "kind": "taklifi",
+  "root": "ك ر ه",
+  "def": {
+   "en": "Disliked: leaving it is rewarded, doing it is not punished — in the general usage.",
+   "tr": "Mekruh: terki sevaptır, yapılması — genel kullanımda — cezayı gerektirmez.",
+   "ar": "ما يُثاب تاركه ولا يُعاقب فاعله، في الاصطلاح العام."
+  },
+  "see": [
+   "sunna"
+  ]
  }
 ]

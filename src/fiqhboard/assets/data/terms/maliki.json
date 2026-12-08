@@ -48,6 +48,14 @@
     "tr": "Mezhep meşhur görüşle fetva verir; Halîl'in Muhtasar'daki esası budur.",
     "ar": "الفتوى بالمشهور، وهو ما بنى عليه خليل مختصره."
    }
+  },
+  {
+   "id": "makruh",
+   "def": {
+    "en": "What it is better to leave; doing it is not sinful.",
+    "tr": "Terki daha iyi olan; yapılması günah değildir.",
+    "ar": "ما تركه أولى، ولا إثم في فعله."
+   }
   }
  ]
 }

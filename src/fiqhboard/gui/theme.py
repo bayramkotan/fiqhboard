@@ -157,9 +157,13 @@ def pt(size: float) -> float:
     return round(size * text_scale(), 1)
 
 
+def arabic_scale() -> float:
+    return float(config.get("view.arabic_scale"))
+
+
 def arabic_font(point_size: float, bold: bool = False) -> QFont:
     font = QFont(ARABIC_FAMILY)
-    font.setPointSizeF(pt(point_size))
+    font.setPointSizeF(round(pt(point_size) * arabic_scale(), 1))
     font.setBold(bold)
     return font
 

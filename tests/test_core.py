@@ -185,3 +185,55 @@ def test_data_folder_setting(tmp_path):
 def test_export_lists_sources(data):
     md = export.markdown(data, data.topic("tayammum"), "en")
     assert "## Sources" in md and "al-Buhūtī" in md and "not ijmāʿ" in md
+
+
+def test_schools_and_sources_of_law(data, tmp_path):
+    hanafi = data.school("hanafi")
+    assert hanafi["born"] == 80 and hanafi["died"] == 150 and hanafi["founder"]["en"]
+    rows = {r["id"]: r for r in data.usul["rows"]}
+    assert rows["amal_madina"]["positions"]["maliki"]["use"] == "yes"
+    assert rows["qawl_sahabi"]["positions"]["shafii"]["use"] == "no"
+    assert all(rows[r]["positions"][s]["use"] == "yes" for r in ("quran", "sunna", "ijma", "qiyas") for s in SCHOOL_IDS)
+    for r in rows.values():
+        assert not r.get("term") or r["term"] in data.glossary
+    folder = tmp_path / "data"
+    shutil.copytree(DATA_DIR, folder)
+    usul = json.loads((folder / "usul.json").read_text(encoding="utf-8"))
+    usul["rows"][0]["positions"]["hanafi"]["use"] = "maybe"
+    del usul["rows"][1]["positions"]["maliki"]
+    (folder / "usul.json").write_text(json.dumps(usul), encoding="utf-8")
+    messages = [i.message for i in validate(folder).errors]
+    assert any("use must be one of" in m for m in messages)
+    assert any("no cell for maliki" in m for m in messages)
+
+
+def test_prayer_topic(data):
+    topic = data.topic("salat.recitation")
+    assert topic and len(topic.questions) == 6
+    fatiha = next(q for q in topic.questions if q.id == "fatiha")
+    assert fatiha.positions["hanafi"].answer == "required" and fatiha.positions["hanafi"].term == "wajib"
+    assert {fatiha.positions[s].answer for s in ("maliki", "shafii", "hanbali")} == {"pillar"}
+
+
+def test_reading_settings():
+    from fiqhboard import config
+    from fiqhboard.core import updates
+
+    config.set("view.arabic_scale", 1.3)
+    assert config.get("view.arabic_scale") == 1.3
+    with pytest.raises(config.ConfigError):
+        config.set("view.arabic_scale", 3)
+    with pytest.raises(config.ConfigError):
+        config.set("view.start", "elsewhere")
+    config.set("view.start", "last")
+    config.set("state.last", "salat.recitation/amin")
+    assert config.get("state.last") == "salat.recitation/amin"
+    assert updates.vkey("0.0.10") > updates.vkey("0.0.9")
+
+
+def test_schools_command(capsys):
+    assert cli.main(["schools", "--usul"]) == 0
+    out = capsys.readouterr().out
+    assert "Istihsan" in out or "istiḥsān" in out
+    assert cli.main(["schools", "--json"]) == 0
+    assert json.loads(capsys.readouterr().out)["usul"]["rows"]

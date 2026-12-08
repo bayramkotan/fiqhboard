@@ -2,8 +2,10 @@
 # GitHub Release. Nothing is published unless the check and every build succeed, so GitHub, PyPI and the
 # applications never differ. The file name (publish.yml) and the "pypi" environment are what PyPI's trusted
 # publishing is tied to: keep them. npm is published by hand after the release (cd js && npm publish).
+# Anywhere else (the copy on Deniz's account) the same tag only builds: check, Python package and desktop
+# applications, left as the run's artifacts — no PyPI, no GitHub Release.
 name: Release
-run-name: "${{ github.ref_name }}: release"
+run-name: "${{ github.ref_name }}: ${{ github.repository == 'bayramkotan/fiqhboard' && 'release' || 'build' }}"
 
 on:
   push:
@@ -79,6 +81,7 @@ jobs:
 
   publish:
     needs: [python, desktop]
+    if: github.repository == 'bayramkotan/fiqhboard'
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
@@ -92,6 +95,7 @@ jobs:
 
   github-release:
     needs: publish
+    if: github.repository == 'bayramkotan/fiqhboard'
     runs-on: ubuntu-latest
     permissions:
       contents: write

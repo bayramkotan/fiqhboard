@@ -78,3 +78,26 @@ def test_diagrams_glossary_and_export(app, window, tmp_path):
 
     out = topic_png("tayammum", tmp_path / "t.png", "tr")
     assert out.stat().st_size > 10_000
+
+
+def test_schools_preferences_and_start(app, window, tmp_path):
+    from fiqhboard import config
+    from fiqhboard.gui.main_window import MainWindow
+    from fiqhboard.gui.preferences import PreferencesDialog
+
+    window.navigate(("schools",))
+    assert window.stack.currentWidget() is window.schools
+    for section in ("profiles", "usul", "all"):
+        window.schools._section(section)
+    dialog = PreferencesDialog(window)
+    seen = []
+    dialog.changed.connect(seen.append)
+    dialog._set("view.arabic_scale", 1.2)
+    assert seen == ["view.arabic_scale"] and config.get("view.arabic_scale") == 1.2
+    dialog.close()
+    window.navigate(("topic", "salat.recitation", "amin"))
+    window.topics.select("amin")
+    config.set("view.start", "last")
+    second = MainWindow()
+    assert second.state[:2] == ("topic", "salat.recitation")
+    second.close()

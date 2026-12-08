@@ -194,5 +194,117 @@
    "en": "When one of you is in doubt in his prayer and does not know whether he prayed three or four, let him cast off the doubt and build on what he is certain of, then prostrate twice before the salam.",
    "tr": "Biriniz namazında şüpheye düşer de üç mü dört mü kıldığını bilemezse, şüpheyi atsın ve yakînen bildiğinin üzerine bina etsin, sonra selam vermeden önce iki secde yapsın."
   }
+ },
+ {
+  "id": "bukhari:756",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 756",
+   "tr": "Buhârî, 756",
+   "ar": "صحيح البخاري ٧٥٦"
+  },
+  "ar": "لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ",
+  "text": {
+   "en": "There is no prayer for one who does not recite the Opening of the Book.",
+   "tr": "Fâtihatü'l-Kitâb'ı okumayanın namazı yoktur."
+  }
+ },
+ {
+  "id": "quran:73:20",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Muzzammil 73:20",
+   "tr": "Kur'ân, Müzzemmil 73:20",
+   "ar": "المزمل ٧٣: ٢٠"
+  },
+  "ar": "فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ",
+  "text": {
+   "en": "…so recite what is easy of the Qur'an.",
+   "tr": "…Kur'an'dan kolayınıza geleni okuyun."
+  }
+ },
+ {
+  "id": "quran:7:204",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-A'raf 7:204",
+   "tr": "Kur'ân, A'râf 7:204",
+   "ar": "الأعراف ٧: ٢٠٤"
+  },
+  "ar": "وَإِذَا قُرِئَ الْقُرْآنُ فَاسْتَمِعُوا لَهُ وَأَنصِتُوا لَعَلَّكُمْ تُرْحَمُونَ",
+  "text": {
+   "en": "When the Qur'an is recited, listen to it and be silent, that you may receive mercy.",
+   "tr": "Kur'an okunduğu zaman onu dinleyin ve susun ki size merhamet edilsin."
+  }
+ },
+ {
+  "id": "bukhari:743",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 743",
+   "tr": "Buhârî, 743",
+   "ar": "صحيح البخاري ٧٤٣"
+  },
+  "ar": "أَنَّ النَّبِيَّ ﷺ وَأَبَا بَكْرٍ وَعُمَرَ كَانُوا يَفْتَتِحُونَ الصَّلَاةَ بِـ﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ﴾",
+  "text": {
+   "en": "The Prophet ﷺ, Abu Bakr and 'Umar used to open the prayer with 'All praise is for Allah, Lord of the worlds'.",
+   "tr": "Peygamber ﷺ, Ebû Bekir ve Ömer namaza \"Elhamdülillâhi rabbi'l-âlemîn\" ile başlarlardı."
+  }
+ },
+ {
+  "id": "bukhari:735",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 735",
+   "tr": "Buhârî, 735",
+   "ar": "صحيح البخاري ٧٣٥"
+  },
+  "ar": "كَانَ يَرْفَعُ يَدَيْهِ حَذْوَ مَنْكِبَيْهِ إِذَا افْتَتَحَ الصَّلَاةَ، وَإِذَا كَبَّرَ لِلرُّكُوعِ، وَإِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ",
+  "text": {
+   "en": "He ﷺ raised his hands level with his shoulders when he opened the prayer, when he said the takbīr for rukūʿ, and when he raised his head from rukūʿ.",
+   "tr": "Namaza başladığında, rükû için tekbir aldığında ve başını rükûdan kaldırdığında ellerini omuz hizasına kaldırırdı."
+  }
+ },
+ {
+  "id": "tirmidhi:257",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Tirmidhi 257",
+   "tr": "Tirmizî, 257",
+   "ar": "سنن الترمذي ٢٥٧"
+  },
+  "ar": "أَلَا أُصَلِّي بِكُمْ صَلَاةَ رَسُولِ اللَّهِ ﷺ؟ فَصَلَّى، فَلَمْ يَرْفَعْ يَدَيْهِ إِلَّا فِي أَوَّلِ مَرَّةٍ",
+  "text": {
+   "en": "Ibn Mas'ud: 'Shall I not pray for you the prayer of the Messenger of Allah ﷺ?' He prayed, and raised his hands only the first time.",
+   "tr": "İbn Mes'ûd: \"Size Resûlullah'ın ﷺ namazını kıldırayım mı?\" dedi; kıldırdı ve ellerini yalnız ilk seferde kaldırdı."
+  }
+ },
+ {
+  "id": "bukhari:740",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 740",
+   "tr": "Buhârî, 740",
+   "ar": "صحيح البخاري ٧٤٠"
+  },
+  "ar": "كَانَ النَّاسُ يُؤْمَرُونَ أَنْ يَضَعَ الرَّجُلُ الْيَدَ الْيُمْنَى عَلَى ذِرَاعِهِ الْيُسْرَى فِي الصَّلَاةِ",
+  "text": {
+   "en": "People were commanded to place the right hand on the left forearm in the prayer.",
+   "tr": "İnsanlara namazda sağ eli sol kolun üzerine koymaları emredilirdi."
+  }
+ },
+ {
+  "id": "bukhari:780",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 780",
+   "tr": "Buhârî, 780",
+   "ar": "صحيح البخاري ٧٨٠"
+  },
+  "ar": "إِذَا أَمَّنَ الْإِمَامُ فَأَمِّنُوا، فَإِنَّهُ مَنْ وَافَقَ تَأْمِينُهُ تَأْمِينَ الْمَلَائِكَةِ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+  "text": {
+   "en": "When the imam says āmīn, say āmīn: whoever's āmīn coincides with the angels' āmīn is forgiven his past sins.",
+   "tr": "İmam âmîn dediğinde siz de âmîn deyin; kimin âmîni meleklerin âmînine denk gelirse geçmiş günahları bağışlanır."
+  }
  }
 ]

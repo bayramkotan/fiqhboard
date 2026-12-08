@@ -90,6 +90,9 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("stats", help="how often two schools give the same answer, who stands alone, each topic")
     p.add_argument("--topic", action="append", help="only these topics (repeatable)")
     lang_and_json(p)
+    p = sub.add_parser("schools", help="the four schools: their imams, and the sources of law each builds on")
+    p.add_argument("--usul", action="store_true", help="only the sources-of-law table")
+    lang_and_json(p)
     p = sub.add_parser("export", help="a topic, or one of its questions, as Markdown, HTML or PDF")
     p.add_argument("topic", help="topic id (see: topics)")
     p.add_argument("question", nargs="?", help="only this question")
@@ -313,7 +316,7 @@ def cmd_config(args) -> int:
         elif args.value is None:
             print(config.get(args.key))
         else:
-            value = float(args.value) if args.key == "view.text_scale" else args.value
+            value = float(args.value) if args.key in ("view.text_scale", "view.arabic_scale") else args.value
             config.set(args.key, value)
             print(f"{args.key} = {config.get(args.key)}")
     except (config.ConfigError, ValueError) as error:
@@ -398,6 +401,37 @@ def cmd_stats(args) -> int:
     print("\nTopics\n")
     for c in per_topic:
         print(f"  {c.topic:<20} {c.questions:>3} questions   {c.agree:>3} the four agree   {c.differ:>3} differ")
+    return 0
+
+
+def cmd_schools(args) -> int:
+    from fiqhboard.core.data import SCHOOL_IDS, load, pick
+
+    data = load()
+    if args.json:
+        _dump({"schools": list(data.schools), "usul": data.usul})
+        return 0
+    lang = args.lang
+    if not args.usul:
+        for s in data.schools:
+            span = f"  ({s['born']}–{s['died']} AH)" if s.get("born") and s.get("died") else ""
+            print(f"{pick(s['name'], lang)}{span}")
+            for key, title in (("founder", "imam"), ("city", "city"), ("students", "carried on by"),
+                               ("regions", "followed today in")):
+                if s.get(key):
+                    print(f"  {title + ':':<19}{pick(s[key], lang)}")
+            print()
+    if data.usul:
+        marks = {"yes": "●", "limited": "◐", "no": "○"}
+        names = {s: pick(data.school(s)["name"], lang) for s in SCHOOL_IDS}
+        labels = [pick(r["label"], lang) for r in data.usul["rows"]]
+        w = max(len(x) for x in labels) + 2
+        c = max(len(n) for n in names.values()) + 2
+        print(pick(data.usul["title"], lang) + "   (● yes  ◐ in part  ○ no)\n")
+        print(" " * w + "".join(f"{names[s]:^{c}}" for s in SCHOOL_IDS))
+        for row, text in zip(data.usul["rows"], labels):
+            print(f"{text:<{w}}" + "".join(f"{marks[row['positions'][s]['use']]:^{c}}" for s in SCHOOL_IDS))
+        print("\nThe notes of each cell: fqb schools --usul --json")
     return 0
 
 
@@ -619,7 +653,7 @@ def cmd_update(args) -> int:
 
 
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
-            "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats,
+            "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats, "schools": cmd_schools,
             "export": cmd_export, "bookmark": cmd_bookmark, "diagram": cmd_diagram, "db": cmd_db,
             "doctor": cmd_doctor, "update": cmd_update}
 

@@ -40,13 +40,16 @@ EVIDENCE_ID = {
 IJMA = re.compile(r"ijm[aā]ʿ?|icm[aâ]|إجماع", re.IGNORECASE)
 
 KEYS = {   # allowed keys per object (a misspelt key is an error, not a silently ignored field)
-    "catalog": {"format", "status", "note", "schools", "bases", "topics", "diagrams"},
+    "catalog": {"format", "status", "note", "schools", "bases", "topics", "diagrams", "usul"},
+    "usul": {"status", "title", "lead", "rows"},
+    "usul_row": {"id", "label", "term", "positions"},
+    "usul_cell": {"use", "note"},
     "diagram": {"id", "title", "lead", "status", "trees", "evidence"},
     "tree": {"sources", "root"},
     "dnode_ask": {"id", "ask", "options"},
     "dnode_leaf": {"id", "kind", "ruling", "note"},
     "doption": {"label", "to"},
-    "school": {"id", "name", "eponym"},
+    "school": {"id", "name", "eponym", "founder", "born", "died", "city", "students", "regions"},
     "basis": {"latin", "ar", "school"},
     "work": {"id", "school", "title", "title_ar", "author", "author_ar", "died", "openiti", "edition"},
     "evidence": {"id", "kind", "ref", "ar", "text"},
@@ -171,6 +174,12 @@ def _catalog(report: Report):
                  ("id", "name")):
             ids.append(s.get("id"))
             _text(report, f, f"schools/{s.get('id')}/name", s.get("name"))
+            for key in ("founder", "city", "students", "regions"):
+                if key in s:
+                    _text(report, f, f"schools/{s.get('id')}/{key}", s[key])
+            for key in ("born", "died"):
+                if key in s and not isinstance(s[key], int):
+                    report.error(f, f"schools/{s.get('id')}/{key}", "a year of the hijra, as a whole number")
     if sorted(i for i in ids if i) != sorted(SCHOOLS):
         report.error(f, "schools", f"the schools must be exactly: {', '.join(SCHOOLS)}")
     for key, b in (cat.get("bases") or {}).items():
@@ -446,6 +455,44 @@ def _diagram(report, rel, works, evidence) -> None:
     report.counts["diagrams"] += 1
 
 
+USES = ("yes", "limited", "no")
+
+
+def _usul(report, rel, terms) -> None:
+    """The sources-of-law matrix: one row per source, each school's use of it (yes · limited · no)."""
+    u = _read(report, rel)
+    if u is None or not _keys(report, rel, "", u, "usul", ("title", "rows")):
+        return
+    _text(report, rel, "title", u.get("title"))
+    if "lead" in u:
+        _text(report, rel, "lead", u["lead"])
+    if u.get("status", "draft") not in STATUSES:
+        report.error(rel, "status", f"status must be one of: {', '.join(STATUSES)}")
+    rows = u.get("rows") if isinstance(u.get("rows"), list) else []
+    _unique(report, rel, "rows", rows, "row")
+    for r in rows:
+        where = f"rows/{r.get('id', '?') if isinstance(r, dict) else '?'}"
+        if not _keys(report, rel, where, r, "usul_row", ("id", "label", "positions")):
+            continue
+        _text(report, rel, f"{where}/label", r.get("label"))
+        if r.get("term") and r["term"] not in terms:
+            report.error(rel, where, f"term {r['term']!r} is not in terms/general.json")
+        cells = r.get("positions") or {}
+        for school in SCHOOLS:
+            c = cells.get(school)
+            if c is None:
+                report.error(rel, where, f"no cell for {school}")
+                continue
+            if not _keys(report, rel, f"{where}/{school}", c, "usul_cell", ("use",)):
+                continue
+            if c.get("use") not in USES:
+                report.error(rel, f"{where}/{school}", f"use must be one of: {', '.join(USES)}")
+            if "note" in c:
+                _text(report, rel, f"{where}/{school}/note", c["note"])
+        for s in sorted(set(cells) - set(SCHOOLS)):
+            report.error(rel, where, f"unknown school {s!r}")
+
+
 def validate(folder: str | Path) -> Report:
     report = Report(Path(folder))
     if not report.root.is_dir():
@@ -468,6 +515,11 @@ def validate(folder: str | Path) -> Report:
             report.error("catalog.json", "diagrams", f"{rel!r} is not a diagrams/<id>.json path")
             continue
         _diagram(report, rel, works, evidence)
+    if cat.get("usul"):
+        if not isinstance(cat["usul"], str) or not cat["usul"].endswith(".json"):
+            report.error("catalog.json", "usul", f"{cat['usul']!r} is not a .json path")
+        else:
+            _usul(report, cat["usul"], terms)
     listed = {r for r in cat.get("topics") or [] if isinstance(r, str)}
     for path in sorted((report.root / "topics").rglob("*.json")) if (report.root / "topics").is_dir() else ():
         rel = path.relative_to(report.root).as_posix()

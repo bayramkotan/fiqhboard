@@ -1,11 +1,11 @@
 """The main window, laid out as isnady's: the sidebar (pages, the topic tree, back and forward, the interface and
 content languages), a search field across the top, the pages, and the menus.
 
-Pages: Home · Topics (the matrix and its drawer) · Glossary · Sources · Saved · Search results.
+Pages: Home · Topics (the matrix and its drawer) · Diagrams · Schools · Glossary · Sources · Saved · Search results.
 History: every page and row visited, Alt+← and Alt+→ (the arrows in the sidebar).
 """
 
-from PySide6.QtCore import QSize, Qt, QUrl
+from PySide6.QtCore import QSize, Qt, QTimer, QUrl
 from PySide6.QtGui import QAction, QActionGroup, QDesktopServices, QGuiApplication, QKeySequence, QShortcut
 from PySide6.QtWidgets import (
     QApplication,
@@ -35,6 +35,7 @@ from fiqhboard.gui.bookmarks_page import BookmarksPage
 from fiqhboard.gui.diagram_page import DiagramPage
 from fiqhboard.gui.home_page import HomePage
 from fiqhboard.gui.reference_pages import GlossaryPage, SourcesPage
+from fiqhboard.gui.schools_page import SchoolsPage
 from fiqhboard.gui.search_page import SearchPage
 from fiqhboard.gui.topic_page import TopicPage
 from fiqhboard.gui.widgets import arabic, label
@@ -42,8 +43,9 @@ from fiqhboard.gui.widgets import arabic, label
 HOME = "https://github.com/bayramkotan/fiqhboard"
 ISNADY = "https://isnady.net"
 PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("diagrams", "🌳", N_("Diagrams")),
-         ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")), ("bookmarks", "⭐", N_("Saved"))]
-STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams"]
+         ("schools", "🕌", N_("Schools")), ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")),
+         ("bookmarks", "⭐", N_("Saved"))]
+STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools"]
 CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
 THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
                "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
@@ -68,9 +70,11 @@ class MainWindow(QMainWindow):
         self.position = -1
         self.state: tuple = ("home",)
         self._restoring = False
+        self._redraw = QTimer(self, singleShot=True, interval=180)
+        self._redraw.timeout.connect(self.retheme)
         self._build_menus()
         self._build()
-        self.navigate(("home",))
+        self.navigate(self._start_state())
         for keys, slot in ((QKeySequence("Ctrl+K"), self.focus_search), (QKeySequence.StandardKey.Find, self.focus_search),
                            (QKeySequence("Alt+Left"), self.back), (QKeySequence("Alt+Right"), self.forward),
                            (QKeySequence("Ctrl+D"), lambda: self.topics.toggle_star())):
@@ -100,7 +104,9 @@ class MainWindow(QMainWindow):
         self.saved = BookmarksPage(self.data, self.lang)
         self.results = SearchPage(self.data, self.lang)
         self.diagrams = DiagramPage(self.data, self.lang)
-        for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results, self.diagrams):
+        self.schools = SchoolsPage(self.data, self.lang)
+        for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results, self.diagrams,
+                     self.schools):
             self.stack.addWidget(page)
         self.home.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
         self.home.search_requested.connect(self.run_search)
@@ -111,6 +117,7 @@ class MainWindow(QMainWindow):
         self.saved.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
         self.saved.changed.connect(self._bookmarks_changed)
         self.glossary.open_term.connect(lambda term: self.navigate(("glossary", term)))
+        self.schools.open_term.connect(lambda term: self.navigate(("glossary", term)))
         self.results.open_hit.connect(self._open_hit)
         rbox.addWidget(self.stack, 1)
         row.addWidget(right, 1)
@@ -297,7 +304,21 @@ class MainWindow(QMainWindow):
             self.position = len(self.history) - 1
         self._update_arrows()
 
+    def _start_state(self) -> tuple:
+        """Home, or — with view.start = last — the row read last, if it is still in the data."""
+        if config.get("view.start") == "last":
+            topic, _sep, question = config.get("state.last").partition("/")
+            tp = self.data.topic(topic)
+            if tp:
+                return ("topic", tp.id, question if any(q.id == question for q in tp.questions) else "")
+        return ("home",)
+
     def _row_selected(self, topic: str, question: str) -> None:
+        if topic:
+            try:
+                config.set("state.last", f"{topic}/{question or ''}")
+            except config.ConfigError:
+                pass
         if self._restoring or self.stack.currentWidget() is not self.topics:
             return
         state = ("topic", topic, question)
@@ -422,10 +443,16 @@ class MainWindow(QMainWindow):
         save.setShortcut(QKeySequence("Ctrl+D"))
         save.triggered.connect(lambda: self.topics.toggle_star())
         edit.addAction(save)
+        edit.addSeparator()
+        prefs = QAction(t("Preferences…"), self)
+        prefs.setShortcut(QKeySequence("Ctrl+,"))
+        prefs.setMenuRole(QAction.MenuRole.PreferencesRole)
+        prefs.triggered.connect(lambda: self.preferences())
+        edit.addAction(prefs)
 
         view = bar.addMenu(t("&View"))
         go = view.addMenu(t("&Go to"))
-        for i, (key, _sign, text) in enumerate(PAGES, start=1):     # Ctrl+1 … Ctrl+6
+        for i, (key, _sign, text) in enumerate(PAGES, start=1):     # Ctrl+1 … Ctrl+7
             action = QAction(t(text), self)
             action.setShortcut(QKeySequence(f"Ctrl+{i}"))
             action.triggered.connect(lambda _=False, k=key: self.show_page(k))
@@ -483,6 +510,10 @@ class MainWindow(QMainWindow):
         keys.setShortcut(QKeySequence("F1"))
         keys.triggered.connect(self.shortcuts)
         help_menu.addAction(keys)
+        updates = QAction(t("Check for updates…"), self)
+        updates.setMenuRole(QAction.MenuRole.ApplicationSpecificRole)
+        updates.triggered.connect(self.check_updates)
+        help_menu.addAction(updates)
         check = QAction(t("Check the installation…"), self)
         check.triggered.connect(self.check_installation)
         help_menu.addAction(check)
@@ -501,9 +532,13 @@ class MainWindow(QMainWindow):
         t_ = self.topics
         keep = (t_.topic.id if t_.topic else None, t_.selected, t_.filter, t_.pair)
         school = self.diagrams.school if hasattr(self, "diagrams") else "all"
+        section = self.schools.section if hasattr(self, "schools") else "all"
         state, history, position = self.state, self.history, self.position
         self._build_menus()
         self._build()
+        if section != "all":
+            self.schools.section = section
+            self.schools.render()
         if school != "all":
             self.diagrams.school = school
             self.diagrams.render()
@@ -561,6 +596,36 @@ class MainWindow(QMainWindow):
         self.history, self.position, self.state = [], -1, ("home",)
         self.rebuild()
 
+    def preferences(self, tab: int = 0) -> None:
+        from fiqhboard.gui.preferences import PreferencesDialog
+
+        dialog = PreferencesDialog(self, tab)
+        dialog.changed.connect(self._preference_changed)
+        dialog.exec()
+
+    def _preference_changed(self, key: str) -> None:
+        if key == "view.ui_language":
+            apply_interface_language(QApplication.instance())
+            self.rebuild()
+        elif key == "content.language":
+            self.lang = config.get("content.language")
+            self.rebuild()
+        elif key == "data.folder":
+            try:
+                self.data = core_data.load()
+            except core_data.DataError as error:
+                QMessageBox.warning(self, t("Open a data folder"), str(error))
+                return
+            self.history, self.position, self.state = [], -1, ("home",)
+            self.rebuild()
+        elif key in ("view.theme", "view.text_scale", "view.arabic_scale"):
+            self._redraw.start()            # a slider sends many values: draw once it rests
+
+    def check_updates(self) -> None:
+        from fiqhboard.gui.update_dialog import UpdateDialog
+
+        UpdateDialog(self).exec()
+
     def check_installation(self) -> None:
         from fiqhboard import doctor
 
@@ -578,10 +643,11 @@ class MainWindow(QMainWindow):
         box.exec()
 
     def shortcuts(self) -> None:
-        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+6", t("Home, Compare, Diagrams, Glossary, Sources, Saved")),
+        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+7", t("Home, Compare, Diagrams, Schools, Glossary, Sources, Saved")),
                 ("Alt+← / Alt+→", t("Back / Forward")), ("↑ / ↓", t("The previous / next row of a topic")),
                 ("Esc", t("Close the row")), ("Ctrl+D", t("Save the selected question")),
-                ("Ctrl + / Ctrl − / Ctrl+0", t("Text size")), ("F1", t("This list"))]
+                ("Ctrl + / Ctrl − / Ctrl+0", t("Text size")), ("Ctrl+,", t("Preferences")),
+                ("F1", t("This list"))]
         html = "".join(f"<tr><td style='padding:3px 14px 3px 0'><b>{k}</b></td><td>{v}</td></tr>" for k, v in rows)
         QMessageBox.information(self, t("Keyboard shortcuts"), f"<table>{html}</table>")
 
