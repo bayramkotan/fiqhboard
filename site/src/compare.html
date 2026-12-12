@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare online — fiqhboard</title>
+<meta name="description" content="The four Sunni schools side by side, question by question: each school's answer in its own terms, its relied-upon view, its source and the evidence.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="app">
+<header class="top">
+  <a class="brand" href="./"><img src="img/icon.png" alt="" width="30" height="30"><span>fiqhboard</span></a>
+  <div class="search"><input type="search" id="q" data-i-placeholder="cmp_search" placeholder="Search" autocomplete="off"></div>
+  <nav>
+    <a href="./#download" data-i="nav_download">Download</a>
+    <a href="https://github.com/bayramkotan/fiqhboard" data-i="nav_github">GitHub</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ar" class="ar">ع</button>
+  </div>
+</header>
+<div class="workspace">
+  <aside class="side">
+    <div class="tabs" role="tablist">
+      <button role="tab" data-view="topics" data-i="cmp_topics">Topics</button>
+      <button role="tab" data-view="glossary" data-i="cmp_glossary">Glossary</button>
+    </div>
+    <nav class="topic-list"></nav>
+    <p class="side-note" data-i="cmp_app"></p>
+  </aside>
+  <main class="board" tabindex="-1"><p class="loading" data-i="cmp_loading">Loading the data…</p></main>
+  <aside class="drawer" aria-live="polite"></aside>
+</div>
+<script src="i18n.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>

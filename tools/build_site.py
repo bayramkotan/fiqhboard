@@ -1,0 +1,87 @@
+"""fiqhboard.com, made from this repository: the pages in site/src, the data the application ships, its screenshots.
+
+    python tools/build_site.py            writes site/dist (open site/dist/index.html to look at it)
+
+site/dist is a static site — HTML, CSS, JavaScript and one JSON file of the data; no server code, no database —
+copied to the server as it is (rsync or scp to public_html). "Compare online" reads data/fiqhboard.json, written
+here from the bundled data with the same rules as the window: relied-upon views, each school's own terms, the
+sources cited. The version and the download links follow src/fiqhboard/__init__.py.
+"""
+
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "site" / "src"
+OUT = ROOT / "site" / "dist"
+sys.path.insert(0, str(ROOT / "src"))
+
+from fiqhboard import __version__  # noqa: E402
+from fiqhboard.core import compare  # noqa: E402
+from fiqhboard.core.data import SCHOOL_IDS, cite, load  # noqa: E402
+
+SHOTS = ["matrix-light.png", "matrix-arabic.png", "matrix-dark.png", "diagram.png", "schools.png", "glossary.png",
+         "search.png", "usul-turkish.png"]
+
+
+def export(data) -> dict:
+    def position(p):
+        out = {"a": p.answer, "b": p.basis, "src": cite(data, p.sources), "st": p.status}
+        if p.term:
+            out["t"] = p.term
+        if p.note:
+            out["n"] = p.note
+        if p.other:
+            out["o"] = [position(o) for o in p.other]
+        return out
+
+    return {
+        "version": __version__,
+        "status": data.status,
+        "schools": list(data.schools),
+        "bases": data.bases,
+        "works": data.works,
+        "evidence": data.evidence,
+        "glossary": list(data.glossary.values()),
+        "own": data.school_terms,
+        "usul": data.usul,
+        "topics": [{
+            "id": t.id, "path": t.path, "title": t.title, "lead": t.lead,
+            "questions": [{
+                "id": q.id, "text": q.text, "ordered": q.ordered, "terms": list(q.terms), "evidence": list(q.evidence),
+                "agree": compare.agreement(q) == compare.AGREE,
+                "answers": [{"id": a.id, "label": a.label} for a in q.answers],
+                "positions": {s: position(q.positions[s]) for s in SCHOOL_IDS if s in q.positions},
+            } for q in t.questions],
+        } for t in data.topics],
+    }
+
+
+def main() -> None:
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    shutil.copytree(SRC, OUT)
+    for page in OUT.rglob("*.html"):
+        page.write_text(page.read_text(encoding="utf-8").replace("{{VERSION}}", __version__), encoding="utf-8")
+    data = load()
+    (OUT / "data").mkdir(exist_ok=True)
+    payload = json.dumps(export(data), ensure_ascii=False, separators=(",", ":"))
+    (OUT / "data" / "fiqhboard.json").write_text(payload, encoding="utf-8")
+    (OUT / "img").mkdir(exist_ok=True)
+    for name in SHOTS:
+        shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)
+    shutil.copyfile(ROOT / "packaging" / "fiqhboard.png", OUT / "img" / "icon.png")
+    shutil.copyfile(ROOT / "packaging" / "fiqhboard.ico", OUT / "favicon.ico")
+    (OUT / "fonts").mkdir(exist_ok=True)
+    for name in ("Amiri-Regular.ttf", "Amiri-Bold.ttf", "OFL.txt"):
+        shutil.copyfile(ROOT / "src" / "fiqhboard" / "assets" / "fonts" / name, OUT / "fonts" / name)
+    size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())
+    print(f"wrote {OUT.relative_to(ROOT)}: fiqhboard {__version__}, {len(data.topics)} topics, "
+          f"{sum(len(t.questions) for t in data.topics)} questions, {size // 1024:,} KB")
+
+
+if __name__ == "__main__":
+    main()

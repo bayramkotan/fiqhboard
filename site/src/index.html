@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fiqhboard — the four Sunni schools side by side</title>
+<meta name="description" content="Comparative fiqh of the Hanafi, Maliki, Shafi'i and Hanbali schools: one row per question, each school's own term, its relied-upon view, its source and its evidence. Desktop app for Windows, Linux and macOS; compare online.">
+<meta property="og:title" content="fiqhboard — one question, four schools">
+<meta property="og:description" content="The four Sunni schools side by side, each in its own words, every position with its source.">
+<meta property="og:image" content="https://fiqhboard.com/img/matrix-light.png">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header class="top">
+  <a class="brand" href="./"><img src="img/icon.png" alt="" width="30" height="30"><span>fiqhboard</span></a>
+  <nav>
+    <a href="compare.html" data-i="nav_compare">Compare online</a>
+    <a href="#download" data-i="nav_download">Download</a>
+    <a href="#sources" data-i="nav_sources">Sources</a>
+    <a href="https://github.com/bayramkotan/fiqhboard" data-i="nav_github">GitHub</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ar" class="ar">ع</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1 data-i="hero_title">One question, four schools, each in its own words.</h1>
+    <p class="lead" data-i="hero_lead"></p>
+    <div class="actions">
+      <a class="button primary" href="#download" data-i="hero_download">Download fiqhboard</a>
+      <a class="button" href="compare.html" data-i="hero_try">Compare online</a>
+    </div>
+    <p class="version">fiqhboard {{VERSION}}</p>
+  </div>
+  <figure class="row-demo" aria-live="polite">
+    <div class="picker" role="tablist" aria-label="Questions"></div>
+    <p class="demo-question"></p>
+    <div class="demo-row"></div>
+    <p class="demo-state"></p>
+  </figure>
+</section>
+
+<section class="explain">
+  <h2 data-i="row_title">What a row tells you</h2>
+  <div class="explain-grid">
+    <img src="img/matrix-light.png" alt="The fiqhboard window: questions of wudu as rows, the four schools as columns" loading="lazy">
+    <dl>
+      <dt data-i="row_colour"></dt><dd data-i="row_colour_t"></dd>
+      <dt data-i="row_term"></dt><dd data-i="row_term_t"></dd>
+      <dt data-i="row_basis"></dt><dd data-i="row_basis_t"></dd>
+      <dt data-i="row_source"></dt><dd data-i="row_source_t"></dd>
+    </dl>
+  </div>
+</section>
+
+<section class="schools">
+  <h2 data-i="schools_title">The four schools</h2>
+  <div class="timeline" aria-hidden="true"></div>
+  <div class="school-list"></div>
+</section>
+
+<section class="download" id="download">
+  <h2 data-i="download_title">Download</h2>
+  <p class="lead" data-i="download_lead"></p>
+  <ul class="files">
+    <li><span class="os" data-i="win">Windows 10 and 11</span>
+      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-windows-portable.exe">fiqhboard-{{VERSION}}-windows-portable.exe</a>
+      <small data-i="win_note"></small></li>
+    <li><span class="os" data-i="linux">Linux</span>
+      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-linux-x86_64.AppImage">fiqhboard-{{VERSION}}-linux-x86_64.AppImage</a>
+      <small data-i="linux_note"></small></li>
+    <li><span class="os" data-i="mac_arm">macOS, Apple silicon</span>
+      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-macos-arm64.zip">fiqhboard-{{VERSION}}-macos-arm64.zip</a>
+      <small data-i="mac_note"></small></li>
+    <li><span class="os" data-i="mac_intel">macOS, Intel</span>
+      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-macos-x86_64.zip">fiqhboard-{{VERSION}}-macos-x86_64.zip</a>
+      <small data-i="mac_note"></small></li>
+  </ul>
+  <h3 data-i="packages_title">From a terminal</h3>
+  <div class="packages">
+    <div class="pkg"><span class="pkg-name">Python</span><code>pip install fiqhboard</code><button class="copy" data-i="copy">Copy</button><small data-i="py_note"></small></div>
+    <div class="pkg"><span class="pkg-name">Rust</span><code>cargo install fiqhboard</code><button class="copy" data-i="copy">Copy</button><small data-i="rs_note"></small></div>
+    <div class="pkg"><span class="pkg-name">npm</span><code>npm install fiqhboard</code><button class="copy" data-i="copy">Copy</button><small data-i="js_note"></small></div>
+  </div>
+</section>
+
+<section class="sources" id="sources">
+  <h2 data-i="sources_title">The books behind the positions</h2>
+  <p class="lead" data-i="sources_lead"></p>
+  <div class="works"></div>
+</section>
+
+<section class="learning">
+  <h2 data-i="learning_title">For learning, not fatwa</h2>
+  <p data-i="learning_t"></p>
+</section>
+</main>
+
+<footer class="bottom">
+  <span data-i="footer_by">By Kotan Tech</span>
+  <a href="https://github.com/bayramkotan/fiqhboard">github.com/bayramkotan/fiqhboard</a>
+  <a href="https://github.com/bayramkotan/fiqhboard-data">fiqhboard-data</a>
+  <span data-i="footer_licence"></span>
+</footer>
+<script src="i18n.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

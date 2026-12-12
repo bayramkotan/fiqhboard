@@ -32,3 +32,6 @@ dist-app/
 
 # the Rust crate's build
 rust/target/
+
+# the built site (python tools/build_site.py)
+site/dist/

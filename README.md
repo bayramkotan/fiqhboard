@@ -25,6 +25,10 @@
 </p>
 
 <p align="center">
+  <a href="https://fiqhboard.com"><b>fiqhboard.com</b></a> — compare online, nothing to install
+</p>
+
+<p align="center">
   <a href="#-why-fiqhboard">Why</a> •
   <a href="#%EF%B8%8F-the-window">The window</a> •
   <a href="#-how-a-row-is-built">How a row is built</a> •
