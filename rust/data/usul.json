@@ -1,0 +1,374 @@
+{
+ "status": "draft",
+ "title": {
+  "en": "The sources of law, school by school",
+  "tr": "Mezheplere göre hüküm kaynakları",
+  "ar": "أصول الأحكام عند المذاهب"
+ },
+ "lead": {
+  "en": "Which sources each school builds its rulings on. All four take the Qur'an, the Sunna, ijmāʿ and analogy; they part over the rest, and over how a source is weighed against another.",
+  "tr": "Her mezhebin hükümlerini hangi kaynaklara dayandırdığı. Dördü de Kur'an, Sünnet, icmâ ve kıyası alır; geri kalanında ve bir kaynağın diğerine karşı nasıl tartıldığında ayrılırlar.",
+  "ar": "على أي الأصول يبني كل مذهب أحكامه. اتفق الأربعة على الكتاب والسنة والإجماع والقياس، واختلفوا فيما سواها وفي الموازنة بينها."
+ },
+ "rows": [
+  {
+   "id": "quran",
+   "label": {
+    "en": "The Qur'an",
+    "tr": "Kur'an",
+    "ar": "القرآن الكريم"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "yes"
+    },
+    "hanbali": {
+     "use": "yes"
+    }
+   }
+  },
+  {
+   "id": "sunna",
+   "label": {
+    "en": "The Sunna",
+    "tr": "Sünnet",
+    "ar": "السنة"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes",
+     "note": {
+      "en": "A single-narrator report does not add to the plain text of the Qur'an.",
+      "tr": "Haber-i vâhid Kur'an'ın açık metnine ziyade getiremez.",
+      "ar": "لا يُزاد بخبر الواحد على نص القرآن."
+     }
+    },
+    "maliki": {
+     "use": "yes",
+     "note": {
+      "en": "Weighed against the practice of Medina.",
+      "tr": "Medine ameliyle birlikte tartılır.",
+      "ar": "يُوازن بعمل أهل المدينة."
+     }
+    },
+    "shafii": {
+     "use": "yes",
+     "note": {
+      "en": "A sound single-narrator report binds by itself — the case al-Shafi'i made in al-Risāla.",
+      "tr": "Sahih haber-i vâhid tek başına bağlayıcıdır — İmam Şâfiî'nin er-Risâle'de savunduğu gibi.",
+      "ar": "خبر الواحد الصحيح حجة بنفسه، كما قرره الشافعي في الرسالة."
+     }
+    },
+    "hanbali": {
+     "use": "yes",
+     "note": {
+      "en": "A weak report is preferred over opinion, where nothing stronger is found.",
+      "tr": "Daha güçlüsü yoksa zayıf rivayet re'ye tercih edilir.",
+      "ar": "الحديث الضعيف أحب إليه من الرأي إذا لم يوجد أقوى منه."
+     }
+    }
+   }
+  },
+  {
+   "id": "ijma",
+   "label": {
+    "en": "Ijmāʿ (consensus)",
+    "tr": "İcmâ",
+    "ar": "الإجماع"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "yes"
+    },
+    "hanbali": {
+     "use": "yes"
+    }
+   },
+   "term": "ijma"
+  },
+  {
+   "id": "qawl_sahabi",
+   "label": {
+    "en": "The view of a Companion",
+    "tr": "Sahâbî kavli",
+    "ar": "قول الصحابي"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "no",
+     "note": {
+      "en": "Not binding in the new school (al-jadīd).",
+      "tr": "Yeni mezhepte (cedîd) bağlayıcı değildir.",
+      "ar": "ليس بحجة في الجديد."
+     }
+    },
+    "hanbali": {
+     "use": "yes"
+    }
+   },
+   "term": "qawl_sahabi"
+  },
+  {
+   "id": "mursal",
+   "label": {
+    "en": "A mursal hadith",
+    "tr": "Mürsel hadis",
+    "ar": "الحديث المرسل"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "limited",
+     "note": {
+      "en": "Only with corroboration — as the mursals of Saʿīd ibn al-Musayyib.",
+      "tr": "Yalnız destekleniyorsa — Saîd b. el-Müseyyeb'in mürselleri gibi.",
+      "ar": "بشرط الاعتضاد، كمراسيل سعيد بن المسيب."
+     }
+    },
+    "hanbali": {
+     "use": "limited",
+     "note": {
+      "en": "Accepted in one report from Ahmad, and preferred over analogy.",
+      "tr": "Ahmed'den bir rivayette kabul edilir ve kıyasa tercih edilir.",
+      "ar": "مقبول في رواية عن أحمد، ومقدَّم على القياس."
+     }
+    }
+   },
+   "term": "mursal"
+  },
+  {
+   "id": "qiyas",
+   "label": {
+    "en": "Analogy (qiyās)",
+    "tr": "Kıyas",
+    "ar": "القياس"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "yes"
+    },
+    "hanbali": {
+     "use": "yes",
+     "note": {
+      "en": "Where there is no text, report or Companion's view.",
+      "tr": "Nas, rivayet ve sahâbî kavli yoksa.",
+      "ar": "عند عدم النص والأثر وقول الصحابي."
+     }
+    }
+   },
+   "term": "qiyas"
+  },
+  {
+   "id": "istihsan",
+   "label": {
+    "en": "Juristic preference (istiḥsān)",
+    "tr": "İstihsan",
+    "ar": "الاستحسان"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "no",
+     "note": {
+      "en": "Rejected: 'whoever uses istiḥsān has legislated'.",
+      "tr": "Reddedilir: \"İstihsan eden şeriat koymuş olur.\"",
+      "ar": "مردود: من استحسن فقد شرّع."
+     }
+    },
+    "hanbali": {
+     "use": "limited",
+     "note": {
+      "en": "Used in some questions.",
+      "tr": "Bazı meselelerde kullanılır.",
+      "ar": "معمول به في مسائل."
+     }
+    }
+   },
+   "term": "istihsan"
+  },
+  {
+   "id": "maslaha",
+   "label": {
+    "en": "Public interest (maṣlaḥa mursala)",
+    "tr": "Mesâlih-i mürsele",
+    "ar": "المصلحة المرسلة"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "limited",
+     "note": {
+      "en": "Reached through istiḥsān rather than as a source of its own.",
+      "tr": "Ayrı bir kaynak olarak değil, istihsan yoluyla.",
+      "ar": "يُؤخذ بها عن طريق الاستحسان لا أصلًا مستقلًا."
+     }
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "no",
+     "note": {
+      "en": "Not a source of its own; al-Ghazālī accepted it under strict conditions.",
+      "tr": "Ayrı bir kaynak değildir; Gazzâlî sıkı şartlarla kabul etti.",
+      "ar": "ليست أصلًا مستقلًا، وقبلها الغزالي بشروط."
+     }
+    },
+    "hanbali": {
+     "use": "limited"
+    }
+   },
+   "term": "maslaha"
+  },
+  {
+   "id": "urf",
+   "label": {
+    "en": "Custom (ʿurf)",
+    "tr": "Örf",
+    "ar": "العرف"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "yes"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "limited",
+     "note": {
+      "en": "Taken into account, less widely.",
+      "tr": "Dikkate alınır, daha dar biçimde.",
+      "ar": "معتبر على نطاق أضيق."
+     }
+    },
+    "hanbali": {
+     "use": "limited",
+     "note": {
+      "en": "Taken into account, less widely.",
+      "tr": "Dikkate alınır, daha dar biçimde.",
+      "ar": "معتبر على نطاق أضيق."
+     }
+    }
+   },
+   "term": "urf"
+  },
+  {
+   "id": "amal_madina",
+   "label": {
+    "en": "The practice of Medina",
+    "tr": "Medine ehlinin ameli",
+    "ar": "عمل أهل المدينة"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "no"
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "no"
+    },
+    "hanbali": {
+     "use": "no"
+    }
+   },
+   "term": "amal_madina"
+  },
+  {
+   "id": "istishab",
+   "label": {
+    "en": "Presumption of continuity (istiṣḥāb)",
+    "tr": "İstishâb",
+    "ar": "الاستصحاب"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "limited",
+     "note": {
+      "en": "To defend what is, not to establish something new.",
+      "tr": "Var olanı korumak için, yeni bir şey ispat etmek için değil.",
+      "ar": "حجة للدفع لا للإثبات."
+     }
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "yes"
+    },
+    "hanbali": {
+     "use": "yes"
+    }
+   },
+   "term": "istishab"
+  },
+  {
+   "id": "sadd_dharai",
+   "label": {
+    "en": "Blocking the means (sadd al-dharāʾiʿ)",
+    "tr": "Sedd-i zerâi",
+    "ar": "سد الذرائع"
+   },
+   "positions": {
+    "hanafi": {
+     "use": "limited",
+     "note": {
+      "en": "Not as a source of its own.",
+      "tr": "Ayrı bir kaynak olarak değil.",
+      "ar": "لا أصلًا مستقلًا."
+     }
+    },
+    "maliki": {
+     "use": "yes"
+    },
+    "shafii": {
+     "use": "limited",
+     "note": {
+      "en": "Not as a source of its own.",
+      "tr": "Ayrı bir kaynak olarak değil.",
+      "ar": "لا أصلًا مستقلًا."
+     }
+    },
+    "hanbali": {
+     "use": "yes"
+    }
+   },
+   "term": "sadd_dharai"
+  }
+ ]
+}

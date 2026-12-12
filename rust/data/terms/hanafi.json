@@ -1,0 +1,61 @@
+{
+ "school": "hanafi",
+ "terms": [
+  {
+   "id": "fard",
+   "def": {
+    "en": "What is established by decisive evidence (a text certain in transmission and in meaning). Leaving it invalidates the act; denying it is disbelief.",
+    "tr": "Kesin delille (sübûtu ve delâleti kat'î nasla) sabit olan. Terki ibadeti geçersiz kılar; inkârı küfürdür.",
+    "ar": "ما ثبت بدليل قطعي الثبوت والدلالة، يبطل العمل بتركه، ويكفر جاحده."
+   }
+  },
+  {
+   "id": "wajib",
+   "def": {
+    "en": "What is established by evidence that is not decisive. Leaving it is sinful but does not invalidate the act; in prayer an omission by forgetfulness is made up by the prostration of forgetfulness.",
+    "tr": "Kesin olmayan delille sabit olan. Terki günahtır ama ibadeti geçersiz kılmaz; namazda unutarak terk edilirse sehiv secdesiyle telafi edilir.",
+    "ar": "ما ثبت بدليل ظني، يأثم تاركه ولا يبطل العمل بتركه، ويُجبر في الصلاة إن تُرك سهوًا بسجود السهو."
+   }
+  },
+  {
+   "id": "sunna",
+   "def": {
+    "en": "A practice of the Prophet ﷺ: the emphasised sunna (muʾakkada), which he kept to, and the unemphasised (ghayr muʾakkada). Leaving it does not invalidate the act.",
+    "tr": "Peygamber'in ﷺ uygulaması: devam ettiği müekked sünnet ve gayr-i müekked sünnet. Terki ibadeti geçersiz kılmaz.",
+    "ar": "ما واظب عليه النبي ﷺ، وهي مؤكدة وغير مؤكدة، ولا يبطل العمل بتركها."
+   }
+  },
+  {
+   "id": "shart",
+   "def": {
+    "en": "A condition outside the act on which its validity depends. The intention is a sunna in wudu but a condition in tayammum, because earth does not purify by itself.",
+    "tr": "İbadetin dışında olup sıhhati ona bağlı olan şart. Niyet abdestte sünnet, teyemmümde ise şarttır; çünkü toprak kendiliğinden temizlemez.",
+    "ar": "ما تتوقف عليه صحة العبادة وهو خارج عنها. والنية سنة في الوضوء شرط في التيمم، لأن التراب ليس مطهِّرًا بنفسه."
+   }
+  },
+  {
+   "id": "istihsan",
+   "def": {
+    "en": "A source of the school: Abu Hanifa's companions report he used it often, by text, consensus, necessity or a hidden analogy.",
+    "tr": "Mezhebin delillerinden: Ebû Hanîfe'nin onu nas, icmâ, zaruret ya da gizli kıyasla sıkça kullandığı nakledilir.",
+    "ar": "من أصول المذهب، وكان أبو حنيفة كثير الاستحسان بالنص والإجماع والضرورة والقياس الخفي."
+   }
+  },
+  {
+   "id": "zahir_riwaya",
+   "def": {
+    "en": "The school gives fatwa by the zāhir al-riwāya unless its authorities chose otherwise (al-muftā bihi).",
+    "tr": "Mezhep, otoriteleri başkasını seçmedikçe (müftâ bih) zâhirü'r-rivâye ile fetva verir.",
+    "ar": "الفتوى على ظاهر الرواية ما لم يصحح المشايخ غيرها (المفتى به)."
+   }
+  },
+  {
+   "id": "makruh",
+   "def": {
+    "en": "Two ranks: disliked to the point of prohibition (taḥrīman), the counterpart of wājib — sinful, though less than the forbidden; and mildly disliked (tanzīhan), nearer to the permitted.",
+    "tr": "İki derece: tahrîmen mekruh, vâcibin karşılığı — haramdan hafif de olsa günahtır; tenzîhen mekruh, mubaha daha yakın.",
+    "ar": "قسمان: مكروه تحريمًا، يقابل الواجب، ويأثم فاعله دون إثم الحرام؛ ومكروه تنزيهًا، وهو إلى الحِلّ أقرب."
+   }
+  }
+ ]
+}

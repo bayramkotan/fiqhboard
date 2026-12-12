@@ -1,0 +1,28 @@
+[package]
+name = "fiqhboard"
+version = "0.0.5"
+edition = "2021"
+rust-version = "1.70"
+description = "Comparative fiqh of the four Sunni schools: one question per row, each school in its own terms, every position with its source and evidence (the fiqhboard data, and the fiqhboard-rs command)"
+license = "MIT"
+authors = ["Kotan Tech"]
+repository = "https://github.com/bayramkotan/fiqhboard"
+homepage = "https://github.com/bayramkotan/fiqhboard"
+documentation = "https://docs.rs/fiqhboard"
+readme = "README.md"
+keywords = ["fiqh", "islam", "madhhab", "comparative", "sharia"]
+categories = ["command-line-utilities", "text-processing"]
+include = ["src/**", "data/**", "build.rs", "README.md", "LICENSE", "Cargo.toml"]
+
+[lib]
+name = "fiqhboard"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fiqhboard-rs"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+unicode-normalization = "0.1"

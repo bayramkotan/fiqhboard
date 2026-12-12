@@ -29,3 +29,6 @@ Thumbs.db
 
 # desktop builds
 dist-app/
+
+# the Rust crate's build
+rust/target/

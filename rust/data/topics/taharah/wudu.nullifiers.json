@@ -1,0 +1,626 @@
+{
+ "id": "wudu.nullifiers",
+ "path": {
+  "en": [
+   "Purity",
+   "Wudu"
+  ],
+  "tr": [
+   "Taharet",
+   "Abdest"
+  ],
+  "ar": [
+   "الطهارة",
+   "الوضوء"
+  ]
+ },
+ "title": {
+  "en": "What nullifies wudu",
+  "tr": "Abdesti bozanlar",
+  "ar": "نواقض الوضوء"
+ },
+ "lead": {
+  "en": "All four schools agree that what leaves the two private passages nullifies wudu. These rows are where they part.",
+  "tr": "Dört mezhep de iki yoldan çıkanın abdesti bozduğunda birleşir. Bu satırlar ayrıldıkları yerlerdir.",
+  "ar": "اتفقت المذاهب الأربعة على أن الخارج من السبيلين ينقض الوضوء، وهذه مواضع خلافها."
+ },
+ "questions": [
+  {
+   "id": "passages",
+   "text": {
+    "en": "Does what leaves the front or back passage nullify wudu?",
+    "tr": "Ön veya arka yoldan çıkan şey abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ الخارجُ من السبيلين؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "umda"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sleep",
+   "text": {
+    "en": "Does deep sleep, lying on one's side, nullify wudu?",
+    "tr": "Yan yatarak derin uyumak abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ النومُ المستغرق مضطجعًا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "note": {
+      "en": "Sleep breaks wudu unless one sits firmly seated on the ground.",
+      "tr": "Oturağı yere sağlam yerleşmiş olarak oturan hariç uyku abdesti bozar.",
+      "ar": "ينقض النوم إلا نوم ممكِّنٍ مقعدَه من الأرض."
+     },
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "umda"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "touch_woman",
+   "text": {
+    "en": "Does a man touching a woman who is not a close relative (skin on skin) nullify wudu?",
+    "tr": "Erkeğin mahremi olmayan bir kadına (ten tene) dokunması abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ لمسُ الرجل المرأةَ الأجنبية بلا حائل؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "desire",
+     "label": {
+      "en": "nullifies with desire",
+      "tr": "şehvetle bozar",
+      "ar": "ينقض بشهوة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "quran:4:43"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "desire",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "note": {
+      "en": "When pleasure is intended or felt.",
+      "tr": "Lezzet kastedilir ya da duyulursa.",
+      "ar": "إن قصد اللذة أو وجدها."
+     },
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "desire",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "blood",
+   "text": {
+    "en": "Does blood flowing from a wound nullify wudu?",
+    "tr": "Yaradan akan kan abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ الدمُ السائل من جرح؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "flows",
+     "label": {
+      "en": "nullifies if it flows",
+      "tr": "akarsa bozar",
+      "ar": "ينقض إن سال"
+     }
+    },
+    {
+     "id": "much",
+     "label": {
+      "en": "nullifies if excessive",
+      "tr": "çoksa bozar",
+      "ar": "ينقض إن فحش"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "flows",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "note": {
+      "en": "When it flows beyond the place it came out of.",
+      "tr": "Çıktığı yerden taşıp akarsa.",
+      "ar": "إذا سال إلى موضع يلحقه حكم التطهير."
+     },
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "much",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "laugh",
+   "text": {
+    "en": "Does laughing aloud during prayer nullify wudu?",
+    "tr": "Namazda kahkahayla gülmek abdesti bozar mı?",
+    "ar": "هل تنقض القهقهةُ في الصلاة الوضوءَ؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "note": {
+      "en": "For an adult, in a prayer with bowing and prostration.",
+      "tr": "Ergen kişi için, rükû ve secdeli namazda.",
+      "ar": "من البالغ في صلاة ذات ركوع وسجود."
+     },
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "note": {
+      "en": "The prayer is broken; the wudu is not.",
+      "tr": "Namaz bozulur, abdest bozulmaz.",
+      "ar": "تبطل الصلاة دون الوضوء."
+     },
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "touch_private",
+   "text": {
+    "en": "Does touching one's private part with the hand nullify wudu?",
+    "tr": "Elle tenasül uzvuna dokunmak abdesti bozar mı?",
+    "ar": "هل ينقض الوضوءَ مسُّ الذكر باليد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "abudawud:181",
+    "abudawud:182"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "note": {
+      "en": "With the palm or the inside of the fingers.",
+      "tr": "Avuç içi ya da parmakların iç yüzüyle.",
+      "ar": "ببطن الكف أو بطن الأصابع."
+     },
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "note": {
+      "en": "With the inside of the palm.",
+      "tr": "Avuç içiyle.",
+      "ar": "ببطن الكف."
+     },
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "camel",
+   "text": {
+    "en": "Does eating camel meat nullify wudu?",
+    "tr": "Deve eti yemek abdesti bozar mı?",
+    "ar": "هل ينقض أكلُ لحم الإبل الوضوءَ؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "does not nullify",
+      "tr": "bozmaz",
+      "ar": "لا ينقض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "nullifies",
+      "tr": "bozar",
+      "ar": "ينقض"
+     }
+    }
+   ],
+   "terms": [
+    "naqid"
+   ],
+   "evidence": [
+    "muslim:360"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "status": "draft",
+     "note": {
+      "en": "al-Nawawi held the opposite view to be stronger in evidence, while recording the school's position.",
+      "tr": "Nevevî mezhebin görüşünü kaydetmekle birlikte karşı görüşün delilce daha güçlü olduğunu söyler.",
+      "ar": "واختار النووي من جهة الدليل النقضَ مع نقله المذهب."
+     },
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

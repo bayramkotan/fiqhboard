@@ -2,6 +2,14 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.5] — 2026-12-12
+
+fiqhboard in Rust: the crate `fiqhboard` on crates.io, with the same version number and the same data as PyPI and npm.
+
+- **The data as a library**: `fiqhboard::Data::bundled()` — the schools, every topic and question with each school's answer, its own term, its basis and its source, the glossary with the schools' own definitions, the works, the evidence and the usul table — compiled in, no file needed at run time; `Data::from_dir` reads a fiqhboard-data folder. Agreement, the groups of schools, the school that stands alone, pairwise statistics, citations, and search with the Python core's folding rules (النية finds النِّيَّة, wajib finds wājib).
+- **`fiqhboard-rs`** (`cargo install fiqhboard`): `topics`, `topic TOPIC [QUESTION] [--agree|--differ]`, `term [WORD]`, `search WORDS`, `stats`, `schools`, with `--lang en|tr|ar`, `--json` and `--data FOLDER` — the same answers as `fqb`.
+- **One release for all three**: `tools/sync_crate.py` copies the data, LICENSE and README into `rust/`; `tools/bump_version.py` sets the crate's version (Cargo.toml, Cargo.lock, the crates.io badge); `tools/release_check.py` refuses a tag whose crate is out of step; the release workflow runs the crate's tests on bayramkotan and on the Kotan Tech mirror alike. The crate is published from bayramkotan, like PyPI and npm.
+
 ## [0.0.4] — 2026-12-12
 
 Nothing lost, nothing that crashes: an audit of the whole application, every finding shown by running it first — and decision diagrams as pictures.

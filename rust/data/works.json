@@ -1,0 +1,101 @@
+[
+ {
+  "id": "quduri",
+  "school": "hanafi",
+  "title": "al-Mukhtaṣar",
+  "title_ar": "المختصر",
+  "author": "al-Qudūrī",
+  "author_ar": "القدوري",
+  "died": 428
+ },
+ {
+  "id": "hidaya",
+  "school": "hanafi",
+  "title": "al-Hidāya",
+  "title_ar": "الهداية",
+  "author": "al-Marghīnānī",
+  "author_ar": "المرغيناني",
+  "died": 593
+ },
+ {
+  "id": "radd",
+  "school": "hanafi",
+  "title": "Radd al-Muḥtār",
+  "title_ar": "رد المحتار",
+  "author": "Ibn ʿĀbidīn",
+  "author_ar": "ابن عابدين",
+  "died": 1252
+ },
+ {
+  "id": "khalil",
+  "school": "maliki",
+  "title": "al-Mukhtaṣar",
+  "title_ar": "المختصر",
+  "author": "Khalīl ibn Isḥāq",
+  "author_ar": "خليل بن إسحاق",
+  "died": 776
+ },
+ {
+  "id": "sharh_kabir",
+  "school": "maliki",
+  "title": "al-Sharḥ al-Kabīr",
+  "title_ar": "الشرح الكبير",
+  "author": "al-Dardīr",
+  "author_ar": "الدردير",
+  "died": 1201
+ },
+ {
+  "id": "minhaj",
+  "school": "shafii",
+  "title": "Minhāj al-Ṭālibīn",
+  "title_ar": "منهاج الطالبين",
+  "author": "al-Nawawī",
+  "author_ar": "النووي",
+  "died": 676
+ },
+ {
+  "id": "tuhfa",
+  "school": "shafii",
+  "title": "Tuḥfat al-Muḥtāj",
+  "title_ar": "تحفة المحتاج",
+  "author": "Ibn Ḥajar al-Haytamī",
+  "author_ar": "ابن حجر الهيتمي",
+  "died": 974
+ },
+ {
+  "id": "umda",
+  "school": "hanbali",
+  "title": "ʿUmdat al-Fiqh",
+  "title_ar": "عمدة الفقه",
+  "author": "Ibn Qudāma",
+  "author_ar": "ابن قدامة",
+  "died": 620
+ },
+ {
+  "id": "kashshaf",
+  "school": "hanbali",
+  "title": "Kashshāf al-Qināʿ",
+  "title_ar": "كشاف القناع",
+  "author": "al-Buhūtī",
+  "author_ar": "البهوتي",
+  "died": 1051
+ },
+ {
+  "id": "bidaya",
+  "school": null,
+  "title": "Bidāyat al-Mujtahid",
+  "title_ar": "بداية المجتهد",
+  "author": "Ibn Rushd",
+  "author_ar": "ابن رشد",
+  "died": 595
+ },
+ {
+  "id": "mughni",
+  "school": null,
+  "title": "al-Mughnī",
+  "title_ar": "المغني",
+  "author": "Ibn Qudāma",
+  "author_ar": "ابن قدامة",
+  "died": 620
+ }
+]

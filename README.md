@@ -11,12 +11,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.4-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.5-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.4-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.5-14304F?style=for-the-badge&logo=npm" alt="npm">
+  </a>
+  <a href="https://crates.io/crates/fiqhboard">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.5-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -35,7 +38,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.4).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
+> **Pre-alpha (0.0.5).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
 
 ---
 
@@ -133,6 +136,15 @@ On Linux distributions that protect the system Python (Arch, CachyOS, Debian, Ub
 
 **Portable applications** — nothing to install — are on the [latest release](https://github.com/bayramkotan/fiqhboard/releases/latest): `fiqhboard-…-windows-portable.exe`, `fiqhboard-…-linux-x86_64.AppImage`, `fiqhboard-…-macos-arm64.zip` and `…-macos-x86_64.zip`. A folder named `fiqhboard-portable` beside the file keeps the settings and saved questions there.
 
+**Rust** — the same data as a crate, and the `fiqhboard-rs` command:
+
+```bash
+cargo install fiqhboard          # fiqhboard-rs topics · topic wudu.obligatory niyya · search النية · stats · schools
+cargo add fiqhboard              # fiqhboard::Data::bundled() in your own program
+```
+
+`fiqhboard-rs` reads what `fqb` reads (`--lang en|tr|ar`, `--json`, `--data FOLDER`); the data is compiled in and checked by fiqhboard's validator before every release.
+
 ## ⌨️ Command line
 
 Everything the window shows, the command line shows too — from the same core, without loading Qt, so it runs over SSH and in scripts.
@@ -179,6 +191,7 @@ niyya: Is wudu valid without an intention?   (they differ)
 - [x] **0.0.2** — decision diagrams (the prostration of forgetfulness), portable applications, tayammum, the method terms, export to PNG, another data folder, the SQLite file, `fqb doctor` / `update`
 - [x] **0.0.3** — the four schools and their sources of law, the prayer (standing and recitation), Preferences, Check for updates
 - [x] **0.0.4** — an audit of the whole application (saved questions never lost, the validator always answers, honest exports), decision diagrams as PNG / PDF
+- [x] **0.0.5** — the Rust crate on crates.io: the data compiled in, search, statistics, the schools, and the `fiqhboard-rs` command
 - [ ] The data repository (`tools/build_data_repo.py` writes it); every cell sourced to volume and page
 - [ ] Purity (*ṭahāra*) and prayer (*ṣalāt*) in full; more decision diagrams
 

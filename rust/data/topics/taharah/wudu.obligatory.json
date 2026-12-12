@@ -1,0 +1,668 @@
+{
+ "id": "wudu.obligatory",
+ "path": {
+  "en": [
+   "Purity",
+   "Wudu"
+  ],
+  "tr": [
+   "Taharet",
+   "Abdest"
+  ],
+  "ar": [
+   "الطهارة",
+   "الوضوء"
+  ]
+ },
+ "title": {
+  "en": "The obligatory acts of wudu",
+  "tr": "Abdestin farzları",
+  "ar": "فرائض الوضوء"
+ },
+ "lead": {
+  "en": "Which acts, left out, leave the wudu invalid? The verse names four limbs; the schools differ on what else belongs to wudu and in what words.",
+  "tr": "Hangi fiiller terk edilirse abdest geçersiz olur? Ayet dört uzvu sayar; mezhepler başka nelerin abdeste ait olduğunda ve bunu hangi terimle söylediklerinde ayrılır.",
+  "ar": "ما الذي لا يصح الوضوء بتركه؟ ذكرت الآية أربعة أعضاء، واختلفت المذاهب فيما سواها وفي اصطلاحها."
+ },
+ "questions": [
+  {
+   "id": "face",
+   "text": {
+    "en": "Is wudu valid if the face is not washed?",
+    "tr": "Yüz yıkanmazsa abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا غسل الوجه؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "umda"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "niyya",
+   "text": {
+    "en": "Is wudu valid without an intention?",
+    "tr": "Niyetsiz alınan abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا نية؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "niyya",
+    "sunna",
+    "fard",
+    "shart"
+   ],
+   "evidence": [
+    "bukhari:1",
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "note": {
+      "en": "Intention is a sunna of wudu: wudu without it removes ritual impurity, though it is not rewarded as worship.",
+      "tr": "Niyet abdestin sünnetidir: niyetsiz abdest hadesi giderir, fakat ibadet sevabı kazandırmaz.",
+      "ar": "النية سنة في الوضوء، فيرتفع الحدث بدونها وإن لم يكن قربة."
+     },
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "shart",
+     "basis": "madhhab",
+     "status": "draft",
+     "note": {
+      "en": "Intention is a condition (sharṭ) of purification, not one of its obligatory acts.",
+      "tr": "Niyet taharetin şartıdır, farzlarından biri değildir.",
+      "ar": "النية شرط لصحة الطهارة، لا فرض من فروضها."
+     },
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "tartib",
+   "text": {
+    "en": "Is wudu valid if the limbs are washed out of order?",
+    "tr": "Uzuvlar sırasız yıkanırsa abdest geçerli midir?",
+    "ar": "هل يصح الوضوء إذا غُسلت الأعضاء بغير ترتيب؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "tartib",
+    "sunna",
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "umda"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "muwalat",
+   "text": {
+    "en": "Is wudu valid with a long pause between the limbs?",
+    "tr": "Uzuvlar arasında uzun ara verilirse abdest geçerli midir?",
+    "ar": "هل يصح الوضوء مع تفريق طويل بين الأعضاء؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid_deliberate",
+     "label": {
+      "en": "invalid if deliberate",
+      "tr": "kasıtlıysa geçersiz",
+      "ar": "لا يصح مع العمد"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "muwalat",
+    "sunna",
+    "fard",
+    "wajib"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid_deliberate",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "draft",
+     "note": {
+      "en": "Continuity (fawr) is obligatory for one who remembers and is able; a pause from forgetfulness does not void the wudu.",
+      "tr": "Fevr, hatırlayan ve gücü yetene farzdır; unutarak verilen ara abdesti bozmaz.",
+      "ar": "الفور فرض مع الذكر والقدرة، ويسقط مع النسيان والعجز."
+     },
+     "sources": [
+      {
+       "work": "sharh_kabir"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ],
+     "other_views": [
+      {
+       "answer": "invalid",
+       "term": "wajib",
+       "basis": "qadim",
+       "sources": [
+        {
+         "work": "minhaj"
+        }
+       ],
+       "note": {
+        "en": "In the old school (al-qadīm), continuity is required.",
+        "tr": "Kadîm görüşte muvâlât gereklidir.",
+        "ar": "وفي القديم: تجب الموالاة."
+       }
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mash",
+   "text": {
+    "en": "How much of the head must be wiped?",
+    "tr": "Başın ne kadarı meshedilmelidir?",
+    "ar": "ما القدر الواجب مسحه من الرأس؟"
+   },
+   "answers": [
+    {
+     "id": "part",
+     "label": {
+      "en": "any part",
+      "tr": "bir kısmı",
+      "ar": "بعضه"
+     }
+    },
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter",
+      "tr": "dörtte biri",
+      "ar": "ربعه"
+     }
+    },
+    {
+     "id": "whole",
+     "label": {
+      "en": "the whole head",
+      "tr": "tamamı",
+      "ar": "جميعه"
+     }
+    }
+   ],
+   "terms": [
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "quarter",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "hidaya"
+      }
+     ],
+     "other_views": [
+      {
+       "answer": "part",
+       "term": "fard",
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "hidaya"
+        }
+       ],
+       "note": {
+        "en": "A report: the width of three fingers.",
+        "tr": "Bir rivayet: üç parmak miktarı.",
+        "ar": "وفي رواية: قدر ثلاثة أصابع."
+       }
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "whole",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "part",
+     "term": "fard",
+     "basis": "asahh",
+     "status": "draft",
+     "note": {
+      "en": "Whatever is called wiping, even a single hair within the bounds of the head.",
+      "tr": "Mesh denebilecek her miktar, başın sınırı içindeki tek bir kıl bile.",
+      "ar": "ما ينطلق عليه اسم المسح ولو بعض شعرة في حد الرأس."
+     },
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "whole",
+     "term": "fard",
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   },
+   "ordered": true
+  },
+  {
+   "id": "dalk",
+   "text": {
+    "en": "Is wudu valid without rubbing the washed limbs?",
+    "tr": "Yıkanan uzuvlar ovulmadan abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا دلك؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "dalk",
+    "sunna",
+    "fard"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "radd"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": "fard",
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "tuhfa"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "madhhab",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "kashshaf"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "madmada",
+   "text": {
+    "en": "Is wudu valid without rinsing the mouth and the nose?",
+    "tr": "Ağza ve buruna su verilmeden abdest geçerli midir?",
+    "ar": "هل يصح الوضوء بلا مضمضة ولا استنشاق؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerli",
+      "ar": "يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersiz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [
+    "sunna",
+    "wajib"
+   ],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "status": "draft",
+     "note": {
+      "en": "A sunna in wudu; in the ritual bath (ghusl) both are obligatory.",
+      "tr": "Abdestte sünnettir; gusülde ikisi de farzdır.",
+      "ar": "سنة في الوضوء، فرض في الغسل."
+     },
+     "sources": [
+      {
+       "work": "quduri"
+      }
+     ]
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "mashhur",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "khalil"
+      }
+     ]
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": "sunna",
+     "basis": "asahh",
+     "status": "draft",
+     "sources": [
+      {
+       "work": "minhaj"
+      }
+     ]
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": "wajib",
+     "basis": "madhhab",
+     "status": "draft",
+     "note": {
+      "en": "Mouth and nose are part of the face, so they are washed with it.",
+      "tr": "Ağız ve burun yüzden sayılır, onunla birlikte yıkanır.",
+      "ar": "الفم والأنف من الوجه، فيجبان بوجوب غسله."
+     },
+     "sources": [
+      {
+       "work": "umda"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

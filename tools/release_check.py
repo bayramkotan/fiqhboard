@@ -2,8 +2,9 @@
 
     python tools/release_check.py v0.1.1 [--notes release-notes.md]
 
-Checks the tag against src/fiqhboard/__init__.py, js/package.json and js/index.js, and the README's status line
-and badges; that js/README.md is what README.md gives; that CHANGELOG.md has a section for the version; that the
+Checks the tag against src/fiqhboard/__init__.py, js/package.json, js/index.js, rust/Cargo.toml and rust/Cargo.lock,
+and the README's status line and badges; that js/README.md is what README.md gives; that rust/ (its data, LICENSE
+and README) is what the Python package gives; that CHANGELOG.md has a section for the version; that the
 bundled data passes the validator and the interface is fully translated. With --notes, writes the GitHub Release
 text from that section. Used by .github/workflows/publish.yml; run it locally before tagging.
 """
@@ -45,21 +46,28 @@ def main() -> None:
         "src/fiqhboard/__init__.py": re.search(r'__version__ = "([^"]+)"', (ROOT / "src/fiqhboard/__init__.py").read_text()).group(1),
         "js/package.json": json.loads((ROOT / "js/package.json").read_text())["version"],
         "js/index.js": re.search(r'version = "([^"]+)"', (ROOT / "js/index.js").read_text()).group(1),
+        "rust/Cargo.toml": re.search(r'(?m)^version = "([^"]+)"', (ROOT / "rust/Cargo.toml").read_text()).group(1),
+        "rust/Cargo.lock": re.search(r'name = "fiqhboard"\nversion = "([^"]+)"',
+                                     (ROOT / "rust/Cargo.lock").read_text()).group(1),
     }
     differing = {k: v for k, v in found.items() if v != version}
     if differing:
         fail("versions differ: " + ", ".join(f"{k} {v}" for k, v in found.items()))
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for label, pattern in (("README status line", r"Pre-alpha \(([^)]+)\)"), ("PyPI badge", r"badge/PyPI-v([0-9.]+)-"),
-                           ("npm badge", r"badge/npm-v([0-9.]+)-")):
+                           ("npm badge", r"badge/npm-v([0-9.]+)-"), ("crates.io badge", r"badge/crates\.io-v([0-9.]+)-")):
         m = re.search(pattern, readme)
         if not m or m.group(1) != version:
             fail(f"{label} says {m.group(1) if m else 'nothing'}, not {version} — run  python tools/bump_version.py {version}")
-    print(f"one version everywhere: {version} (code, npm files, README status line and badges)")
+    print(f"one version everywhere: {version} (code, npm files, the crate, README status line and badges)")
     synced = subprocess.run([sys.executable, str(ROOT / "tools/sync_readme.py"), "--check"], capture_output=True, text=True)
     if synced.returncode != 0:
         fail("js/README.md is not in step with README.md — run  python tools/sync_readme.py  and commit")
     print(synced.stdout.strip())
+    crate = subprocess.run([sys.executable, str(ROOT / "tools/sync_crate.py"), "--check"], capture_output=True, text=True)
+    if crate.returncode != 0:
+        fail(crate.stderr.strip() or crate.stdout.strip())
+    print(crate.stdout.strip())
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     m = re.search(rf"^## \[{re.escape(version)}\][^\n]*\n(.*?)(?=^## \[|\Z)", changelog, re.S | re.M)
     if not m or not m.group(1).strip():

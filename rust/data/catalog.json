@@ -1,0 +1,198 @@
+{
+ "format": 1,
+ "status": "draft",
+ "note": {
+  "en": "Pilot data to shape the interface. Every position is a draft: the works are named, the volume and page are not yet checked. Do not cite.",
+  "tr": "Arayüzü şekillendirmek için pilot veri. Her görüş taslaktır: eser adı verildi, cilt ve sayfa henüz doğrulanmadı. Kaynak olarak kullanmayın.",
+  "ar": "بيانات تجريبية لتشكيل الواجهة. كل قول هنا مسوَّدة: ذُكر الكتاب ولم يُتحقَّق بعدُ من الجزء والصفحة. لا يُعتمد عليها."
+ },
+ "schools": [
+  {
+   "id": "hanafi",
+   "name": {
+    "en": "Hanafi",
+    "tr": "Hanefî",
+    "ar": "الحنفية"
+   },
+   "eponym": {
+    "en": "Abu Hanifa (d. 150)",
+    "tr": "Ebû Hanîfe (ö. 150)",
+    "ar": "أبو حنيفة (ت ١٥٠)"
+   },
+   "founder": {
+    "en": "Imam Abū Ḥanīfa al-Nuʿmān ibn Thābit",
+    "tr": "İmam-ı Âzam Ebû Hanîfe Nu'mân b. Sâbit",
+    "ar": "الإمام أبو حنيفة النعمان بن ثابت"
+   },
+   "born": 80,
+   "died": 150,
+   "city": {
+    "en": "Kufa",
+    "tr": "Kûfe",
+    "ar": "الكوفة"
+   },
+   "students": {
+    "en": "Imam Abū Yūsuf (d. 182), Imam Muḥammad al-Shaybānī (d. 189), Zufar ibn al-Hudhayl (d. 158)",
+    "tr": "İmam Ebû Yûsuf (ö. 182), İmam Muhammed eş-Şeybânî (ö. 189), Züfer b. Hüzeyl (ö. 158)",
+    "ar": "الإمام أبو يوسف (ت ١٨٢)، الإمام محمد بن الحسن الشيباني (ت ١٨٩)، زفر بن الهذيل (ت ١٥٨)"
+   },
+   "regions": {
+    "en": "Turkey, the Balkans, Central Asia, South Asia, much of Iraq and the Levant",
+    "tr": "Türkiye, Balkanlar, Orta Asya, Güney Asya, Irak ve Şam'ın büyük kısmı",
+    "ar": "تركيا والبلقان وآسيا الوسطى وجنوب آسيا وكثير من العراق والشام"
+   }
+  },
+  {
+   "id": "maliki",
+   "name": {
+    "en": "Maliki",
+    "tr": "Mâlikî",
+    "ar": "المالكية"
+   },
+   "eponym": {
+    "en": "Malik ibn Anas (d. 179)",
+    "tr": "Mâlik b. Enes (ö. 179)",
+    "ar": "مالك بن أنس (ت ١٧٩)"
+   },
+   "founder": {
+    "en": "Imam Mālik ibn Anas al-Aṣbaḥī, the Imam of Medina",
+    "tr": "Medine imamı İmam Mâlik b. Enes el-Asbahî",
+    "ar": "إمام دار الهجرة مالك بن أنس الأصبحي"
+   },
+   "born": 93,
+   "died": 179,
+   "city": {
+    "en": "Medina",
+    "tr": "Medine",
+    "ar": "المدينة المنورة"
+   },
+   "students": {
+    "en": "ʿAbd al-Raḥmān ibn al-Qāsim (d. 191), ʿAbd Allāh ibn Wahb (d. 197), Ashhab (d. 204); Saḥnūn (d. 240) gathered the Mudawwana",
+    "tr": "Abdurrahman b. Kâsım (ö. 191), Abdullah b. Vehb (ö. 197), Eşheb (ö. 204); Sahnûn (ö. 240) Müdevvene'yi derledi",
+    "ar": "عبد الرحمن بن القاسم (ت ١٩١)، عبد الله بن وهب (ت ١٩٧)، أشهب (ت ٢٠٤)؛ وجمع سحنون (ت ٢٤٠) المدونة"
+   },
+   "regions": {
+    "en": "North and West Africa, Upper Egypt, Sudan, parts of the Gulf",
+    "tr": "Kuzey ve Batı Afrika, Yukarı Mısır, Sudan, Körfez'in bir kısmı",
+    "ar": "شمال أفريقيا وغربها وصعيد مصر والسودان وبعض الخليج"
+   }
+  },
+  {
+   "id": "shafii",
+   "name": {
+    "en": "Shafi'i",
+    "tr": "Şâfiî",
+    "ar": "الشافعية"
+   },
+   "eponym": {
+    "en": "al-Shafi'i (d. 204)",
+    "tr": "İmam Şâfiî (ö. 204)",
+    "ar": "الشافعي (ت ٢٠٤)"
+   },
+   "founder": {
+    "en": "Imam Muḥammad ibn Idrīs al-Shāfiʿī",
+    "tr": "İmam Muhammed b. İdrîs eş-Şâfiî",
+    "ar": "الإمام محمد بن إدريس الشافعي"
+   },
+   "born": 150,
+   "died": 204,
+   "city": {
+    "en": "Gaza; Mecca, Baghdad and Cairo",
+    "tr": "Gazze; Mekke, Bağdat ve Kahire",
+    "ar": "غزة؛ ثم مكة وبغداد ومصر"
+   },
+   "students": {
+    "en": "Yūsuf al-Buwayṭī (d. 231), Ismāʿīl al-Muzanī (d. 264), al-Rabīʿ ibn Sulaymān al-Murādī (d. 270)",
+    "tr": "Yûsuf el-Büveytî (ö. 231), İsmâil el-Müzenî (ö. 264), Rebî' b. Süleymân el-Murâdî (ö. 270)",
+    "ar": "يوسف البويطي (ت ٢٣١)، إسماعيل المزني (ت ٢٦٤)، الربيع بن سليمان المرادي (ت ٢٧٠)"
+   },
+   "regions": {
+    "en": "Egypt, Yemen, East Africa, Southeast Asia, the Kurdish lands, Dagestan",
+    "tr": "Mısır, Yemen, Doğu Afrika, Güneydoğu Asya, Kürt bölgeleri, Dağıstan",
+    "ar": "مصر واليمن وشرق أفريقيا وجنوب شرق آسيا وبلاد الأكراد وداغستان"
+   }
+  },
+  {
+   "id": "hanbali",
+   "name": {
+    "en": "Hanbali",
+    "tr": "Hanbelî",
+    "ar": "الحنابلة"
+   },
+   "eponym": {
+    "en": "Ahmad ibn Hanbal (d. 241)",
+    "tr": "Ahmed b. Hanbel (ö. 241)",
+    "ar": "أحمد بن حنبل (ت ٢٤١)"
+   },
+   "founder": {
+    "en": "Imam Aḥmad ibn Muḥammad ibn Ḥanbal al-Shaybānī",
+    "tr": "İmam Ahmed b. Muhammed b. Hanbel eş-Şeybânî",
+    "ar": "الإمام أحمد بن محمد بن حنبل الشيباني"
+   },
+   "born": 164,
+   "died": 241,
+   "city": {
+    "en": "Baghdad",
+    "tr": "Bağdat",
+    "ar": "بغداد"
+   },
+   "students": {
+    "en": "His sons Ṣāliḥ (d. 266) and ʿAbd Allāh (d. 290); Abū Bakr al-Khallāl (d. 311) gathered his answers",
+    "tr": "Oğulları Sâlih (ö. 266) ve Abdullah (ö. 290); Ebû Bekir el-Hallâl (ö. 311) cevaplarını derledi",
+    "ar": "ابناه صالح (ت ٢٦٦) وعبد الله (ت ٢٩٠)؛ وجمع أبو بكر الخلال (ت ٣١١) مسائله"
+   },
+   "regions": {
+    "en": "Saudi Arabia, Qatar, parts of the Gulf and the Levant",
+    "tr": "Suudi Arabistan, Katar, Körfez ve Şam'ın bir kısmı",
+    "ar": "السعودية وقطر وبعض الخليج والشام"
+   }
+  }
+ ],
+ "bases": {
+  "mufta_bihi": {
+   "latin": "al-muftā bihi",
+   "ar": "المفتى به",
+   "school": "hanafi",
+   "relied": true
+  },
+  "mashhur": {
+   "latin": "al-mashhūr",
+   "ar": "المشهور",
+   "school": "maliki",
+   "relied": true
+  },
+  "asahh": {
+   "latin": "al-aṣaḥḥ",
+   "ar": "الأصح",
+   "school": "shafii",
+   "relied": true
+  },
+  "madhhab": {
+   "latin": "al-madhhab",
+   "ar": "المذهب",
+   "school": "hanbali",
+   "relied": true
+  },
+  "qadim": {
+   "latin": "al-qawl al-qadīm",
+   "ar": "القول القديم",
+   "school": "shafii"
+  },
+  "riwaya": {
+   "latin": "riwāya",
+   "ar": "رواية"
+  }
+ },
+ "topics": [
+  "topics/taharah/wudu.obligatory.json",
+  "topics/taharah/wudu.nullifiers.json",
+  "topics/taharah/ghusl.obligatory.json",
+  "topics/taharah/khuff.wiping.json",
+  "topics/taharah/tayammum.json",
+  "topics/salat/salat.recitation.json"
+ ],
+ "diagrams": [
+  "diagrams/sahw.json"
+ ],
+ "usul": "usul.json"
+}

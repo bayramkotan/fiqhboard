@@ -1,0 +1,310 @@
+[
+ {
+  "id": "quran:5:6",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ma'ida 5:6",
+   "tr": "Kur'ân, Mâide 5:6",
+   "ar": "المائدة ٥: ٦"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ",
+  "text": {
+   "en": "O you who believe, when you rise to pray, wash your faces and your hands up to the elbows, wipe over your heads, and wash your feet up to the ankles.",
+   "tr": "Ey iman edenler! Namaza kalktığınızda yüzlerinizi ve dirseklere kadar ellerinizi yıkayın, başlarınızı meshedin ve topuklara kadar ayaklarınızı yıkayın."
+  }
+ },
+ {
+  "id": "quran:4:43",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisa' 4:43",
+   "tr": "Kur'ân, Nisâ 4:43",
+   "ar": "النساء ٤: ٤٣"
+  },
+  "ar": "أَوْ لَامَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  "text": {
+   "en": "…or you have touched women and find no water, then seek clean earth.",
+   "tr": "…yahut kadınlara dokunmuşsanız ve su bulamamışsanız, temiz bir toprakla teyemmüm edin."
+  }
+ },
+ {
+  "id": "bukhari:1",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1",
+   "tr": "Buhârî, 1",
+   "ar": "صحيح البخاري ١"
+  },
+  "ar": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+  "text": {
+   "en": "Actions are only by intentions, and every person has only what he intended.",
+   "tr": "Ameller ancak niyetlere göredir; herkese ancak niyet ettiği vardır."
+  }
+ },
+ {
+  "id": "muslim:360",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 360",
+   "tr": "Müslim, 360",
+   "ar": "صحيح مسلم ٣٦٠"
+  },
+  "ar": "أَأَتَوَضَّأُ مِنْ لُحُومِ الْإِبِلِ؟ قَالَ: نَعَمْ، فَتَوَضَّأْ مِنْ لُحُومِ الْإِبِلِ",
+  "text": {
+   "en": "\"Shall I perform wudu after eating camel meat?\" He said: \"Yes, perform wudu after camel meat.\"",
+   "tr": "\"Deve etinden dolayı abdest alayım mı?\" Buyurdu ki: \"Evet, deve etinden dolayı abdest al.\""
+  }
+ },
+ {
+  "id": "abudawud:181",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 181 (Busra bint Safwan)",
+   "tr": "Ebû Dâvûd, 181 (Büsre bt. Safvân)",
+   "ar": "سنن أبي داود ١٨١ (بسرة بنت صفوان)"
+  },
+  "ar": "مَنْ مَسَّ ذَكَرَهُ فَلْيَتَوَضَّأْ",
+  "text": {
+   "en": "Whoever touches his private part, let him perform wudu.",
+   "tr": "Kim tenasül uzvuna dokunursa abdest alsın."
+  }
+ },
+ {
+  "id": "abudawud:182",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 182 (Talq ibn 'Ali)",
+   "tr": "Ebû Dâvûd, 182 (Talk b. Ali)",
+   "ar": "سنن أبي داود ١٨٢ (طلق بن علي)"
+  },
+  "ar": "هَلْ هُوَ إِلَّا مُضْغَةٌ مِنْهُ، أَوْ بَضْعَةٌ مِنْهُ",
+  "text": {
+   "en": "Is it anything but a piece of him?",
+   "tr": "O, onun bir parçasından başka nedir ki?"
+  }
+ },
+ {
+  "id": "bukhari:206",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 206 (al-Mughira ibn Shu'ba)",
+   "tr": "Buhârî, 206 (Muğîre b. Şu'be)",
+   "ar": "صحيح البخاري ٢٠٦ (المغيرة بن شعبة)"
+  },
+  "ar": "دَعْهُمَا فَإِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ، فَمَسَحَ عَلَيْهِمَا",
+  "text": {
+   "en": "\"Leave them, for I put them on when they were pure\" — and he wiped over them.",
+   "tr": "\"Bırak onları, ben onları temiz olarak giydim\" buyurdu ve üzerlerine meshetti."
+  }
+ },
+ {
+  "id": "muslim:276",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 276 ('Ali ibn Abi Talib)",
+   "tr": "Müslim, 276 (Ali b. Ebî Tâlib)",
+   "ar": "صحيح مسلم ٢٧٦ (علي بن أبي طالب)"
+  },
+  "ar": "جَعَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثَلَاثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ، وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ",
+  "text": {
+   "en": "The Messenger of God ﷺ set three days and their nights for the traveller, and a day and a night for the resident.",
+   "tr": "Resûlullah ﷺ yolcu için üç gün üç gece, mukim için bir gün bir gece belirledi."
+  }
+ },
+ {
+  "id": "abudawud:162",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 162 ('Ali ibn Abi Talib)",
+   "tr": "Ebû Dâvûd, 162 (Ali b. Ebî Tâlib)",
+   "ar": "سنن أبي داود ١٦٢ (علي بن أبي طالب)"
+  },
+  "ar": "لَوْ كَانَ الدِّينُ بِالرَّأْيِ لَكَانَ أَسْفَلُ الْخُفِّ أَوْلَى بِالْمَسْحِ مِنْ أَعْلَاهُ، وَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ عَلَى ظَاهِرِ خُفَّيْهِ",
+  "text": {
+   "en": "Were religion by opinion, the underside of the sock would be more fitting to wipe than its top; but I saw the Messenger of God ﷺ wipe the top of his socks.",
+   "tr": "Din görüşle olsaydı, mestin altını meshetmek üstünü meshetmekten daha uygun olurdu; ama Resûlullah'ı ﷺ mestlerinin üstünü meshederken gördüm."
+  }
+ },
+ {
+  "id": "bukhari:248",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 248 ('A'isha)",
+   "tr": "Buhârî, 248 (Âişe)",
+   "ar": "صحيح البخاري ٢٤٨ (عائشة)"
+  },
+  "ar": "كَانَ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ بَدَأَ فَغَسَلَ يَدَيْهِ، ثُمَّ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلَاةِ، … ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ",
+  "text": {
+   "en": "When he bathed after major impurity he began by washing his hands, then performed wudu as for prayer, … then poured water over all his skin.",
+   "tr": "Cünüplükten yıkandığında önce ellerini yıkar, sonra namaz abdesti gibi abdest alır, … sonra suyu bütün bedenine dökerdi."
+  }
+ },
+ {
+  "id": "bukhari:338",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 338 ('Ammar ibn Yasir)",
+   "tr": "Buhârî, 338 (Ammâr b. Yâsir)",
+   "ar": "صحيح البخاري ٣٣٨ (عمار بن ياسر)"
+  },
+  "ar": "إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا، فَضَرَبَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِكَفَّيْهِ الْأَرْضَ وَنَفَخَ فِيهِمَا، ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ",
+  "text": {
+   "en": "\"This would have been enough for you\" — and the Prophet ﷺ struck the earth with his palms, blew on them, then wiped his face and his hands with them.",
+   "tr": "\"Sana şöyle yapman yeterdi\" buyurdu; Peygamber ﷺ avuçlarını yere vurdu, onlara üfledi, sonra onlarla yüzünü ve ellerini meshetti."
+  }
+ },
+ {
+  "id": "muslim:522",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 522 (Hudhayfa)",
+   "tr": "Müslim, 522 (Huzeyfe)",
+   "ar": "صحيح مسلم ٥٢٢ (حذيفة)"
+  },
+  "ar": "وَجُعِلَتْ لَنَا الْأَرْضُ كُلُّهَا مَسْجِدًا، وَجُعِلَتْ تُرْبَتُهَا لَنَا طَهُورًا إِذَا لَمْ نَجِدِ الْمَاءَ",
+  "text": {
+   "en": "The whole earth was made a place of prayer for us, and its soil was made purifying for us when we find no water.",
+   "tr": "Yeryüzünün tamamı bize mescit kılındı, su bulamadığımızda toprağı da bize temizleyici kılındı."
+  }
+ },
+ {
+  "id": "bukhari:1229",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1229 (Abu Hurayra — Dhu al-Yadayn)",
+   "tr": "Buhârî, 1229 (Ebû Hüreyre — Zü'l-yedeyn)",
+   "ar": "صحيح البخاري ١٢٢٩ (أبو هريرة — ذو اليدين)"
+  },
+  "ar": "فَصَلَّى رَكْعَتَيْنِ ثُمَّ سَلَّمَ، ثُمَّ كَبَّرَ فَسَجَدَ مِثْلَ سُجُودِهِ أَوْ أَطْوَلَ",
+  "text": {
+   "en": "He prayed the two rak'as he had left, gave the salam, then said Allahu akbar and prostrated as he prostrates, or longer.",
+   "tr": "Kalan iki rekâtı kıldı, selam verdi, sonra tekbir alıp secdesi gibi ya da daha uzun secde etti."
+  }
+ },
+ {
+  "id": "muslim:571",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 571 (Abu Sa'id al-Khudri)",
+   "tr": "Müslim, 571 (Ebû Saîd el-Hudrî)",
+   "ar": "صحيح مسلم ٥٧١ (أبو سعيد الخدري)"
+  },
+  "ar": "إِذَا شَكَّ أَحَدُكُمْ فِي صَلَاتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلَاثًا أَمْ أَرْبَعًا، فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ، ثُمَّ يَسْجُدُ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ",
+  "text": {
+   "en": "When one of you is in doubt in his prayer and does not know whether he prayed three or four, let him cast off the doubt and build on what he is certain of, then prostrate twice before the salam.",
+   "tr": "Biriniz namazında şüpheye düşer de üç mü dört mü kıldığını bilemezse, şüpheyi atsın ve yakînen bildiğinin üzerine bina etsin, sonra selam vermeden önce iki secde yapsın."
+  }
+ },
+ {
+  "id": "bukhari:756",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 756",
+   "tr": "Buhârî, 756",
+   "ar": "صحيح البخاري ٧٥٦"
+  },
+  "ar": "لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ",
+  "text": {
+   "en": "There is no prayer for one who does not recite the Opening of the Book.",
+   "tr": "Fâtihatü'l-Kitâb'ı okumayanın namazı yoktur."
+  }
+ },
+ {
+  "id": "quran:73:20",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Muzzammil 73:20",
+   "tr": "Kur'ân, Müzzemmil 73:20",
+   "ar": "المزمل ٧٣: ٢٠"
+  },
+  "ar": "فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ",
+  "text": {
+   "en": "…so recite what is easy of the Qur'an.",
+   "tr": "…Kur'an'dan kolayınıza geleni okuyun."
+  }
+ },
+ {
+  "id": "quran:7:204",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-A'raf 7:204",
+   "tr": "Kur'ân, A'râf 7:204",
+   "ar": "الأعراف ٧: ٢٠٤"
+  },
+  "ar": "وَإِذَا قُرِئَ الْقُرْآنُ فَاسْتَمِعُوا لَهُ وَأَنصِتُوا لَعَلَّكُمْ تُرْحَمُونَ",
+  "text": {
+   "en": "When the Qur'an is recited, listen to it and be silent, that you may receive mercy.",
+   "tr": "Kur'an okunduğu zaman onu dinleyin ve susun ki size merhamet edilsin."
+  }
+ },
+ {
+  "id": "bukhari:743",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 743",
+   "tr": "Buhârî, 743",
+   "ar": "صحيح البخاري ٧٤٣"
+  },
+  "ar": "أَنَّ النَّبِيَّ ﷺ وَأَبَا بَكْرٍ وَعُمَرَ كَانُوا يَفْتَتِحُونَ الصَّلَاةَ بِـ﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ﴾",
+  "text": {
+   "en": "The Prophet ﷺ, Abu Bakr and 'Umar used to open the prayer with 'All praise is for Allah, Lord of the worlds'.",
+   "tr": "Peygamber ﷺ, Ebû Bekir ve Ömer namaza \"Elhamdülillâhi rabbi'l-âlemîn\" ile başlarlardı."
+  }
+ },
+ {
+  "id": "bukhari:735",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 735",
+   "tr": "Buhârî, 735",
+   "ar": "صحيح البخاري ٧٣٥"
+  },
+  "ar": "كَانَ يَرْفَعُ يَدَيْهِ حَذْوَ مَنْكِبَيْهِ إِذَا افْتَتَحَ الصَّلَاةَ، وَإِذَا كَبَّرَ لِلرُّكُوعِ، وَإِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ",
+  "text": {
+   "en": "He ﷺ raised his hands level with his shoulders when he opened the prayer, when he said the takbīr for rukūʿ, and when he raised his head from rukūʿ.",
+   "tr": "Namaza başladığında, rükû için tekbir aldığında ve başını rükûdan kaldırdığında ellerini omuz hizasına kaldırırdı."
+  }
+ },
+ {
+  "id": "tirmidhi:257",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Tirmidhi 257",
+   "tr": "Tirmizî, 257",
+   "ar": "سنن الترمذي ٢٥٧"
+  },
+  "ar": "أَلَا أُصَلِّي بِكُمْ صَلَاةَ رَسُولِ اللَّهِ ﷺ؟ فَصَلَّى، فَلَمْ يَرْفَعْ يَدَيْهِ إِلَّا فِي أَوَّلِ مَرَّةٍ",
+  "text": {
+   "en": "Ibn Mas'ud: 'Shall I not pray for you the prayer of the Messenger of Allah ﷺ?' He prayed, and raised his hands only the first time.",
+   "tr": "İbn Mes'ûd: \"Size Resûlullah'ın ﷺ namazını kıldırayım mı?\" dedi; kıldırdı ve ellerini yalnız ilk seferde kaldırdı."
+  }
+ },
+ {
+  "id": "bukhari:740",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 740",
+   "tr": "Buhârî, 740",
+   "ar": "صحيح البخاري ٧٤٠"
+  },
+  "ar": "كَانَ النَّاسُ يُؤْمَرُونَ أَنْ يَضَعَ الرَّجُلُ الْيَدَ الْيُمْنَى عَلَى ذِرَاعِهِ الْيُسْرَى فِي الصَّلَاةِ",
+  "text": {
+   "en": "People were commanded to place the right hand on the left forearm in the prayer.",
+   "tr": "İnsanlara namazda sağ eli sol kolun üzerine koymaları emredilirdi."
+  }
+ },
+ {
+  "id": "bukhari:780",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 780",
+   "tr": "Buhârî, 780",
+   "ar": "صحيح البخاري ٧٨٠"
+  },
+  "ar": "إِذَا أَمَّنَ الْإِمَامُ فَأَمِّنُوا، فَإِنَّهُ مَنْ وَافَقَ تَأْمِينُهُ تَأْمِينَ الْمَلَائِكَةِ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+  "text": {
+   "en": "When the imam says āmīn, say āmīn: whoever's āmīn coincides with the angels' āmīn is forgiven his past sins.",
+   "tr": "İmam âmîn dediğinde siz de âmîn deyin; kimin âmîni meleklerin âmînine denk gelirse geçmiş günahları bağışlanır."
+  }
+ }
+]
