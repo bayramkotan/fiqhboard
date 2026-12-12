@@ -65,10 +65,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 12,
+       "quote": "وفرض الغسل: المضمضة والاستنشاق وغسل سائر البدن"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "invalid",
@@ -76,10 +78,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 22,
+       "quote": "يجب غسل ظاهر الجسد بمنى"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "invalid",
@@ -87,10 +91,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وأقله نية رفع جنابة أو استباحة مفتقر إليه أو أداء فرض الغسل مقرونة بأول فرض وتعميم شعره وبشره"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "invalid",
@@ -98,10 +104,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 154,
+       "quote": "(ثم يعم بدنه بالغسل) فلا يجزئ المسح"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -146,14 +155,17 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "radd",
+       "vol": 1,
+       "page": 156,
+       "quote": "(وسننه) كسنن الوضوء سوى الترتيب"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "As in wudu: the intention is a sunna; the impurity is lifted without it.",
-      "tr": "Abdestteki gibi: niyet sünnettir; hades niyetsiz de kalkar.",
-      "ar": "كالوضوء: النية سنة، ويرتفع الحدث بدونها."
+      "en": "As in wudu, the intention is a sunna.",
+      "tr": "Abdestte olduğu gibi niyet sünnettir.",
+      "ar": "النية فيه سنة كما في الوضوء."
      }
     },
     "maliki": {
@@ -162,10 +174,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 23,
+       "quote": "وواجبه نية وموالاة كالوضوء"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "invalid",
@@ -173,10 +187,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وأقله نية رفع جنابة أو استباحة مفتقر إليه أو أداء فرض الغسل مقرونة بأول فرض"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "invalid",
@@ -184,10 +200,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 85,
+       "quote": "(والنية شرط لطهارة الحدث) وضوءا كانت أو غسلا"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -231,14 +250,16 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 12,
+       "quote": "وفرض الغسل: المضمضة والاستنشاق وغسل سائر البدن"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Unlike wudu: the whole body is to be purified, and mouth and nose are reached without hardship.",
-      "tr": "Abdestin aksine: bütün beden temizlenir, ağız ve buruna da zorluk olmadan ulaşılır.",
-      "ar": "بخلاف الوضوء: المأمور تطهير جميع البدن، والفم والأنف يمكن غسلهما بلا حرج."
+      "en": "Unlike wudu, both are obligatory in ghusl.",
+      "tr": "Abdestten farklı olarak gusülde ikisi de farzdır.",
+      "ar": "بخلاف الوضوء، فهما فرضان في الغسل."
      }
     },
     "maliki": {
@@ -247,10 +268,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 23,
+       "quote": "سننه: وسننه غسل يديه أولا وصماخ أذنيه ومضمضة واستنشاق"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "valid",
@@ -258,10 +281,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وتعميم شعره وبشره ولا تجب مضمضة واستنشاق"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "invalid",
@@ -269,10 +294,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 154,
+       "quote": "(ثم يعم بدنه بالغسل) فلا يجزئ المسح (حتى فمه وأنفه) فتجب المضمضة والاستنشاق"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "As in wudu: they belong to the face.",
       "tr": "Abdestteki gibi: yüzden sayılırlar.",
@@ -321,10 +349,13 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "radd",
+       "vol": 1,
+       "page": 123,
+       "quote": "ومن السنن: الدلك، وترك الإسراف … (وسننه) كسنن الوضوء سوى الترتيب"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "invalid",
@@ -332,10 +363,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 23,
+       "quote": "ودلك ولو بعد الماء أو بخرقة أو استنابة وإن تعذر سقط"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "valid",
@@ -343,10 +376,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وأكمله إزالة القذر ثم الوضوء … ثم يفيض الماء على رأسه ويخلله ثم شقه الأيمن ثم الأيسر ويدلك ويثلث"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "valid",
@@ -354,10 +389,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 153,
+       "quote": "(ويدلك بدنه بيديه) ؛ لأنه أنقى، وبه يتيقن وصول الماء إلى مغابنه وجميع بدنه، وبه يخرج من الخلاف. قال في الشرح: يستحب إمرار يده على جسده في الغسل والوضوء"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -407,10 +445,13 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "radd",
+       "vol": 1,
+       "page": 122,
+       "quote": "وقيل: هو أن لا يمكث في أثنائه مقدار ما يجف فيه العضو. حتى لو فني ماؤه فمضى لطلبه لا بأس به، ومثله الغسل والتيمم"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "invalid_deliberate",
@@ -418,10 +459,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "sharh_kabir"
+       "work": "khalil",
+       "page": 23,
+       "quote": "وواجبه نية وموالاة كالوضوء"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "As in wudu: continuity binds one who remembers and is able.",
       "tr": "Abdestteki gibi: ara vermemek hatırlayan ve gücü yetene farzdır.",
@@ -434,10 +477,13 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 280,
+       "quote": "ومن ثم جرى هنا أكثر سنن الوضوء كتسمية مقترنة بالنية واستصحابها وترك نفض وتنشف واستعانة وتكلم لغير عذر وكالذكر عقبه والاستقبال والموالاة بتفصيلها السابق"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "valid",
@@ -445,10 +491,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 84,
+       "quote": "ولم ينقل عن النبي - صلى الله عليه وسلم - أنه توضأ إلا متواليا وإنما لم يشترط في الغسل؛ لأن المغسول فيه بمنزلة العضو الواحد"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Unlike wudu, the school does not require continuity in ghusl.",
       "tr": "Abdestin aksine, mezhep gusülde muvâlâtı şart koşmaz.",

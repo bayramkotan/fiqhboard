@@ -61,10 +61,12 @@
      "answer": "yes",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء: كل ما خرج من السبيلين"
       }
      ]
     },
@@ -72,10 +74,12 @@
      "answer": "yes",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 21,
+       "quote": "نقض الوضوء بحدث وهو الخارج المعتاد في الصحة … من مخرجيه"
       }
      ]
     },
@@ -83,10 +87,12 @@
      "answer": "yes",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 10,
+       "quote": "هي أربعة: أحدها: خروج شيء من قبله أو دبره"
       }
      ]
     },
@@ -94,10 +100,12 @@
      "answer": "yes",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "umda"
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء هي سبعة: الخارج من السبيلين"
       }
      ]
     }
@@ -137,10 +145,12 @@
      "answer": "yes",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء … والنوم مضطجعا أو متكئا أو مستندا إلى شيء لو أزيل عنه لسقط"
       }
      ]
     },
@@ -148,10 +158,12 @@
      "answer": "yes",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 21,
+       "quote": "وبسببه وهو زوال عقل وإن بنوم ثقل ولو قصر لاخف وندب إن طال"
       }
      ]
     },
@@ -159,7 +171,7 @@
      "answer": "yes",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Sleep breaks wudu unless one sits firmly seated on the ground.",
       "tr": "Oturağı yere sağlam yerleşmiş olarak oturan hariç uyku abdesti bozar.",
@@ -167,7 +179,9 @@
      },
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 10,
+       "quote": "الثاني: زوال العقل إلا نوم ممكن مقعده"
       }
      ]
     },
@@ -175,10 +189,12 @@
      "answer": "yes",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "umda"
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … وزوال العقل إلا النوم اليسير جالسا أو قائما"
       }
      ]
     }
@@ -228,10 +244,13 @@
      "answer": "no",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "radd",
+       "vol": 1,
+       "page": 147,
+       "quote": "(لا) ينقضه (مس ذكر) لكن يغسل يده ندبا (وامرأة) وأمرد، لكن يندب للخروج من الخلاف"
       }
      ]
     },
@@ -239,7 +258,7 @@
      "answer": "desire",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "When pleasure is intended or felt.",
       "tr": "Lezzet kastedilir ya da duyulursa.",
@@ -247,7 +266,9 @@
      },
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 21,
+       "quote": "ولمس يلتذ صاحبه به عادة ولو لظفر أو شعر أو حائل وأول بالخفيف وبالإطلاق إن قصد لذة أو وجدها"
       }
      ]
     },
@@ -255,10 +276,12 @@
      "answer": "yes",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 10,
+       "quote": "الثالث: التقاء بشرتي الرجل والمرأة إلا محرما في الأظهر"
       }
      ]
     },
@@ -266,10 +289,12 @@
      "answer": "desire",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … ولمس الذكر بيده ولمس امرأة بشهوة"
       }
      ]
     }
@@ -317,7 +342,7 @@
      "answer": "flows",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "When it flows beyond the place it came out of.",
       "tr": "Çıktığı yerden taşıp akarsa.",
@@ -325,7 +350,9 @@
      },
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء … والدم والقيح والصديد إذا خرج من البدن فتجاوز إلى موضع يلحقه حكم التطهير"
       }
      ]
     },
@@ -333,21 +360,31 @@
      "answer": "no",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 22,
+       "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور وذبح وحجامة وصد وقهقهة بصلاة"
       }
-     ]
+     ],
+     "note": {
+      "en": "Cupping and bloodletting do not break it.",
+      "tr": "Hacamat ve kan aldırmak abdesti bozmaz.",
+      "ar": "لا ينقض بالحجامة والفصد."
+     }
     },
     "shafii": {
      "answer": "no",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 128,
+       "quote": "(هي أربعة) لا غير والحصر فيها تعبدي، وإن كان كل منها معقول المعنى فمن ثم لم يقس عليها نوع آخر، وإن قيس على جزئياتها ولم ينقض ما عداها … وخروج نحو قيء ودم"
       }
      ]
     },
@@ -355,10 +392,12 @@
      "answer": "much",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … والخارج النجس من غيرهما إذا فحش"
       }
      ]
     }
@@ -398,15 +437,17 @@
      "answer": "yes",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "For an adult, in a prayer with bowing and prostration.",
-      "tr": "Ergen kişi için, rükû ve secdeli namazda.",
-      "ar": "من البالغ في صلاة ذات ركوع وسجود."
+      "en": "In a prayer with bowing and prostration.",
+      "tr": "Rükû ve secdesi olan namazda.",
+      "ar": "في كل صلاة ذات ركوع وسجود."
      },
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 11,
+       "quote": "والمعاني الناقضة للوضوء … والقهقهة في كل صلاة ذات ركوع وسجود"
       }
      ]
     },
@@ -414,15 +455,17 @@
      "answer": "no",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "The prayer is broken; the wudu is not.",
-      "tr": "Namaz bozulur, abdest bozulmaz.",
-      "ar": "تبطل الصلاة دون الوضوء."
+      "en": "Not even in the prayer.",
+      "tr": "Namazda bile bozmaz.",
+      "ar": "ولو في الصلاة."
      },
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 22,
+       "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور وذبح وحجامة وصد وقهقهة بصلاة"
       }
      ]
     },
@@ -430,10 +473,13 @@
      "answer": "no",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 128,
+       "quote": "(هي أربعة) لا غير والحصر فيها تعبدي، وإن كان كل منها معقول المعنى فمن ثم لم يقس عليها نوع آخر، وإن قيس على جزئياتها ولم ينقض ما عداها … وقهقهة مصل"
       }
      ]
     },
@@ -441,10 +487,13 @@
      "answer": "no",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 131,
+       "quote": "(ولا) نقض (بقهقهة) ولو في صلاة، وهي أن يضحك حتى يحصل من ضحكه حرفان ذكره ابن عقيل"
       }
      ]
     }
@@ -487,10 +536,13 @@
      "answer": "no",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "radd",
+       "vol": 1,
+       "page": 147,
+       "quote": "(لا) ينقضه (مس ذكر) لكن يغسل يده ندبا"
       }
      ]
     },
@@ -498,15 +550,17 @@
      "answer": "yes",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "With the palm or the inside of the fingers.",
-      "tr": "Avuç içi ya da parmakların iç yüzüyle.",
-      "ar": "ببطن الكف أو بطن الأصابع."
+      "en": "With the inside or the side of the palm or of a finger.",
+      "tr": "Avucun ya da parmağın içiyle veya yanıyla.",
+      "ar": "ببطن الكف أو الأصبع أو جنبهما."
      },
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 22,
+       "quote": "ومطلق مس ذكره المتصل ولو خنثى مشكلا ببطن أو جنب لكف أو أصبع"
       }
      ]
     },
@@ -514,7 +568,7 @@
      "answer": "yes",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "With the inside of the palm.",
       "tr": "Avuç içiyle.",
@@ -522,7 +576,9 @@
      },
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 10,
+       "quote": "الرابع: مس قبل الآدمي ببطن الكف"
       }
      ]
     },
@@ -530,10 +586,12 @@
      "answer": "yes",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … ولمس الذكر بيده"
       }
      ]
     }
@@ -575,10 +633,13 @@
      "answer": "no",
      "term": null,
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "radd",
+       "vol": 1,
+       "page": 89,
+       "quote": "ومندوب في نيف وثلاثين موضعا ذكرتها في الخزائن: منها بعد كذب وغيبة وقهقهة وشعر وأكل جزور"
       }
      ]
     },
@@ -586,10 +647,12 @@
      "answer": "no",
      "term": null,
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 22,
+       "quote": "لا بمس دبر أو أنثيين أو فرج صغيرة وقيء وأكل لحم جزور"
       }
      ]
     },
@@ -597,15 +660,18 @@
      "answer": "no",
      "term": null,
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "al-Nawawi held the opposite view to be stronger in evidence, while recording the school's position.",
-      "tr": "Nevevî mezhebin görüşünü kaydetmekle birlikte karşı görüşün delilce daha güçlü olduğunu söyler.",
-      "ar": "واختار النووي من جهة الدليل النقضَ مع نقله المذهب."
+      "en": "Not a nullifier: the four causes are fixed. Ibn Ḥajar records the objection that two sound hadiths say otherwise, and the school's reply.",
+      "tr": "Bozmaz: dört sebep sınırlıdır. İbn Hacer, aksini söyleyen iki sahih hadisle yapılan itirazı ve mezhebin cevabını kaydeder.",
+      "ar": "لا ينقض؛ فالأسباب أربعة لا غير، وذكر ابن حجر الاعتراض بحديثين صحيحين وجواب المذهب عنه."
      },
      "sources": [
       {
-       "work": "minhaj"
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 128,
+       "quote": "(هي أربعة) لا غير والحصر فيها تعبدي، وإن كان كل منها معقول المعنى فمن ثم لم يقس عليها نوع آخر، وإن قيس على جزئياتها ولم ينقض ما عداها؛ لأنه لم يثبت فيه شيء كأكل لحم جزور على ما قالوه وتوزعوا بأن فيه حديثين صحيحين ليس عنهما جواب شاف"
       }
      ]
     },
@@ -613,10 +679,12 @@
      "answer": "yes",
      "term": null,
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "umda",
+       "page": 16,
+       "quote": "باب نواقض الوضوء … والردة عن الإسلام وأكل لحم الإبل"
       }
      ]
     }

@@ -40,7 +40,6 @@
  "Glossary": "Sözlük",
  "Sources": "Kaynaklar",
  "Saved": "Kaydedilenler",
- "{n} questions in {topics} topics · every position a draft": "{topics} konuda {n} soru · her görüş taslak",
  "Search questions, terms, evidence and books — in English, Turkish or Arabic   (Ctrl+K)": "Soru, terim, delil ve kitap arayın — Türkçe, İngilizce ya da Arapça   (Ctrl+K)",
  "Search": "Ara",
  "{n} questions · version {v}": "{n} soru · sürüm {v}",
@@ -80,10 +79,8 @@
  "Text size": "Yazı boyu",
  "This list": "Bu liste",
  "MIT License · Amiri font: SIL Open Font License": "MIT Lisansı · Amiri yazı tipi: SIL Open Font License",
- "The data in this version is a pilot: every cell is a draft whose volume and page are still to be checked. For learning, not fatwa.": "Bu sürümdeki veri pilottur: her hücre, cildi ve sayfası henüz doğrulanmamış bir taslaktır. Öğrenmek içindir, fetva değildir.",
  "Comparative fiqh of the four Sunni schools: one question per row, each school in its own terms, every position with its source and its evidence.": "Dört Sünnî mezhebin mukayeseli fıkhı: her satırda bir soru, her mezhep kendi terimleriyle, her görüş kaynağı ve deliliyle.",
  "Each term with a general definition, then — from each school's own dictionary — what the word means in that school. A word that means one thing in one school and another in the next, wājib above all, is never mapped from one school onto another; a ruling of obligation (taklīfī) is kept apart from a declaratory one (waḍʿī) such as a condition.": "Her terim önce genel tanımıyla, ardından — her mezhebin kendi sözlüğünden — o mezhepte ne anlama geldiğiyle. Bir mezhepte bir şey, ötekinde başka bir şey ifade eden bir kelime, başta vâcib, bir mezhepten diğerine aktarılmaz; teklîfî hüküm, şart gibi vaz'î hükümden ayrı tutulur.",
- "The works the positions are taken from: for each school its relied-upon texts and their commentaries, and two works of comparative fiqh. Death years are hijri. A position names the work, the volume and the page; in this pilot data the pages are still to be checked.": "Görüşlerin alındığı eserler: her mezhep için muteber metinleri ve şerhleri, bir de iki mukayeseli fıkıh eseri. Vefat yılları hicrîdir. Bir görüş eseri, cildi ve sayfayı belirtir; bu pilot veride sayfalar henüz doğrulanmadı.",
  "Filter terms…": "Terimleri süz…",
  "cited in {n} position ▸": "{n} görüşte kaynak gösterildi ▸",
  "cited in {n} positions ▸": "{n} görüşte kaynak gösterildi ▸",
@@ -270,5 +267,9 @@
  "What is new in {version}:": "{version} sürümünde yenilikler:",
  "The whole diagram as a PNG picture or a PDF page": "Şemanın tamamı PNG resim ya da PDF sayfa olarak",
  "Export the diagram": "Şemayı dışa aktar",
- "By Kotan Tech.": "Kotan Tech tarafından."
+ "By Kotan Tech.": "Kotan Tech tarafından.",
+ "{n} questions in {topics} topics · {checked} of {positions} positions checked against the text": "{topics} konuda {n} soru · {positions} görüşün {checked} tanesi metinle karşılaştırıldı",
+ "The data in this version is a pilot: every cell names the volume and page of its edition and quotes the passage. For learning, not fatwa.": "Bu sürümdeki veri bir pilottur: her hücre baskısının cilt ve sayfasını verir ve ilgili metni aktarır. Öğrenmek içindir, fetva değildir.",
+ "The works the positions are taken from: for each school its relied-upon texts and their commentaries, and two works of comparative fiqh. Death years are hijri. A position names the work, the volume and the page of the edition named here, and quotes the passage.": "Görüşlerin alındığı eserler: her mezhep için muteber metinleri ve şerhleri, ayrıca iki mukayeseli fıkıh eseri. Vefat yılları hicrîdir. Bir görüş eseri, burada adı geçen baskının cilt ve sayfasını verir ve ilgili metni aktarır.",
+ "The edition the volume and page numbers refer to": "Cilt ve sayfa numaralarının ait olduğu baskı"
 }

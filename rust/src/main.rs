@@ -182,6 +182,7 @@ fn topic(data: &Data, a: &Args) -> u8 {
                 "positions": SCHOOLS.iter().filter_map(|s| q.positions.get(*s).map(|p| (s.to_string(), json!({
                     "answer": p.answer, "label": q.answer_label(&p.answer, lang), "term": p.term, "basis": p.basis,
                     "source": data.cite(&p.sources), "status": p.status,
+                    "quotes": p.sources.iter().filter_map(|s| s.quote.clone()).collect::<Vec<_>>(),
                     "note": p.note.as_ref().map(|n| pick(n, lang))})))).collect::<serde_json::Map<_, _>>(),
                 "evidence": q.evidence.iter().filter_map(|e| data.evidence(e)).map(|e| json!({
                     "id": e.id, "ref": pick(&e.reference, lang), "ar": e.ar})).collect::<Vec<_>>()
@@ -208,7 +209,10 @@ fn topic(data: &Data, a: &Args) -> u8 {
                 for o in &p.other_views {
                     println!("  {:w$}other view ({}): {}", "", basis(&o.basis), q.answer_label(&o.answer, lang));
                 }
-                println!("  {:w$}{}", "", data.cite(&p.sources));
+                println!("  {:w$}{}{}", "", data.cite(&p.sources), if p.status == "draft" { "  (draft)" } else { "" });
+                for q in p.sources.iter().filter_map(|s| s.quote.as_ref()) {
+                    println!("  {:w$}« {q} »", "");
+                }
             }
         }
         if single {
@@ -220,7 +224,7 @@ fn topic(data: &Data, a: &Args) -> u8 {
             }
         }
     }
-    println!("\nFor learning, not fatwa.{}", if data.status == "draft" { "  Every position is a draft." } else { "" });
+    println!("\nFor learning, not fatwa.{}", if data.status == "draft" { "  The data is a pilot: each position names the page of its edition." } else { "" });
     0
 }
 

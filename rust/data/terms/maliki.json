@@ -18,6 +18,14 @@
    }
   },
   {
+   "id": "mandub",
+   "def": {
+    "en": "Also called faḍīla: below the sunna. Khalīl lists such acts as 'recommended' (nudiba); leaving them needs no prostration of forgetfulness.",
+    "tr": "Fazîlet de denir: sünnetin altındadır. Halîl bunları \"mendub\" diye sayar; terki sehiv secdesi gerektirmez.",
+    "ar": "ويسمى الفضيلة، وهو دون السنة، يعدّه خليل بلفظ «ندب»، ولا يُسجد لتركه."
+   }
+  },
+  {
    "id": "amal_madina",
    "def": {
     "en": "An evidence of the school, preferred over a single-narrator report that contradicts it.",

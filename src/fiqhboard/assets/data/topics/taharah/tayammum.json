@@ -62,18 +62,21 @@
    "positions": {
     "hanafi": {
      "answer": "invalid",
-     "term": "shart",
+     "term": "fard",
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 28,
+       "quote": "والنية فرض في التيمم وقال زفر رحمه الله تعالى: ليست بفرض لأنه خلف عن الوضوء فلا يخالفه في وصفه ولنا أنه ينبئ عن القصد"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Unlike wudu: earth does not purify by itself, so the intention is a condition here.",
-      "tr": "Abdestin aksine: toprak kendiliğinden temizlemez, bu yüzden niyet burada şarttır.",
-      "ar": "بخلاف الوضوء: التراب ليس مطهِّرًا بنفسه، فكانت النية شرطًا فيه."
+      "en": "Unlike wudu, the intention is obligatory here: tayammum is in its meaning an intending (qaṣd).",
+      "tr": "Abdestten farklı olarak burada niyet farzdır: teyemmüm, anlamı itibarıyla kastetmektir.",
+      "ar": "بخلاف الوضوء فالنية هنا فرض؛ لأن التيمم ينبئ عن القصد."
      }
     },
     "maliki": {
@@ -82,10 +85,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 25,
+       "quote": "ونية استباحة الصلاة ونية أكبر إن كان ولو تكررت ولا يرفع الحدث"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "invalid",
@@ -93,10 +98,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 17,
+       "quote": "وأركانه: نقل التراب … ونية استباحة الصلاة لا رفع الحدث"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "invalid",
@@ -104,10 +111,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 85,
+       "quote": "(والنية شرط لطهارة الحدث) وضوءا كانت أو غسلا (ولتيمم)"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -148,10 +158,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 15,
+       "quote": "ويجوز التيمم عند أبي حنيفة ومحمد بكل ما كان من جنس الأرض كالتراب والرمل والحجر والجص والنورة والكحل والزرنيخ"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "yes",
@@ -159,10 +171,13 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 155,
+       "quote": "( و ) لزم ( صعيد ) أي استعماله ( طهر ) وهو معنى الطيب في الآية والصعيد ما صعد أي ظهر من أجزاء الأرض ( كتراب وهو الأفضل ) … ومثل التراب في النقل السباخ والرمل والحجر"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "no",
@@ -170,14 +185,16 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 17,
+       "quote": "يتيمم بكل تراب طاهر حتى ما يداوى به وبرمل فيه غبار"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Only pure dust that rises (turāb lahu ghubār).",
-      "tr": "Yalnız tozu kalkan temiz toprak.",
-      "ar": "بتراب طهور له غبار."
+      "en": "Only pure earth (turāb), or sand that has dust in it.",
+      "tr": "Yalnız temiz toprak (türâb) ya da içinde toz bulunan kum.",
+      "ar": "بالتراب الطاهر، وبالرمل الذي فيه غبار."
      }
     },
     "hanbali": {
@@ -186,10 +203,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 178,
+       "quote": "(ويضرب يديه مفرجتي الأصابع) ليصل التراب إلى ما بينها (على التراب أو) على (غيره مما له غبار طهور"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -230,10 +250,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 15,
+       "quote": "والتيمم ضربتان: يمسح بإحداهما وجهه وبالأخرى يديه إلى المرفقين"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "One for the face, one for the arms.",
       "tr": "Biri yüz, biri kollar için.",
@@ -246,10 +268,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 25,
+       "quote": "وتعميم وجهه وكفيه لكوعيه … وسن ترتيبه وإلى المرفقين وتجديد ضربة ليديه"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "One is obligatory; a second, for the arms, is a sunna.",
       "tr": "Biri farzdır; kollar için ikincisi sünnettir.",
@@ -262,10 +286,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 18,
+       "quote": "قلت: الأصح المنصوص وجوب ضربتين"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "one",
@@ -273,10 +299,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 178,
+       "quote": "(ويضرب يديه مفرجتي الأصابع) ليصل التراب إلى ما بينها (على التراب أو) على (غيره مما له غبار طهور، كلبد أو ثوب أو بساط أو حصير أو برذعة حمار ونحوها ضربة واحدة)"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -320,10 +349,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 15,
+       "quote": "والتيمم ضربتان: يمسح بإحداهما وجهه وبالأخرى يديه إلى المرفقين"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "wrists",
@@ -331,10 +362,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 25,
+       "quote": "وتعميم وجهه وكفيه لكوعيه … وسن ترتيبه وإلى المرفقين"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "To the elbows is a sunna.",
       "tr": "Dirseklere kadarı sünnettir.",
@@ -347,10 +380,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 17,
+       "quote": "ومسح وجهه ثم يديه مع مرفقيه"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "wrists",
@@ -358,10 +393,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 179,
+       "quote": "(فيمسح وجهه بباطن أصابعه، ثم كفيه براحتيه) … اليد إذا أطلقت لا يدخل فيها الذراع"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -408,10 +446,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 16,
+       "quote": "ويصلي بتيممه ما شاء من الفرائض والنوافل"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Tayammum stands in for wudu fully: it lasts until something breaks it or water is found.",
       "tr": "Teyemmüm abdestin tam yerine geçer: bir şey onu bozana ya da su bulunana kadar sürer.",
@@ -424,10 +464,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 24,
+       "quote": "وجاز جنازة وسنة ومس مصحف وقراءة وطواف وركعتاه بتيمم فرض أو نفل إن تأخرت لا فرض آخر وإن قصدا وبطل الثاني"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "one",
@@ -435,10 +477,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 18,
+       "quote": "ولا يصلي بتيمم غير فرض ويتنفل ما شاء"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "time",
@@ -446,10 +490,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 176,
+       "quote": "(وإن نوى) بتيممه (فرضا) كظهر أو عصر (فعله، و) فعل (مثله، كمجموعة وفائتة … (يبطل التيمم بخروج الوقت) لقول علي التيمم لكل صلاة ولأنه طهارة ضرورة فتقيد بالوقت"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "It ends when the time of the prayer ends; within it, obligatory prayers made up or joined may be prayed with it.",
       "tr": "Namazın vakti çıkınca biter; vakit içinde kaza ve cem edilen farzlar onunla kılınabilir.",

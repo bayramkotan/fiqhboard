@@ -39,7 +39,7 @@ def test_validator_catches_the_rules(tmp_path):
     topic = json.loads(f.read_text(encoding="utf-8"))
     q = next(q for q in topic["questions"] if q["id"] == "niyya")
     q["positions"]["maliki"]["term"] = "shart"              # rule 2: another school's term
-    q["positions"]["shafii"]["status"] = "reviewed"         # rule 4: reviewed without a page
+    q["positions"]["shafii"]["sources"] = [{"work": "minhaj"}]   # rule 4: reviewed without a page
     q["positions"]["hanbali"]["answer"] = "maybe"           # rule 1: not one of the answers
     q["positions"]["hanafi"]["sorce"] = []                  # a misspelt key
     q["positions"]["hanafi"]["note"]["en"] += " There is ijma on this."   # rule 5: a warning

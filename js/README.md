@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.5).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
+> **Pre-alpha (0.0.5).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, each cell gives the volume and page of its edition and quotes the passage — 135 of the 136 positions checked against the text, the diagrams still drafts. For learning, not fatwa.
 
 ---
 

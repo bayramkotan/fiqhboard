@@ -348,8 +348,28 @@ class Drawer(QScrollArea):
                 source += "  —  " + t("volume and page to be checked")
             src = label(source, "DrawerMuted", wrap=True)
             src.setLayoutDirection(Qt.LayoutDirection.LeftToRight)
+            editions = [data.works[s["work"]].get("edition") for s in p.sources if s.get("work") in data.works]
+            if any(editions):
+                src.setToolTip("\n".join(e for e in editions if e))
             box.addWidget(src)
+        for s in p.sources:
+            if s.get("quote"):
+                box.addWidget(self._passage(s["quote"]))
         return card
+
+    @staticmethod
+    def _passage(text: str) -> QFrame:
+        """The source's own words, as the edition prints them."""
+        frame = QFrame()
+        frame.setObjectName("Passage")
+        lay = QVBoxLayout(frame)
+        lay.setContentsMargins(10, 6, 10, 6)
+        words = arabic(text, 12, color=theme.current().ink)
+        words.setWordWrap(True)
+        words.setAlignment(RIGHT)
+        words.setTextInteractionFlags(Qt.TextInteractionFlag.TextSelectableByMouse)
+        lay.addWidget(words)
+        return frame
 
     @staticmethod
     def _evidence(ev: dict, lang: str) -> QFrame:

@@ -40,7 +40,6 @@
  "Glossary": "المصطلحات",
  "Sources": "المصادر",
  "Saved": "المحفوظات",
- "{n} questions in {topics} topics · every position a draft": "{n} سؤالًا في {topics} موضوعات · كل قول مسوَّدة",
  "Search questions, terms, evidence and books — in English, Turkish or Arabic   (Ctrl+K)": "ابحث في الأسئلة والمصطلحات والأدلة والكتب — بالعربية أو التركية أو الإنجليزية   (Ctrl+K)",
  "Search": "بحث",
  "{n} questions · version {v}": "{n} سؤالًا · الإصدار {v}",
@@ -80,10 +79,8 @@
  "Text size": "حجم النص",
  "This list": "هذه القائمة",
  "MIT License · Amiri font: SIL Open Font License": "رخصة MIT · خط أميري: SIL Open Font License",
- "The data in this version is a pilot: every cell is a draft whose volume and page are still to be checked. For learning, not fatwa.": "البيانات في هذا الإصدار تجريبية: كل خانة مسوَّدة لم يُتحقق بعدُ من جزئها وصفحتها. للتعلم لا للفتوى.",
  "Comparative fiqh of the four Sunni schools: one question per row, each school in its own terms, every position with its source and its evidence.": "الفقه المقارن للمذاهب السنية الأربعة: سؤال في كل صف، وكل مذهب بمصطلحه، وكل قول بمصدره ودليله.",
  "Each term with a general definition, then — from each school's own dictionary — what the word means in that school. A word that means one thing in one school and another in the next, wājib above all, is never mapped from one school onto another; a ruling of obligation (taklīfī) is kept apart from a declaratory one (waḍʿī) such as a condition.": "كل مصطلح بتعريف عام، ثم — من معجم كل مذهب — معناه في ذلك المذهب. فاللفظ الذي يعني في مذهب شيئًا وفي غيره شيئًا آخر، كالواجب، لا يُنقل من مذهب إلى مذهب؛ ويُفصل الحكم التكليفي عن الحكم الوضعي كالشرط.",
- "The works the positions are taken from: for each school its relied-upon texts and their commentaries, and two works of comparative fiqh. Death years are hijri. A position names the work, the volume and the page; in this pilot data the pages are still to be checked.": "الكتب التي أُخذت منها الأقوال: لكل مذهب متونه المعتمدة وشروحها، وكتابان في الفقه المقارن. سنوات الوفاة هجرية. يذكر كل قول الكتاب والجزء والصفحة، ولم يُتحقق بعدُ من الصفحات في هذه البيانات التجريبية.",
  "Filter terms…": "تصفية المصطلحات…",
  "cited in {n} position ▸": "ذُكر في قول واحد ▸",
  "cited in {n} positions ▸": "ذُكر في {n} أقوال ▸",
@@ -270,5 +267,9 @@
  "What is new in {version}:": "الجديد في {version}:",
  "The whole diagram as a PNG picture or a PDF page": "المخطط كاملًا صورةَ PNG أو صفحةَ PDF",
  "Export the diagram": "تصدير المخطط",
- "By Kotan Tech.": "من Kotan Tech."
+ "By Kotan Tech.": "من Kotan Tech.",
+ "{n} questions in {topics} topics · {checked} of {positions} positions checked against the text": "{n} مسألة في {topics} موضوعات · {checked} من {positions} قولًا رُوجع على النص",
+ "The data in this version is a pilot: every cell names the volume and page of its edition and quotes the passage. For learning, not fatwa.": "البيانات في هذا الإصدار تجريبية: كل خانة تذكر الجزء والصفحة من طبعتها وتنقل النص. للتعلم لا للفتوى.",
+ "The works the positions are taken from: for each school its relied-upon texts and their commentaries, and two works of comparative fiqh. Death years are hijri. A position names the work, the volume and the page of the edition named here, and quotes the passage.": "الكتب التي أُخذت منها الأقوال: لكل مذهب متونه المعتمدة وشروحها، وكتابان في الفقه المقارن. سنوات الوفاة هجرية. ويذكر كل قول كتابه والجزء والصفحة من الطبعة المذكورة هنا، وينقل النص.",
+ "The edition the volume and page numbers refer to": "الطبعة التي تعود إليها أرقام الأجزاء والصفحات"
 }

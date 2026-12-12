@@ -298,6 +298,7 @@ def stylesheet(t: Tokens) -> str:
     QLabel#DrawerText {{ color: {t.ink}; font-size: {10 * s:.1f}pt; }}
     QLabel#DrawerMuted {{ color: {t.muted}; font-size: {9 * s:.1f}pt; }}
     QFrame#Quote {{ border: none; border-left: 3px solid {t.gold}; background: {t.window}; border-radius: 4px; }}
+    QFrame#Passage {{ border: none; border-right: 2px solid {t.border}; background: {t.window}; border-radius: 3px; }}
     QFrame#SchoolCard {{ background: {t.window}; border: 1px solid {t.border}; border-radius: 9px; }}
 
     /* glossary and sources */

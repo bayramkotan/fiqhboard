@@ -49,6 +49,22 @@
   ]
  },
  {
+  "id": "mandub",
+  "latin": "mandūb",
+  "ar": "مندوب",
+  "kind": "taklifi",
+  "root": "ن د ب",
+  "def": {
+   "en": "Recommended: rewarded when done, not sinful when left; in some schools a degree below the sunna.",
+   "tr": "Mendub: yapılması sevaptır, terki günah değildir; bazı mezheplerde sünnetin bir derece altıdır.",
+   "ar": "ما يُثاب فاعله ولا يأثم تاركه، وهو عند بعض المذاهب دون السنة."
+  },
+  "see": [
+   "sunna",
+   "makruh"
+  ]
+ },
+ {
   "id": "shart",
   "latin": "sharṭ",
   "ar": "شرط",

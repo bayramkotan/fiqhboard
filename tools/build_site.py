@@ -37,6 +37,13 @@ def export(data) -> dict:
             out["n"] = p.note
         if p.other:
             out["o"] = [position(o) for o in p.other]
+        quotes = [s["quote"] for s in p.sources if s.get("quote")]
+        if quotes:
+            out["q"] = quotes
+        eds = [data.works[s["work"]]["edition"] for s in p.sources
+               if s.get("work") in data.works and data.works[s["work"]].get("edition")]
+        if eds:
+            out["ed"] = eds
         return out
 
     return {

@@ -127,6 +127,12 @@ pub struct Work {
     pub author_ar: String,
     #[serde(default)]
     pub died: Option<Value>,
+    /// The printed edition the volume and page numbers refer to.
+    #[serde(default)]
+    pub edition: Option<String>,
+    /// The OpenITI version of the text the passages were read in.
+    #[serde(default)]
+    pub openiti: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -160,6 +166,9 @@ pub struct Source {
     pub vol: Option<Value>,
     #[serde(default)]
     pub page: Option<Value>,
+    /// The passage itself, as the edition prints it.
+    #[serde(default)]
+    pub quote: Option<String>,
 }
 
 /// Another view inside the school, under its relied-upon one.

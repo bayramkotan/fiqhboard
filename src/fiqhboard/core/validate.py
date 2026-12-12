@@ -60,7 +60,7 @@ KEYS = {   # allowed keys per object (a misspelt key is an error, not a silently
     "answer": {"id", "label"},
     "position": {"answer", "term", "basis", "sources", "status", "note", "other_views"},
     "view": {"answer", "term", "basis", "sources", "note"},
-    "source": {"work", "vol", "page", "note"},
+    "source": {"work", "vol", "page", "quote", "note"},
 }
 
 
@@ -121,7 +121,7 @@ def _read(report: Report, rel: str):
 _STR = (str,)
 TYPES = {
     **{k: (_STR, "a string") for k in ("id", "answer", "term", "basis", "work", "kind", "status", "latin",
-                                       "use", "school")},
+                                       "use", "school", "quote")},
     **{k: ((str, int), "a string or a number") for k in ("vol", "page")},
     **{k: ((list,), "a list") for k in ("answers", "questions", "sources", "other_views", "terms", "evidence", "see",
                                         "rows", "options", "topics", "diagrams", "schools")},

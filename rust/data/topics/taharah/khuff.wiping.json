@@ -63,10 +63,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 17,
+       "quote": "المسح على الخفين جائز بالسنة من كل حدث موجب للوضوء إذا لبس الخفين على طهارة كاملة ثم أحدث … فإن كان مقيما مسح يوما وليلة"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "yes",
@@ -74,10 +76,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 23,
+       "quote": "رخص لرجل وامرأة وإن مستحاضة بحضر أو سفر مسح جورب جلد ظاهره وباطنه وخف"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "yes",
@@ -85,10 +89,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 13,
+       "quote": "باب مسح الخف يجوز في الوضوء للمقيم يوما وليلة وللمسافر ثلاثة بلياليها"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "yes",
@@ -96,10 +102,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 114,
+       "quote": "(ويمسح مقيم، ولو عاصيا بإقامة، كمن أمره سيده بسفر فأبى) أن يسافر: يوما وليلة"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -141,10 +150,13 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "radd",
+       "vol": 1,
+       "page": 271,
+       "quote": "(قوله عند الحدث) متعلق بقوله تام؛ فيعتبر كون الطهر تاما وقت نزول الحدث؛ لأن الخف يمنع سراية الحدث إلى القدم، فيعتبر تمام الطهر وقت المنع لا وقت اللبس خلافا للشافعي (قوله جاز أن يمسح) لوجود الشروط هو كونهما ملبوسين على طهر تام وقت الحدث، ومثله ما لو غسل رجليه ثم تخفف ثم تمم الوضوء"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "What counts is that the purification is complete when it is first broken, not when the socks are put on.",
       "tr": "Önemli olan, taharetin giyildiği anda değil, ilk bozulduğu anda tam olmasıdır.",
@@ -157,10 +169,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 24,
+       "quote": "بطهارة ماء كملت … أو غسل رجليه فلبسهما ثم كمل أو رجلا فأدخلها حتى يخلع الملبوس قبل الكمال"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "shafii": {
      "answer": "invalid",
@@ -168,10 +182,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وشرطه أن يلبس بعد كمال طهر"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "invalid",
@@ -179,10 +195,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 113,
+       "quote": "(ومن شرطه) أي: المسح على الخفين وسائر الحوائل (أن يلبس الجميع بعد كمال الطهارة بالماء)"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -224,10 +243,12 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 17,
+       "quote": "فإن كان مقيما مسح يوما وليلة وإن كان مسافرا مسح ثلاثة أيام ولياليها وابتداؤها عقيب الحدث"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "A day and a night for one at home, three days and nights for a traveller.",
       "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
@@ -240,10 +261,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 23,
+       "quote": "إلا المهماز ولا حد … وندب نزعه كل جمعة"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "No limit; removing them once a week, on Friday, is recommended.",
       "tr": "Süre yoktur; haftada bir, cuma günü çıkarmak müstehaptır.",
@@ -256,10 +279,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 13,
+       "quote": "باب مسح الخف يجوز في الوضوء للمقيم يوما وليلة وللمسافر ثلاثة بلياليها من الحدث بعد لبس"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "A day and a night for one at home, three days and nights for a traveller.",
       "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
@@ -272,10 +297,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 114,
+       "quote": "(و) يمسح (مسافر سفر قصر ثلاثة أيام بلياليهن)"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "A day and a night for one at home, three days and nights for a traveller.",
       "tr": "Mukim için bir gün bir gece, yolcu için üç gün üç gece.",
@@ -340,14 +368,17 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 31,
+       "quote": "وفرض ذلك مقدار ثلاث أصابع من أصابع اليد وقال الكرخي رحمه الله تعالى من أصابع الرجل والأول أصح اعتبارا لآلة المسح"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "The width of three of the hand's fingers, on each sock.",
-      "tr": "Her mest için elin üç parmağı genişliği.",
-      "ar": "قدر ثلاثة أصابع من أصابع اليد على كل خف."
+      "en": "The width of three of the hand's fingers.",
+      "tr": "Elin üç parmağı genişliği.",
+      "ar": "مقدار ثلاث أصابع من أصابع اليد."
      }
     },
     "maliki": {
@@ -356,10 +387,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 24,
+       "quote": "ومسح أعلاه وأسفله وبطلت إن ترك أعلاه لا أسفله ففي الوقت"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "The top in full; wiping the underside is recommended.",
       "tr": "Üst yüzün tamamı; alt yüzü meshetmek müstehaptır.",
@@ -372,10 +405,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 14,
+       "quote": "ويسن مسح أعلاه وأسفله خطوطا ويكفي مسمى مسح يحاذي الفرض إلا أسفل الرجل وعقبها"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "hanbali": {
      "answer": "most",
@@ -383,10 +418,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 118,
+       "quote": "(ويجب مسح أكثر أعلى خف ونحوه) كجورب وجرموق قال في الإنصاف: على الصحيح من المذهب"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   }

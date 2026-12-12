@@ -61,10 +61,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 11,
+       "quote": "ففرض الطهارة: غسل الأعضاء الثلاثة ومسح الرأس والمرفقان والكعبان يدخلان في الغسل"
       }
      ]
     },
@@ -72,10 +74,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 18,
+       "quote": "فرائض الوضوء غسل ما بين الأذنينومنابت شعر الرأس المعتاد والذقن وظاهر اللحية"
       }
      ]
     },
@@ -83,10 +87,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 12,
+       "quote": "الثاني: غسل وجهه وهو ما بين منابت رأسه غالبا ومنتهى لحييه وما بين أذنيه"
       }
      ]
     },
@@ -94,10 +100,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "umda"
+       "work": "umda",
+       "page": 16,
+       "quote": "والواجب من ذلك النية والغسل مرة مرة ما خلا الكفين ومسح الرأس كله وترتيب الوضوء على ما ذكرنا وأن لا يؤخر غسل عضو حتى ينشف ما قبله"
       }
      ]
     }
@@ -143,7 +151,7 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Intention is a sunna of wudu: wudu without it removes ritual impurity, though it is not rewarded as worship.",
       "tr": "Niyet abdestin sünnetidir: niyetsiz abdest hadesi giderir, fakat ibadet sevabı kazandırmaz.",
@@ -151,7 +159,10 @@
      },
      "sources": [
       {
-       "work": "quduri"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ويستحب للمتوضئ أن ينوي الطهارة فالنية في الوضوء سنة عندنا"
       }
      ]
     },
@@ -159,10 +170,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 19,
+       "quote": "ونية رفع الحدث عند وجهه أو الفرض أو استباحة ممنوع"
       }
      ]
     },
@@ -170,10 +183,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 12,
+       "quote": "فروضه ستة أحدها: نية رفع حدث أو استباحة مفتقر إلى طهر أو أداء فرض الوضوء"
       }
      ]
     },
@@ -181,7 +196,7 @@
      "answer": "invalid",
      "term": "shart",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Intention is a condition (sharṭ) of purification, not one of its obligatory acts.",
       "tr": "Niyet taharetin şartıdır, farzlarından biri değildir.",
@@ -189,7 +204,10 @@
      },
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 85,
+       "quote": "(والنية شرط لطهارة الحدث) وضوءا كانت أو غسلا"
       }
      ]
     }
@@ -233,10 +251,13 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ويرتب الوضوء فيبدأ بما بدأ الله تعالى بذكره وبالميامن فالترتيب في الوضوء سنة عندنا"
       }
      ]
     },
@@ -244,10 +265,12 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 19,
+       "quote": "وسننه: … وترتيب فرائضه فيعاد المنكس وحده"
       }
      ]
     },
@@ -255,10 +278,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 12,
+       "quote": "فروضه ستة … السادس: ترتيبه هكذا"
       }
      ]
     },
@@ -266,10 +291,12 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "umda"
+       "work": "umda",
+       "page": 16,
+       "quote": "والواجب من ذلك النية والغسل مرة مرة ما خلا الكفين ومسح الرأس كله وترتيب الوضوء على ما ذكرنا وأن لا يؤخر غسل عضو حتى ينشف ما قبله"
       }
      ]
     }
@@ -322,10 +349,13 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "quduri"
+       "work": "radd",
+       "vol": 1,
+       "page": 122,
+       "quote": "(والترتيب) المذكور في النص. وعند الشافعي - رضي الله عنه - فرض، وهو مطالب بالدليل (والولاء) بكسر الواو: غسل المتأخر أو مسحه قبل جفاف الأول بلا عذر"
       }
      ]
     },
@@ -333,15 +363,18 @@
      "answer": "invalid_deliberate",
      "term": "fard",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Continuity (fawr) is obligatory for one who remembers and is able; a pause from forgetfulness does not void the wudu.",
-      "tr": "Fevr, hatırlayan ve gücü yetene farzdır; unutarak verilen ara abdesti bozmaz.",
-      "ar": "الفور فرض مع الذكر والقدرة، ويسقط مع النسيان والعجز."
+      "en": "Continuity (fawr) binds one who remembers and is able, on one of the two well-known views; a long pause made on purpose voids the wudu.",
+      "tr": "Muvâlât (fevr), iki meşhur görüşten birine göre, hatırlayan ve gücü yetene farzdır; kasten uzun ara abdesti bozar.",
+      "ar": "الموالاة واجبة مع الذكر والقدرة على أحد المشهورين، فإن فرّق عمدًا وطال ابتدأ الوضوء."
      },
      "sources": [
       {
-       "work": "sharh_kabir"
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 90,
+       "quote": "الفريضة السادسة الموالاة على أحد المشهورين وإليها أشار بقوله … وكذا لو فرق عمدا مختارا أي من غير نية رفض فيبنى ما لم يطل على التحقيق وخلافه لا يلتفت إليه فإن طال ابتدأ وضوءه لفقد الموالاة"
       }
      ]
     },
@@ -349,10 +382,12 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك … وتقديم اليمنى وإطالة غرته وتحجيله والموالاة وأوجبها القديم"
       }
      ],
      "other_views": [
@@ -362,7 +397,9 @@
        "basis": "qadim",
        "sources": [
         {
-         "work": "minhaj"
+         "work": "minhaj",
+         "page": 13,
+         "quote": "وسننه السواك … وتقديم اليمنى وإطالة غرته وتحجيله والموالاة وأوجبها القديم"
         }
        ],
        "note": {
@@ -377,10 +414,13 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 84,
+       "quote": "ولو لم تجب الموالاة لأجزأه غسل اللمعة فقط ولم ينقل عن النبي - صلى الله عليه وسلم - أنه توضأ إلا متواليا"
       }
      ]
     }
@@ -430,10 +470,13 @@
      "answer": "quarter",
      "term": "fard",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 15,
+       "quote": "والمفروض في مسح الرأس مقدار الناصية وهو ربع الرأس"
       }
      ],
      "other_views": [
@@ -443,7 +486,10 @@
        "basis": "riwaya",
        "sources": [
         {
-         "work": "hidaya"
+         "work": "hidaya",
+         "vol": 1,
+         "page": 15,
+         "quote": "وفي بعض الروايات قدره بعض أصحابنا رحمهم الله تعالى بثلاث أصابع من أصابع اليد"
         }
        ],
        "note": {
@@ -458,10 +504,12 @@
      "answer": "whole",
      "term": "fard",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 18,
+       "quote": "ومسح ما على الجمجمة بعظم صدغيه مع المسترخي"
       }
      ]
     },
@@ -469,7 +517,7 @@
      "answer": "part",
      "term": "fard",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Whatever is called wiping, even a single hair within the bounds of the head.",
       "tr": "Mesh denebilecek her miktar, başın sınırı içindeki tek bir kıl bile.",
@@ -477,7 +525,9 @@
      },
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 12,
+       "quote": "فروضه ستة … الرابع: مسمى مسح لبشرة رأسه أو شعر في حده"
       }
      ]
     },
@@ -485,10 +535,13 @@
      "answer": "whole",
      "term": "fard",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 98,
+       "quote": "(ثم يمسح جميع ظاهر رأسه) من منابت الشعر المعتاد غالبا على ما تقدم في الوجه إلى قفاه لأنه تعالى أمر بمسح الرأس وبمسح الوجه في التيمم وهو يجب الاستيعاب فيه فكذا هنا إذ لا فرق"
       }
      ]
     }
@@ -533,10 +586,13 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "radd"
+       "work": "radd",
+       "vol": 1,
+       "page": 123,
+       "quote": "ومن السنن: الدلك، وترك الإسراف"
       }
      ]
     },
@@ -544,10 +600,13 @@
      "answer": "invalid",
      "term": "fard",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 90,
+       "quote": "( و ) الفريضة الخامسة ( الدلك ) وهو إمرار اليد على العضو ولو بعد صب الماء قبل جفافه"
       }
      ]
     },
@@ -555,10 +614,13 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "tuhfa"
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 240,
+       "quote": "وبقي للوضوء سنن كثيرة استوفيتها بحسب الإمكان في شرح العباب. ومن المشهور منها استقبال القبلة في جميعه والدلك، ويتأكد كالموالاة لقوة الخلاف فيهما"
       }
      ]
     },
@@ -566,10 +628,13 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 153,
+       "quote": "(ويدلك بدنه بيديه) ؛ لأنه أنقى، وبه يتيقن وصول الماء إلى مغابنه وجميع بدنه، وبه يخرج من الخلاف. قال في الشرح: يستحب إمرار يده على جسده في الغسل والوضوء"
       }
      ]
     }
@@ -612,7 +677,7 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mufta_bihi",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "A sunna in wudu; in the ritual bath (ghusl) both are obligatory.",
       "tr": "Abdestte sünnettir; gusülde ikisi de farzdır.",
@@ -620,7 +685,9 @@
      },
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 11,
+       "quote": "وسنن الطهارة: وغسل اليدين قبل إدخالها إذا استيقظ المتوضئ من نومه وتسمية الله تعالى في ابتداء الوضوء والسواك والمضمضة والأستنشاق"
       }
      ]
     },
@@ -628,10 +695,12 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "mashhur",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 19,
+       "quote": "وسننه: غسل يديه أولا ثلاثا تعبدا بمطلق ونية ولو نظيفتين أو أحدث في أثنائه مفترقتين ومضمضة واستنشاق"
       }
      ]
     },
@@ -639,10 +708,12 @@
      "answer": "valid",
      "term": "sunna",
      "basis": "asahh",
-     "status": "draft",
+     "status": "reviewed",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك … وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما والمضمضة والاستنشاق"
       }
      ]
     },
@@ -650,7 +721,7 @@
      "answer": "invalid",
      "term": "wajib",
      "basis": "madhhab",
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Mouth and nose are part of the face, so they are washed with it.",
       "tr": "Ağız ve burun yüzden sayılır, onunla birlikte yıkanır.",
@@ -658,7 +729,10 @@
      },
      "sources": [
       {
-       "work": "umda"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 96,
+       "quote": "(والفم والأنف من الوجه) لدخولهما في حده (فتجب المضمضة والاستنشاق في الطهارتين الكبرى والصغرى)"
       }
      ]
     }

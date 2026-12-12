@@ -133,7 +133,8 @@ function drawDrawer() {
       el("dl", {},
         term ? [el("dt", {}, t("cmp_term")), el("dd", {}, el("span", { class: "arabic" }, term.ar), " ", term.latin)] : null,
         el("dt", {}, t("cmp_basis")), el("dd", {}, (DATA.bases[p.b] || {}).latin || p.b, " ", el("span", { class: "arabic" }, (DATA.bases[p.b] || {}).ar || "")),
-        el("dt", {}, t("cmp_source")), el("dd", {}, p.src, " ", el("span", { class: "status" }, p.st === "reviewed" ? t("cmp_reviewed") : t("cmp_draft"))),
+        el("dt", {}, t("cmp_source")), el("dd", {}, el("span", { title: (p.ed || []).join("\n") }, p.src), " ", el("span", { class: "status" }, p.st === "reviewed" ? t("cmp_reviewed") : t("cmp_draft"))),
+        (p.q || []).map((text) => el("dd", { class: "passage-row" }, el("p", { class: "arabic passage", dir: "rtl" }, text))),
         p.n ? [el("dt", {}, t("cmp_note")), el("dd", {}, pick(p.n))] : null));
   };
   drawer.replaceChildren(

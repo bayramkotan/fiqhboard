@@ -66,14 +66,17 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 50,
+       "quote": "فقراءة الفاتحة لا تتعين ركنا عندنا … والزيادة عليه بخبر الواحد لا تجوز لكنه يوجب العمل فقلنا بوجوبهما"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "What is obligatory (farḍ) is reciting from the Qur'an — 'recite what is easy of it'; al-Fātiḥa itself is wājib, so its omission by forgetfulness is made up by the prostration of forgetfulness.",
-      "tr": "Farz olan Kur'an'dan okumaktır — \"Ondan kolayınıza geleni okuyun\"; Fâtiha'nın kendisi vâciptir, unutularak terki sehiv secdesiyle telafi edilir.",
-      "ar": "المفروض مطلق القراءة: «فاقرءوا ما تيسر من القرآن»، وتعيين الفاتحة واجب، يُجبر تركه سهوًا بسجود السهو."
+      "en": "What is obligatory (farḍ) is reciting from the Qur'an — 'recite what is easy of it'; al-Fātiḥa itself is wājib.",
+      "tr": "Farz olan Kur'an'dan okumaktır — \"Ondan kolayınıza geleni okuyun\"; Fâtiha'nın kendisi vâciptir.",
+      "ar": "المفروض مطلق القراءة: «فاقرءوا ما تيسر من القرآن»، وتعيين الفاتحة واجب."
      }
     },
     "maliki": {
@@ -82,14 +85,16 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 31,
+       "quote": "وفاتحة بحركة لسان على إمام وفذ … وهل تجب الفاتحة في كل ركعة أو الجل؟ خلاف"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "In every rakʿa, for the imam and the one praying alone.",
-      "tr": "Her rekâtta, imam ve tek başına kılan için.",
-      "ar": "في كل ركعة، على الإمام والفذّ."
+      "en": "For the imam and the one praying alone; whether in every rakʿa or in most of them is disputed in the school.",
+      "tr": "İmam ve tek başına kılan için; her rekâtta mı, çoğunda mı olduğu mezhep içinde ihtilaflıdır.",
+      "ar": "على الإمام والفذّ، وفي وجوبها في كل ركعة أو في الجُلّ خلاف في المذهب."
      }
     },
     "shafii": {
@@ -98,10 +103,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 26,
+       "quote": "وتتعين الفاتحة كل ركعة لا ركعة مسبوق"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "In every rakʿa, for everyone — the follower too.",
       "tr": "Her rekâtta, herkes için — cemaat de dahil.",
@@ -114,10 +121,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 386,
+       "quote": "(و) الثالث (قراءة الفاتحة في كل ركعة على الإمام والمنفرد وكذا على المأموم) لحديث «لا صلاة لمن لم يقرأ بفاتحة الكتاب» (لكن يتحملها الإمام عنه)"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "In every rakʿa; the imam's recitation stands for the follower's.",
       "tr": "Her rekâtta; imamın okuması cemaatin yerine geçer.",
@@ -175,14 +185,17 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 56,
+       "quote": "ولا يقرأ المؤتم خلف الإمام خلافا للشافعي رحمه الله في الفاتحة له أن القراءة ركن من الأركان فيشتركان فيه. ولنا قوله عليه الصلاة والسلام من كان له إمام فقراءة الإمام له قراءة … ويستحسن على سبيل الاحتياط فيما يروى عن محمد رحمه الله ويكره عندهما"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Disliked to the point of prohibition (taḥrīman): the imam's recitation is the follower's recitation.",
-      "tr": "Tahrîmen mekruhtur: imamın okuması cemaatin okumasıdır.",
-      "ar": "مكروه تحريمًا؛ قراءة الإمام له قراءة."
+      "en": "Disliked (makrūh): the imam's recitation is the follower's recitation.",
+      "tr": "Mekruhtur: imamın okuması cemaatin okumasıdır.",
+      "ar": "مكروه؛ لأن قراءة الإمام له قراءة."
      }
     },
     "maliki": {
@@ -190,14 +203,16 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 32,
+       "quote": "وإنصات مقتد ولو سكت إمامه … وندبت إن أسر"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Recommended in the silent prayers; disliked where the imam recites aloud.",
-      "tr": "Sessiz namazlarda müstehaptır; imamın açıktan okuduğu yerde mekruhtur.",
-      "ar": "يُستحب في السرية، ويُكره في الجهرية."
+      "en": "Recommended when the imam recites silently; where he recites aloud, the follower listens.",
+      "tr": "İmam gizli okuduğunda menduptur; açıktan okuduğunda cemaat dinler.",
+      "ar": "تُندب إن أسرّ الإمام، وينصت المأموم إن جهر."
      }
     },
     "shafii": {
@@ -206,14 +221,16 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 26,
+       "quote": "وتتعين الفاتحة كل ركعة لا ركعة مسبوق … ولا سورة للمأموم بل يستمع"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "The new school (al-jadīd): obligatory for the follower in the loud prayers as well.",
-      "tr": "Yeni mezhep (cedîd): açıktan okunan namazlarda da cemaate farzdır.",
-      "ar": "الجديد: تجب على المأموم في الجهرية أيضًا."
+      "en": "Obligatory for the follower too, in the loud prayers as well; only the rakʿa of a latecomer is excepted.",
+      "tr": "Cemaate de farzdır, açıktan okunan namazlarda da; yalnız sonradan yetişenin rekâtı müstesnadır.",
+      "ar": "تجب على المأموم أيضًا ولو في الجهرية، إلا ركعة المسبوق."
      }
     },
     "hanbali": {
@@ -222,14 +239,17 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 463,
+       "quote": "(وتسن قراءته) أي المأموم (الفاتحة في سكتات الإمام ولو) كان سكوته (لتنفس) … (و) تسن قراءته (فيما لا يجهر) الإمام (فيه)"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Recommended in the silent prayers and in the imam's pauses; not while he recites aloud and is heard.",
-      "tr": "Sessiz namazlarda ve imamın sustuğu yerlerde müstehaptır; imam açıktan okurken ve duyulurken değil.",
-      "ar": "يُستحب في السرية وفي سكتات الإمام، لا حال جهره وهو يسمعه."
+      "en": "Recommended in the imam's pauses and in what he does not recite aloud.",
+      "tr": "İmamın sustuğu yerlerde ve açıktan okumadığı namazlarda sünnettir.",
+      "ar": "تُسنّ في سكتات الإمام وفيما لا يجهر فيه."
      }
     }
    }
@@ -281,14 +301,16 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 27,
+       "quote": "ويستعيذ بالله من الشيطان الرجيم ويقرأ بسم الله الرحمن الرحيم ويسر بهما"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Said silently at the start of every rakʿa.",
-      "tr": "Her rekâtın başında gizlice okunur.",
-      "ar": "يُسرّ بها في أول كل ركعة."
+      "en": "Said silently, as the taʿawwudh is.",
+      "tr": "Eûzü gibi gizli okunur.",
+      "ar": "يُسَرّ بها كالتعوذ."
      }
     },
     "maliki": {
@@ -297,14 +319,16 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 33,
+       "quote": "ولا بسملة فيه وجازت كتعوذ بنفل … وكرها بفرض"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Disliked in the obligatory prayer, aloud or silent; the basmala is not a verse of al-Fātiḥa.",
-      "tr": "Farz namazda açıktan da gizlice de mekruhtur; besmele Fâtiha'nın âyeti değildir.",
-      "ar": "تُكره في الفريضة سرًّا وجهرًا، وليست آية من الفاتحة."
+      "en": "Disliked in the obligatory prayer; allowed in a voluntary one.",
+      "tr": "Farz namazda mekruhtur; nafilede caizdir.",
+      "ar": "مكروهة في الفرض، جائزة في النفل."
      }
     },
     "shafii": {
@@ -313,7 +337,9 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 26,
+       "quote": "وتتعين الفاتحة كل ركعة لا ركعة مسبوق والبسملة منها"
       }
      ],
      "status": "draft",
@@ -329,14 +355,17 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 342,
+       "quote": "(ثم يقرأ البسملة سرا) نص عليه، كما في أول الفاتحة"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Said silently; whether it is a verse of al-Fātiḥa is reported both ways.",
-      "tr": "Gizlice okunur; Fâtiha'dan bir âyet olup olmadığı iki şekilde rivayet edilir.",
-      "ar": "يُسرّ بها، وفي كونها آية من الفاتحة روايتان."
+      "en": "Said silently.",
+      "tr": "Gizli okunur.",
+      "ar": "يُسَرّ بها."
      }
     }
    }
@@ -367,7 +396,8 @@
     }
    ],
    "terms": [
-    "sunna"
+    "sunna",
+    "mandub"
    ],
    "evidence": [
     "bukhari:735",
@@ -380,25 +410,30 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 52,
+       "quote": "ولا يرفع يديه إلا في التكبيرة الأولى خلافا للشافعي رحمه الله في الركوع وفي الرفع منه"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     },
     "maliki": {
      "answer": "opening",
-     "term": "sunna",
+     "term": "mandub",
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 32,
+       "quote": "كرفع يديه مع إحرامه حين شروعه"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Ibn al-Qāsim's report from Mālik; raising at rukūʿ is reported from him as well.",
-      "tr": "İbnü'l-Kâsım'ın Mâlik'ten rivayeti; rükûda kaldırmak da ondan rivayet edilir.",
-      "ar": "رواية ابن القاسم عن مالك، ورُوي عنه الرفع عند الركوع أيضًا."
+      "en": "Only with the opening takbīr; Khalīl counts it among the recommended acts.",
+      "tr": "Yalnız iftitah tekbiriyle; Halîl onu menduplar arasında sayar.",
+      "ar": "عند تكبيرة الإحرام فقط، وعدّه خليل في المندوبات."
      }
     },
     "shafii": {
@@ -407,14 +442,22 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 26,
+       "quote": "ويكبر في ابتداء هويه ويرفع يديه كإحرامه … ويسن رفع يديه مع ابتداء رفع رأسه"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 107,
+       "quote": "ويسن له هنا القيام مكبرا مع رفع يديه لأنه سنة في القيام من التشهد الأول"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "And on rising from the first tashahhud.",
-      "tr": "Birinci teşehhüdden kalkarken de.",
-      "ar": "وعند القيام من التشهد الأول."
+      "en": "On bowing and on rising from it; and, as Ibn Ḥajar adds, on rising from the first tashahhud.",
+      "tr": "Rükûa giderken ve rükûdan kalkarken; İbn Hacer'in eklediği üzere ilk teşehhütten kalkarken de.",
+      "ar": "عند الركوع والرفع منه، وعند القيام من التشهد الأول كما ذكر ابن حجر."
      }
     },
     "hanbali": {
@@ -423,10 +466,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 346,
+       "quote": "(فصل ثم يرفع يديه) إلى حذو منكبيه (كرفعه الأول) عند افتتاح الصلاة (بعد فراغه من القراءة) … ويكون رفع اليدين (مع ابتداء الركوع)"
       }
      ],
-     "status": "draft"
+     "status": "reviewed"
     }
    }
   },
@@ -476,14 +522,16 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "quduri"
+       "work": "quduri",
+       "page": 27,
+       "quote": "ويعتمد بيده اليمنى على اليسرى ويضعهما تحت سرته"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "The right hand over the left, for a man.",
-      "tr": "Erkek için sağ el sol elin üstünde.",
-      "ar": "يضع يمينه على يساره، للرجل."
+      "en": "The right hand over the left.",
+      "tr": "Sağ el sol elin üzerinde.",
+      "ar": "اليمنى على اليسرى."
      }
     },
     "maliki": {
@@ -491,10 +539,12 @@
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 33,
+       "quote": "وسدل يديه وهل يجوز القبض في النفل أو إن طول"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Letting the hands down (sadl) in the obligatory prayer; holding them is allowed in the voluntary one.",
       "tr": "Farz namazda elleri salmak (sedl); nafilede bağlamak caizdir.",
@@ -507,14 +557,16 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 30,
+       "quote": "وجعل يديه تحت صدره آخذا بيمينه يساره"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "The right hand holding the left wrist.",
-      "tr": "Sağ el sol bileği tutar.",
-      "ar": "يقبض بيمينه كوع يساره."
+      "en": "The right hand holding the left.",
+      "tr": "Sağ el solu tutar.",
+      "ar": "آخذًا بيمينه يساره."
      }
     },
     "hanbali": {
@@ -523,10 +575,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 333,
+       "quote": "(ثم يقبض بكفه الأيمن كوعه الأيسر) … (ويجعلهما تحت سرته)"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "The right hand over the left.",
       "tr": "Sağ el sol elin üstünde.",
@@ -569,7 +624,8 @@
     }
    ],
    "terms": [
-    "sunna"
+    "sunna",
+    "mandub"
    ],
    "evidence": [
     "bukhari:780"
@@ -581,10 +637,13 @@
      "basis": "mufta_bihi",
      "sources": [
       {
-       "work": "hidaya"
+       "work": "hidaya",
+       "vol": 1,
+       "page": 50,
+       "quote": "وإذا قال الإمام ولا الضالين قال آمين ويقولها المؤتم … قال: ويخفونها"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Imam and followers alike.",
       "tr": "İmam da cemaat de.",
@@ -593,18 +652,20 @@
     },
     "maliki": {
      "answer": "followers",
-     "term": "sunna",
+     "term": "mandub",
      "basis": "mashhur",
      "sources": [
       {
-       "work": "khalil"
+       "work": "khalil",
+       "page": 33,
+       "quote": "وتأمين فذ مطلقا وإمام بسر ومأموم بسر أو جهر إن سمعه على الأظهر"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
-      "en": "Ibn al-Qāsim's report; in another the imam says it silently.",
-      "tr": "İbnü'l-Kâsım'ın rivayeti; diğerinde imam gizlice söyler.",
-      "ar": "رواية ابن القاسم، وفي رواية يؤمّن الإمام سرًّا."
+      "en": "The followers say it; the imam says it only in the silent prayers.",
+      "tr": "Cemaat söyler; imam yalnız gizli okunan namazlarda söyler.",
+      "ar": "يؤمّن المأموم، ولا يؤمّن الإمام إلا في السرية."
      }
     },
     "shafii": {
@@ -613,10 +674,12 @@
      "basis": "asahh",
      "sources": [
       {
-       "work": "minhaj"
+       "work": "minhaj",
+       "page": 26,
+       "quote": "ويسن عقب الفاتحة آمين خفيفة الميم بالمد ويجوز القصر ويؤمن مع تأمين إمامه ويجهر به في الأظهر"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Imam and followers aloud.",
       "tr": "İmam ve cemaat açıktan.",
@@ -629,10 +692,13 @@
      "basis": "madhhab",
      "sources": [
       {
-       "work": "kashshaf"
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 339,
+       "quote": "(فإذا فرغ) من قراءة الفاتحة (قال آمين، بعد سكتة لطيفة، ليعلم أنها ليست من القرآن) وإنما هي طابع الدعاء، ومعناه: اللهم استجب، وقيل: اسم من أسمائه تعالى (يجهر به إمام ومأموم معا في صلاة جهر)"
       }
      ],
-     "status": "draft",
+     "status": "reviewed",
      "note": {
       "en": "Imam and followers aloud.",
       "tr": "İmam ve cemaat açıktan.",

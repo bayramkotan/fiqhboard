@@ -69,7 +69,8 @@ def totals(data: Data) -> dict:
         "agree": sum(1 for q in qs if compare.agreement(q) == compare.AGREE),
         "positions": len(positions),
         "other_views": sum(len(p.other) for p in positions),
-        "checked": sum(1 for p in positions if p.sources and all(s.get("page") for s in p.sources)),
+        "checked": sum(1 for p in positions if p.status == "reviewed" and p.sources
+                       and all(s.get("page") for s in p.sources)),
         "terms": len(data.glossary),
         "works": len(data.works),
         "evidence": len(data.evidence),

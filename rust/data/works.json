@@ -6,7 +6,9 @@
   "title_ar": "المختصر",
   "author": "al-Qudūrī",
   "author_ar": "القدوري",
-  "died": 428
+  "died": 428,
+  "edition": "تحقيق كامل محمد محمد عويضة، دار الكتب العلمية، ط. الأولى، 1418ه - 1997م",
+  "openiti": "0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1"
  },
  {
   "id": "hidaya",
@@ -15,7 +17,9 @@
   "title_ar": "الهداية",
   "author": "al-Marghīnānī",
   "author_ar": "المرغيناني",
-  "died": 593
+  "died": 593,
+  "edition": "تحقيق طلال يوسف، دار احياء التراث العربي - بيروت - لبنان، 4 أجزاء",
+  "openiti": "0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1"
  },
  {
   "id": "radd",
@@ -24,7 +28,9 @@
   "title_ar": "رد المحتار",
   "author": "Ibn ʿĀbidīn",
   "author_ar": "ابن عابدين",
-  "died": 1252
+  "died": 1252,
+  "edition": "دار الفكر-بيروت، ط. الثانية، 1412هـ - 1992م، 6 أجزاء",
+  "openiti": "1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1"
  },
  {
   "id": "khalil",
@@ -33,7 +39,9 @@
   "title_ar": "المختصر",
   "author": "Khalīl ibn Isḥāq",
   "author_ar": "خليل بن إسحاق",
-  "died": 776
+  "died": 776,
+  "edition": "تحقيق أحمد جاد، دار الحديث/القاهرة، ط. الأولى، 1426هـ/2005مـ",
+  "openiti": "0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1"
  },
  {
   "id": "sharh_kabir",
@@ -42,7 +50,9 @@
   "title_ar": "الشرح الكبير",
   "author": "al-Dardīr",
   "author_ar": "الدردير",
-  "died": 1201
+  "died": 1201,
+  "edition": "تحقيق محمد عليش، دار الفكر، 4 أجزاء",
+  "openiti": "1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1"
  },
  {
   "id": "minhaj",
@@ -51,7 +61,9 @@
   "title_ar": "منهاج الطالبين",
   "author": "al-Nawawī",
   "author_ar": "النووي",
-  "died": 676
+  "died": 676,
+  "edition": "تحقيق عوض قاسم أحمد عوض، دار الفكر، ط. الأولى، 1425هـ/2005م",
+  "openiti": "0676Nawawi.MinhajTalibin.Shamela0012096-ara1"
  },
  {
   "id": "tuhfa",
@@ -60,7 +72,9 @@
   "title_ar": "تحفة المحتاج",
   "author": "Ibn Ḥajar al-Haytamī",
   "author_ar": "ابن حجر الهيتمي",
-  "died": 974
+  "died": 974,
+  "edition": "المكتبة التجارية الكبرى بمصر لصاحبها مصطفى محمد، 10 أجزاء",
+  "openiti": "0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1"
  },
  {
   "id": "umda",
@@ -69,7 +83,9 @@
   "title_ar": "عمدة الفقه",
   "author": "Ibn Qudāma",
   "author_ar": "ابن قدامة",
-  "died": 620
+  "died": 620,
+  "edition": "تحقيق أحمد محمد عزوز، المكتبة العصرية، ط. 1425هـ - 2004م",
+  "openiti": "0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1"
  },
  {
   "id": "kashshaf",
@@ -78,7 +94,9 @@
   "title_ar": "كشاف القناع",
   "author": "al-Buhūtī",
   "author_ar": "البهوتي",
-  "died": 1051
+  "died": 1051,
+  "edition": "دار الكتب العلمية، 6 أجزاء",
+  "openiti": "1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1"
  },
  {
   "id": "bidaya",
@@ -87,7 +105,9 @@
   "title_ar": "بداية المجتهد",
   "author": "Ibn Rushd",
   "author_ar": "ابن رشد",
-  "died": 595
+  "died": 595,
+  "edition": "دار الحديث - القاهرة، 4 أجزاء",
+  "openiti": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1"
  },
  {
   "id": "mughni",
@@ -96,6 +116,8 @@
   "title_ar": "المغني",
   "author": "Ibn Qudāma",
   "author_ar": "ابن قدامة",
-  "died": 620
+  "died": 620,
+  "edition": "مكتبة القاهرة، 10 أجزاء",
+  "openiti": "0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1"
  }
 ]

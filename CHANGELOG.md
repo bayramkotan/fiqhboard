@@ -2,6 +2,15 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [Unreleased]
+
+The positions checked against the books: every cell gives the volume and page and quotes the passage.
+
+- **135 of the 136 positions reviewed** against the eleven works' texts (OpenITI, release v2025.1.9): each source now gives the page (and the volume, for works in several volumes) of a named printed edition and `quote` — the passage itself, as that edition prints it. Where a cited work did not hold the ruling, the source moved to the one that does (Radd al-Muḥtār for touching and camel meat in the Hanafi school, al-Sharḥ al-Kabīr for rubbing in wudu, Tuḥfat al-Muḥtāj for what does not break wudu in the Shafiʿi school), and a few notes were cut back to what the text says. One position stays a draft: that the Shafiʿis say the basmala aloud is not stated in these editions.
+- **Corrections from the texts**: the Hanafi intention in tayammum is *farḍ*, as al-Hidāya calls it; the Maliki raising of the hands and *āmīn* are *mandūb* (a new term, in the Maliki dictionary as well), as Khalīl lists them; the Maliki Fātiḥa note now says the school disputes whether it is due in every rakʿa or in most.
+- **The passage in the window**: under each school's source in the drawer, the quoted words in Arabic; the source's tooltip and the Sources page name the edition. `fqb topic TOPIC QUESTION` and `fiqhboard-rs topic` print it too; the PDF, HTML and Markdown exports name each work's edition. The status bar counts the positions checked against the text.
+- **works.json** names each work's edition (editor, publisher, printing, volumes) and its OpenITI version. The validator accepts `quote`.
+
 ## [0.0.5] — 2026-12-12
 
 fiqhboard in Rust: the crate `fiqhboard` on crates.io, with the same version number and the same data as PyPI and npm.

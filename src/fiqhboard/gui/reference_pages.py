@@ -8,7 +8,7 @@ from fiqhboard.core import stats
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
 from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
-from fiqhboard.gui.widgets import Segments, arabic, clear, content_css, direction, label
+from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label
 
 
 class _Page(QWidget):
@@ -201,7 +201,7 @@ class SourcesPage(_Page):
     def lead(self) -> str:
         return t("The works the positions are taken from: for each school its relied-upon texts and their "
                  "commentaries, and two works of comparative fiqh. Death years are hijri. A position names the work, "
-                 "the volume and the page; in this pilot data the pages are still to be checked.")
+                 "the volume and the page of the edition named here, and quotes the passage.")
 
     def render(self) -> None:
         clear(self.list)
@@ -237,6 +237,11 @@ class SourcesPage(_Page):
                 row.addStretch(1)
                 row.addWidget(arabic(f"{w['title_ar']} — {w['author_ar']}", 12.5, color=theme.current().ink))
                 box.addLayout(row)
+                if w.get("edition"):
+                    edition = arabic(w["edition"], 10.5, color=theme.current().muted)
+                    edition.setAlignment(RIGHT)
+                    edition.setToolTip(t("The edition the volume and page numbers refer to"))
+                    box.addWidget(edition)
                 places = cited.get(w["id"], [])
                 if places:
                     box.addWidget(self._citations(w["id"], places))

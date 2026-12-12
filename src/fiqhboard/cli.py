@@ -53,8 +53,8 @@ def build_parser() -> argparse.ArgumentParser:
             f"  {prog} bookmark add wudu.obligatory niyya --note \"compare with ghusl\"\n"
             f"  {prog} config view.theme dark\n"
             "\n"
-            "The data in this version is a pilot: every position is a draft whose volume and page\n"
-            "are still to be checked. For learning, not fatwa."
+            "The data in this version is a pilot: each position gives the volume and page of its\n"
+            "edition and quotes the passage (fqb topic TOPIC QUESTION). For learning, not fatwa."
         ),
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
@@ -257,7 +257,11 @@ def cmd_topic(args) -> int:
                              + (f" — {pick(o.note, lang)}" if o.note else ""))
             source = cite(data, p.sources)
             if source:
-                lines.append(source + ("" if checked(p) else "  (volume and page to be checked)"))
+                lines.append(source + ("" if checked(p) else "  (volume and page to be checked)")
+                             + ("  (draft)" if p.status == "draft" else ""))
+            for src in p.sources:
+                if src.get("quote"):
+                    lines.append(f"« {src['quote']} »")
             print(f"\n  {names[s]}")
             for line in lines:
                 print(f"    {line}")

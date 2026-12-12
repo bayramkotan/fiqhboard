@@ -26,7 +26,7 @@ from PySide6.QtWidgets import (
 )
 
 from fiqhboard import APP_NAME, __version__, config
-from fiqhboard.core import bookmarks, i18n
+from fiqhboard.core import bookmarks, i18n, stats
 from fiqhboard.core import data as core_data
 from fiqhboard.core.data import pick
 from fiqhboard.core.i18n import N_, t
@@ -125,9 +125,10 @@ class MainWindow(QMainWindow):
         if self.data.folder != str(core_data.DATA_DIR):
             self.statusBar().showMessage(t("Reading the data in {folder}", folder=self.data.folder))
             return
-        self.statusBar().showMessage(t("{n} questions in {topics} topics · every position a draft",
-                                       n=sum(len(tp.questions) for tp in self.data.topics),
-                                       topics=len(self.data.topics)))
+        totals = stats.totals(self.data)
+        self.statusBar().showMessage(t("{n} questions in {topics} topics · {checked} of {positions} positions "
+                                       "checked against the text", n=totals["questions"], topics=totals["topics"],
+                                       checked=totals["checked"], positions=totals["positions"]))
 
     def _top_bar(self) -> QFrame:
         bar = QFrame()
@@ -660,7 +661,7 @@ class MainWindow(QMainWindow):
             f"<h3>{APP_NAME} {__version__}</h3>"
             + "<p>" + t("Comparative fiqh of the four Sunni schools: one question per row, each school in its own "
                         "terms, every position with its source and its evidence.") + "</p>"
-            + "<p>" + t("The data in this version is a pilot: every cell is a draft whose volume and page are still "
-                        "to be checked. For learning, not fatwa.") + "</p>"
+            + "<p>" + t("The data in this version is a pilot: every cell names the volume and page of its edition "
+                        "and quotes the passage. For learning, not fatwa.") + "</p>"
             + "<p>" + t("By Kotan Tech.") + "</p>"
             + f'<p><a href="{HOME}">{HOME}</a><br>' + t("MIT License · Amiri font: SIL Open Font License") + "</p>")
