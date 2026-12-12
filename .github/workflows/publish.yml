@@ -111,7 +111,13 @@ jobs:
         run: |
           mkdir release
           find artifacts -type f \( -name '*.exe' -o -name '*.AppImage' -o -name '*-macos-*.zip' -o -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
-          cd release && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+          # the same applications under names without the version, so .../releases/latest/download/NAME always
+          # gives the newest one (the website and any other link can point there and never change)
+          cd release
+          for kind in windows-portable.exe linux-x86_64.AppImage macos-arm64.zip macos-x86_64.zip; do
+            for f in fiqhboard-*-"$kind"; do [ -e "$f" ] && cp "$f" "fiqhboard-$kind"; done
+          done
+          sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
       - name: Create the GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}

@@ -19,7 +19,7 @@
     <a href="compare.html" data-i="nav_compare">Compare online</a>
     <a href="#download" data-i="nav_download">Download</a>
     <a href="#sources" data-i="nav_sources">Sources</a>
-    <a href="https://github.com/bayramkotan/fiqhboard" data-i="nav_github">GitHub</a>
+    <a href="https://github.com/kotan-tech/fiqhboard" data-i="nav_github">GitHub</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
     <button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ar" class="ar">ع</button>
@@ -27,7 +27,8 @@
 </header>
 
 <main>
-<section class="hero">
+<section class="hero-band">
+  <div class="hero">
   <div class="hero-text">
     <h1 data-i="hero_title">One question, four schools, each in its own words.</h1>
     <p class="lead" data-i="hero_lead"></p>
@@ -35,7 +36,7 @@
       <a class="button primary" href="#download" data-i="hero_download">Download fiqhboard</a>
       <a class="button" href="compare.html" data-i="hero_try">Compare online</a>
     </div>
-    <p class="version">fiqhboard {{VERSION}}</p>
+    <p class="version"><span data-i="latest">Latest release</span> <span id="latest-version">{{VERSION}}</span></p>
   </div>
   <figure class="row-demo" aria-live="polite">
     <div class="picker" role="tablist" aria-label="Questions"></div>
@@ -43,6 +44,7 @@
     <div class="demo-row"></div>
     <p class="demo-state"></p>
   </figure>
+</div>
 </section>
 
 <section class="explain">
@@ -68,17 +70,17 @@
   <h2 data-i="download_title">Download</h2>
   <p class="lead" data-i="download_lead"></p>
   <ul class="files">
-    <li><span class="os" data-i="win">Windows 10 and 11</span>
-      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-windows-portable.exe">fiqhboard-{{VERSION}}-windows-portable.exe</a>
+    <li><span class="os" data-i="win">Windows</span>
+      <a data-asset="windows-portable.exe" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-windows-portable.exe</a>
       <small data-i="win_note"></small></li>
     <li><span class="os" data-i="linux">Linux</span>
-      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-linux-x86_64.AppImage">fiqhboard-{{VERSION}}-linux-x86_64.AppImage</a>
+      <a data-asset="linux-x86_64.AppImage" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-linux-x86_64.AppImage</a>
       <small data-i="linux_note"></small></li>
     <li><span class="os" data-i="mac_arm">macOS, Apple silicon</span>
-      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-macos-arm64.zip">fiqhboard-{{VERSION}}-macos-arm64.zip</a>
+      <a data-asset="macos-arm64.zip" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-macos-arm64.zip</a>
       <small data-i="mac_note"></small></li>
     <li><span class="os" data-i="mac_intel">macOS, Intel</span>
-      <a href="https://github.com/bayramkotan/fiqhboard/releases/download/v{{VERSION}}/fiqhboard-{{VERSION}}-macos-x86_64.zip">fiqhboard-{{VERSION}}-macos-x86_64.zip</a>
+      <a data-asset="macos-x86_64.zip" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-macos-x86_64.zip</a>
       <small data-i="mac_note"></small></li>
   </ul>
   <h3 data-i="packages_title">From a terminal</h3>
@@ -103,8 +105,8 @@
 
 <footer class="bottom">
   <span data-i="footer_by">By Kotan Tech</span>
-  <a href="https://github.com/bayramkotan/fiqhboard">github.com/bayramkotan/fiqhboard</a>
-  <a href="https://github.com/bayramkotan/fiqhboard-data">fiqhboard-data</a>
+  <a href="https://github.com/kotan-tech/fiqhboard">github.com/kotan-tech/fiqhboard</a>
+  <a href="https://github.com/kotan-tech/fiqhboard-data">fiqhboard-data</a>
   <span data-i="footer_licence"></span>
 </footer>
 <script src="i18n.js"></script>

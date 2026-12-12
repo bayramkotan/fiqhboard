@@ -72,5 +72,42 @@ document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", as
   catch (e) { /* no clipboard: the text is still there to select */ }
 }));
 
+// The downloads always point at the latest release: the exact files when GitHub answers, the release page if not.
+const REPOS = ["kotan-tech/fiqhboard", "bayramkotan/fiqhboard"];
+async function latestRelease() {
+  try {
+    const cached = JSON.parse(sessionStorage.getItem("fiqhboard.release") || "null");
+    if (cached && Date.now() - cached.at < 3600e3) return cached.release;
+  } catch (e) { /* no storage */ }
+  for (const repo of REPOS) {
+    try {
+      const r = await fetch(`https://api.github.com/repos/${repo}/releases/latest`, { headers: { Accept: "application/vnd.github+json" } });
+      if (!r.ok) continue;
+      const j = await r.json();
+      if (!j.assets || !j.assets.length) continue;
+      const release = { tag: j.tag_name, page: j.html_url,
+        assets: j.assets.map((a) => ({ name: a.name, url: a.browser_download_url, size: a.size })) };
+      try { sessionStorage.setItem("fiqhboard.release", JSON.stringify({ at: Date.now(), release })); } catch (e) { /* no storage */ }
+      return release;
+    } catch (e) { /* offline or rate-limited: try the next */ }
+  }
+  return null;
+}
+
+async function fillDownloads() {
+  const release = await latestRelease();
+  if (!release) return;                       // the links keep pointing at the latest release page
+  document.getElementById("latest-version").textContent = release.tag.replace(/^v/, "");
+  document.querySelectorAll("[data-asset]").forEach((a) => {
+    const asset = release.assets.find((x) => x.name.endsWith(a.dataset.asset) && x.name !== "fiqhboard-" + a.dataset.asset)
+      || release.assets.find((x) => x.name.endsWith(a.dataset.asset));
+    if (!asset) { a.href = release.page; return; }
+    a.href = asset.url;
+    a.textContent = asset.name;
+    a.append(el("span", { class: "size" }, `  ${num((asset.size / 1048576).toFixed(0))} MB`));
+  });
+}
+
 wireLang(draw);
 loadData().then(draw);
+fillDownloads();
