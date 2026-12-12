@@ -271,7 +271,10 @@ class MainWindow(QMainWindow):
                     self.topics.select(self.topics.selected)
                 page = "topics"
             elif kind == "glossary":
-                self.glossary.search.setText(state[1] if len(state) > 1 else "")
+                if len(state) > 1 and state[1]:
+                    self.glossary.show_term(state[1])
+                else:
+                    self.glossary.search.setText("")
                 page = "glossary"
             elif kind == "search":
                 self.search_field.setText(state[1])
@@ -294,10 +297,10 @@ class MainWindow(QMainWindow):
             self.nav.setCurrentItem(self.nav.selectedItems()[0])
         else:
             self.nav.clearSelection()
-        self._sync_tree()
         if kind == "topic":
             state = ("topic", self.topics.topic.id if self.topics.topic else "", self.topics.selected or "")
         self.state = state
+        self._sync_tree()                    # after self.state: it highlights the topic of the state being shown
         if push and (self.position < 0 or self.history[self.position] != state):
             del self.history[self.position + 1:]
             self.history.append(state)
@@ -659,4 +662,5 @@ class MainWindow(QMainWindow):
                         "terms, every position with its source and its evidence.") + "</p>"
             + "<p>" + t("The data in this version is a pilot: every cell is a draft whose volume and page are still "
                         "to be checked. For learning, not fatwa.") + "</p>"
+            + "<p>" + t("By Kotan Tech.") + "</p>"
             + f'<p><a href="{HOME}">{HOME}</a><br>' + t("MIT License · Amiri font: SIL Open Font License") + "</p>")

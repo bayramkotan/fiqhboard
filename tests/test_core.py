@@ -237,3 +237,119 @@ def test_schools_command(capsys):
     assert "Istihsan" in out or "istiḥsān" in out
     assert cli.main(["schools", "--json"]) == 0
     assert json.loads(capsys.readouterr().out)["usul"]["rows"]
+
+
+def test_unreadable_files_are_never_written_over(tmp_path):
+    from fiqhboard import config
+
+    path = config.bookmarks_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("{half a file", encoding="utf-8")
+    assert bookmarks.items() == []                            # shown as none …
+    for change in (lambda: bookmarks.add("wudu.obligatory", "niyya"), lambda: bookmarks.toggle("a", "b"),
+                   lambda: bookmarks.set_note("a", "b", "x"), lambda: bookmarks.export_to(tmp_path / "out.json")):
+        with pytest.raises(config.StoreError):                # … and never replaced by nothing
+            change()
+    assert path.read_text(encoding="utf-8") == "{half a file"
+    assert cli.main(["bookmark", "add", "wudu.obligatory", "niyya"]) == 1
+    config.settings_path().write_text("[not, json", encoding="utf-8")
+    assert config.get("view.theme") == "system"
+    with pytest.raises(config.StoreError):
+        config.set("view.theme", "dark")
+    assert config.settings_path().read_text(encoding="utf-8") == "[not, json"
+
+
+def test_bookmarks_from_two_processes_lose_nothing(tmp_path):
+    import os
+    import subprocess
+    import sys
+
+    script = ("import sys\nfrom fiqhboard.core import bookmarks\n"
+              "for i in range(60):\n    bookmarks.add('t' + sys.argv[1], f'q{i}')\n")
+    env = dict(os.environ)
+    procs = [subprocess.Popen([sys.executable, "-c", script, tag], env=env) for tag in "ab"]
+    assert [p.wait(timeout=120) for p in procs] == [0, 0]
+    assert len(bookmarks.items()) == 120
+    assert not list(tmp_path.glob("userdata/*.tmp")) and not list(tmp_path.glob("userdata/*.lock"))
+
+
+def test_a_note_never_brings_back_a_removed_question():
+    bookmarks.add("wudu.obligatory", "niyya")
+    bookmarks.remove("wudu.obligatory", "niyya")
+    assert bookmarks.set_note("wudu.obligatory", "niyya", "typed on the Saved page") is False
+    assert bookmarks.items() == []
+
+
+def test_validator_never_raises_on_wrong_types(tmp_path):
+    folder = tmp_path / "data"
+    shutil.copytree(DATA_DIR, folder)
+    cases = [("terms/hanafi.json", lambda d: d["terms"][0].update(id=["x"])),
+             ("evidence.json", lambda d: d[0].update(id={"a": 1})),
+             ("catalog.json", lambda d: d["bases"].update(mufta_bihi=None)),
+             ("catalog.json", lambda d: d.update(diagrams=5)),
+             ("catalog.json", lambda d: d["topics"].append("topics/../../outside.json")),
+             ("topics/taharah/khuff.wiping.json", lambda d: d["questions"][0]["positions"]["hanafi"].update(note=1)),
+             ("topics/taharah/khuff.wiping.json", lambda d: d["questions"][0]["answers"].append("x")),
+             ("topics/taharah/khuff.wiping.json", lambda d: d["questions"][0].update(terms=2.5)),
+             ("topics/taharah/khuff.wiping.json", lambda d: d["questions"][0]["positions"]["maliki"].update(basis={})),
+             ("terms/general.json", lambda d: d[0].update(see=True))]
+    for rel, change in cases:
+        f = folder / rel
+        original = f.read_text(encoding="utf-8")
+        d = json.loads(original)
+        change(d)
+        f.write_text(json.dumps(d), encoding="utf-8")
+        report = validate(folder)                               # one error line, never a traceback
+        assert report.errors, rel
+        f.write_text(original, encoding="utf-8")
+    assert validate(folder).ok
+
+
+def test_helpers_on_the_edges(data):
+    from fiqhboard.core.data import Question, cite
+
+    with pytest.raises(KeyError):
+        data.school("jafari")
+    assert compare.majority(Question("x", {}, (), {}, (), (), False)) is None
+    work = next(iter(data.works))
+    assert cite(data, [{"work": work, "vol": "2"}]).endswith("vol. 2")
+    relied = {b["school"]: k for k, b in data.bases.items() if b.get("relied")}
+    assert relied == {"hanafi": "mufta_bihi", "maliki": "mashhur", "shafii": "asahh", "hanbali": "madhhab"}
+
+
+def test_markdown_cells_are_escaped(data, tmp_path):
+    from dataclasses import replace
+
+    topic = data.topic("wudu.obligatory")
+    q = topic.questions[0]
+    p = q.positions["hanafi"]
+    odd = replace(p, note={"en": "a | b\nsecond line", "tr": "x", "ar": "x"})
+    q2 = replace(q, positions={**q.positions, "hanafi": odd})
+    text = export.markdown(data, replace(topic, questions=(q2,)), "en")
+    assert "a \\| b second line" in text and "a | b" not in text
+    with pytest.raises(OSError):
+        export.write_atomic(tmp_path, "x")                     # a folder as the target
+    export.write_atomic(tmp_path / "t.md", "ok")
+    assert (tmp_path / "t.md").read_text(encoding="utf-8") == "ok" and len(list(tmp_path.iterdir())) == 1
+
+
+def test_command_line_edges(tmp_path, capsys):
+    assert cli.main(["stats", "--topic", "wudu.obligatroy"]) == 2
+    with pytest.raises(SystemExit):
+        cli.main(["search", "niyya", "--limit", "0"])
+    assert cli.main(["db", "search", "niyya", "-o", str(tmp_path / "missing.db")]) == 2
+    assert not (tmp_path / "missing.db").exists()
+    assert cli.main(["topic", "wudu.obligatory", "niyya", "--agree"]) == 1
+    assert cli.main(["export", "wudu.obligatory", "-o", str(tmp_path)]) == 1
+
+
+def test_sqlite_keeps_the_diagram_trees(data, tmp_path):
+    import sqlite3
+
+    from fiqhboard.core import db, diagram
+
+    db.build(data, tmp_path / "f.db")
+    body = json.loads(sqlite3.connect(tmp_path / "f.db").execute("SELECT body FROM diagrams").fetchone()[0])
+    again = diagram.parse({"id": "sahw", "title": {}, "trees": body["trees"]})
+    for school, root in data.diagrams[0].trees.items():
+        assert [n.id for n in diagram.walk(again.trees[school])] == [n.id for n in diagram.walk(root)]

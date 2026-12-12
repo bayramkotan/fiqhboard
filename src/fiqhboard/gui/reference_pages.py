@@ -110,17 +110,24 @@ class GlossaryPage(_Page):
         self.search.textChanged.connect(lambda _t: self.render())
         row.addWidget(self.search)
         row.addSpacing(10)
-        kinds = Segments([("all", t("All")), ("rulings", t("Rulings")), ("concept", t("Concepts")),
-                          ("method", t("Method and ranks"))], self.kind)
-        kinds.changed.connect(self._kind)
-        row.addWidget(kinds)
+        self.kinds = Segments([("all", t("All")), ("rulings", t("Rulings")), ("concept", t("Concepts")),
+                               ("method", t("Method and ranks"))], self.kind)
+        self.kinds.changed.connect(self._kind)
+        row.addWidget(self.kinds)
 
     def _kind(self, kind: str) -> None:
         self.kind = kind
         self.render()
 
     def show_term(self, term_id: str) -> None:
-        self.search.setText(term_id)
+        """Opened from a see-also, a row chip or a search hit: the term is shown whatever filter was on."""
+        if self.kind != "all":
+            self.kind = "all"
+            self.kinds.set_current("all")
+        if self.search.text() == term_id:
+            self.render()
+        else:
+            self.search.setText(term_id)
 
     def render(self) -> None:
         from fiqhboard.core.normalize import normalize
@@ -210,7 +217,8 @@ class SourcesPage(_Page):
             if school:
                 s = self.data.school(school)
                 name, name_ar = pick(s["name"], lang), s["name"]["ar"]
-                relied = next((b for b in self.data.bases.values() if b.get("school") == school), None)
+                own = [b for b in self.data.bases.values() if b.get("school") == school]
+                relied = next((b for b in own if b.get("relied")), None)    # marked in catalog.json, never guessed
             else:
                 name, name_ar, relied = t("Comparative fiqh"), "الفقه المقارن", None
             title = label(name, "CardTitle")

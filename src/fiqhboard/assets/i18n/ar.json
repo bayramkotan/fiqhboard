@@ -267,5 +267,8 @@
  "fiqhboard is not installed with npm here.": "fiqhboard غير مثبَّت هنا عبر npm.",
  "PyPI": "PyPI",
  "npm": "npm",
- "What is new in {version}:": "الجديد في {version}:"
+ "What is new in {version}:": "الجديد في {version}:",
+ "The whole diagram as a PNG picture or a PDF page": "المخطط كاملًا صورةَ PNG أو صفحةَ PDF",
+ "Export the diagram": "تصدير المخطط",
+ "By Kotan Tech.": "من Kotan Tech."
 }

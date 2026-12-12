@@ -11,12 +11,12 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.3-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.4-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.3-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.4-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -35,7 +35,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.3).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
+> **Pre-alpha (0.0.4).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, every cell marked *draft*. The works are named; the volume and page of each position are still to be checked. Do not cite it yet.
 
 ---
 
@@ -74,7 +74,7 @@ Comparing the four schools usually means reading four books, each in its own voc
 - **The start page** — the topics as cards with their share of agreement, the totals, a 4 × 4 grid of how often two schools give the same answer, and which school stands alone how often.
 - **The matrix** — one row per question, the four schools in the columns; *Show: All · Four agree · Differ*; *Compare:* all four or any two. <kbd>↑</kbd> <kbd>↓</kbd> move between rows, <kbd>Esc</kbd> closes one.
 - **The evidence drawer** — each school's answer, its own term, its basis, its note, its other views and its source; the verses and hadith in Arabic with a translation, each hadith one click from [isnady.net](https://isnady.net) with its chains and narrators; the terms of the row, each with what it means in each school. **Copy** puts the whole row on the clipboard with its sources.
-- **Decision diagrams** — one tree per school, the answers on the branches, the rulings coloured by what they ask for; for learning how each school reasons, never a fatwa.
+- **Decision diagrams** — one tree per school, the answers on the branches, the rulings coloured by what they ask for; for learning how each school reasons, never a fatwa. **Export…** draws the whole tree as PNG or PDF.
 - **The four schools** — the imams, a timeline, and the sources of law each school builds on, from the Qur'an to sadd al-dharāʾiʿ.
 - **Export** a topic or a question as PDF (Arabic joined and right to left, as on the screen), PNG, Markdown or HTML — each with the list of its sources.
 - **Terms explained where they are read** — hover over a school's term in a cell for its definition and what it means in that school.
@@ -149,7 +149,7 @@ Everything the window shows, the command line shows too — from the same core, 
 | `fqb search النية` | Search questions, topics, terms, evidence and works (`--kind term`, …) |
 | `fqb schools` | The four imams, and the sources of law each school builds on (`--usul`: only the table) |
 | `fqb stats` | How often two schools give the same answer; who stands alone; each topic |
-| `fqb diagram sahw --school maliki` | A decision diagram as a tree (all four schools without `--school`) |
+| `fqb diagram sahw --school maliki` | A decision diagram as a tree (all four schools without `--school`); `-o sahw.pdf` or `.png` draws it |
 | `fqb export khuff.wiping -f pdf` | A topic (or one question) as Markdown, HTML, PDF or PNG (`-o FILE`, `-o -` for the screen) |
 | `fqb bookmark add wudu.obligatory niyya --note "…"` | Saved questions: `list`, `add`, `remove`, `note`, `export FILE`, `import FILE` — the window's star |
 | `fqb validate [FOLDER]` | Check a data folder (without one: the data in use); exit code 1 on an error |
@@ -178,9 +178,10 @@ niyya: Is wudu valid without an intention?   (they differ)
 - [x] The start page, comparing two schools, search, saved questions, export to PDF / Markdown / HTML, the interface in English, Turkish and Arabic; four topics of purity
 - [x] **0.0.2** — decision diagrams (the prostration of forgetfulness), portable applications, tayammum, the method terms, export to PNG, another data folder, the SQLite file, `fqb doctor` / `update`
 - [x] **0.0.3** — the four schools and their sources of law, the prayer (standing and recitation), Preferences, Check for updates
+- [x] **0.0.4** — an audit of the whole application (saved questions never lost, the validator always answers, honest exports), decision diagrams as PNG / PDF
 - [ ] The data repository (`tools/build_data_repo.py` writes it); every cell sourced to volume and page
 - [ ] Purity (*ṭahāra*) and prayer (*ṣalāt*) in full; more decision diagrams
 
 ## 📄 License
 
-The application is released under the [MIT License](https://github.com/bayramkotan/fiqhboard/blob/main/LICENSE). The bundled Amiri typeface is under the SIL Open Font License. Quoted works keep their own licences; modern works under copyright are cited, never reproduced.
+The application, by Kotan Tech, is released under the [MIT License](https://github.com/bayramkotan/fiqhboard/blob/main/LICENSE). The bundled Amiri typeface is under the SIL Open Font License. Quoted works keep their own licences; modern works under copyright are cited, never reproduced.

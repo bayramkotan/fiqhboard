@@ -7,6 +7,7 @@ from pathlib import Path
 
 
 def html_to_pdf(html: str, path: str | Path, title: str = "") -> Path:
+    """Raises OSError when nothing could be written (a folder that cannot be created, a full disk, no rights)."""
     import os
 
     from PySide6.QtCore import QMarginsF, QSizeF
@@ -19,8 +20,11 @@ def html_to_pdf(html: str, path: str | Path, title: str = "") -> Path:
 
         theme.load_fonts()
     path = Path(path)
+    if path.is_dir():
+        raise IsADirectoryError(f"{path} is a folder; give a file name")
     path.parent.mkdir(parents=True, exist_ok=True)
-    writer = QPdfWriter(str(path))
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    writer = QPdfWriter(str(tmp))
     writer.setPageLayout(QPageLayout(QPageSize(QPageSize.PageSizeId.A4), QPageLayout.Orientation.Portrait,
                                      QMarginsF(15, 15, 15, 15), QPageLayout.Unit.Millimeter))
     writer.setResolution(110)
@@ -32,4 +36,11 @@ def html_to_pdf(html: str, path: str | Path, title: str = "") -> Path:
     layout = writer.pageLayout().paintRectPixels(writer.resolution())
     doc.setPageSize(QSizeF(layout.width(), layout.height()))
     doc.print_(writer)
+    del writer                                     # the file is complete only once the writer is gone
+    try:
+        if not tmp.is_file() or tmp.stat().st_size == 0:
+            raise OSError(f"the PDF could not be written to {path}")
+        os.replace(tmp, path)
+    finally:
+        tmp.unlink(missing_ok=True)
     return path

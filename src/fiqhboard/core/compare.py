@@ -27,6 +27,8 @@ def agreement(question: Question) -> str:
 def majority(question: Question) -> tuple[str, int] | None:
     """The answer most schools give and how many, when one answer has more schools than any other."""
     counts = Counter(p.answer for p in question.positions.values()).most_common()
+    if not counts:
+        return None
     if len(counts) > 1 and counts[0][1] == counts[1][1]:
         return None
     return counts[0]

@@ -13,6 +13,9 @@ them if there is one; otherwise
 import json
 import os
 import sys
+import time
+import uuid
+from contextlib import contextmanager
 from pathlib import Path
 
 THEMES = ("system", "light", "dark", "paper", "slate", "emerald", "midnight", "contrast")
@@ -29,6 +32,66 @@ DEFAULTS = {
     "view.start": "home",                # what the window opens on: "home" or "last" (the last row read)
     "state.last": "",                    # the last topic/question read, for view.start = last
 }
+
+
+class StoreError(OSError):
+    """A file fiqhboard keeps (settings.json, bookmarks.json) is there but cannot be read: it is never written over."""
+
+
+def read_json(path: Path, default):
+    """The file's JSON; `default` when there is no file. A file that is there but cannot be read or parsed (a
+    half-written file, a sync conflict copy) raises StoreError, so nobody writes an empty one over it."""
+    try:
+        text = path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return default
+    except OSError as error:
+        raise StoreError(f"{path} cannot be read ({error.strerror or error}); it is left as it is") from None
+    try:
+        return json.loads(text)
+    except ValueError as error:
+        raise StoreError(f"{path} is not valid JSON ({error}); fiqhboard will not write over it — "
+                         f"fix it, or move it away to start again") from None
+
+
+def write_json(path: Path, data) -> None:
+    """Written beside the file under a name of its own, then moved over it: a reader sees the old file or the new
+    one, never half of one, and two writers never publish each other's file."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp")
+    try:
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
+        os.replace(tmp, path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
+@contextmanager
+def locked(path: Path, timeout: float = 10.0):
+    """Hold path.lock while reading and writing path, so the window and fqb never lose each other's changes.
+    A lock left behind by a process that died is taken over after 30 seconds."""
+    lock = path.with_name(path.name + ".lock")
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.close(fd)
+            break
+        except FileExistsError:
+            try:
+                if time.time() - lock.stat().st_mtime > 30:
+                    lock.unlink(missing_ok=True)
+                    continue
+            except OSError:
+                continue
+            if time.monotonic() > deadline:
+                raise StoreError(f"{path} is being written by another fiqhboard ({lock} exists)") from None
+            time.sleep(0.01)
+    try:
+        yield
+    finally:
+        lock.unlink(missing_ok=True)
 
 
 class ConfigError(ValueError):
@@ -73,20 +136,19 @@ def settings_path() -> Path:
     return data_dir() / "settings.json"
 
 
-def _read() -> dict:
+def _read(strict: bool = False) -> dict:
+    """The settings; an unreadable settings.json reads as the defaults, and (strict) refuses to be written over."""
     try:
-        data = json.loads(settings_path().read_text(encoding="utf-8"))
-        return data if isinstance(data, dict) else {}
-    except (OSError, ValueError):
+        data = read_json(settings_path(), {})
+    except StoreError:
+        if strict:
+            raise
         return {}
+    return data if isinstance(data, dict) else {}
 
 
 def _write(data: dict) -> None:
-    path = settings_path()
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8")
-    tmp.replace(path)
+    write_json(settings_path(), data)
 
 
 def validate(key: str, value):
@@ -174,9 +236,10 @@ def get(key: str):
 
 def set(key: str, value) -> None:    # noqa: A001 — the natural name for a settings module
     value = validate(key, value)
-    data = _read()
-    if value == DEFAULTS[key]:
-        data.pop(key, None)
-    else:
-        data[key] = value
-    _write(data)
+    with locked(settings_path()):
+        data = _read(strict=True)
+        if value == DEFAULTS[key]:
+            data.pop(key, None)
+        else:
+            data[key] = value
+        _write(data)

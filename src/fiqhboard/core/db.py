@@ -14,6 +14,7 @@ import sqlite3
 from pathlib import Path
 
 from fiqhboard import __version__
+from fiqhboard.core.diagram import raw_node
 from fiqhboard.core.data import SCHOOL_IDS, Data
 from fiqhboard.core.normalize import normalize
 
@@ -104,7 +105,10 @@ def build(data: Data, path: str | Path) -> dict:
                                normalize(" ".join([_flat(q.text)] + [_flat(a.label) for a in q.answers] + notes))))
         for d in data.diagrams:
             con.execute("INSERT INTO diagrams VALUES (?, ?, ?, ?)",
-                        (d.id, _j(d.title), d.status, _j({"lead": d.lead, "sources": d.sources})))
+                        (d.id, _j(d.title), d.status,
+                         _j({"lead": d.lead, "evidence": list(d.evidence),
+                             "trees": {s: {"root": raw_node(root), "sources": d.sources.get(s, [])}
+                                       for s, root in d.trees.items()}})))
         for g in data.glossary.values():
             senses = " ".join(_flat(data.school_terms[s].get(g["id"])) for s in SCHOOL_IDS)
             search.append(("term", g["id"], normalize(" ".join([g["latin"], g["ar"], _flat(g["def"]), senses]))))

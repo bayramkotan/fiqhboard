@@ -14,6 +14,7 @@ from urllib.parse import quote
 from PySide6.QtCore import Qt, QUrl, Signal
 from PySide6.QtGui import QDesktopServices, QGuiApplication
 from PySide6.QtWidgets import (
+    QMessageBox,
     QComboBox,
     QFileDialog,
     QFrame,
@@ -225,6 +226,7 @@ class Drawer(QScrollArea):
 
     def empty(self) -> None:
         clear(self.box)
+        self.body.unsetLayoutDirection()     # interface text: the window's direction, not the last row's content
         hint = label(t("Choose a row to see each school's position in its own words, the book it comes from, other "
                        "views within the school, and the evidence."), "DrawerMuted", wrap=True)
         self.box.addSpacing(30)
@@ -470,10 +472,14 @@ class TopicPage(QWidget):
     def _star(self, question_id: str, on: bool) -> None:
         if not self.topic:
             return
-        if on:
-            bookmarks.add(self.topic.id, question_id)
-        else:
-            bookmarks.remove(self.topic.id, question_id)
+        try:
+            if on:
+                bookmarks.add(self.topic.id, question_id)
+            else:
+                bookmarks.remove(self.topic.id, question_id)
+        except OSError as error:                      # config.StoreError: bookmarks.json unreadable or locked
+            QMessageBox.warning(self, t("Saved questions"), str(error))
+            on = bookmarks.has(self.topic.id, question_id)
         row = self.rows.get(question_id)
         if row and row.star.isChecked() != on:
             row.star.blockSignals(True)
@@ -510,21 +516,23 @@ class TopicPage(QWidget):
         path, _ = QFileDialog.getSaveFileName(self, t("Export"), f"{name}.{fmt}", ext)
         if not path:
             return
-        if fmt == "png":
-            from fiqhboard.gui.snapshot import topic_png
+        try:
+            if fmt == "png":
+                from fiqhboard.gui.snapshot import topic_png
 
-            topic_png(self.topic.id, path, self.lang, question, self.pair, self.filter)
-        elif fmt == "md":
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(export.markdown(self.data, self.topic, self.lang, question))
-        elif fmt == "html":
-            with open(path, "w", encoding="utf-8", newline="\n") as f:
-                f.write(export.page_html(self.data, self.topic, self.lang, question))
-        else:
-            from fiqhboard.gui.pdf import html_to_pdf
+                topic_png(self.topic.id, path, self.lang, question, self.pair, self.filter)
+            elif fmt == "md":
+                export.write_atomic(path, export.markdown(self.data, self.topic, self.lang, question))
+            elif fmt == "html":
+                export.write_atomic(path, export.page_html(self.data, self.topic, self.lang, question))
+            else:
+                from fiqhboard.gui.pdf import html_to_pdf
 
-            html_to_pdf(export.page_html(self.data, self.topic, self.lang, question), path,
-                        pick(self.topic.title, self.lang))
+                html_to_pdf(export.page_html(self.data, self.topic, self.lang, question), path,
+                            pick(self.topic.title, self.lang))
+        except OSError as error:
+            QMessageBox.warning(self, t("Export"), str(error))
+            return
         self.window().statusBar().showMessage(t("Exported to {path}", path=path), 6000)
 
     # ---------------------------------------------------------------- drawing

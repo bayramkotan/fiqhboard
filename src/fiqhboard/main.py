@@ -60,8 +60,27 @@ def gui_main() -> int:
         print(error, file=sys.stderr)
         QMessageBox.critical(None, APP_NAME, f"The data cannot be read.\n\n{error}")
         return 2
+    _report_store_errors()
     window.show()
     return app.exec()
+
+
+def _report_store_errors() -> None:
+    """A settings.json or bookmarks.json that cannot be read is refused, not overwritten (config.StoreError); a click
+    that would have written it then says so in a message instead of a traceback on a console nobody sees."""
+    from fiqhboard import config
+
+    previous = sys.excepthook
+
+    def hook(kind, value, tb):
+        if isinstance(value, config.StoreError):
+            from PySide6.QtWidgets import QMessageBox
+
+            QMessageBox.warning(None, APP_NAME, str(value))
+            return
+        previous(kind, value, tb)
+
+    sys.excepthook = hook
 
 
 def main() -> int:

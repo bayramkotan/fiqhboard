@@ -92,7 +92,10 @@ class Data:
         return next((d for d in self.diagrams if d.id == diagram_id), None)
 
     def school(self, school_id: str) -> dict:
-        return next(s for s in self.schools if s["id"] == school_id)
+        for s in self.schools:
+            if s["id"] == school_id:
+                return s
+        raise KeyError(f"no school {school_id!r} (the four: {', '.join(SCHOOL_IDS)})")
 
 
 class DataError(ValueError):
@@ -154,7 +157,7 @@ def _load(folder: str) -> Data:
                 evidence={e["id"]: e for e in _read(root, "evidence.json")},
                 glossary={g["id"]: g for g in _read(root, "terms/general.json")},
                 school_terms=school_terms, topics=tuple(topics), folder=str(root),
-                diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams", ())),
+                diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams") or ()),
                 usul=_read(root, cat["usul"]) if cat.get("usul") else None)
 
 
@@ -171,6 +174,8 @@ def cite(data: Data, sources) -> str:
         vol, page = source.get("vol"), source.get("page")
         if page:
             text += f", {vol}/{page}" if vol else f", p. {page}"
+        elif vol:
+            text += f", vol. {vol}"
         out.append(text)
     return "; ".join(out)
 

@@ -30,6 +30,10 @@ def topic_png(topic_id: str, path: str | Path, lang: str = "en", question: str |
 
     page = TopicPage(load(), lang)
     page.topic = page.data.topic(topic_id)
+    from fiqhboard.core.data import SCHOOL_IDS
+
+    if pair:                                       # ("shafii", "maliki") or a list: the order the page uses
+        pair = tuple(sorted(pair, key=SCHOOL_IDS.index))
     page.pair, page.filter = pair, flt
     page.render()
     from PySide6.QtWidgets import QToolButton
@@ -51,8 +55,29 @@ def topic_png(topic_id: str, path: str | Path, lang: str = "en", question: str |
     for _ in range(3):
         app.processEvents()
     path = Path(path)
+    if path.is_dir():
+        raise IsADirectoryError(f"{path} is a folder; give a file name")
     path.parent.mkdir(parents=True, exist_ok=True)
-    body.grab().save(str(path), "PNG")
+    ok = body.grab().save(str(path), "PNG")
     body.deleteLater()
     page.deleteLater()
+    if not ok:
+        raise OSError(f"the picture could not be written to {path}")
     return path
+
+
+def diagram_file(diagram_id: str, path: str | Path, lang: str = "en", school: str = "all") -> Path:
+    """A decision diagram as PNG or PDF (by the file's extension), drawn as on the Diagrams page."""
+    app = _app()
+    from fiqhboard.core.data import load
+    from fiqhboard.gui.diagram_page import DiagramPage
+
+    data = load()
+    page = DiagramPage(data, lang)
+    page.diagram = data.diagram(diagram_id)
+    page.school = school
+    page.render()
+    app.processEvents()
+    page.save(path)
+    page.deleteLater()
+    return Path(path)

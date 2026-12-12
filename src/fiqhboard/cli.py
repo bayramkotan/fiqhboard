@@ -85,7 +85,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("query", nargs="+", help="words in English, Turkish or Arabic (diacritics and accents ignored)")
     p.add_argument("--kind", choices=["question", "topic", "term", "evidence", "work"], action="append",
                    help="only these kinds (repeatable)")
-    p.add_argument("--limit", type=int, default=30)
+    p.add_argument("--limit", type=_positive, default=30, help="at most this many results (default 30)")
     lang_and_json(p)
     p = sub.add_parser("stats", help="how often two schools give the same answer, who stands alone, each topic")
     p.add_argument("--topic", action="append", help="only these topics (repeatable)")
@@ -109,6 +109,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("diagram", nargs="?", help="diagram id (without one: the list)")
     p.add_argument("--school", choices=["hanafi", "maliki", "shafii", "hanbali"], action="append",
                    help="only this school (repeatable)")
+    p.add_argument("-o", "--output", help="draw it to FILE.png or FILE.pdf (one school with --school, or all four)")
     lang_and_json(p)
     p = sub.add_parser("db", help="the data as one SQLite file (with a full-text index): build, info, search")
     p.add_argument("action", choices=["build", "info", "search"])
@@ -147,6 +148,18 @@ def _dump(value) -> None:
 
 
 # ------------------------------------------------------------------ commands
+def _positive(text: str) -> int:
+    import argparse
+
+    try:
+        n = int(text)
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"{text!r} is not a whole number") from None
+    if n < 1:
+        raise argparse.ArgumentTypeError("give 1 or more")
+    return n
+
+
 def cmd_topics(args) -> int:
     from fiqhboard.core.data import load, pick
     from fiqhboard.core import compare
@@ -196,9 +209,12 @@ def cmd_topic(args) -> int:
             print(f"no question {args.question!r} in {topic.id}; its questions: "
                   f"{', '.join(q.id for q in topic.questions)}", file=sys.stderr)
             return 2
-    elif args.agree or args.differ:
+    if args.agree or args.differ:
         want = compare.AGREE if args.agree else compare.DIFFER
         questions = [q for q in questions if compare.agreement(q) == want]
+        if args.question and not questions:
+            print(f"{args.question}: the four do not {'agree' if args.agree else 'differ'} here", file=sys.stderr)
+            return 1
 
     if args.json:
         _dump({"topic": topic.id, "title": pick(topic.title, lang), "status": data.status,
@@ -319,7 +335,7 @@ def cmd_config(args) -> int:
             value = float(args.value) if args.key in ("view.text_scale", "view.arabic_scale") else args.value
             config.set(args.key, value)
             print(f"{args.key} = {config.get(args.key)}")
-    except (config.ConfigError, ValueError) as error:
+    except (config.ConfigError, config.StoreError, ValueError) as error:
         print(error, file=sys.stderr)
         return 2
     return 0
@@ -376,6 +392,10 @@ def cmd_stats(args) -> int:
 
     data = load()
     topics = set(args.topic) if args.topic else None
+    unknown = sorted((topics or set()) - {t.id for t in data.topics})
+    if unknown:
+        print(f"no topic {', '.join(unknown)}; the topics: {', '.join(t.id for t in data.topics)}", file=sys.stderr)
+        return 2
     pairs = stats.pairwise(data, topics)
     alone = stats.alone(data, topics)
     per_topic = [c for c in stats.by_topic(data) if topics is None or c.topic in topics]
@@ -457,7 +477,11 @@ def cmd_export(args) -> int:
         except ImportError:
             print("PNG needs PySide6:  pip install PySide6", file=sys.stderr)
             return 1
-        topic_png(topic.id, out, args.lang, args.question)
+        try:
+            topic_png(topic.id, out, args.lang, args.question)
+        except OSError as error:
+            print(error, file=sys.stderr)
+            return 1
     elif args.format == "pdf":
         if out == "-":
             print("a PDF goes to a file: -o FILE.pdf", file=sys.stderr)
@@ -467,14 +491,21 @@ def cmd_export(args) -> int:
         except ImportError:
             print("PDF needs PySide6:  pip install PySide6", file=sys.stderr)
             return 1
-        html_to_pdf(export.page_html(data, topic, args.lang, args.question), out, pick(topic.title, args.lang))
+        try:
+            html_to_pdf(export.page_html(data, topic, args.lang, args.question), out, pick(topic.title, args.lang))
+        except OSError as error:
+            print(error, file=sys.stderr)
+            return 1
     else:
         text = (export.markdown if args.format == "md" else export.page_html)(data, topic, args.lang, args.question)
         if out == "-":
             print(text)
             return 0
-        with open(out, "w", encoding="utf-8", newline="\n") as f:
-            f.write(text)
+        try:
+            export.write_atomic(out, text)
+        except OSError as error:
+            print(f"cannot write {out}: {error.strerror or error}", file=sys.stderr)
+            return 1
     print(f"wrote {out}")
     return 0
 
@@ -488,7 +519,11 @@ def cmd_bookmark(args) -> int:
             print(f"fqb bookmark {args.action} FILE", file=sys.stderr)
             return 2
         if args.action == "export":
-            print(f"{bookmarks.export_to(args.topic)} saved question(s) written to {args.topic}")
+            try:
+                print(f"{bookmarks.export_to(args.topic)} saved question(s) written to {args.topic}")
+            except OSError as error:
+                print(error, file=sys.stderr)
+                return 1
         else:
             try:
                 added, updated = bookmarks.import_from(args.topic)
@@ -506,14 +541,20 @@ def cmd_bookmark(args) -> int:
         if args.action in ("add", "note") and (not topic or args.question not in [q.id for q in topic.questions]):
             print(f"no question {args.topic} {args.question} (see: fqb topics)", file=sys.stderr)
             return 2
-        if args.action == "add":
-            new = bookmarks.add(args.topic, args.question, args.note)
-            print("saved" if new else "already saved" + (" (note updated)" if args.note else ""))
-        elif args.action == "remove":
-            print("removed" if bookmarks.remove(args.topic, args.question) else "it was not saved")
-        else:
-            bookmarks.set_note(args.topic, args.question, args.note)
-            print("note saved")
+        try:
+            if args.action == "add":
+                new = bookmarks.add(args.topic, args.question, args.note)
+                print("saved" if new else "already saved" + (" (note updated)" if args.note else ""))
+            elif args.action == "remove":
+                print("removed" if bookmarks.remove(args.topic, args.question) else "it was not saved")
+            elif bookmarks.set_note(args.topic, args.question, args.note):
+                print("note saved")
+            else:
+                print(f"{args.topic} {args.question} is not saved (fqb bookmark add …)", file=sys.stderr)
+                return 1
+        except OSError as error:                      # config.StoreError: bookmarks.json unreadable or locked
+            print(error, file=sys.stderr)
+            return 1
         return 0
     items = bookmarks.items()
     if args.json:
@@ -547,6 +588,25 @@ def cmd_diagram(args) -> int:
         print(f"no diagram {args.diagram!r}; the diagrams: {', '.join(x.id for x in data.diagrams)}", file=sys.stderr)
         return 2
     schools = args.school or list(SCHOOL_IDS)
+    if args.output:
+        if not args.output.lower().endswith((".png", ".pdf")):
+            print("the file ends in .png or .pdf", file=sys.stderr)
+            return 2
+        if len(schools) not in (1, 4):
+            print("one school (--school X) or all four", file=sys.stderr)
+            return 2
+        try:
+            from fiqhboard.gui.snapshot import diagram_file
+        except ImportError:
+            print("Drawing needs PySide6:  pip install PySide6", file=sys.stderr)
+            return 1
+        try:
+            diagram_file(d.id, args.output, args.lang, schools[0] if len(schools) == 1 else "all")
+        except OSError as error:
+            print(error, file=sys.stderr)
+            return 1
+        print(f"wrote {args.output}")
+        return 0
     if args.json:
         def as_dict(n):
             return ({"id": n.id, "kind": n.kind, "ruling": pick(n.text, args.lang), "note": pick(n.note, args.lang)}
@@ -573,7 +633,11 @@ def cmd_db(args) -> int:
     from fiqhboard.core.data import load
 
     if args.action == "build":
-        counts = db.build(load(), args.output)
+        try:
+            counts = db.build(load(), args.output)
+        except OSError as error:
+            print(f"cannot write {args.output}: {error.strerror or error}", file=sys.stderr)
+            return 1
         print(f"wrote {args.output}: " + ", ".join(f"{v} {k}" for k, v in counts.items() if k not in ("version",)))
         return 0
     if args.action == "info":
@@ -587,7 +651,14 @@ def cmd_db(args) -> int:
     if not args.arg:
         print("fqb db search WORDS [-o FILE]", file=sys.stderr)
         return 2
-    rows = db.search(args.output, args.arg)
+    if not os.path.isfile(args.output):
+        print(f"no such file: {args.output} (fqb db build -o {args.output})", file=sys.stderr)
+        return 2
+    try:
+        rows = db.search(args.output, args.arg)
+    except Exception as error:         # sqlite3.DatabaseError: not a fiqhboard file, or a damaged one
+        print(f"{args.output}: {error}", file=sys.stderr)
+        return 2
     for kind, key in rows:
         print(f"{kind:<9} {key}")
     return 0 if rows else 1

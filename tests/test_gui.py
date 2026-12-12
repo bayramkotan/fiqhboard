@@ -101,3 +101,26 @@ def test_schools_preferences_and_start(app, window, tmp_path):
     second = MainWindow()
     assert second.state[:2] == ("topic", "salat.recitation")
     second.close()
+
+
+def test_glossary_tree_drawer_and_diagram_export(app, window, tmp_path):
+    from PySide6.QtCore import Qt
+
+    window.navigate(("glossary", ""))
+    window.glossary._kind("method")                          # a filter that hides 'wajib'
+    window.navigate(("glossary", "wajib"))
+    assert window.glossary.kind == "all" and window.glossary.list.count() > 0
+    window.navigate(("search", "niyya"))
+    window.navigate(("topic", "tayammum", ""))              # opened from another page: the tree shows it
+    selected = [window.tree.topLevelItem(i).child(j).data(0, Qt.ItemDataRole.UserRole)
+                for i in range(window.tree.topLevelItemCount())
+                for j in range(window.tree.topLevelItem(i).childCount())
+                if window.tree.topLevelItem(i).child(j).isSelected()]
+    assert selected == ["tayammum"]
+    window.topics.drawer.body.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
+    window.topics.drawer.empty()
+    assert window.topics.drawer.body.layoutDirection() == window.layoutDirection()
+    window.navigate(("diagrams",))
+    for name in ("sahw.png", "sahw.pdf"):
+        window.diagrams.save(tmp_path / name)
+        assert (tmp_path / name).stat().st_size > 1000

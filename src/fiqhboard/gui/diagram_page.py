@@ -155,8 +155,77 @@ class DiagramPage(QWidget):
             b.setToolTip(tip)
             b.clicked.connect(slot)
             controls.addWidget(b)
+        export = QPushButton(t("Export…"))
+        export.setObjectName("Ghost")
+        export.setToolTip(t("The whole diagram as a PNG picture or a PDF page"))
+        export.clicked.connect(self._export)
+        controls.addWidget(export)
         self.head.addLayout(controls)
         self.draw()
+
+    # ---------------------------------------------------------------- export
+    def _export(self) -> None:
+        from PySide6.QtWidgets import QFileDialog, QMessageBox
+
+        d = self.diagram
+        name = d.id + ("" if self.school == "all" else f"-{self.school}")
+        path, chosen = QFileDialog.getSaveFileName(self, t("Export the diagram"), f"{name}.png",
+                                                   "PNG (*.png);;PDF (*.pdf)")
+        if not path:
+            return
+        if not path.lower().endswith((".png", ".pdf")):
+            path += ".pdf" if "pdf" in chosen.lower() else ".png"
+        try:
+            self.save(path)
+        except OSError as error:
+            QMessageBox.warning(self, t("Export the diagram"), str(error))
+            return
+        self.window().statusBar().showMessage(t("Exported to {path}", path=path), 6000)
+
+    def save(self, path) -> None:
+        """The whole drawing, not only what the view shows: PNG at twice the screen's scale, or a PDF page cut to
+        the drawing's size (vector, so it prints sharp). Raises OSError when nothing could be written."""
+        import os
+        from pathlib import Path
+
+        from PySide6.QtCore import QMarginsF, QRectF, QSizeF
+        from PySide6.QtGui import QImage, QPageLayout, QPageSize, QPainter, QPdfWriter
+
+        path = Path(path)
+        if path.is_dir():
+            raise IsADirectoryError(f"{path} is a folder; give a file name")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        rect = self.scene.itemsBoundingRect().adjusted(-30, -24, 30, 30)
+        tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+        try:
+            if path.suffix.lower() == ".pdf":
+                writer = QPdfWriter(str(tmp))
+                writer.setResolution(96)
+                writer.setTitle(pick(self.diagram.title, self.lang))
+                writer.setCreator("fiqhboard")
+                points = QSizeF(rect.width() * 72 / 96, rect.height() * 72 / 96)
+                writer.setPageLayout(QPageLayout(QPageSize(points, QPageSize.Unit.Point, "diagram"),
+                                                 QPageLayout.Orientation.Portrait, QMarginsF(0, 0, 0, 0)))
+                painter = QPainter(writer)
+                painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+                self.scene.render(painter, QRectF(0, 0, writer.width(), writer.height()), rect)
+                painter.end()
+                del writer
+            else:
+                image = QImage(int(rect.width() * 2), int(rect.height() * 2), QImage.Format.Format_ARGB32)
+                image.fill(QColor(theme.current().window))
+                painter = QPainter(image)
+                painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+                painter.setRenderHint(QPainter.RenderHint.TextAntialiasing)
+                self.scene.render(painter, QRectF(0, 0, image.width(), image.height()), rect)
+                painter.end()
+                if not image.save(str(tmp), "PNG"):
+                    raise OSError(f"the picture could not be written to {path}")
+            if not tmp.is_file() or tmp.stat().st_size == 0:
+                raise OSError(f"nothing could be written to {path}")
+            os.replace(tmp, path)
+        finally:
+            tmp.unlink(missing_ok=True)
 
     # ---------------------------------------------------------------- the drawing
     def _text(self, text: str, width: float, size: float, bold: bool = False, color: str = "") -> QGraphicsTextItem:

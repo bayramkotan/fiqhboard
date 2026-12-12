@@ -23,7 +23,7 @@ Errors stop the data from loading; warnings are reported and the data still load
 import json
 import re
 from dataclasses import dataclass
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 FORMAT = 1
 SCHOOLS = ("hanafi", "maliki", "shafii", "hanbali")
@@ -50,7 +50,7 @@ KEYS = {   # allowed keys per object (a misspelt key is an error, not a silently
     "dnode_leaf": {"id", "kind", "ruling", "note"},
     "doption": {"label", "to"},
     "school": {"id", "name", "eponym", "founder", "born", "died", "city", "students", "regions"},
-    "basis": {"latin", "ar", "school"},
+    "basis": {"latin", "ar", "school", "relied"},
     "work": {"id", "school", "title", "title_ar", "author", "author_ar", "died", "openiti", "edition"},
     "evidence": {"id", "kind", "ref", "ar", "text"},
     "term": {"id", "latin", "ar", "kind", "def", "root", "see"},
@@ -116,16 +116,44 @@ def _read(report: Report, rel: str):
     return None
 
 
+# The type every known key must have, whatever object it is in: a hand-edited clone of fiqhboard-data with a list
+# where an id belongs is one error line, never a traceback (the validator runs before the window can open).
+_STR = (str,)
+TYPES = {
+    **{k: (_STR, "a string") for k in ("id", "answer", "term", "basis", "work", "kind", "status", "latin",
+                                       "use", "school")},
+    **{k: ((str, int), "a string or a number") for k in ("vol", "page")},
+    **{k: ((list,), "a list") for k in ("answers", "questions", "sources", "other_views", "terms", "evidence", "see",
+                                        "rows", "options", "topics", "diagrams", "schools")},
+    **{k: ((dict,), "an object") for k in ("positions", "text", "note", "label", "def", "lead", "path",
+                                           "founder", "city", "students", "regions", "bases", "trees")},
+    **{k: ((int,), "a whole number") for k in ("born", "died", "died_ah", "format")},
+}
+
+
 def _keys(report, file, where, obj, kind, required=()) -> bool:
     if not isinstance(obj, dict):
         report.error(file, where, f"expected an object, found {type(obj).__name__}")
         return False
     for k in sorted(set(obj) - KEYS[kind]):
         report.error(file, where, f"unknown key {k!r} (allowed: {', '.join(sorted(KEYS[kind]))})")
+    ok = True
     for k in required:
         if k not in obj:
             report.error(file, where, f"missing {k!r}")
-    return True
+    for k, v in obj.items():
+        if k in TYPES and k in KEYS[kind] and v is not None and (
+                not isinstance(v, TYPES[k][0]) or isinstance(v, bool)):
+            report.error(file, f"{where}/{k}" if where else k, f"{k} must be {TYPES[k][1]}, "
+                                                              f"found {type(v).__name__}")
+            ok = False
+    return ok
+
+
+def _id(item) -> str:
+    """An object's id for a message, whatever it holds."""
+    i = item.get("id") if isinstance(item, dict) else None
+    return i if isinstance(i, str) and i else "?"
 
 
 def _text(report, file, where, value, required_langs=LANGS, warn_only=False) -> None:
@@ -170,7 +198,7 @@ def _catalog(report: Report):
     schools = cat.get("schools") or []
     ids = []
     for s in schools:
-        if _keys(report, f, f"schools/{s.get('id', '?') if isinstance(s, dict) else '?'}", s, "school",
+        if _keys(report, f, f"schools/{_id(s)}", s, "school",
                  ("id", "name")):
             ids.append(s.get("id"))
             _text(report, f, f"schools/{s.get('id')}/name", s.get("name"))
@@ -182,10 +210,21 @@ def _catalog(report: Report):
                     report.error(f, f"schools/{s.get('id')}/{key}", "a year of the hijra, as a whole number")
     if sorted(i for i in ids if i) != sorted(SCHOOLS):
         report.error(f, "schools", f"the schools must be exactly: {', '.join(SCHOOLS)}")
-    for key, b in (cat.get("bases") or {}).items():
+    relied: dict = {}
+    for key, b in (cat.get("bases") if isinstance(cat.get("bases"), dict) else {}).items():
         if _keys(report, f, f"bases/{key}", b, "basis", ("latin", "ar")):
             if b.get("school") not in (None, *SCHOOLS):
                 report.error(f, f"bases/{key}", f"unknown school {b.get('school')!r}")
+            if "relied" in b and not isinstance(b["relied"], bool):
+                report.error(f, f"bases/{key}/relied", "relied is true (the school's relied-upon view) or false")
+            elif b.get("relied"):
+                if not b.get("school"):
+                    report.error(f, f"bases/{key}", "only a school's own basis can be its relied-upon view")
+                elif b["school"] in relied:
+                    report.error(f, f"bases/{key}", f"{b['school']} already has a relied-upon basis: "
+                                                     f"{relied[b['school']]!r}")
+                else:
+                    relied[b["school"]] = key
     if not isinstance(cat.get("topics"), list) or not cat.get("topics"):
         report.error(f, "topics", "no topic files listed")
     return cat
@@ -200,7 +239,7 @@ def _works(report: Report) -> set:
         return set()
     ids = _unique(report, f, "", works, "work")
     for w in works:
-        where = f"works/{w.get('id', '?')}" if isinstance(w, dict) else "works/?"
+        where = f"works/{_id(w)}"
         if not _keys(report, f, where, w, "work", ("id", "school", "title", "title_ar", "author", "author_ar",
                                                        "died")):
             continue
@@ -221,7 +260,7 @@ def _evidence(report: Report) -> set:
         return set()
     ids = _unique(report, f, "", evidence, "evidence")
     for e in evidence:
-        where = f"evidence/{e.get('id', '?')}" if isinstance(e, dict) else "evidence/?"
+        where = f"evidence/{_id(e)}"
         if not _keys(report, f, where, e, "evidence", ("id", "kind", "ref", "ar")):
             continue
         kind = e.get("kind")
@@ -251,7 +290,7 @@ def _terms(report: Report) -> tuple[set, dict]:
     if isinstance(general, list):
         ids = _unique(report, f, "", general, "term")
         for t in general:
-            where = f"terms/{t.get('id', '?')}" if isinstance(t, dict) else "terms/?"
+            where = f"terms/{_id(t)}"
             if not _keys(report, f, where, t, "term", ("id", "latin", "ar", "kind", "def")):
                 continue
             if t.get("kind") not in TERM_KINDS:
@@ -277,7 +316,7 @@ def _terms(report: Report) -> tuple[set, dict]:
             continue
         by_school[school] = _unique(report, sf, "", d["terms"], "term")
         for t in d["terms"]:
-            where = f"terms/{t.get('id', '?')}" if isinstance(t, dict) else "terms/?"
+            where = f"terms/{_id(t)}"
             if not _keys(report, sf, where, t, "school_term", ("id", "def")):
                 continue
             if t.get("id") not in ids:
@@ -315,7 +354,7 @@ def _view(report, f, where, view, kind, ctx) -> None:
     basis = view.get("basis")
     if basis not in bases:
         report.error(f, where, f"unknown basis {basis!r} (see catalog.json bases)")
-    elif bases[basis].get("school") not in (None, school):
+    elif isinstance(bases[basis], dict) and bases[basis].get("school") not in (None, school):
         report.error(f, where, f"basis {basis!r} belongs to the {bases[basis]['school']} school")
     _sources(report, f, where, view.get("sources"), works, status)
     note = view.get("note")
@@ -346,7 +385,7 @@ def _topic(report, rel, ctx_common, topic_ids) -> None:
     _unique(report, rel, "questions", questions, "question")
     report.counts["topics"] += 1
     for q in questions:
-        qw = f"{q.get('id', '?')}" if isinstance(q, dict) else "?"
+        qw = _id(q)
         if not _keys(report, rel, qw, q, "question", ("id", "text", "answers", "positions")):
             continue
         report.counts["questions"] += 1
@@ -360,8 +399,8 @@ def _topic(report, rel, ctx_common, topic_ids) -> None:
             report.error(rel, f"{qw}/answers", "a question needs at least two answers")
         answer_ids = _unique(report, rel, f"{qw}/answers", answers, "answer")
         for a in answers:
-            if _keys(report, rel, f"{qw}/answers/{a.get('id', '?')}", a, "answer", ("id", "label")):
-                _text(report, rel, f"{qw}/answers/{a.get('id')}/label", a.get("label"))
+            if _keys(report, rel, f"{qw}/answers/{_id(a)}", a, "answer", ("id", "label")):
+                _text(report, rel, f"{qw}/answers/{_id(a)}/label", a.get("label"))
         if "ordered" in q and not isinstance(q["ordered"], bool):
             report.error(rel, f"{qw}/ordered", "ordered is true (the answers form a scale, in order) or false")
         for term in q.get("terms", []):
@@ -471,7 +510,7 @@ def _usul(report, rel, terms) -> None:
     rows = u.get("rows") if isinstance(u.get("rows"), list) else []
     _unique(report, rel, "rows", rows, "row")
     for r in rows:
-        where = f"rows/{r.get('id', '?') if isinstance(r, dict) else '?'}"
+        where = f"rows/{_id(r)}"
         if not _keys(report, rel, where, r, "usul_row", ("id", "label", "positions")):
             continue
         _text(report, rel, f"{where}/label", r.get("label"))
@@ -493,34 +532,52 @@ def _usul(report, rel, terms) -> None:
             report.error(rel, where, f"unknown school {s!r}")
 
 
+def _inside(rel, prefix: str) -> bool:
+    """A catalog path stays inside the data folder: prefix/…/x.json, no '..', not absolute, forward slashes."""
+    if not isinstance(rel, str) or not rel.startswith(prefix) or not rel.endswith(".json") or "\\" in rel:
+        return False
+    path = PurePosixPath(rel)
+    return not path.is_absolute() and ".." not in path.parts
+
+
+def _guard(report, rel, check, *args):
+    """Run one file's checks; a shape no rule foresaw is reported as an error in that file, never a traceback."""
+    try:
+        return check(report, *args)
+    except Exception as error:          # noqa: BLE001 — the validator must always answer
+        report.error(rel, "", f"a value of an unexpected type ({type(error).__name__}: {error})")
+        return None
+
+
 def validate(folder: str | Path) -> Report:
     report = Report(Path(folder))
     if not report.root.is_dir():
         report.error(str(folder), "", "not a folder")
         return report
-    cat = _catalog(report)
-    works = _works(report)
-    evidence = _evidence(report)
-    terms, school_terms = _terms(report)
-    if cat is None:
+    cat = _guard(report, "catalog.json", _catalog)
+    works = _guard(report, "works.json", _works) or set()
+    evidence = _guard(report, "evidence.json", _evidence) or set()
+    terms, school_terms = _guard(report, "terms/", _terms) or (set(), {})
+    if not isinstance(cat, dict):
         return report
     topic_ids: set = set()
-    for rel in cat.get("topics") or []:
-        if not isinstance(rel, str) or not rel.startswith("topics/") or not rel.endswith(".json"):
+    for rel in cat.get("topics") if isinstance(cat.get("topics"), list) else []:
+        if not _inside(rel, "topics/"):
             report.error("catalog.json", "topics", f"{rel!r} is not a topics/…/<id>.json path")
             continue
-        _topic(report, rel, (works, evidence, cat.get("bases") or {}, terms, school_terms), topic_ids)
-    for rel in cat.get("diagrams") or []:
-        if not isinstance(rel, str) or not rel.startswith("diagrams/") or not rel.endswith(".json"):
+        bases = cat.get("bases") if isinstance(cat.get("bases"), dict) else {}
+        _guard(report, rel, _topic, rel, (works, evidence, bases, terms, school_terms), topic_ids)
+    for rel in cat.get("diagrams") if isinstance(cat.get("diagrams"), list) else []:
+        if not _inside(rel, "diagrams/"):
             report.error("catalog.json", "diagrams", f"{rel!r} is not a diagrams/<id>.json path")
             continue
-        _diagram(report, rel, works, evidence)
+        _guard(report, rel, _diagram, rel, works, evidence)
     if cat.get("usul"):
-        if not isinstance(cat["usul"], str) or not cat["usul"].endswith(".json"):
+        if not _inside(cat["usul"], ""):
             report.error("catalog.json", "usul", f"{cat['usul']!r} is not a .json path")
         else:
-            _usul(report, cat["usul"], terms)
-    listed = {r for r in cat.get("topics") or [] if isinstance(r, str)}
+            _guard(report, cat["usul"], _usul, cat["usul"], terms)
+    listed = {r for r in (cat.get("topics") if isinstance(cat.get("topics"), list) else []) if isinstance(r, str)}
     for path in sorted((report.root / "topics").rglob("*.json")) if (report.root / "topics").is_dir() else ():
         rel = path.relative_to(report.root).as_posix()
         if rel not in listed:

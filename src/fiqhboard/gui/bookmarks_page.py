@@ -76,11 +76,30 @@ class BookmarksPage(QWidget):
             self.box.addWidget(self._card(b, lang))
         self.box.addStretch(1)
 
+    def _safely(self, change, *args) -> None:
+        try:
+            change(*args)
+        except OSError as error:                      # config.StoreError
+            QMessageBox.warning(self, t("Saved questions"), str(error))
+        self.render()
+        self.changed.emit()
+
+    def _note(self, b, text: str) -> None:
+        try:
+            if not bookmarks.set_note(b.topic, b.question, text):
+                self.render()                         # removed meanwhile (the window's star, fqb): not brought back
+        except OSError as error:
+            QMessageBox.warning(self, t("Saved questions"), str(error))
+
     def _export(self) -> None:
         path, _ = QFileDialog.getSaveFileName(self, t("Export the saved questions"), "fiqhboard-saved.json",
                                               "JSON (*.json)")
         if path:
-            n = bookmarks.export_to(path)
+            try:
+                n = bookmarks.export_to(path)
+            except OSError as error:
+                QMessageBox.warning(self, t("Export the saved questions"), str(error))
+                return
             QMessageBox.information(self, t("Export the saved questions"),
                                     t("{n} saved questions written to {path}", n=n, path=path))
 
@@ -125,7 +144,7 @@ class BookmarksPage(QWidget):
             top.addWidget(go, 0, Qt.AlignmentFlag.AlignTop)
         drop = QPushButton(t("Remove"))
         drop.setObjectName("Ghost")
-        drop.clicked.connect(lambda: (bookmarks.remove(b.topic, b.question), self.render(), self.changed.emit()))
+        drop.clicked.connect(lambda: self._safely(bookmarks.remove, b.topic, b.question))
         top.addWidget(drop, 0, Qt.AlignmentFlag.AlignTop)
         box.addLayout(top)
         if q is not None:
@@ -145,6 +164,6 @@ class BookmarksPage(QWidget):
         note = QLineEdit(b.note)
         note.setObjectName("Note")
         note.setPlaceholderText(t("Your note…"))
-        note.editingFinished.connect(lambda: bookmarks.set_note(b.topic, b.question, note.text()))
+        note.editingFinished.connect(lambda: self._note(b, note.text()))
         box.addWidget(note)
         return frame

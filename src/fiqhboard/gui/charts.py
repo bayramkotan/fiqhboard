@@ -21,9 +21,9 @@ class AgreementGrid(QWidget):
     def __init__(self, schools: list[str], labels: list[str], cells: dict, parent=None) -> None:
         super().__init__(parent)
         self.schools, self.labels, self.cells = schools, labels, cells
-        self.setMinimumSize(360, 330)
+        self.setMinimumSize(int(360 * theme.text_scale()), int(330 * theme.text_scale()))
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
-        self.setFixedHeight(330)
+        self.setFixedHeight(int(330 * theme.text_scale()))
         self.setToolTip("")
 
     def sizeHint(self) -> QSize:      # noqa: N802
@@ -35,10 +35,12 @@ class AgreementGrid(QWidget):
         p.setRenderHint(QPainter.RenderHint.Antialiasing)
         n = len(self.schools)
         rtl = self.layoutDirection() == Qt.LayoutDirection.RightToLeft
-        label_w = 96
-        cell = min((self.width() - label_w - 8) / n, (self.height() - 30) / n)
+        k = theme.text_scale()
+        label_w = 96 * k
+        head = 26 * k
+        cell = min((self.width() - label_w - 8) / n, (self.height() - head - 4) / n)
         font = QFont(self.font())
-        font.setPointSizeF(8.5)
+        font.setPointSizeF(theme.pt(8.5))
         font.setBold(True)
         p.setFont(font)
         pad = max(0.0, (self.width() - label_w - n * cell) / 2)      # the grid sits in the middle
@@ -46,9 +48,9 @@ class AgreementGrid(QWidget):
         for j, label in enumerate(self.labels):                       # column heads
             col = (n - 1 - j) if rtl else j
             p.setPen(QColor(t.muted))
-            p.drawText(QRectF(x0 + col * cell, 0, cell, 24), Qt.AlignmentFlag.AlignCenter, label)
+            p.drawText(QRectF(x0 + col * cell, 0, cell, head - 2), Qt.AlignmentFlag.AlignCenter, label)
         for i, a in enumerate(self.schools):
-            y = 26 + i * cell
+            y = head + i * cell
             p.setPen(QColor(t.ink))
             lx = (self.width() - label_w + 8 - pad) if rtl else pad
             align = (Qt.AlignmentFlag.AlignLeft if rtl else Qt.AlignmentFlag.AlignRight) | Qt.AlignmentFlag.AlignVCenter
@@ -71,11 +73,11 @@ class AgreementGrid(QWidget):
                 p.drawPath(path)
                 p.setPen(QColor(t.surface if share > 0.55 and not t.dark else (t.window if share > 0.55 else t.ink)))
                 f2 = QFont(font)
-                f2.setPointSizeF(11)
+                f2.setPointSizeF(theme.pt(11))
                 p.setFont(f2)
                 p.drawText(r.adjusted(0, -6, 0, -6), Qt.AlignmentFlag.AlignCenter, f"{share:.0%}")
                 f3 = QFont(font)
-                f3.setPointSizeF(7.5)
+                f3.setPointSizeF(theme.pt(7.5))
                 f3.setBold(False)
                 p.setFont(f3)
                 p.drawText(r.adjusted(0, 16, 0, 16), Qt.AlignmentFlag.AlignCenter, f"{same}/{total}")
@@ -89,7 +91,7 @@ class Bars(QWidget):
     def __init__(self, rows: list[tuple[str, int]], parent=None) -> None:
         super().__init__(parent)
         self.rows = rows
-        self.setFixedHeight(max(1, len(rows)) * 34 + 6)
+        self.setFixedHeight(int(max(1, len(rows)) * 34 * theme.text_scale()) + 6)
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
 
     def paintEvent(self, _event) -> None:    # noqa: N802
@@ -98,27 +100,28 @@ class Bars(QWidget):
         p.setRenderHint(QPainter.RenderHint.Antialiasing)
         rtl = self.layoutDirection() == Qt.LayoutDirection.RightToLeft
         top = max([v for _, v in self.rows] + [1])
-        label_w, num_w = 96, 30
+        k = theme.text_scale()
+        label_w, num_w, line = 96 * k, 30 * k, 26 * k
         width = self.width() - label_w - num_w - 12
         font = QFont(self.font())
-        font.setPointSizeF(9)
+        font.setPointSizeF(theme.pt(9))
         for i, (label, value) in enumerate(self.rows):
-            y = 4 + i * 34
+            y = 4 + i * 34 * k
             bar = max(4.0, width * value / top) if value else 0
             p.setFont(font)
             p.setPen(QColor(t.ink))
             if rtl:
-                p.drawText(QRectF(self.width() - label_w, y, label_w, 26),
+                p.drawText(QRectF(self.width() - label_w, y, label_w, line),
                            Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter, label)
-                r = QRectF(self.width() - label_w - 6 - bar, y + 6, bar, 14)
-                nr = QRectF(r.left() - num_w - 4, y, num_w, 26)
+                r = QRectF(self.width() - label_w - 6 - bar, y + (line - 14) / 2, bar, 14)
+                nr = QRectF(r.left() - num_w - 4, y, num_w, line)
             else:
-                p.drawText(QRectF(0, y, label_w - 6, 26), Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignVCenter,
+                p.drawText(QRectF(0, y, label_w - 6, line), Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignVCenter,
                            label)
-                r = QRectF(label_w, y + 6, bar, 14)
-                nr = QRectF(r.right() + 6, y, num_w, 26)
+                r = QRectF(label_w, y + (line - 14) / 2, bar, 14)
+                nr = QRectF(r.right() + 6, y, num_w, line)
             track = QPainterPath()
-            track.addRoundedRect(QRectF(label_w if not rtl else 12 + num_w, y + 6, width, 14), 7, 7)
+            track.addRoundedRect(QRectF(label_w if not rtl else 12 + num_w, y + (line - 14) / 2, width, 14), 7, 7)
             p.fillPath(track, QColor(t.pill))
             if bar:
                 path = QPainterPath()

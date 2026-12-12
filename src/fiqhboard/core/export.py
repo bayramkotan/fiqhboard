@@ -76,6 +76,29 @@ def _source(data: Data, p, lang: str) -> str:
 
 
 # ------------------------------------------------------------------ Markdown
+def _md(text: str) -> str:
+    """One Markdown table cell or list line: a | would open a column of its own and a newline end the row."""
+    return " ".join(str(text or "").split()).replace("|", "\\|")
+
+
+def write_atomic(path, text: str) -> None:
+    """Written beside the target, then moved over it: a full disk leaves the last good export, not half of a new one.
+    A missing folder, a full disk or a folder given as the target raise OSError with a plain message."""
+    import os
+    from pathlib import Path
+
+    path = Path(path)
+    if path.is_dir():
+        raise IsADirectoryError(f"{path} is a folder; give a file name")
+    tmp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
+    try:
+        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        os.replace(tmp, path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def markdown(data: Data, topic: Topic, lang: str = "en", question: str | None = None) -> str:
     out = [f"# {pick(topic.title, lang)}", ""]
     if topic.lead:
@@ -84,22 +107,23 @@ def markdown(data: Data, topic: Topic, lang: str = "en", question: str | None = 
         out += [f"> {pick(data.note, lang)}", ""]
     names = {s: pick(data.school(s)["name"], lang) for s in SCHOOL_IDS}
     for q in _questions(topic, question):
-        out += [f"## {pick(q.text, lang)}", "",
+        out += [f"## {_md(pick(q.text, lang))}", "",
                 f"*{w('agree' if compare.agreement(q) == compare.AGREE else 'differ', lang)}*", "",
                 f"| {w('school', lang)} | {w('answer', lang)} | {w('term', lang)} | {w('basis', lang)} | "
                 f"{w('source', lang)} |", "|---|---|---|---|---|"]
         for s in SCHOOL_IDS:
             p = q.positions[s]
-            out.append(f"| {names[s]} | {pick(q.answer(p.answer).label, lang)} | {_term(data, p.term, lang)} | "
-                       f"{_basis(data, p.basis, lang)} | {_source(data, p, lang)} |")
+            out.append(f"| {_md(names[s])} | {_md(pick(q.answer(p.answer).label, lang))} | "
+                       f"{_md(_term(data, p.term, lang))} | {_md(_basis(data, p.basis, lang))} | "
+                       f"{_md(_source(data, p, lang))} |")
         out.append("")
         for s in SCHOOL_IDS:
             p = q.positions[s]
             if p.note:
-                out.append(f"- **{names[s]}:** {pick(p.note, lang)}")
+                out.append(f"- **{names[s]}:** {_md(pick(p.note, lang))}")
             for o in p.other:
                 out.append(f"- **{names[s]}, {w('other', lang).lower()} ({_basis(data, o.basis, lang)}):** "
-                           f"{pick(q.answer(o.answer).label, lang)}" + (f" — {pick(o.note, lang)}" if o.note else ""))
+                           f"{_md(pick(q.answer(o.answer).label, lang))}" + (f" — {_md(pick(o.note, lang))}" if o.note else ""))
         if q.evidence:
             out += ["", f"**{w('evidence', lang)}**", ""]
             for ev in q.evidence:

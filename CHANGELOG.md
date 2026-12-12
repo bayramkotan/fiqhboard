@@ -2,6 +2,18 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.4] — 2026-12-12
+
+Nothing lost, nothing that crashes: an audit of the whole application, every finding shown by running it first — and decision diagrams as pictures.
+
+- **Saved questions and settings are never lost.** A `bookmarks.json` or `settings.json` that cannot be read (a half-written file, a sync conflict copy) was read as empty and the next star or setting wrote that emptiness back, taking every saved question and note with it; such a file is now left as it is and the window or `fqb` says why. The window and `fqb` shared one temporary file name, so two writers lost each other's changes (a test with two processes lost most of 800 bookmarks); each writer now stages under its own name behind a lock, and the same test loses none. A note typed on the Saved page no longer brings back a question removed meanwhile.
+- **The validator always answers.** A hand-edited data folder with a list where an id belongs, a number where a note belongs or a catalog path with `..` in it raised a traceback before the window could open — on Windows, under `fiqhboard-gui`, no window and no message. Every key's type is checked and each file's checks are guarded: one error line instead. Shaken with 2,700 random wrong values, it never raised.
+- **Exports tell the truth.** PDF and PNG said "wrote FILE" when nothing was written; Markdown and HTML were written straight over the target, so a full disk left half an export; a folder given as the target raised a traceback. They are written beside the target and moved over it, and a failure is one line (or a message in the window). A `|` in a note no longer opens a column of its own in Markdown, nor a newline end the row.
+- **Decision diagrams as PNG or PDF** — *Export…* on the Diagrams page, or `fqb diagram sahw -o sahw.pdf [--school maliki]`: the whole tree, the PDF cut to the drawing's size.
+- **The command line**: `fqb stats --topic` with a misspelt topic printed zeros and succeeded; `--limit 0` was accepted; `--agree`/`--differ` were ignored when a question was named; `fqb db search` on a missing file left an empty database behind. The SQLite file now keeps the diagrams' trees, so anything reading it can draw them.
+- **The window**: opening a term while a glossary filter was on said *No term matches*; the topic tree did not mark a topic opened from another page; the empty drawer kept the last row's direction; the start-page charts ignored the text size; the Sources page guessed each school's relied-upon view from the order of catalog.json — it is now marked (`"relied": true`) and checked.
+- **Kotan Tech**: the package, LICENSE and About name Kotan Tech. PyPI is published only from `bayramkotan/fiqhboard`; the mirror `kotan-tech/fiqhboard` builds the same tag and makes its own GitHub Release. `tools/release_status.py` shows what PyPI, npm and GitHub carry after a release.
+
 ## [0.0.3] — 2026-12-08
 
 The four schools themselves, the prayer, and a Preferences window.

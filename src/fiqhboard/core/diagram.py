@@ -64,6 +64,17 @@ def node(raw: dict, edge: dict | None = None) -> Node:
     return Node(raw["id"], raw["ruling"], raw["kind"], raw.get("note"), edge)
 
 
+def raw_node(n: Node) -> dict:
+    """The node back in the data format (node() turned around): what the SQLite file stores, so anything reading
+    it can draw the tree."""
+    if n.children:
+        return {"id": n.id, "ask": n.text, "options": [{"label": c.edge, "to": raw_node(c)} for c in n.children]}
+    out = {"id": n.id, "kind": n.kind, "ruling": n.text}
+    if n.note:
+        out["note"] = n.note
+    return out
+
+
 def parse(raw: dict) -> Diagram:
     return Diagram(raw["id"], raw["title"], raw.get("lead", {}), raw.get("status", "draft"),
                    {s: node(t["root"]) for s, t in raw["trees"].items()},

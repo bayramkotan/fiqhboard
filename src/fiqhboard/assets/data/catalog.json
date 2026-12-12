@@ -152,22 +152,26 @@
   "mufta_bihi": {
    "latin": "al-muftā bihi",
    "ar": "المفتى به",
-   "school": "hanafi"
+   "school": "hanafi",
+   "relied": true
   },
   "mashhur": {
    "latin": "al-mashhūr",
    "ar": "المشهور",
-   "school": "maliki"
+   "school": "maliki",
+   "relied": true
   },
   "asahh": {
    "latin": "al-aṣaḥḥ",
    "ar": "الأصح",
-   "school": "shafii"
+   "school": "shafii",
+   "relied": true
   },
   "madhhab": {
    "latin": "al-madhhab",
    "ar": "المذهب",
-   "school": "hanbali"
+   "school": "hanbali",
+   "relied": true
   },
   "qadim": {
    "latin": "al-qawl al-qadīm",
