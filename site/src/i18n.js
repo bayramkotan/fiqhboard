@@ -1,4 +1,5 @@
-// The site's own words in the three languages of fiqhboard. Content (questions, answers, notes) comes from the data.
+// The site's own words. English, Turkish and Arabic here; the other languages in i18n-langs.js.
+// Content (questions, answers, notes) comes from the data, which is in English, Turkish and Arabic.
 const STRINGS = {
   en: {
     nav_compare: "Compare online", nav_download: "Download", nav_sources: "Sources", nav_github: "GitHub",
@@ -40,6 +41,7 @@ const STRINGS = {
     cmp_results: "{n} results", cmp_loading: "Loading the data…",
     cmp_question: "Question", cmp_term_kind: "term", cmp_topic: "topic", cmp_ev_kind: "evidence",
     cmp_app: "The desktop application does more: diagrams, statistics, export to PDF, saved questions.",
+    lang_label: "Language", content_note: "Questions and answers are shown in English until they are translated.",
   },
   tr: {
     nav_compare: "Çevrimiçi karşılaştır", nav_download: "İndir", nav_sources: "Kaynaklar", nav_github: "GitHub",
@@ -80,6 +82,7 @@ const STRINGS = {
     cmp_results: "{n} sonuç", cmp_loading: "Veri yükleniyor…",
     cmp_question: "Soru", cmp_term_kind: "terim", cmp_topic: "konu", cmp_ev_kind: "delil",
     cmp_app: "Masaüstü uygulaması daha fazlasını yapar: şemalar, istatistikler, PDF'e aktarma, kaydedilen sorular.",
+    lang_label: "Dil", content_note: "Sorular ve cevaplar çevrilene kadar İngilizce gösterilir.",
   },
   ar: {
     nav_compare: "قارن على الشبكة", nav_download: "التنزيل", nav_sources: "المصادر", nav_github: "GitHub",
@@ -120,10 +123,21 @@ const STRINGS = {
     cmp_results: "{n} نتيجة", cmp_loading: "جارٍ تحميل البيانات…",
     cmp_question: "مسألة", cmp_term_kind: "مصطلح", cmp_topic: "موضوع", cmp_ev_kind: "دليل",
     cmp_app: "تطبيق سطح المكتب يفعل أكثر: المخططات، والإحصاءات، والتصدير إلى PDF، والمسائل المحفوظة.",
+    lang_label: "اللغة", content_note: "تُعرض المسائل والأجوبة بالإنجليزية إلى أن تُترجم.",
   },
 };
 
-const LANGS = ["en", "tr", "ar"];
+/** The interface languages, as isnady has them: code → its own name. */
+const LANG_NAMES = {
+  en: "English", tr: "Türkçe", ar: "العربية", fr: "Français", de: "Deutsch", es: "Español",
+  id: "Bahasa Indonesia", ms: "Bahasa Melayu", ru: "Русский", kk: "Қазақша", tt: "Татарча",
+  az: "Azərbaycan türkcəsi", uz: "Oʻzbekcha", bs: "Bosanski", sq: "Shqip",
+  fa: "فارسی", ur: "اردو", bn: "বাংলা", ta: "தமிழ்",
+};
+const LANGS = Object.keys(LANG_NAMES);
+const RTL = ["ar", "fa", "ur"];
+/** The languages the data itself is written in; the others show its English. */
+const DATA_LANGS = ["en", "tr", "ar"];
 
 function chosenLang() {
   let saved = null;
@@ -149,24 +163,34 @@ function pick(text) {
   return Array.isArray(v) ? v.join(" › ") : v;
 }
 
-const ARABIC_DIGITS = "٠١٢٣٤٥٦٧٨٩";
+const DIGITS = { ar: "٠١٢٣٤٥٦٧٨٩", fa: "۰۱۲۳۴۵۶۷۸۹" };
 function num(n) {
-  return LANG === "ar" ? String(n).replace(/\d/g, (d) => ARABIC_DIGITS[d]) : String(n);
+  const d = DIGITS[LANG];
+  return d ? String(n).replace(/\d/g, (x) => d[x]) : String(n);
 }
 
 function applyLang(lang, onChange) {
   LANG = lang;
   try { localStorage.setItem("fiqhboard.lang", lang); } catch (e) { /* private window */ }
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
+  document.documentElement.classList.toggle("content-fallback", !DATA_LANGS.includes(lang));
   document.querySelectorAll("[data-i]").forEach((el) => { el.textContent = t(el.dataset.i); });
   document.querySelectorAll("[data-i-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.iPlaceholder); });
-  document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  document.querySelectorAll("select.lang").forEach((s) => { s.value = lang; s.setAttribute("aria-label", t("lang_label")); });
+  document.querySelectorAll(".content-note").forEach((n) => { n.hidden = DATA_LANGS.includes(lang); });
   if (onChange) onChange();
 }
 
 function wireLang(onChange) {
-  document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.lang, onChange)));
+  document.querySelectorAll("select.lang").forEach((s) => {
+    s.replaceChildren(...LANGS.map((code) => {
+      const o = document.createElement("option");
+      o.value = code; o.textContent = LANG_NAMES[code]; o.lang = code;
+      return o;
+    }));
+    s.addEventListener("change", () => applyLang(s.value, onChange));
+  });
   applyLang(LANG, onChange);
 }
 

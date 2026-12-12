@@ -21,9 +21,7 @@
     <a href="#sources" data-i="nav_sources">Sources</a>
     <a href="https://github.com/kotan-tech/fiqhboard" data-i="nav_github">GitHub</a>
   </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ar" class="ar">ع</button>
-  </div>
+  <select class="lang" aria-label="Language"><option value="en">English</option></select>
 </header>
 
 <main>
@@ -43,6 +41,7 @@
     <p class="demo-question"></p>
     <div class="demo-row"></div>
     <p class="demo-state"></p>
+    <p class="content-note" data-i="content_note" hidden></p>
   </figure>
 </div>
 </section>
@@ -110,6 +109,7 @@
   <span data-i="footer_licence"></span>
 </footer>
 <script src="i18n.js"></script>
+<script src="i18n-langs.js"></script>
 <script src="home.js"></script>
 </body>
 </html>

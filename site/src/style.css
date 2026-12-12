@@ -40,10 +40,17 @@ small { color: var(--muted); }
 .top nav { display: flex; gap: 1.4rem; margin-inline-start: auto; }
 .top nav a { color: var(--ink); text-decoration: none; font-size: 1rem; }
 .top nav a:hover { color: var(--lapis); text-decoration: underline; }
-.lang { display: flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
-.lang button { font: 500 0.85rem var(--sans); padding: 0.3rem 0.6rem; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
-.lang button.ar { font-family: var(--arabic); font-size: 1rem; line-height: 1; }
-.lang button[aria-pressed="true"] { background: var(--lapis); color: var(--page); }
+/* the language menu: a native select (19 languages), with a small globe drawn in */
+.lang { appearance: none; -webkit-appearance: none; font: 500 0.92rem var(--sans); color: var(--ink);
+        background-color: transparent; border: 1px solid var(--rule); border-radius: 6px;
+        padding: 0.35rem 1.7rem 0.35rem 2rem; cursor: pointer; max-width: 12rem;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235B6878' stroke-width='1.2'%3E%3Ccircle cx='8' cy='8' r='6.2'/%3E%3Cpath d='M1.8 8h12.4M8 1.8c1.9 2 1.9 10.4 0 12.4M8 1.8c-1.9 2-1.9 10.4 0 12.4'/%3E%3C/svg%3E"),
+                          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' fill='none' stroke='%235B6878' stroke-width='1.4'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E");
+        background-repeat: no-repeat, no-repeat; background-position: 0.6rem 50%, right 0.6rem center; background-size: 15px, 10px; }
+html[dir="rtl"] .lang { padding: 0.35rem 2rem 0.35rem 1.7rem; background-position: right 0.6rem center, 0.6rem 50%; font-family: var(--sans); }
+.lang:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.lang option { color: #18212C; background: #FFFFFF; }
+.content-note { font: 400 0.9rem var(--sans); color: var(--muted); margin: 0.8rem 0 0; }
 
 /* ------------------------------------------------------------------ home */
 .home main > section { padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 6vw, 5rem); max-width: 1240px; margin: 0 auto; }
@@ -60,6 +67,10 @@ html[dir="rtl"] .hero-band::before { -webkit-mask-image: linear-gradient(270deg,
         display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .hero h1 { font-size: clamp(2.5rem, 5.2vw, 4.3rem); font-weight: 500; letter-spacing: -0.015em; margin-bottom: 0.45em; color: #F6F2E8; }
 html[dir="rtl"] .hero h1 { letter-spacing: 0; line-height: 1.4; }
+/* languages whose title runs longer than the English one: a step smaller, so it keeps to three or four lines */
+html[lang="fr"] .hero h1, html[lang="de"] .hero h1, html[lang="es"] .hero h1, html[lang="id"] .hero h1, html[lang="ms"] .hero h1, html[lang="ru"] .hero h1, html[lang="kk"] .hero h1, html[lang="tt"] .hero h1, html[lang="az"] .hero h1, html[lang="uz"] .hero h1, html[lang="bs"] .hero h1, html[lang="sq"] .hero h1, html[lang="bn"] .hero h1, html[lang="ta"] .hero h1 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); }
+/* content shown in English on a right-to-left page: each paragraph takes its own direction */
+html.content-fallback[dir="rtl"] :is(.row-demo, .board, .drawer, .topic-list) :is(p, h1, h2, h3, a, span, dd, dt, li, button) { unicode-bidi: plaintext; }
 .hero .lead { color: #B9C7D8; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.8rem 0 1.1rem; }
 .button { font: 500 1.05rem var(--sans); padding: 0.75rem 1.3rem; border-radius: 8px; text-decoration: none;
@@ -75,9 +86,12 @@ html[dir="rtl"] .hero h1 { letter-spacing: 0; line-height: 1.4; }
 .home .top { background: #0F2238; border-bottom-color: rgba(214, 178, 94, 0.22); }
 .home .top .brand, .home .top nav a { color: #F1F4F8; }
 .home .top nav a:hover { color: var(--leaf); }
-.home .lang { border-color: rgba(241, 244, 248, 0.25); }
-.home .lang button { color: #B9C7D8; }
-.home .lang button[aria-pressed="true"] { background: var(--leaf); color: #0F2238; }
+.home .lang { border-color: rgba(241, 244, 248, 0.25); color: #E4E9EF;
+              background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23D6B25E' stroke-width='1.2'%3E%3Ccircle cx='8' cy='8' r='6.2'/%3E%3Cpath d='M1.8 8h12.4M8 1.8c1.9 2 1.9 10.4 0 12.4M8 1.8c-1.9 2-1.9 10.4 0 12.4'/%3E%3C/svg%3E"),
+                                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' fill='none' stroke='%23B9C7D8' stroke-width='1.4'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E"); }
+.home .lang:hover { border-color: rgba(214, 178, 94, 0.6); }
+.row-demo .content-note { color: #9FB2C8; margin: 0.8rem 0.4rem 0; }
+.side .content-note { color: #9FB2C8; font-size: 0.85rem; }
 
 /* the live row: the one bold element */
 .row-demo { margin: 0; background: #14304F; color: #F1F4F8; border-radius: 4px; padding: clamp(1.3rem, 3vw, 2.3rem);
