@@ -8,6 +8,7 @@ here from the bundled data with the same rules as the window: relied-upon views,
 sources cited. The version and the download links follow src/fiqhboard/__init__.py.
 """
 
+import hashlib
 import json
 import re
 import shutil
@@ -60,12 +61,20 @@ def export(data) -> dict:
     }
 
 
+def stamp(html: str) -> str:
+    """Give each script and stylesheet a ?v=<hash of its content>, so a browser never pairs a new page with an old cached file."""
+    def tag(m: re.Match) -> str:
+        f = OUT / m.group(2)
+        return m.group(0) if not f.is_file() else f'{m.group(1)}="{m.group(2)}?v={hashlib.md5(f.read_bytes()).hexdigest()[:10]}"'
+    return re.sub(r'(src|href)="([\w./-]+\.(?:js|css))"', tag, html)
+
+
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT)
     for page in OUT.rglob("*.html"):
-        page.write_text(page.read_text(encoding="utf-8").replace("{{VERSION}}", __version__), encoding="utf-8")
+        page.write_text(stamp(page.read_text(encoding="utf-8").replace("{{VERSION}}", __version__)), encoding="utf-8")
     data = load()
     (OUT / "data").mkdir(exist_ok=True)
     payload = json.dumps(export(data), ensure_ascii=False, separators=(",", ":"))
