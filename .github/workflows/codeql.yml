@@ -1,0 +1,37 @@
+# Code scanning with CodeQL, in place of GitHub's "default setup" (whose runs can only be titled "Push on main").
+# The version in run-name is the app's version: tools/bump_version.py rewrites it, tools/release_check.py checks it.
+name: CodeQL
+run-name: "v0.0.5: CodeQL scan of ${{ github.event_name == 'schedule' && 'the week' || github.ref_name }}"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    name: ${{ matrix.language }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [python, javascript-typescript, rust, actions]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"

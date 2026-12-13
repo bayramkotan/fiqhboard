@@ -47,6 +47,7 @@ def main() -> None:
     sub("README.md", r"badge/crates\.io-v[0-9.]+-", f"badge/crates.io-v{v}-")
     sub("rust/Cargo.toml", r'(?m)^version = "[^"]+"', f'version = "{v}"')
     sub("rust/Cargo.lock", r'(name = "fiqhboard"\nversion = )"[^"]+"', f'\\g<1>"{v}"')
+    sub(".github/workflows/codeql.yml", r'run-name: "v[0-9.]+:', f'run-name: "v{v}:')
     today = datetime.date.today().isoformat()
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     if f"## [{v}]" in changelog:
