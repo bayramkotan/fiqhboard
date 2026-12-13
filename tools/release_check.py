@@ -49,8 +49,6 @@ def main() -> None:
         "rust/Cargo.toml": re.search(r'(?m)^version = "([^"]+)"', (ROOT / "rust/Cargo.toml").read_text()).group(1),
         "rust/Cargo.lock": re.search(r'name = "fiqhboard"\nversion = "([^"]+)"',
                                      (ROOT / "rust/Cargo.lock").read_text()).group(1),
-        ".github/workflows/codeql.yml": re.search(r'run-name: "v([0-9.]+):',
-                                                  (ROOT / ".github/workflows/codeql.yml").read_text()).group(1),
     }
     differing = {k: v for k, v in found.items() if v != version}
     if differing:

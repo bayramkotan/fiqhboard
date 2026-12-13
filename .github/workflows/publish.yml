@@ -5,8 +5,9 @@
 # (cd js && npm publish; cd rust && cargo publish).
 # PyPI only from bayramkotan/fiqhboard (2026-12-10): the Kotan Tech mirror (kotan-tech/fiqhboard) builds and makes its
 # own GitHub Release with the same files, and publishes nothing.
+# No run-name: a run is titled with the tagged commit's first line, which for a release is "vX.Y.Z: what it brings",
+# the same on bayramkotan and on the mirror (as in isnady and VenvStudio).
 name: Release
-run-name: "${{ github.ref_name }}: ${{ github.repository_owner == 'bayramkotan' && 'release' || 'mirror build' }}"
 
 on:
   push:
