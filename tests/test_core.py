@@ -353,3 +353,26 @@ def test_sqlite_keeps_the_diagram_trees(data, tmp_path):
     again = diagram.parse({"id": "sahw", "title": {}, "trees": body["trees"]})
     for school, root in data.diagrams[0].trees.items():
         assert [n.id for n in diagram.walk(again.trees[school])] == [n.id for n in diagram.walk(root)]
+
+
+def test_scholars_chains_meetings_and_sources(tmp_path):
+    s = load().scholars
+    assert s and len(s.people) >= 50 and len(s.links) >= 80
+    assert s.chain("ibn_masud", "abu_hanifa") == ["ibn_masud", "alqama", "nakhai", "hammad", "abu_hanifa"]
+    assert s.chain("shafii", "malik") == ["malik", "shafii"]          # either way round, from teacher to student
+    assert "prophet" in s.ancestors("ahmad") and "muzani" in s.descendants("malik")
+    for link in s.links:                                                 # rule 4: every link but companionship quoted
+        assert link["kind"] == "suhba" or (link.get("sources") and link["sources"][0]["quote"])
+    assert all(m["sources"][0].get("page") for m in s.meetings)
+    tree = s.lineage_tree()
+    assert tree["joins"]["shafii"][0] == tree["spine"].index("عبد مناف")
+    assert s.find("Mālik")[0] == "malik" and s.find("الشافعي")[0] == "shafii"
+    folder = tmp_path / "data"
+    shutil.copytree(DATA_DIR, folder)
+    raw = json.loads((folder / "scholars.json").read_text(encoding="utf-8"))
+    raw["links"].append({"from": "shafii", "to": "nobody", "kind": "studied"})
+    raw["links"].append({"from": "ahmad", "to": "malik", "kind": "narrated", "sources": raw["links"][-2]["sources"]})
+    (folder / "scholars.json").write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
+    messages = " ".join(i.message for i in validate(folder).issues)
+    assert "unknown person 'nobody'" in messages and "no source" in messages and "later generation" in messages
+    assert cli.main(["scholar", "shafii", "--chain", "ibn masud"]) == 0

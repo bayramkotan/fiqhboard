@@ -40,7 +40,7 @@ EVIDENCE_ID = {
 IJMA = re.compile(r"ijm[aā]ʿ?|icm[aâ]|إجماع", re.IGNORECASE)
 
 KEYS = {   # allowed keys per object (a misspelt key is an error, not a silently ignored field)
-    "catalog": {"format", "status", "note", "schools", "bases", "topics", "diagrams", "usul"},
+    "catalog": {"format", "status", "note", "schools", "bases", "topics", "diagrams", "usul", "scholars"},
     "usul": {"status", "title", "lead", "rows"},
     "usul_row": {"id", "label", "term", "positions"},
     "usul_cell": {"use", "note"},
@@ -81,7 +81,7 @@ class Report:
         self.root = root
         self.issues: list[Issue] = []
         self.counts = {"topics": 0, "questions": 0, "positions": 0, "terms": 0, "works": 0, "evidence": 0,
-                       "diagrams": 0}
+                       "diagrams": 0, "scholars": 0}
 
     def error(self, file: str, where: str, message: str) -> None:
         self.issues.append(Issue("error", file, where, message))
@@ -549,6 +549,109 @@ def _guard(report, rel, check, *args):
         return None
 
 
+SCHOLAR_KEYS = {
+    "file": {"format", "work", "note", "generations", "kinds", "roles", "cities", "people", "links", "meetings"},
+    "person": {"id", "name", "generation", "role", "honor", "born", "died", "cities", "school", "works", "life", "nasab",
+               "sources"},
+    "link": {"from", "to", "kind", "place", "sources"},
+    "meeting": {"people", "place", "year", "about", "sources"},
+    "source": {"work", "vol", "page", "section", "quote"},
+}
+
+
+def _scholars(report, rel) -> None:
+    """scholars.json: the people, the links of teaching between them and their meetings (Scholars page). Every link
+    other than companionship, and every meeting, quotes its passage (rule 4)."""
+    from fiqhboard.core.scholars import GENERATIONS, HONOR_AR, KINDS
+    s = _read(report, rel)
+    if not isinstance(s, dict):
+        return
+
+    def keys(where, obj, kind, required):
+        if not isinstance(obj, dict):
+            report.error(rel, where, "expected an object")
+            return False
+        for k in sorted(set(obj) - SCHOLAR_KEYS[kind]):
+            report.error(rel, where, f"unknown key {k!r}")
+        for k in required:
+            if k not in obj:
+                report.error(rel, where, f"missing {k!r}")
+        return all(k in obj for k in required)
+
+    def sources(where, items, required=True):
+        if not items:
+            if required:
+                report.error(rel, where, "no source: quote the passage it rests on")
+            return
+        if not isinstance(items, list):
+            report.error(rel, where, "sources must be a list")
+            return
+        for i, src in enumerate(items):
+            w = f"{where}/sources[{i}]"
+            if keys(w, src, "source", ("work", "quote")):
+                if src["work"] != (s.get("work") or {}).get("id"):
+                    report.error(rel, w, f"unknown work {src['work']!r}")
+                if not isinstance(src["quote"], str) or not src["quote"].strip():
+                    report.error(rel, w, "empty quote")
+                if "page" not in src and "section" not in src:
+                    report.error(rel, w, "give the page (and volume), or the section for an unpaged part")
+
+    keys("", s, "file", ("people", "links", "work", "cities", "generations"))
+    cities = {c.get("id") for c in s.get("cities") or [] if isinstance(c, dict)}
+    roles = {r.get("id") for r in s.get("roles") or [] if isinstance(r, dict)}
+    people = {}
+    for i, p in enumerate(s.get("people") or []):
+        where = f"people[{i}]"
+        if not keys(where, p, "person", ("id", "name", "generation", "died", "life", "sources")):
+            continue
+        if p["id"] in people:
+            report.error(rel, where, f"duplicate id {p['id']!r}")
+        people[p["id"]] = p
+        _text(report, rel, f"{where}/name", p["name"])
+        _text(report, rel, f"{where}/life", p["life"])
+        if p["generation"] not in GENERATIONS:
+            report.error(rel, where, f"unknown generation {p['generation']!r}")
+        if p.get("role") and p["role"] not in roles:
+            report.error(rel, where, f"unknown role {p['role']!r}")
+        if p.get("honor") and p["honor"] not in HONOR_AR:
+            report.error(rel, where, f"unknown honorific {p['honor']!r}")
+        if p.get("school") and p["school"] not in SCHOOLS:
+            report.error(rel, where, f"unknown school {p['school']!r}")
+        for c in p.get("cities") or []:
+            if c not in cities:
+                report.error(rel, where, f"unknown city {c!r}")
+        if isinstance(p.get("born"), int) and isinstance(p.get("died"), int) and p["born"] >= p["died"]:
+            report.error(rel, where, "born after dying")
+        sources(where, p["sources"])
+    for i, link in enumerate(s.get("links") or []):
+        where = f"links[{i}]"
+        if not keys(where, link, "link", ("from", "to", "kind")):
+            continue
+        for end in ("from", "to"):
+            if link[end] not in people:
+                report.error(rel, where, f"unknown person {link[end]!r}")
+        if link["kind"] not in KINDS:
+            report.error(rel, where, f"unknown kind {link['kind']!r}")
+        if link.get("place") and link["place"] not in cities:
+            report.error(rel, where, f"unknown city {link['place']!r}")
+        sources(where, link.get("sources"), required=link["kind"] != "suhba")
+        a, b = people.get(link["from"]), people.get(link["to"])
+        if a and b and GENERATIONS.index(a["generation"]) > GENERATIONS.index(b["generation"]):
+            report.error(rel, where, "the teacher is of a later generation than the student")
+    for i, m in enumerate(s.get("meetings") or []):
+        where = f"meetings[{i}]"
+        if not keys(where, m, "meeting", ("people", "place", "about", "sources")):
+            continue
+        for pid in m["people"]:
+            if pid not in people:
+                report.error(rel, where, f"unknown person {pid!r}")
+        if m["place"] not in cities:
+            report.error(rel, where, f"unknown city {m['place']!r}")
+        _text(report, rel, f"{where}/about", m["about"])
+        sources(where, m["sources"])
+    report.counts["scholars"] = len(people)
+
+
 def validate(folder: str | Path) -> Report:
     report = Report(Path(folder))
     if not report.root.is_dir():
@@ -577,6 +680,11 @@ def validate(folder: str | Path) -> Report:
             report.error("catalog.json", "usul", f"{cat['usul']!r} is not a .json path")
         else:
             _guard(report, cat["usul"], _usul, cat["usul"], terms)
+    if cat.get("scholars"):
+        if not _inside(cat["scholars"], ""):
+            report.error("catalog.json", "scholars", f"{cat['scholars']!r} is not a .json path")
+        else:
+            _guard(report, cat["scholars"], _scholars, cat["scholars"])
     listed = {r for r in (cat.get("topics") if isinstance(cat.get("topics"), list) else []) if isinstance(r, str)}
     for path in sorted((report.root / "topics").rglob("*.json")) if (report.root / "topics").is_dir() else ():
         rel = path.relative_to(report.root).as_posix()

@@ -35,6 +35,7 @@ from fiqhboard.gui.bookmarks_page import BookmarksPage
 from fiqhboard.gui.diagram_page import DiagramPage
 from fiqhboard.gui.home_page import HomePage
 from fiqhboard.gui.reference_pages import GlossaryPage, SourcesPage
+from fiqhboard.gui.scholars_page import ScholarsPage
 from fiqhboard.gui.schools_page import SchoolsPage
 from fiqhboard.gui.search_page import SearchPage
 from fiqhboard.gui.topic_page import TopicPage
@@ -43,9 +44,9 @@ from fiqhboard.gui.widgets import arabic, label
 HOME = "https://github.com/bayramkotan/fiqhboard"
 ISNADY = "https://isnady.net"
 PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("diagrams", "🌳", N_("Diagrams")),
-         ("schools", "🕌", N_("Schools")), ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")),
+         ("schools", "🕌", N_("Schools")), ("scholars", "🕸️", N_("Scholars")), ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")),
          ("bookmarks", "⭐", N_("Saved"))]
-STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools"]
+STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools", "scholars"]
 CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
 THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
                "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
@@ -105,8 +106,9 @@ class MainWindow(QMainWindow):
         self.results = SearchPage(self.data, self.lang)
         self.diagrams = DiagramPage(self.data, self.lang)
         self.schools = SchoolsPage(self.data, self.lang)
+        self.scholars = ScholarsPage(self.data, self.lang)
         for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results, self.diagrams,
-                     self.schools):
+                     self.schools, self.scholars):
             self.stack.addWidget(page)
         self.home.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
         self.home.search_requested.connect(self.run_search)
@@ -456,7 +458,7 @@ class MainWindow(QMainWindow):
 
         view = bar.addMenu(t("&View"))
         go = view.addMenu(t("&Go to"))
-        for i, (key, _sign, text) in enumerate(PAGES, start=1):     # Ctrl+1 … Ctrl+7
+        for i, (key, _sign, text) in enumerate(PAGES, start=1):     # Ctrl+1 … Ctrl+8
             action = QAction(t(text), self)
             action.setShortcut(QKeySequence(f"Ctrl+{i}"))
             action.triggered.connect(lambda _=False, k=key: self.show_page(k))
@@ -537,9 +539,13 @@ class MainWindow(QMainWindow):
         keep = (t_.topic.id if t_.topic else None, t_.selected, t_.filter, t_.pair)
         school = self.diagrams.school if hasattr(self, "diagrams") else "all"
         section = self.schools.section if hasattr(self, "schools") else "all"
+        scholar = (self.scholars.mode, self.scholars.selected) if hasattr(self, "scholars") else None
         state, history, position = self.state, self.history, self.position
         self._build_menus()
         self._build()
+        if scholar:
+            self.scholars.mode, self.scholars.selected = scholar
+            self.scholars.render()
         if section != "all":
             self.schools.section = section
             self.schools.render()
@@ -647,7 +653,7 @@ class MainWindow(QMainWindow):
         box.exec()
 
     def shortcuts(self) -> None:
-        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+7", t("Home, Compare, Diagrams, Schools, Glossary, Sources, Saved")),
+        rows = [("Ctrl+K", t("Search")), ("Ctrl+1 … Ctrl+8", t("Home, Compare, Diagrams, Schools, Scholars, Glossary, Sources, Saved")),
                 ("Alt+← / Alt+→", t("Back / Forward")), ("↑ / ↓", t("The previous / next row of a topic")),
                 ("Esc", t("Close the row")), ("Ctrl+D", t("Save the selected question")),
                 ("Ctrl + / Ctrl − / Ctrl+0", t("Text size")), ("Ctrl+,", t("Preferences")),

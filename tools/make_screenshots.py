@@ -36,6 +36,8 @@ SHOTS = [   # file, theme, interface, content, state, compare pair
     ("diagram-arabic.png", "dark", "ar", "ar", ("diagrams",), None),
     ("schools.png", "light", "en", "en", ("schools",), None),
     ("usul-turkish.png", "emerald", "tr", "tr", ("schools",), "usul"),
+    ("scholars.png", "light", "en", "en", ("scholars",), "scholars:chains:abu_hanifa"),
+    ("scholars-map.png", "dark", "tr", "tr", ("scholars",), "scholars:map:shafii"),
     ("search.png", "light", "en", "en", ("search", "niyya"), None),
     ("glossary.png", "light", "en", "en", ("glossary", ""), None),
     ("saved.png", "emerald", "en", "en", ("bookmarks",), None),
@@ -60,7 +62,11 @@ def main() -> None:
         window = MainWindow()
         window.resize(1440, 900)
         window.show()
-        if pair == "usul":
+        if isinstance(pair, str) and pair.startswith("scholars:"):
+            _, view, who = pair.split(":")
+            window.scholars.mode, window.scholars.selected = view, who
+            window.scholars.render()
+        elif pair == "usul":
             window.schools.section = "usul"
             window.schools.render()
         elif pair:

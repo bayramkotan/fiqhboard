@@ -194,5 +194,6 @@
  "diagrams": [
   "diagrams/sahw.json"
  ],
- "usul": "usul.json"
+ "usul": "usul.json",
+ "scholars": "scholars.json"
 }

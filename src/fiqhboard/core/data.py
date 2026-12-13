@@ -84,6 +84,7 @@ class Data:
     folder: str = ""
     diagrams: tuple = ()      # core.diagram.Diagram, in catalog order
     usul: dict | None = None  # the sources-of-law matrix (usul.json), raw
+    scholars: object = None   # core.scholars.Scholars (scholars.json), or None
 
     def topic(self, topic_id: str) -> Topic | None:
         return next((t for t in self.topics if t.id == topic_id), None)
@@ -133,6 +134,7 @@ def load(folder: str | None = None) -> Data:
 @lru_cache(maxsize=4)
 def _load(folder: str) -> Data:
     from fiqhboard.core import diagram as _diagram
+    from fiqhboard.core import scholars as _scholars
 
     root = Path(folder)
     report = validate(root)
@@ -158,7 +160,8 @@ def _load(folder: str) -> Data:
                 glossary={g["id"]: g for g in _read(root, "terms/general.json")},
                 school_terms=school_terms, topics=tuple(topics), folder=str(root),
                 diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams") or ()),
-                usul=_read(root, cat["usul"]) if cat.get("usul") else None)
+                usul=_read(root, cat["usul"]) if cat.get("usul") else None,
+                scholars=_scholars.Scholars.from_raw(_read(root, cat["scholars"])) if cat.get("scholars") else None)
 
 
 def cite(data: Data, sources) -> str:

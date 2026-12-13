@@ -1,0 +1,3867 @@
+{
+ "format": 1,
+ "work": {
+  "id": "siyar",
+  "title": "Siyar aʿlām al-nubalāʾ",
+  "title_ar": "سير أعلام النبلاء",
+  "author": "al-Dhahabī",
+  "author_ar": "الذهبي",
+  "died": 748,
+  "edition": "تحقيق مجموعة من المحققين بإشراف شعيب الأرناؤوط، مؤسسة الرسالة، ط. الثالثة 1405هـ/1985م، 23 جزءًا",
+  "openiti": "0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1"
+ },
+ "note": {
+  "en": "Teachers, students and meetings as al-Dhahabī's Siyar aʿlām al-nubalāʾ reports them; each link quotes its passage. Years are hijri. For learning: a chosen set of the people behind the four schools, not a full register.",
+  "tr": "Hocalar, talebeler ve karşılaşmalar Zehebî'nin Siyerü a'lâmi'n-nübelâ'sının naklettiği gibi; her bağ ilgili metni aktarır. Yıllar hicrîdir. Öğrenmek içindir: dört mezhebin arkasındaki kişilerden bir seçki, eksiksiz bir liste değil.",
+  "ar": "الشيوخ والتلاميذ واللقاءات كما ذكرها الذهبي في سير أعلام النبلاء، وكل صلة تنقل نصها. السنوات هجرية. للتعلم: مختارات من رجال المذاهب الأربعة لا استيعاب."
+ },
+ "generations": [
+  {
+   "id": "prophet",
+   "name": {
+    "en": "The Messenger of Allah",
+    "tr": "Allah'ın Resûlü",
+    "ar": "رسول الله"
+   },
+   "def": {
+    "en": "The teacher of the Companions.",
+    "tr": "Sahabenin muallimi.",
+    "ar": "معلّم الصحابة."
+   }
+  },
+  {
+   "id": "sahaba",
+   "name": {
+    "en": "Companions (ṣaḥāba)",
+    "tr": "Sahabe",
+    "ar": "الصحابة"
+   },
+   "def": {
+    "en": "Met the Prophet as believers and died as believers.",
+    "tr": "Peygamber'i mü'min olarak görüp mü'min olarak vefat edenler.",
+    "ar": "من لقي النبي مؤمنًا به ومات على الإسلام."
+   }
+  },
+  {
+   "id": "tabiun",
+   "name": {
+    "en": "Followers (tābiʿūn)",
+    "tr": "Tâbiîn",
+    "ar": "التابعون"
+   },
+   "def": {
+    "en": "Met a Companion as believers.",
+    "tr": "Bir sahabîyi mü'min olarak görenler.",
+    "ar": "من لقي صحابيًّا مؤمنًا."
+   }
+  },
+  {
+   "id": "atba",
+   "name": {
+    "en": "Followers of the Followers",
+    "tr": "Tebe-i tâbiîn",
+    "ar": "أتباع التابعين"
+   },
+   "def": {
+    "en": "Met a Follower.",
+    "tr": "Bir tâbiîyi görenler.",
+    "ar": "من لقي تابعيًّا."
+   }
+  },
+  {
+   "id": "atba_atba",
+   "name": {
+    "en": "Their followers",
+    "tr": "Tebe-i tebe-i tâbiîn",
+    "ar": "أتباع أتباع التابعين"
+   },
+   "def": {
+    "en": "Met a Follower of the Followers: the generation of the schools' founders' pupils, and of al-Shāfiʿī and Aḥmad.",
+    "tr": "Bir tebe-i tâbiîyi görenler: kurucuların talebeleri ile Şâfiî ve Ahmed'in nesli.",
+    "ar": "من لقي أحدًا من أتباع التابعين: طبقة أصحاب الأئمة والشافعي وأحمد."
+   }
+  },
+  {
+   "id": "later",
+   "name": {
+    "en": "Later",
+    "tr": "Sonrakiler",
+    "ar": "من بعدهم"
+   },
+   "def": {
+    "en": "The pupils of al-Shāfiʿī, Aḥmad and the Egyptian Malikis.",
+    "tr": "Şâfiî, Ahmed ve Mısırlı Mâlikîlerin talebeleri.",
+    "ar": "أصحاب الشافعي وأحمد والمالكية المصريين."
+   }
+  }
+ ],
+ "kinds": [
+  {
+   "id": "suhba",
+   "name": {
+    "en": "companionship",
+    "tr": "sohbet",
+    "ar": "الصحبة"
+   }
+  },
+  {
+   "id": "studied",
+   "name": {
+    "en": "studied with",
+    "tr": "ders aldı",
+    "ar": "تفقّه/لازم"
+   }
+  },
+  {
+   "id": "narrated",
+   "name": {
+    "en": "narrated from",
+    "tr": "rivayet etti",
+    "ar": "روى عن"
+   }
+  }
+ ],
+ "roles": [
+  {
+   "id": "prophet",
+   "name": {
+    "en": "The Messenger of Allah",
+    "tr": "Resûlullah",
+    "ar": "رسول الله"
+   }
+  },
+  {
+   "id": "caliph",
+   "name": {
+    "en": "Caliph",
+    "tr": "Halife",
+    "ar": "خليفة راشد"
+   }
+  },
+  {
+   "id": "founder",
+   "name": {
+    "en": "Founder of a school",
+    "tr": "Mezhep imamı",
+    "ar": "إمام مذهب"
+   }
+  },
+  {
+   "id": "companion_of_founder",
+   "name": {
+    "en": "Companion of the founder",
+    "tr": "İmamın talebesi",
+    "ar": "من أصحاب الإمام"
+   }
+  },
+  {
+   "id": "own_school",
+   "name": {
+    "en": "Imam of a school not followed today",
+    "tr": "Bugün uygulanmayan bir mezhebin imamı",
+    "ar": "صاحب مذهب مندثر"
+   }
+  },
+  {
+   "id": "teacher",
+   "name": {
+    "en": "Teacher",
+    "tr": "Hoca",
+    "ar": "شيخ"
+   }
+  }
+ ],
+ "cities": [
+  {
+   "id": "mecca",
+   "name": {
+    "en": "Mecca",
+    "tr": "Mekke",
+    "ar": "مكة"
+   },
+   "lon": 39.83,
+   "lat": 21.42
+  },
+  {
+   "id": "madina",
+   "name": {
+    "en": "Madina",
+    "tr": "Medine",
+    "ar": "المدينة"
+   },
+   "lon": 39.61,
+   "lat": 24.47
+  },
+  {
+   "id": "taif",
+   "name": {
+    "en": "Taif",
+    "tr": "Tâif",
+    "ar": "الطائف"
+   },
+   "lon": 40.42,
+   "lat": 21.27
+  },
+  {
+   "id": "kufa",
+   "name": {
+    "en": "Kufa",
+    "tr": "Kûfe",
+    "ar": "الكوفة"
+   },
+   "lon": 44.4,
+   "lat": 32.03
+  },
+  {
+   "id": "basra",
+   "name": {
+    "en": "Basra",
+    "tr": "Basra",
+    "ar": "البصرة"
+   },
+   "lon": 47.78,
+   "lat": 30.51
+  },
+  {
+   "id": "wasit",
+   "name": {
+    "en": "Wasit",
+    "tr": "Vâsıt",
+    "ar": "واسط"
+   },
+   "lon": 45.93,
+   "lat": 32.19
+  },
+  {
+   "id": "baghdad",
+   "name": {
+    "en": "Baghdad",
+    "tr": "Bağdat",
+    "ar": "بغداد"
+   },
+   "lon": 44.36,
+   "lat": 33.31
+  },
+  {
+   "id": "damascus",
+   "name": {
+    "en": "Damascus",
+    "tr": "Şam",
+    "ar": "دمشق"
+   },
+   "lon": 36.29,
+   "lat": 33.51
+  },
+  {
+   "id": "beirut",
+   "name": {
+    "en": "Beirut",
+    "tr": "Beyrut",
+    "ar": "بيروت"
+   },
+   "lon": 35.5,
+   "lat": 33.89
+  },
+  {
+   "id": "gaza",
+   "name": {
+    "en": "Gaza",
+    "tr": "Gazze",
+    "ar": "غزة"
+   },
+   "lon": 34.46,
+   "lat": 31.5
+  },
+  {
+   "id": "fustat",
+   "name": {
+    "en": "Fusṭāṭ (Egypt)",
+    "tr": "Fustat (Mısır)",
+    "ar": "الفسطاط"
+   },
+   "lon": 31.23,
+   "lat": 30.01
+  },
+  {
+   "id": "kairouan",
+   "name": {
+    "en": "Kairouan",
+    "tr": "Kayrevan",
+    "ar": "القيروان"
+   },
+   "lon": 10.1,
+   "lat": 35.68
+  },
+  {
+   "id": "yemen",
+   "name": {
+    "en": "Sanaa (Yemen)",
+    "tr": "San'a (Yemen)",
+    "ar": "صنعاء"
+   },
+   "lon": 44.21,
+   "lat": 15.37
+  },
+  {
+   "id": "ray",
+   "name": {
+    "en": "Rayy",
+    "tr": "Rey",
+    "ar": "الري"
+   },
+   "lon": 51.43,
+   "lat": 35.59
+  },
+  {
+   "id": "isfahan",
+   "name": {
+    "en": "Isfahan",
+    "tr": "İsfahan",
+    "ar": "أصبهان"
+   },
+   "lon": 51.67,
+   "lat": 32.65
+  },
+  {
+   "id": "nishapur",
+   "name": {
+    "en": "Nishapur",
+    "tr": "Nişabur",
+    "ar": "نيسابور"
+   },
+   "lon": 58.79,
+   "lat": 36.21
+  }
+ ],
+ "people": [
+  {
+   "id": "prophet",
+   "name": {
+    "en": "Muhammad, the Messenger of Allah",
+    "tr": "Hz. Muhammed",
+    "ar": "محمد رسول الله"
+   },
+   "generation": "prophet",
+   "role": "prophet",
+   "honor": "saw",
+   "died": 11,
+   "cities": [
+    "mecca",
+    "madina"
+   ],
+   "life": {
+    "en": "The Messenger of Allah; every chain on this page begins with him.",
+    "tr": "Allah'ın Resûlü; bu sayfadaki her silsile onunla başlar.",
+    "ar": "رسول الله، وإليه تنتهي كل سلسلة في هذه الصفحة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "section": "السيرة النبوية وسير الخلفاء الراشدين",
+     "quote": "ذكر نسب سيد البشر: محمد رسول الله صلى الله عليه وسلم أبو القاسم سيد المرسلين وخاتم النبيين. هو محمد بن عبد الله بن عبد المطلب واسم عبد المطلب شيبة, ابن هاشم واسمه عمرو, ابن عبد مناف واسمه المغيرة، ابن قصي واسمه زيد بن كلاب بن مرة بن كعب بن لؤي بن غالب بن فهر بن مالك بن النضر بن كنانة بن خزيمة ابن …"
+    },
+    {
+     "work": "siyar",
+     "section": "السيرة النبوية وسير الخلفاء الراشدين",
+     "quote": "وقال الواقدي: حدثنا أبو معشر، عن محمد بن قيس قال: اشتكى النبي صلى الله عليه وسلم ثلاثة عشر يوما وتوفي يوم الاثنين لليلتين خلا من ربيع الأول سنة إحدى عشرة."
+    }
+   ],
+   "born": -53,
+   "nasab": [
+    "محمد",
+    "عبد الله",
+    "عبد المطلب",
+    "هاشم",
+    "عبد مناف",
+    "قصي",
+    "كلاب",
+    "مرة",
+    "كعب",
+    "لؤي",
+    "غالب",
+    "فهر",
+    "مالك",
+    "النضر",
+    "كنانة",
+    "خزيمة",
+    "مدركة",
+    "إلياس",
+    "مضر",
+    "نزار"
+   ]
+  },
+  {
+   "id": "umar",
+   "name": {
+    "en": "ʿUmar ibn al-Khaṭṭāb",
+    "tr": "Hz. Ömer",
+    "ar": "عمر بن الخطاب"
+   },
+   "generation": "sahaba",
+   "role": "caliph",
+   "honor": "ra",
+   "died": 23,
+   "cities": [
+    "mecca",
+    "madina"
+   ],
+   "life": {
+    "en": "The second caliph; his rulings in Madina shaped the fiqh of the Companions.",
+    "tr": "İkinci halife; Medine'deki kararları sahabe fıkhını şekillendirdi.",
+    "ar": "الخليفة الثاني، وكان لقضائه بالمدينة أثر في فقه الصحابة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "section": "السيرة النبوية وسير الخلفاء الراشدين",
+     "quote": "- سيرة عمر الفاروق رضي الله عنه: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن قرط بن رزاح بن عدي بن كعب بن لؤي، أمير المؤمنين، أبو حفص القرشي العدوي، الفاروق رضي الله عنه. استشهد في أواخر ذي الحجة سنة ثلاث وعشرين. وأمه حنتمة بنت هشام المخزومية أخت أبي جهل. أسلم في السنة السادسة من النبوة وله سبع …"
+    }
+   ],
+   "nasab": [
+    "عمر",
+    "الخطاب",
+    "نفيل",
+    "عبد العزى",
+    "رياح",
+    "قرط",
+    "رزاح",
+    "عدي",
+    "كعب",
+    "لؤي"
+   ]
+  },
+  {
+   "id": "ali",
+   "name": {
+    "en": "ʿAlī ibn Abī Ṭālib",
+    "tr": "Hz. Ali",
+    "ar": "علي بن أبي طالب"
+   },
+   "generation": "sahaba",
+   "role": "caliph",
+   "honor": "ra",
+   "died": 40,
+   "cities": [
+    "mecca",
+    "madina",
+    "kufa"
+   ],
+   "life": {
+    "en": "The fourth caliph; he made Kufa his seat, and its scholars carried his judgements.",
+    "tr": "Dördüncü halife; Kûfe'yi merkez edindi, oranın âlimleri onun hükümlerini taşıdı.",
+    "ar": "الخليفة الرابع، نزل الكوفة، وحمل علماؤها أقضيته."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "section": "السيرة النبوية وسير الخلفاء الراشدين",
+     "quote": "- سيرة أبي الحسنين علي رضي الله عنه: علي بن أبي طالب عبد مناف بن عبد المطلب بن هاشم بن عبد مناف، أمير المؤمنين، أبو الحسن القرشي الهاشمي. وأمه فاطمة بنت أسد بن هاشم بن عبد مناف الهاشمية، وهي بنت عم أبي طالب. كانت من المهاجرات، توفيت في حياة النبي صلى الله عليه وسلم بالمدينة. قال عمرو بن مرة، عن أبي …"
+    }
+   ],
+   "nasab": [
+    "علي",
+    "أبو طالب",
+    "عبد المطلب",
+    "هاشم",
+    "عبد مناف"
+   ]
+  },
+  {
+   "id": "ibn_masud",
+   "name": {
+    "en": "ʿAbd Allāh ibn Masʿūd",
+    "tr": "Abdullah b. Mes'ûd",
+    "ar": "عبد الله بن مسعود"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "ra",
+   "died": 32,
+   "cities": [
+    "mecca",
+    "madina",
+    "kufa"
+   ],
+   "life": {
+    "en": "'The faqīh of the community'; sent to teach in Kufa, he is the root of the Kufan — later Hanafi — line.",
+    "tr": "\"Ümmetin fakihi\"; ders vermek üzere Kûfe'ye gönderildi; Kûfe — sonra Hanefî — çizgisinin köküdür.",
+    "ar": "فقيه الأمة، بُعث معلّمًا إلى الكوفة، وهو أصل مدرسة الكوفة التي صار منها مذهب أبي حنيفة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 1,
+     "page": 461,
+     "quote": "عبد الله بن مسعود بن غافل بن حبيب الهذلي * (ع) ابن شمخ بن فار بن مخزوم بن صاهلة بن كاهل بن الحارث بن تميم بن سعد بن هذيل بن مدركة بن إلياس بن مضر بن نزار. الإمام الحبر، فقيه الأمة، أبو عبد الرحمن الهذلي، المكي، المهاجري، البدري، حليف بني زهرة. كان من السابقين الأولين، ومن النجباء العالمين، شهد …"
+    },
+    {
+     "work": "siyar",
+     "vol": 1,
+     "page": 462,
+     "quote": "قلت: رآه سعيد لما قدم المدينة عام توفي، سنة اثنتين وثلاثين، وكان يعرف أيضا بأمه، فيقال له: ابن أم عبد."
+    }
+   ],
+   "nasab": [
+    "عبد الله",
+    "مسعود",
+    "غافل",
+    "حبيب",
+    "شمخ",
+    "فار",
+    "مخزوم",
+    "صاهلة",
+    "كاهل",
+    "الحارث",
+    "تميم",
+    "سعد",
+    "هذيل",
+    "مدركة",
+    "إلياس",
+    "مضر",
+    "نزار"
+   ]
+  },
+  {
+   "id": "aisha",
+   "name": {
+    "en": "ʿĀʾisha, Mother of the Believers",
+    "tr": "Hz. Âişe",
+    "ar": "عائشة أم المؤمنين"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "raha",
+   "died": 57,
+   "cities": [
+    "mecca",
+    "madina"
+   ],
+   "life": {
+    "en": "The most learned woman of the community; her nephews ʿUrwa and al-Qāsim carried her knowledge in Madina.",
+    "tr": "Ümmetin en âlim hanımı; yeğenleri Urve ve Kâsım ilmini Medine'de taşıdı.",
+    "ar": "أفقه نساء الأمة، وحمل علمها ابنا أختها وأخيها عروة والقاسم بالمدينة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 2,
+     "page": 135,
+     "quote": "عائشة بنت الصديق أبي بكر التيمية أم المؤمنين * (ع) بنت الإمام الصديق الأكبر، خليفة رسول الله -صلى الله عليه وسلم- أبي بكر عبد الله بن أبي قحافة عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة بن كعب بن لؤي القرشية، التيمية، المكية، النبوية، أم المؤمنين، زوجة النبي -صلى الله عليه وسلم- أفقه نساء …"
+    },
+    {
+     "work": "siyar",
+     "vol": 2,
+     "page": 192,
+     "quote": "قال هشام بن عروة، وأحمد بن حنبل، وشباب ، وغيرهم: توفيت سنة سبع وخمسين."
+    }
+   ],
+   "nasab": [
+    "عائشة",
+    "أبو بكر الصديق",
+    "أبو قحافة",
+    "عامر",
+    "عمرو",
+    "كعب",
+    "سعد",
+    "تيم",
+    "مرة",
+    "كعب",
+    "لؤي"
+   ]
+  },
+  {
+   "id": "zayd",
+   "name": {
+    "en": "Zayd ibn Thābit",
+    "tr": "Zeyd b. Sâbit",
+    "ar": "زيد بن ثابت"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "ra",
+   "died": 45,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Scribe of the Revelation, master of the Qurʾan readers and of the law of inheritance, mufti of Madina.",
+    "tr": "Vahiy kâtibi, kurrâ ve ferâiz âlimlerinin şeyhi, Medine müftüsü.",
+    "ar": "كاتب الوحي، شيخ المقرئين والفرضيين، مفتي المدينة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 2,
+     "page": 426,
+     "quote": "زيد بن ثابت بن الضحاك بن زيد الخزرجي * (ع) ابن لوذان بن عمرو بن عبد عوف بن غنم بن مالك بن النجار بن ثعلبة. الإمام الكبير، شيخ المقرئين والفرضيين ، مفتي المدينة، أبو سعيد، وأبو خارجة الخزرجي، النجاري، الأنصاري، كاتب الوحي -رضي الله عنه-. حدث عن: النبي -صلى الله عليه وسلم- وعن صاحبيه، وقرأ عليه …"
+    },
+    {
+     "work": "siyar",
+     "vol": 2,
+     "page": 441,
+     "quote": "وقد اختلفوا في وفاة زيد -رضي الله عنه- على أقوال: فقال الواقدي - وهو إمام المؤرخين -: مات سنة خمس وأربعين، عن ست وخمسين سنة."
+    }
+   ],
+   "nasab": [
+    "زيد",
+    "ثابت",
+    "الضحاك",
+    "زيد",
+    "لوذان",
+    "عمرو",
+    "عبد عوف",
+    "غنم",
+    "مالك",
+    "النجار"
+   ]
+  },
+  {
+   "id": "abu_hurayra",
+   "name": {
+    "en": "Abū Hurayra",
+    "tr": "Ebû Hüreyre",
+    "ar": "أبو هريرة"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "ra",
+   "died": 59,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "The Companion who narrated the most hadith; Saʿīd ibn al-Musayyab was his son-in-law and pupil.",
+    "tr": "En çok hadis rivayet eden sahabî; Saîd b. el-Müseyyeb damadı ve talebesiydi.",
+    "ar": "أكثر الصحابة رواية، وكان سعيد بن المسيب صهره وتلميذه."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 2,
+     "page": 578,
+     "quote": "أبو هريرة الدوسي عبد الرحمن بن صخر * (ع) الإمام، الفقيه، المجتهد، الحافظ، صاحب رسول الله -صلى الله عليه وسلم- أبو هريرة الدوسي، اليماني، سيد الحفاظ الأثبات. اختلف في اسمه على أقوال جمة، أرجحها: عبد الرحمن بن صخر. وقيل: ابن غنم. وقيل: كان اسمه عبد شمس، وعبد الله. وقيل: سكين. وقيل: عامر. وقيل: برير. …"
+    },
+    {
+     "work": "siyar",
+     "vol": 2,
+     "page": 626,
+     "quote": "قال الواقدي: كان ينزل ذا الحليفة، وله بالمدينة دار تصدق بها على مواليه، ومات سنة تسع وخمسين، وله ثمان وسبعون سنة، وهو صلى على عائشة في رمضان، سنة ثمان وخمسين."
+    }
+   ]
+  },
+  {
+   "id": "ibn_umar",
+   "name": {
+    "en": "ʿAbd Allāh ibn ʿUmar",
+    "tr": "Abdullah b. Ömer",
+    "ar": "عبد الله بن عمر"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "ra",
+   "died": 73,
+   "cities": [
+    "mecca",
+    "madina"
+   ],
+   "life": {
+    "en": "Known for following the Sunna to the letter; his freedman Nāfiʿ and his son Sālim carried his knowledge to Mālik.",
+    "tr": "Sünnete harfiyen uymasıyla tanınır; azatlısı Nâfi' ve oğlu Sâlim ilmini Mâlik'e ulaştırdı.",
+    "ar": "عُرف بشدة الاتباع، وحمل علمه مولاه نافع وابنه سالم إلى مالك."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 3,
+     "page": 203,
+     "quote": "عبد الله بن عمر بن الخطاب بن نفيل العدوي * (ع) ابن عبد العزى بن رياح بن قرط بن رزاح بن عدي بن كعب بن لؤي بن غالب، الإمام، القدوة، شيخ الإسلام، أبو عبد الرحمن القرشي، العدوي، المكي، ثم المدني. أسلم وهو صغير، ثم هاجر مع أبيه لم يحتلم، واستصغر يوم أحد، فأول غزواته الخندق، وهو ممن بايع تحت الشجرة. وأمه …"
+    },
+    {
+     "work": "siyar",
+     "vol": 3,
+     "page": 232,
+     "quote": "قال ضمرة بن ربيعة: مات ابن عمر سنة ثلاث وسبعين."
+    }
+   ],
+   "nasab": [
+    "عبد الله",
+    "عمر",
+    "الخطاب",
+    "نفيل",
+    "عبد العزى",
+    "رياح",
+    "قرط",
+    "رزاح",
+    "عدي",
+    "كعب",
+    "لؤي"
+   ]
+  },
+  {
+   "id": "ibn_abbas",
+   "name": {
+    "en": "ʿAbd Allāh ibn ʿAbbās",
+    "tr": "Abdullah b. Abbâs",
+    "ar": "عبد الله بن عباس"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "ra",
+   "died": 68,
+   "cities": [
+    "mecca",
+    "madina",
+    "taif"
+   ],
+   "life": {
+    "en": "'The sea' and scholar of the community in exegesis; ʿAṭāʾ, Mujāhid and ʿIkrima made Mecca his school.",
+    "tr": "Tefsirde \"ümmetin âlimi\", \"deniz\"; Atâ, Mücâhid ve İkrime Mekke'yi onun mektebi yaptı.",
+    "ar": "حبر الأمة وترجمان القرآن، وجعل عطاء ومجاهد وعكرمة مكةَ مدرسته."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 3,
+     "page": 331,
+     "quote": "عبد الله بن عباس البحر أبو العباس الهاشمي * (ع) حبر الأمة، وفقيه العصر، وإمام التفسير، أبو العباس عبد الله، ابن عم رسول الله -صلى الله عليه وسلم - العباس بن عبد المطلب شيبة بن هاشم، واسمه عمرو بن عبد مناف بن قصي بن كلاب بن مرة بن كعب بن لؤي بن غالب بن فهر القرشي، الهاشمي، المكي، الأمير -رضي الله …"
+    }
+   ],
+   "nasab": [
+    "عبد الله",
+    "العباس",
+    "عبد المطلب",
+    "هاشم",
+    "عبد مناف"
+   ]
+  },
+  {
+   "id": "anas",
+   "name": {
+    "en": "Anas ibn Mālik",
+    "tr": "Enes b. Mâlik",
+    "ar": "أنس بن مالك"
+   },
+   "generation": "sahaba",
+   "role": "teacher",
+   "honor": "ra",
+   "died": 93,
+   "cities": [
+    "madina",
+    "basra"
+   ],
+   "life": {
+    "en": "Servant of the Prophet for ten years and among the last Companions to die; al-Zuhrī and Rabīʿa heard from him.",
+    "tr": "Peygamber'e on yıl hizmet etti, son vefat eden sahabîlerdendir; Zührî ve Rebîa ondan dinledi.",
+    "ar": "خادم رسول الله عشر سنين، ومن آخر الصحابة موتًا، وسمع منه الزهري وربيعة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 3,
+     "page": 395,
+     "quote": "أنس بن مالك بن النضر بن ضمضم الأنصاري * (ع) ابن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار. الإمام، المفتي، المقرئ، المحدث، راوية الإسلام، أبو حمزة الأنصاري، الخزرجي، النجاري، المدني، خادم رسول الله -صلى الله عليه وسلم - وقرابته من النساء، وتلميذه، وتبعه، وآخر أصحابه موتا. روى عن: النبي …"
+    },
+    {
+     "work": "siyar",
+     "vol": 3,
+     "page": 406,
+     "quote": "وقال عدة - وهو الأصح -: مات سنة ثلاث وتسعين."
+    }
+   ],
+   "nasab": [
+    "أنس",
+    "مالك",
+    "النضر",
+    "ضمضم",
+    "زيد",
+    "حرام",
+    "جندب",
+    "عامر",
+    "غنم",
+    "عدي",
+    "النجار"
+   ]
+  },
+  {
+   "id": "alqama",
+   "name": {
+    "en": "ʿAlqama ibn Qays",
+    "tr": "Alkame b. Kays",
+    "ar": "علقمة بن قيس"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 62,
+   "cities": [
+    "kufa"
+   ],
+   "life": {
+    "en": "Faqīh of Kufa and the closest pupil of Ibn Masʿūd; uncle of al-Aswad, great-uncle of Ibrāhīm al-Nakhaʿī.",
+    "tr": "Kûfe fakihi, İbn Mes'ûd'un en yakın talebesi; Esved'in amcası, İbrâhim en-Nehaî'nin büyük amcası.",
+    "ar": "فقيه الكوفة، أخصّ أصحاب ابن مسعود، عمّ الأسود وعمّ أم إبراهيم النخعي."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 53,
+     "quote": "علقمة بن قيس بن عبد الله أبو شبل النخعي * (ع) فقيه الكوفة، وعالمها، ومقرئها، الإمام، الحافظ، المجود، المجتهد الكبير، أبو شبل علقمة بن قيس بن عبد الله بن مالك بن علقمة بن سلامان بن كهل . وقيل: ابن كهيل بن بكر بن عوف. ويقال: ابن المنتشر بن النخع النخعي، الكوفي، الفقيه، عم الأسود بن يزيد، وأخيه عبد …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 61,
+     "quote": "وقال المدائني، ويحيى بن بكير، وأبو عبيد، وابن معين، وابن سعد، وعدة: مات سنة اثنتين وستين."
+    }
+   ]
+  },
+  {
+   "id": "aswad",
+   "name": {
+    "en": "al-Aswad ibn Yazīd",
+    "tr": "Esved b. Yezîd",
+    "ar": "الأسود بن يزيد"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 75,
+   "cities": [
+    "kufa"
+   ],
+   "life": {
+    "en": "Of the Nakhaʿ family of scholars in Kufa; nephew of ʿAlqama and maternal uncle of Ibrāhīm.",
+    "tr": "Kûfe'deki Nehaʿ âlimler ailesinden; Alkame'nin yeğeni, İbrâhim'in dayısı.",
+    "ar": "من بيت النخع في الكوفة، ابن أخي علقمة وخال إبراهيم."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 50,
+     "quote": "الأسود بن يزيد بن قيس أبو عمرو النخعي * (ع) الإمام، القدوة، أبو عمرو النخعي، الكوفي. وقيل: يكنى: أبا عبد الرحمن. وهو أخو عبد الرحمن بن يزيد، ووالد عبد الرحمن بن الأسود، وابن أخي علقمة بن قيس، وخال إبراهيم النخعي. فهؤلاء أهل بيت من رؤوس العلم والعمل. وكان الأسود مخضرما، أدرك الجاهلية والإسلام. وحدث …"
+    }
+   ]
+  },
+  {
+   "id": "said",
+   "name": {
+    "en": "Saʿīd ibn al-Musayyab",
+    "tr": "Saîd b. el-Müseyyeb",
+    "ar": "سعيد بن المسيب"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 94,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "The master of the Followers in Madina, first of its seven jurists.",
+    "tr": "Medine'de tâbiînin efendisi, yedi fakihin başı.",
+    "ar": "سيد التابعين في زمانه، وأول الفقهاء السبعة بالمدينة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 217,
+     "quote": "سعيد بن المسيب بن حزن القرشي المخزومي ** (ع) ابن أبي وهب بن عمرو بن عائذ بن عمران بن مخزوم بن يقظة، الإمام، العلم، أبو محمد القرشي، المخزومي، عالم أهل المدينة، وسيد التابعين في زمانه. ولد: لسنتين مضتا من خلافة عمر -رضي الله عنه-. وقيل: لأربع مضين منها، بالمدينة. رأى عمر، وسمع: عثمان، وعليا، وزيد بن …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 245,
+     "quote": "أخبرنا محمد بن عمر، حدثني عبد الحكيم بن عبد الله بن أبي فروة: شهدت سعيد بن المسيب يوم مات سنة أربع وتسعين، فرأيت قبره قد رش عليه الماء، وكان يقال لهذه السنة سنة الفقهاء؛ لكثرة من مات منهم فيها ."
+    }
+   ],
+   "born": 15,
+   "nasab": [
+    "سعيد",
+    "المسيب",
+    "حزن",
+    "أبو وهب",
+    "عمرو",
+    "عائذ",
+    "عمران",
+    "مخزوم",
+    "يقظة",
+    "مرة",
+    "كعب",
+    "لؤي"
+   ]
+  },
+  {
+   "id": "urwa",
+   "name": {
+    "en": "ʿUrwa ibn al-Zubayr",
+    "tr": "Urve b. ez-Zübeyr",
+    "ar": "عروة بن الزبير"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 94,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "One of the seven jurists of Madina; he learned from his aunt ʿĀʾisha.",
+    "tr": "Medine'nin yedi fakihinden; teyzesi Hz. Âişe'den öğrendi.",
+    "ar": "أحد الفقهاء السبعة، تعلّم من خالته عائشة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 421,
+     "quote": "عروة ابن حواري رسول الله -صلى الله عليه وسلم - * (ع) وابن عمته صفية: الزبير بن العوام بن خويلد بن أسد بن عبد العزى بن قصي بن كلاب، الإمام، عالم المدينة، أبو عبد الله القرشي، الأسدي، المدني، الفقيه، أحد الفقهاء السبعة. حدث عن: أبيه بشيء يسير؛ لصغره. وعن: أمه؛ أسماء بنت أبي بكر الصديق. وعن: خالته؛ أم …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 434,
+     "quote": "وقال الهيثم، والواقدي، وأبو عبيد، ويحيى بن معين، والفلاس: سنة أربع وتسعين."
+    }
+   ],
+   "nasab": [
+    "عروة",
+    "الزبير",
+    "العوام",
+    "خويلد",
+    "أسد",
+    "عبد العزى",
+    "قصي",
+    "كلاب"
+   ]
+  },
+  {
+   "id": "qasim",
+   "name": {
+    "en": "al-Qāsim ibn Muḥammad",
+    "tr": "Kâsım b. Muhammed",
+    "ar": "القاسم بن محمد"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 106,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Grandson of Abū Bakr, one of the seven jurists; raised and taught by his aunt ʿĀʾisha.",
+    "tr": "Hz. Ebû Bekir'in torunu, yedi fakihten; halası Hz. Âişe'nin yanında yetişti.",
+    "ar": "حفيد أبي بكر، أحد الفقهاء السبعة، ربّته عمّته عائشة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 53,
+     "quote": "القاسم بن محمد بن أبي بكر الصديق ** (ع) ابن خليفة رسول الله -صلى الله عليه وسلم- أبي بكر الصديق عبد الله بن أبي قحافة، الإمام، القدوة، الحافظ، الحجة، عالم وقته بالمدينة مع سالم وعكرمة، أبو محمد، وأبو عبد الرحمن القرشي، التيمي، البكري، المدني. ولد: في خلافة الإمام علي، فروايته عن أبيه عن جده انقطاع …"
+    },
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 58,
+     "quote": "مات القاسم وسالم، أحدهما سنة خمس ومائة، والآخر سنة ست."
+    }
+   ],
+   "nasab": [
+    "القاسم",
+    "محمد",
+    "أبو بكر الصديق",
+    "أبو قحافة",
+    "عامر",
+    "عمرو",
+    "كعب",
+    "سعد",
+    "تيم",
+    "مرة",
+    "كعب",
+    "لؤي"
+   ]
+  },
+  {
+   "id": "salim",
+   "name": {
+    "en": "Sālim ibn ʿAbd Allāh ibn ʿUmar",
+    "tr": "Sâlim b. Abdullah",
+    "ar": "سالم بن عبد الله بن عمر"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 106,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Son of Ibn ʿUmar, mufti of Madina, one of its seven jurists.",
+    "tr": "İbn Ömer'in oğlu, Medine müftüsü, yedi fakihten.",
+    "ar": "ابن عبد الله بن عمر، مفتي المدينة، أحد الفقهاء السبعة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 457,
+     "quote": "سالم بن عبد الله ابن أمير المؤمنين عمر بن الخطاب العدوي * (ع) الإمام، الزاهد، الحافظ، مفتي المدينة، أبو عمر، وأبو عبد الله القرشي، العدوي، المدني. وأمه: أم ولد. مولده: في خلافة عثمان. أخبرنا أحمد بن هبة الله سنة اثنتين وتسعين وست مائة، أنبأنا أبو روح الهروي، أنبأنا تميم الجرجاني، أنبأنا أبو سعد …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 465,
+     "quote": "مات سالم: في سنة ست ومائة."
+    }
+   ],
+   "nasab": [
+    "سالم",
+    "عبد الله",
+    "عمر",
+    "الخطاب",
+    "نفيل",
+    "عبد العزى",
+    "رياح",
+    "قرط",
+    "رزاح",
+    "عدي",
+    "كعب",
+    "لؤي"
+   ]
+  },
+  {
+   "id": "nafi",
+   "name": {
+    "en": "Nāfiʿ, freedman of Ibn ʿUmar",
+    "tr": "Nâfi'",
+    "ar": "نافع مولى ابن عمر"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 117,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Served Ibn ʿUmar for thirty years; 'Mālik from Nāfiʿ from Ibn ʿUmar' is called the golden chain.",
+    "tr": "İbn Ömer'e otuz yıl hizmet etti; \"Mâlik, Nâfi'den, o İbn Ömer'den\" altın silsile diye anılır.",
+    "ar": "خدم ابن عمر ثلاثين سنة، و«مالك عن نافع عن ابن عمر» تُسمّى السلسلة الذهبية."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 95,
+     "quote": "نافع أبو عبد الله القرشي ثم العدوي * (ع) الإمام، المفتي، الثبت، عالم المدينة، أبو عبد الله القرشي، ثم العدوي، العمري، مولى ابن عمر، وراويته. روى عن: ابن عمر، وعائشة، وأبي هريرة، ورافع بن خديج، وأبي سعيد الخدري، وأم سلمة، وأبي لبابة بن عبد المنذر، وصفية بنت أبي عبيد؛ زوجة مولاه، وسالم وعبد الله …"
+    },
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 99,
+     "quote": "قال حماد بن زيد، وجماعة: توفي نافع سنة سبع عشرة ومائة."
+    }
+   ]
+  },
+  {
+   "id": "ata",
+   "name": {
+    "en": "ʿAṭāʾ ibn Abī Rabāḥ",
+    "tr": "Atâ b. Ebî Rebâh",
+    "ar": "عطاء بن أبي رباح"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 114,
+   "cities": [
+    "mecca"
+   ],
+   "life": {
+    "en": "Mufti of the Sanctuary in Mecca, the pupil of Ibn ʿAbbās; Abū Ḥanīfa and al-Awzāʿī learned from him.",
+    "tr": "Mekke'de Harem müftüsü, İbn Abbâs'ın talebesi; Ebû Hanîfe ve Evzâî ondan öğrendi.",
+    "ar": "مفتي الحرم، تلميذ ابن عباس، وأخذ عنه أبو حنيفة والأوزاعي."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 78,
+     "quote": "عطاء بن أبي رباح أسلم القرشي مولاهم * (ع) الإمام، شيخ الإسلام، مفتي الحرم، أبو محمد القرشي مولاهم، المكي. يقال: ولاؤه لبني جمح، كان من مولدي الجند ، ونشأ بمكة. ولد: في أثناء خلافة عثمان. حدث عن: عائشة، وأم سلمة، وأم هانئ، وأبي هريرة، وابن عباس، وحكيم بن حزام، ورافع بن خديج، وزيد بن أرقم، وزيد بن …"
+    },
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 88,
+     "quote": "قال الهيثم، وأبو المليح الرقي، وأحمد، وأبو عمر الضرير، وغيرهم: مات عطاء سنة أربع عشرة ومائة."
+    }
+   ]
+  },
+  {
+   "id": "mujahid",
+   "name": {
+    "en": "Mujāhid ibn Jabr",
+    "tr": "Mücâhid b. Cebr",
+    "ar": "مجاهد بن جبر"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 102,
+   "cities": [
+    "mecca"
+   ],
+   "life": {
+    "en": "Master of the exegetes; he read the Qurʾan to Ibn ʿAbbās, stopping at every verse.",
+    "tr": "Müfessirlerin şeyhi; Kur'an'ı her ayette durarak İbn Abbâs'a okudu.",
+    "ar": "شيخ القراء والمفسرين، عرض القرآن على ابن عباس يقفه عند كل آية."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 449,
+     "quote": "مجاهد بن جبر أبو الحجاج المكي الأسود * (ع) الإمام، شيخ القراء والمفسرين، أبو الحجاج المكي، الأسود، مولى السائب بن أبي السائب المخزومي. ويقال: مولى عبد الله بن السائب القارئ. ويقال: مولى قيس بن الحارث المخزومي. روى عن: ابن عباس - فأكثر وأطاب - وعنه أخذ القرآن، والتفسير، والفقه. وعن: أبي هريرة، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 455,
+     "quote": "وقال أبو نعيم: مات مجاهد وهو ساجد، سنة ثنتين ومائة ."
+    }
+   ]
+  },
+  {
+   "id": "ikrima",
+   "name": {
+    "en": "ʿIkrima, freedman of Ibn ʿAbbās",
+    "tr": "İkrime",
+    "ar": "عكرمة مولى ابن عباس"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 105,
+   "cities": [
+    "madina",
+    "mecca"
+   ],
+   "life": {
+    "en": "Exegete and pupil of Ibn ʿAbbās.",
+    "tr": "Müfessir, İbn Abbâs'ın talebesi.",
+    "ar": "المفسر، صاحب ابن عباس."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 12,
+     "quote": "عكرمة أبو عبد الله القرشي مولاهم * (خ، 4، م مقرونا) العلامة، الحافظ، المفسر، أبو عبد الله القرشي مولاهم، المدني، البربري الأصل. قيل: كان لحصين بن أبي الحر العنبري، فوهبه لابن عباس. حدث عن: ابن عباس، وعائشة، وأبي هريرة، وابن عمر، وعبد الله بن عمرو، وعقبة بن عامر، وعلي بن أبي طالب - وذلك في (النسائي) …"
+    },
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 34,
+     "quote": "وقال علي بن عبد الله التميمي، ومصعب بن عبد الله، وابن نمير، والفلاس، وأبو عبيد، وشباب، وابن يونس: مات سنة خمس ومائة."
+    }
+   ]
+  },
+  {
+   "id": "shabi",
+   "name": {
+    "en": "ʿĀmir al-Shaʿbī",
+    "tr": "Âmir eş-Şa'bî",
+    "ar": "عامر الشعبي"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 104,
+   "cities": [
+    "kufa"
+   ],
+   "life": {
+    "en": "The great scholar of Kufa in his age; Abū Ḥanīfa narrated from him.",
+    "tr": "Çağında Kûfe'nin büyük âlimi; Ebû Hanîfe ondan rivayet etti.",
+    "ar": "علامة العصر بالكوفة، وروى عنه أبو حنيفة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 294,
+     "quote": "الشعبي عامر بن شراحيل بن عبد بن ذي كبار ** وذو كبار: قيل من أقيال اليمن، الإمام، علامة العصر، أبو عمرو الهمداني، ثم الشعبي. ويقال: هو عامر بن عبد الله، وكانت أمه من سبي جلولاء . مولده: في إمرة عمر بن الخطاب، لست سنين خلت منها، فهذه رواية. وقيل: ولد سنة إحدى وعشرين، قاله شباب . وكانت جلولاء في سنة …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 318,
+     "quote": "قال إسماعيل بن مجالد، وخليفة، وطائفة: مات الشعبي سنة أربع ومائة."
+    }
+   ]
+  },
+  {
+   "id": "hasan",
+   "name": {
+    "en": "al-Ḥasan al-Baṣrī",
+    "tr": "Hasan-ı Basrî",
+    "ar": "الحسن البصري"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 110,
+   "cities": [
+    "madina",
+    "basra"
+   ],
+   "life": {
+    "en": "The preacher and scholar of Basra, raised in the house of Umm Salama.",
+    "tr": "Basra'nın vaizi ve âlimi; Ümmü Seleme'nin evinde yetişti.",
+    "ar": "واعظ البصرة وعالمها، نشأ في بيت أم سلمة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 563,
+     "quote": "الحسن البصري أبو سعيد * هو: الحسن بن أبي الحسن يسار، أبو سعيد، مولى زيد بن ثابت الأنصاري. ويقال: مولى أبي اليسر كعب بن عمرو السلمي. قاله: عبد السلام بن مطهر، عن غاضرة بنت قرهد العوفي. ثم قال: وكانت أم الحسن مولاة لأم سلمة أم المؤمنين المخزومية. ويقال: كان مولى جميل بن قطبة . ويسار أبوه: من سبي …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 587,
+     "quote": "قال ابن علية: مات الحسن في رجب، سنة عشر ومائة."
+    }
+   ],
+   "born": 21
+  },
+  {
+   "id": "nakhai",
+   "name": {
+    "en": "Ibrāhīm al-Nakhaʿī",
+    "tr": "İbrâhim en-Nehaî",
+    "ar": "إبراهيم النخعي"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 96,
+   "cities": [
+    "kufa"
+   ],
+   "life": {
+    "en": "'The faqīh of Iraq'; he gathered the fiqh of ʿAlqama and al-Aswad and passed it to Ḥammād.",
+    "tr": "\"Irak'ın fakihi\"; Alkame ve Esved'in fıkhını toplayıp Hammâd'a aktardı.",
+    "ar": "فقيه العراق، جمع فقه علقمة والأسود وأورثه حمادًا."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 520,
+     "quote": "إبراهيم النخعي أبو عمران بن يزيد بن قيس * (ع) الإمام، الحافظ، فقيه العراق، أبو عمران إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن سعد بن مالك بن النخع النخعي، اليماني، ثم الكوفي، أحد الأعلام. وهو ابن مليكة؛ أخت الأسود بن يزيد. روى عن: خاله، ومسروق، وعلقمة بن قيس، وعبيدة السلماني، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 527,
+     "quote": "مات: سنة ست وتسعين."
+    }
+   ]
+  },
+  {
+   "id": "hammad",
+   "name": {
+    "en": "Ḥammād ibn Abī Sulaymān",
+    "tr": "Hammâd b. Ebî Süleymân",
+    "ar": "حماد بن أبي سليمان"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 120,
+   "cities": [
+    "kufa"
+   ],
+   "life": {
+    "en": "Faqīh of Iraq after Ibrāhīm; Abū Ḥanīfa kept his circle until Ḥammād died.",
+    "tr": "İbrâhim'den sonra Irak'ın fakihi; Ebû Hanîfe ölümüne kadar onun halkasından ayrılmadı.",
+    "ar": "فقيه العراق بعد إبراهيم، ولزم أبو حنيفة حلقته حتى مات."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 231,
+     "quote": "حماد بن أبي سليمان مسلم الكوفي * (4، قرنه م) العلامة، الإمام، فقيه العراق، أبو إسماعيل بن مسلم الكوفي، مولى الأشعريين، أصله من أصبهان. روى عن: أنس بن مالك. وتفقه: بإبراهيم النخعي، وهو أنبل أصحابه وأفقههم، وأقيسهم، وأبصرهم بالمناظرة والرأي. وحدث أيضا عن: أبي وائل، وزيد بن وهب، وسعيد بن المسيب، وعامر …"
+    },
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 236,
+     "quote": "مات حماد: سنة عشرين ومائة."
+    }
+   ]
+  },
+  {
+   "id": "amr_dinar",
+   "name": {
+    "en": "ʿAmr ibn Dīnār",
+    "tr": "Amr b. Dînâr",
+    "ar": "عمرو بن دينار"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 126,
+   "cities": [
+    "mecca"
+   ],
+   "life": {
+    "en": "Hadith master of Mecca; Ibn ʿUyayna's great teacher.",
+    "tr": "Mekke'nin hadis hâfızı; İbn Uyeyne'nin büyük hocası.",
+    "ar": "حافظ مكة، شيخ ابن عيينة الكبير."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 300,
+     "quote": "عمرو بن دينار أبو محمد الجمحي مولاهم ** (ع) الإمام الكبير، الحافظ، أبو محمد الجمحي مولاهم، المكي، الأثرم، أحد الأعلام، وشيخ الحرم في زمانه. ولد: في إمرة معاوية، سنة خمس، أو ست وأربعين. وسمع من: ابن عباس، وجابر بن عبد الله، وابن عمر، وأنس بن مالك، وعبد الله بن جعفر، وأبي الطفيل، وغيرهم من الصحابة. …"
+    }
+   ]
+  },
+  {
+   "id": "zuhri",
+   "name": {
+    "en": "Ibn Shihāb al-Zuhrī",
+    "tr": "İbn Şihâb ez-Zührî",
+    "ar": "ابن شهاب الزهري"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 124,
+   "cities": [
+    "madina",
+    "damascus"
+   ],
+   "life": {
+    "en": "The first to set hadith down systematically at a caliph's command; teacher of Mālik, al-Layth, al-Awzāʿī and Ibn ʿUyayna.",
+    "tr": "Bir halifenin emriyle hadisi ilk düzenli yazıya geçiren; Mâlik, Leys, Evzâî ve İbn Uyeyne'nin hocası.",
+    "ar": "أول من دوّن الحديث بأمر خليفة، وشيخ مالك والليث والأوزاعي وابن عيينة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 326,
+     "quote": "أخبار الزهري محمد بن مسلم بن عبيد الله * (ع) ابن عبد الله بن شهاب بن عبد الله بن الحارث بن زهرة بن كلاب بن مرة بن كعب بن لؤي بن غالب، الإمام، العلم، حافظ زمانه، أبو بكر القرشي، الزهري، المدني، نزيل الشام. روى عن: ابن عمر، وجابر بن عبد الله شيئا قليلا، ويحتمل أن يكون سمع منهما، وأن يكون رأى أبا …"
+    }
+   ],
+   "nasab": [
+    "محمد",
+    "مسلم",
+    "عبيد الله",
+    "عبد الله",
+    "شهاب",
+    "عبد الله",
+    "الحارث",
+    "زهرة",
+    "كلاب",
+    "مرة",
+    "كعب",
+    "لؤي",
+    "غالب"
+   ]
+  },
+  {
+   "id": "rabia",
+   "name": {
+    "en": "Rabīʿat al-Raʾy",
+    "tr": "Rebîatü'r-Re'y",
+    "ar": "ربيعة الرأي"
+   },
+   "generation": "tabiun",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 136,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Mufti of Madina, called 'of opinion' for his reasoning; Mālik's teacher in fiqh.",
+    "tr": "Medine müftüsü, re'yindeki ustalığıyla anılır; Mâlik'in fıkıh hocası.",
+    "ar": "مفتي المدينة، لُقّب بالرأي، وشيخ مالك في الفقه."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 89,
+     "quote": "ربيعة الرأي بن أبي عبد الرحمن فروخ التيمي * (ع) الإمام، مفتي المدينة، وعالم الوقت، أبو عثمان - ويقال: أبو عبد الرحمن - القرشي، التيمي مولاهم، المشهور بربيعة الرأي، من موالي آل المنكدر. روى عن: أنس بن مالك، والسائب بن يزيد، وسعيد بن المسيب، والحارث بن بلال بن الحارث، ويزيد مولى المنبعث، وحنظلة بن …"
+    },
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 93,
+     "quote": "وقال ابن سعد: توفي سنة ست وثلاثين ومائة بالمدينة، فيما أخبرني به الواقدي."
+    }
+   ]
+  },
+  {
+   "id": "abu_hanifa",
+   "name": {
+    "en": "Abū Ḥanīfa al-Nuʿmān",
+    "tr": "İmam-ı Âzam Ebû Hanîfe",
+    "ar": "أبو حنيفة النعمان"
+   },
+   "generation": "tabiun",
+   "role": "founder",
+   "honor": "rh",
+   "died": 150,
+   "cities": [
+    "kufa",
+    "baghdad"
+   ],
+   "life": {
+    "en": "Founder of the Hanafi school. Born in Kufa, he kept Ḥammād's circle for eighteen years and taught fiqh by discussion with his pupils; al-Dhahabī reports he saw Anas ibn Mālik.",
+    "tr": "Hanefî mezhebinin kurucusu. Kûfe'de doğdu, on sekiz yıl Hammâd'ın halkasında kaldı, fıkhı talebeleriyle müzakere ederek öğretti; Zehebî, Enes b. Mâlik'i gördüğünü nakleder.",
+    "ar": "إمام المذهب الحنفي، وُلد بالكوفة، ولزم حمادًا ثماني عشرة سنة، وكان يدرّس الفقه بالمذاكرة مع أصحابه، وذكر الذهبي أنه رأى أنس بن مالك."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 390,
+     "quote": "أبو حنيفة النعمان بن ثابت التيمي * (ت، س) الإمام، فقيه الملة، عالم العراق، أبو حنيفة النعمان بن ثابت بن زوطى التيمي، الكوفي، مولى بني تيم الله بن ثعلبة. يقال: إنه من أبناء الفرس. ولد: سنة ثمانين، في حياة صغار الصحابة. ورأى: أنس بن مالك لما قدم عليهم الكوفة، ولم يثبت له حرف عن أحد منهم. وروى عن: …"
+    },
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 403,
+     "quote": "توفي: شهيدا، مسقيا، في سنة خمسين ومائة، وله سبعون سنة، وعليه قبة عظيمة، ومشهد فاخر ببغداد - والله أعلم -."
+    }
+   ],
+   "born": 80,
+   "school": "hanafi",
+   "works": [
+    {
+     "en": "al-Fiqh al-Akbar (attributed)",
+     "ar": "الفقه الأكبر (منسوب)"
+    }
+   ],
+   "nasab": [
+    "النعمان",
+    "ثابت",
+    "زوطى"
+   ]
+  },
+  {
+   "id": "jafar",
+   "name": {
+    "en": "Jaʿfar al-Ṣādiq",
+    "tr": "Ca'fer es-Sâdık",
+    "ar": "جعفر الصادق"
+   },
+   "generation": "atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 148,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Great-grandson of al-Ḥusayn, scholar of the Prophet's house in Madina; Mālik and al-Thawrī narrated from him.",
+    "tr": "Hz. Hüseyin'in torununun oğlu, Medine'de Ehl-i Beyt'in âlimi; Mâlik ve Sevrî ondan rivayet etti.",
+    "ar": "من آل البيت، عالم المدينة، روى عنه مالك والثوري."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 255,
+     "quote": "جعفر بن محمد بن علي القرشي الهاشمي * (ع) ابن الشهيد أبي عبد الله ريحانة النبي -صلى الله عليه وسلم- وسبطه ومحبوبه الحسين بن أمير المؤمنين أبي الحسن علي بن أبي طالب عبد مناف بن شيبة، وهو عبد المطلب بن هاشم، واسمه: عمرو بن عبد مناف بن قصي. الإمام، الصادق، شيخ بني هاشم، أبو عبد الله القرشي، الهاشمي، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 268,
+     "quote": "قال المدائني، وشباب العصفري، وعدة: مات جعفر الصادق في سنة ثمان وأربعين ومائة."
+    }
+   ],
+   "born": 80,
+   "nasab": [
+    "جعفر",
+    "محمد الباقر",
+    "علي زين العابدين",
+    "الحسين",
+    "علي",
+    "أبو طالب",
+    "عبد المطلب",
+    "هاشم"
+   ]
+  },
+  {
+   "id": "awzai",
+   "name": {
+    "en": "al-Awzāʿī",
+    "tr": "Evzâî",
+    "ar": "الأوزاعي"
+   },
+   "generation": "atba",
+   "role": "own_school",
+   "honor": "rh",
+   "died": 157,
+   "cities": [
+    "damascus",
+    "beirut"
+   ],
+   "life": {
+    "en": "Imam of Syria, whose school was followed there and in al-Andalus before the Maliki school replaced it.",
+    "tr": "Şam'ın imamı; mezhebi orada ve Endülüs'te Mâlikî mezhebi yerini alana dek uygulandı.",
+    "ar": "إمام أهل الشام، وعُمل بمذهبه هناك وفي الأندلس حتى غلب مذهب مالك."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 7,
+     "page": 107,
+     "quote": "الأوزاعي عبد الرحمن بن عمرو بن يحمد ** (ع) شيخ الإسلام، وعالم أهل الشام، أبو عمرو الأوزاعي. كان يسكن بمحلة الأوزاع، وهي العقيبة الصغيرة، ظاهر باب الفراديس بدمشق، ثم تحول إلى بيروت مرابطا بها إلى أن مات. وقيل: كان مولده ببعلبك. حدث عن: عطاء بن أبي رباح، وأبي جعفر الباقر، وعمرو بن شعيب، ومكحول، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 7,
+     "page": 109,
+     "quote": "توفي: سنة سبع وخمسين ومائة."
+    }
+   ],
+   "born": 88
+  },
+  {
+   "id": "thawri",
+   "name": {
+    "en": "Sufyān al-Thawrī",
+    "tr": "Süfyân es-Sevrî",
+    "ar": "سفيان الثوري"
+   },
+   "generation": "atba",
+   "role": "own_school",
+   "honor": "rh",
+   "died": 161,
+   "cities": [
+    "kufa",
+    "mecca",
+    "basra"
+   ],
+   "life": {
+    "en": "'Commander of the believers in hadith'; his own school was followed for a time; Wakīʿ, al-Qaṭṭān and Ibn Mahdī were his pupils.",
+    "tr": "\"Hadiste mü'minlerin emîri\"; kendi mezhebi bir süre uygulandı; Vekî', Kattân ve İbn Mehdî talebesiydi.",
+    "ar": "أمير المؤمنين في الحديث، وكان له مذهب متبوع زمنًا، ومن أصحابه وكيع والقطان وابن مهدي."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 7,
+     "page": 229,
+     "quote": "سفيان بن سعيد بن مسروق الثوري * (ع) ابن حبيب بن رافع بن عبد الله بن موهبة بن أبي بن عبد الله بن منقذ بن نصر بن الحارث بن ثعلبة بن عامر بن ملكان بن ثور بن عبد مناة بن أد بن طابخة بن إلياس بن مضر بن نزار بن معد بن عدنان. وكذا نسبه ابن أبي الدنيا، عن محمد بن خلف التيمي، غير أنه أسقط منه منقذا، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 7,
+     "page": 279,
+     "quote": "وقال يحيى القطان: مات في أول سنة إحدى وستين ومائة."
+    }
+   ],
+   "born": 97
+  },
+  {
+   "id": "malik",
+   "name": {
+    "en": "Mālik ibn Anas",
+    "tr": "İmam Mâlik",
+    "ar": "مالك بن أنس"
+   },
+   "generation": "atba",
+   "role": "founder",
+   "honor": "rh",
+   "died": 179,
+   "cities": [
+    "madina"
+   ],
+   "life": {
+    "en": "Founder of the Maliki school, 'the imam of the Abode of the Hijra'. He never left Madina but for pilgrimage; his Muwaṭṭaʾ was read to him by al-Shāfiʿī, Muḥammad ibn al-Ḥasan and many others.",
+    "tr": "Mâlikî mezhebinin kurucusu, \"Dâru'l-Hicre'nin imamı\". Hac dışında Medine'den ayrılmadı; Muvatta'ı ona Şâfiî, Muhammed b. el-Hasen ve daha niceleri okudu.",
+    "ar": "إمام دار الهجرة وصاحب المذهب، لم يخرج من المدينة إلا حاجًّا، وقرأ عليه الموطأَ الشافعيُّ ومحمد بن الحسن وخلق."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 48,
+     "quote": "مالك الإمام مالك بن أنس بن مالك المدني * (ع) هو شيخ الإسلام، حجة الأمة، إمام دار الهجرة، أبو عبد الله مالك بن أنس بن مالك بن أبي عامر بن عمرو بن الحارث بن غيمان بن خثيل بن عمرو بن الحارث، وهو ذو أصبح بن عوف بن مالك بن زيد بن شداد بن زرعة، وهو حمير الأصغر الحميري، ثم الأصبحي، المدني، حليف بني تيم من …"
+    },
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 130,
+     "quote": "وفاة مالك قال القعنبي: سمعتهم يقولون: عمر مالك تسع وثمانون سنة، مات سنة تسع وسبعين ومائة."
+    }
+   ],
+   "born": 93,
+   "school": "maliki",
+   "works": [
+    {
+     "en": "al-Muwaṭṭaʾ",
+     "ar": "الموطأ"
+    }
+   ],
+   "nasab": [
+    "مالك",
+    "أنس",
+    "مالك",
+    "أبو عامر",
+    "عمرو",
+    "الحارث",
+    "غيمان",
+    "خثيل",
+    "عمرو",
+    "الحارث (ذو أصبح)"
+   ]
+  },
+  {
+   "id": "layth",
+   "name": {
+    "en": "al-Layth ibn Saʿd",
+    "tr": "Leys b. Sa'd",
+    "ar": "الليث بن سعد"
+   },
+   "generation": "atba",
+   "role": "own_school",
+   "honor": "rh",
+   "died": 175,
+   "cities": [
+    "fustat"
+   ],
+   "life": {
+    "en": "Scholar of Egypt; al-Shāfiʿī said he was more learned than Mālik but his pupils did not keep his school.",
+    "tr": "Mısır'ın âlimi; Şâfiî onu Mâlik'ten daha fakih saydı, ama talebeleri mezhebini yaşatmadı.",
+    "ar": "عالم الديار المصرية، قال الشافعي: الليث أفقه من مالك إلا أن أصحابه لم يقوموا به."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 136,
+     "quote": "الليث بن سعد بن عبد الرحمن الفهمي * (ع) الإمام، الحافظ، شيخ الإسلام، وعالم الديار المصرية، أبو الحارث الفهمي، مولى خالد بن ثابت بن ظاعن. وأهل بيته يقولون: نحن من الفرس، من أهل أصبهان، ولا منافاة بين القولين. مولده: بقرقشندة - قرية من أسفل أعمال مصر - في سنة أربع وتسعين. قاله: يحيى بن بكير. وقيل: …"
+    },
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 161,
+     "quote": "قال يحيى بن بكير، وسعيد بن أبي مريم: مات الليث للنصف من شعبان، سنة خمس وسبعين ومائة."
+    }
+   ],
+   "born": 94
+  },
+  {
+   "id": "hushaym",
+   "name": {
+    "en": "Hushaym ibn Bashīr",
+    "tr": "Hüşeym b. Beşîr",
+    "ar": "هشيم بن بشير"
+   },
+   "generation": "atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 183,
+   "cities": [
+    "wasit",
+    "baghdad"
+   ],
+   "life": {
+    "en": "Hadith master of Baghdad; Aḥmad ibn Ḥanbal's first great teacher, with whom he stayed some four years.",
+    "tr": "Bağdat'ın hadis hâfızı; Ahmed b. Hanbel'in dört yıl kadar yanında kaldığı ilk büyük hocası.",
+    "ar": "محدث بغداد، شيخ أحمد بن حنبل الأول، لزمه نحو أربع سنين."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 287,
+     "quote": "هشيم بن بشير بن أبي خازم أبو معاوية السلمي * (ع) واسم أبي خازم قاسم بن دينار، الإمام، شيخ الإسلام، محدث بغداد، وحافظها، أبو معاوية السلمي مولاهم، الواسطي. ولد: سنة أربع ومائة. وأخذ عن: الزهري، وعمرو بن دينار بمكة، ولم يكثر عنهما، وهما أكبر شيوخه. وروى عن: منصور بن زاذان، وحصين بن عبد الرحمن، وأبي …"
+    }
+   ],
+   "born": 104
+  },
+  {
+   "id": "ibn_uyayna",
+   "name": {
+    "en": "Sufyān ibn ʿUyayna",
+    "tr": "Süfyân b. Uyeyne",
+    "ar": "سفيان بن عيينة"
+   },
+   "generation": "atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 198,
+   "cities": [
+    "kufa",
+    "mecca"
+   ],
+   "life": {
+    "en": "Hadith master of Mecca; al-Shāfiʿī, Aḥmad and Isḥāq heard from him.",
+    "tr": "Mekke'nin hadis hâfızı; Şâfiî, Ahmed ve İshak ondan dinledi.",
+    "ar": "محدث الحرم، سمع منه الشافعي وأحمد وإسحاق."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 454,
+     "quote": "سفيان بن عيينة بن أبي عمران ميمون الهلالي * (ع) مولى محمد بن مزاحم، أخي الضحاك بن مزاحم، الإمام الكبير، حافظ العصر، شيخ الإسلام، أبو محمد الهلالي، الكوفي، ثم المكي. مولده: بالكوفة، في سنة سبع ومائة. وطلب الحديث وهو حدث، بل غلام، ولقي الكبار، وحمل عنهم علما جما، وأتقن، وجود، وجمع، وصنف، وعمر دهرا، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 470,
+     "quote": "وبه: قال ابن عاصم: سمعت من ابن عيينة، وأنا محرم لبعض النساء، ومن حج بعدي لم يره، مات: سنة ثمان وتسعين ومائة."
+    }
+   ],
+   "born": 107
+  },
+  {
+   "id": "zanji",
+   "name": {
+    "en": "Muslim ibn Khālid al-Zanjī",
+    "tr": "Müslim b. Hâlid ez-Zencî",
+    "ar": "مسلم بن خالد الزنجي"
+   },
+   "generation": "atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 180,
+   "cities": [
+    "mecca"
+   ],
+   "life": {
+    "en": "Faqīh of Mecca; he gave the young al-Shāfiʿī leave to give fatwa.",
+    "tr": "Mekke fakihi; genç Şâfiî'ye fetva izni verdi.",
+    "ar": "فقيه مكة، أذن للشافعي في الفتيا وهو شاب."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 176,
+     "quote": "الزنجي أبو خالد مسلم بن خالد ** (د، ق) الإمام، فقيه مكة، أبو خالد مسلم بن خالد المخزومي، الزنجي، المكي، مولى بني مخزوم. ولد: سنة مائة، أو قبلها بيسير. حدث عن: ابن أبي مليكة، وعمرو بن دينار، والزهري، وأبي طوالة، وزيد بن أسلم، وعتبة بن مسلم، وعبد الله بن كثير الداري - نقل عنه الحروف -. روى عنه هذه …"
+    },
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 178,
+     "quote": "قلت: مات سنة ثمانين ومائة."
+    }
+   ]
+  },
+  {
+   "id": "zufar",
+   "name": {
+    "en": "Zufar ibn al-Hudhayl",
+    "tr": "Züfer b. el-Hüzeyl",
+    "ar": "زفر بن الهذيل"
+   },
+   "generation": "atba_atba",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 158,
+   "cities": [
+    "kufa",
+    "basra"
+   ],
+   "life": {
+    "en": "Of Abū Ḥanīfa's leading companions, known for analogy (qiyās).",
+    "tr": "Ebû Hanîfe'nin önde gelen talebelerinden, kıyastaki ustalığıyla bilinir.",
+    "ar": "من كبار أصحاب أبي حنيفة، عُرف بالقياس."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 38,
+     "quote": "زفر بن الهذيل بن قيس بن سلم العنبري أبو الهذيل الفقيه، المجتهد، الرباني، العلامة، أبو الهذيل بن الهذيل بن قيس بن سلم. قال أبو نعيم الحافظ: كان أبوه بأصبهان في دولة يزيد بن الوليد، فكان له ثلاثة أولاد: زفر، وهرثمة، وكوثر . قلت: ولد سنة عشر ومائة، وحدث عن: الأعمش، وإسماعيل بن أبي خالد، وأبي حنيفة، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 41,
+     "quote": "قال ابن سعد : مات زفر سنة ثمان وخمسين ومائة، ولم يكن في الحديث بشيء."
+    }
+   ],
+   "born": 110,
+   "school": "hanafi"
+  },
+  {
+   "id": "abu_yusuf",
+   "name": {
+    "en": "Abū Yūsuf",
+    "tr": "İmam Ebû Yûsuf",
+    "ar": "أبو يوسف"
+   },
+   "generation": "atba_atba",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 182,
+   "cities": [
+    "kufa",
+    "baghdad"
+   ],
+   "life": {
+    "en": "The first to be called 'chief judge', in Baghdad; with Muḥammad, one of 'the two companions' whose views the Hanafi school weighs with Abū Ḥanīfa's.",
+    "tr": "Bağdat'ta \"kâdı'l-kudât\" diye anılan ilk kişi; Muhammed ile birlikte görüşleri Ebû Hanîfe'ninkiyle tartılan \"İmameyn\"den.",
+    "ar": "أول من دُعي قاضي القضاة ببغداد، وهو مع محمد «الصاحبان»."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 535,
+     "quote": "القاضي أبو يوسف يعقوب بن إبراهيم الأنصاري * هو الإمام، المجتهد ، العلامة، المحدث، قاضي القضاة، أبو يوسف يعقوب بن إبراهيم بن حبيب بن حبيش بن سعد بن بجير بن معاوية الأنصاري، الكوفي. وسعد بن بجير: له صحبة، وهو سعد ابن حبتة؛ وهي أمه، وهو بجلي، من حلفاء الأنصار، شهد الخندق، وغيرها. مولد أبي يوسف: في سنة …"
+    },
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 538,
+     "quote": "قال بشر بن الوليد: توفي أبو يوسف يوم الخميس، خامس ربيع الأول، سنة اثنتين وثمانين ومائة."
+    }
+   ],
+   "born": 113,
+   "school": "hanafi",
+   "works": [
+    {
+     "en": "Kitāb al-Kharāj",
+     "ar": "كتاب الخراج"
+    }
+   ]
+  },
+  {
+   "id": "shaybani",
+   "name": {
+    "en": "Muḥammad ibn al-Ḥasan al-Shaybānī",
+    "tr": "İmam Muhammed",
+    "ar": "محمد بن الحسن الشيباني"
+   },
+   "generation": "atba_atba",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 189,
+   "cities": [
+    "kufa",
+    "madina",
+    "baghdad",
+    "ray"
+   ],
+   "life": {
+    "en": "Wrote down the Hanafi school; he studied with Abū Ḥanīfa, then Abū Yūsuf, and read the Muwaṭṭaʾ to Mālik for three years; al-Shāfiʿī studied with him in Baghdad.",
+    "tr": "Hanefî mezhebini yazıya geçiren; Ebû Hanîfe'den, sonra Ebû Yûsuf'tan okudu, üç yıl Muvatta'ı Mâlik'e okudu; Şâfiî Bağdat'ta ondan ders aldı.",
+    "ar": "دوّن المذهب الحنفي، أخذ عن أبي حنيفة ثم أبي يوسف، وسمع الموطأ من مالك ثلاث سنين، وأخذ عنه الشافعي ببغداد."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 134,
+     "quote": "محمد بن الحسن بن فرقد أبو عبد الله الشيباني العلامة، فقيه العراق، أبو عبد الله الشيباني، الكوفي، صاحب أبي حنيفة. ولد: بواسط، ونشأ بالكوفة. وأخذ عن أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف. وروى عن: أبي حنيفة، ومسعر، ومالك بن مغول، والأوزاعي، ومالك بن أنس. أخذ عنه: الشافعي - فأكثر جدا - …"
+    },
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 136,
+     "quote": "قلت: توفي إلى رحمة الله سنة تسع وثمانين ومائة، بالري."
+    }
+   ],
+   "born": 132,
+   "school": "hanafi",
+   "works": [
+    {
+     "en": "al-Aṣl",
+     "ar": "الأصل"
+    },
+    {
+     "en": "al-Jāmiʿ al-Ṣaghīr",
+     "ar": "الجامع الصغير"
+    },
+    {
+     "en": "al-Siyar al-Kabīr",
+     "ar": "السير الكبير"
+    }
+   ]
+  },
+  {
+   "id": "waki",
+   "name": {
+    "en": "Wakīʿ ibn al-Jarrāḥ",
+    "tr": "Vekî' b. el-Cerrâh",
+    "ar": "وكيع بن الجراح"
+   },
+   "generation": "atba_atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 197,
+   "cities": [
+    "kufa"
+   ],
+   "life": {
+    "en": "Hadith master of Kufa, pupil of al-Thawrī; Aḥmad learned from him.",
+    "tr": "Kûfe'nin hadis hâfızı, Sevrî'nin talebesi; Ahmed ondan öğrendi.",
+    "ar": "محدث العراق، صاحب الثوري، وأخذ عنه أحمد."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 140,
+     "quote": "وكيع بن الجراح بن مليح بن عدي الرؤاسي * </span>(ع) ابن فرس بن جمجمة بن سفيان بن الحارث بن عمرو بن عبيد بن رؤاس، الإمام، الحافظ، محدث العراق، أبو سفيان الرؤاسي، الكوفي، أحد الأعلام. ولد: سنة تسع وعشرين ومائة. قاله: أحمد بن حنبل. وقال خليفة، وهارون بن حاتم: ولد سنة ثمان وعشرين، واشتغل في الصغر. وسمع …"
+    },
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 166,
+     "quote": "قال أبو هشام الرفاعي: مات وكيع سنة سبع وتسعين ومائة، يوم عاشوراء، فدفن بفيد."
+    }
+   ],
+   "born": 129
+  },
+  {
+   "id": "qattan",
+   "name": {
+    "en": "Yaḥyā ibn Saʿīd al-Qaṭṭān",
+    "tr": "Yahyâ b. Saîd el-Kattân",
+    "ar": "يحيى بن سعيد القطان"
+   },
+   "generation": "atba_atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 198,
+   "cities": [
+    "basra"
+   ],
+   "life": {
+    "en": "Founder of the criticism of narrators in Basra; Aḥmad said he had not seen his like.",
+    "tr": "Basra'da râvi tenkidinin öncüsü; Ahmed onun benzerini görmediğini söyledi.",
+    "ar": "أمير المؤمنين في الحديث بالبصرة، قال أحمد: ما رأيت مثله."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 175,
+     "quote": "يحيى القطان بن سعيد بن فروخ أبو سعيد * (ع) الإمام الكبير، أمير المؤمنين في الحديث، أبو سعيد التميمي مولاهم، البصري، الأحول، القطان، الحافظ. ولد: في أول سنة عشرين ومائة. سمع: سليمان التيمي، وهشام بن عروة، وعطاء بن السائب، وسليمان الأعمش، وحسينا المعلم، وحميدا الطويل، وخثيم بن عراك، وإسماعيل بن أبي …"
+    },
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 187,
+     "quote": "قالوا: توفي يحيى بن سعيد في صفر، سنة ثمان وتسعين ومائة، قبل موت ابن مهدي، وابن عيينة، بأربعة أشهر - رحمهم الله تعالى -."
+    }
+   ],
+   "born": 120
+  },
+  {
+   "id": "ibn_mahdi",
+   "name": {
+    "en": "ʿAbd al-Raḥmān ibn Mahdī",
+    "tr": "Abdurrahmân b. Mehdî",
+    "ar": "عبد الرحمن بن مهدي"
+   },
+   "generation": "atba_atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 198,
+   "cities": [
+    "basra"
+   ],
+   "life": {
+    "en": "Hadith master of Basra; at his request al-Shāfiʿī wrote al-Risāla.",
+    "tr": "Basra'nın hadis hâfızı; onun isteğiyle Şâfiî er-Risâle'yi yazdı.",
+    "ar": "حافظ البصرة، وبطلبه كتب الشافعي الرسالة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 192,
+     "quote": "عبد الرحمن بن مهدي بن حسان بن عبد الرحمن العنبري ** (ع) الإمام، الناقد، المجود، سيد الحفاظ، أبو سعيد العنبري - وقيل: الأزدي - مولاهم، البصري، اللؤلؤي. ولد: سنة خمس وثلاثين ومائة. قاله: أحمد بن حنبل. وطلب هذا الشأن وهو ابن بضع عشرة سنة. سمع: أيمن بن نابل، وعمر بن أبي زائدة، ومعاوية بن صالح الحضرمي، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 206,
+     "quote": "قلت: توفي ابن مهدي بالبصرة، في جمادى الآخرة، سنة ثمان وتسعين ومائة."
+    }
+   ],
+   "born": 135
+  },
+  {
+   "id": "ibn_qasim",
+   "name": {
+    "en": "ʿAbd al-Raḥmān ibn al-Qāsim",
+    "tr": "İbnü'l-Kâsım",
+    "ar": "عبد الرحمن بن القاسم"
+   },
+   "generation": "atba_atba",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 191,
+   "cities": [
+    "fustat",
+    "madina"
+   ],
+   "life": {
+    "en": "Kept Mālik for some twenty years; his answers make up the Mudawwana, through Asad and Saḥnūn.",
+    "tr": "Mâlik'in yanında yirmi yıl kadar kaldı; cevapları Esed ve Sahnûn yoluyla el-Müdevvene'yi oluşturur.",
+    "ar": "لزم مالكًا نحو عشرين سنة، وأجوبته مادة المدونة برواية أسد وسحنون."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 120,
+     "quote": "عبد الرحمن بن القاسم العتقي مولاهم * (خ، س) عالم الديار المصرية، ومفتيها، أبو عبد الله العتقي مولاهم، المصري، صاحب مالك الإمام. روى عن: مالك، وعبد الرحمن بن شريح، ونافع بن أبي نعيم المقرئ، وبكر بن مضر، وطائفة قليلة. وعنه: أصبغ، والحارث بن مسكين، وسحنون، وعيسى بن مثرود، ومحمد بن عبد الله بن عبد …"
+    },
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 125,
+     "quote": "قال أبو سعيد بن يونس: ولد ابن القاسم سنة اثنتين وثلاثين ومائة، وتوفي في صفر، سنة إحدى وتسعين ومائة -رحمه الله- عاش تسعا وخمسين سنة."
+    }
+   ],
+   "born": 132,
+   "school": "maliki"
+  },
+  {
+   "id": "ibn_wahb",
+   "name": {
+    "en": "ʿAbd Allāh ibn Wahb",
+    "tr": "İbn Vehb",
+    "ar": "عبد الله بن وهب"
+   },
+   "generation": "atba_atba",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 197,
+   "cities": [
+    "fustat",
+    "madina"
+   ],
+   "life": {
+    "en": "Pupil of Mālik and al-Layth; Mālik wrote to him as 'the faqīh of Egypt'.",
+    "tr": "Mâlik ve Leys'in talebesi; Mâlik ona \"Mısır fakihi\" diye yazardı.",
+    "ar": "صاحب مالك والليث، وكان مالك يكتب إليه: إلى فقيه مصر."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 223,
+     "quote": "عبد الله بن وهب بن مسلم الفهري مولاهم * (ع) الإمام، شيخ الإسلام، أبو محمد الفهري مولاهم، المصري، الحافظ. مولده: سنة خمس وعشرين ومائة. أرخه ابن يونس، وقال: قيل: ولاؤه للأنصار. طلب العلم وله سبع عشرة سنة. روى عن: ابن جريج، ويونس بن يزيد، وحنظلة بن أبي سفيان، وحيي بن عبد الله المعافري، وحيوة بن شريح، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 229,
+     "quote": "قال: ومات في شعبان، سنة سبع وتسعين ومائة."
+    }
+   ],
+   "born": 125,
+   "school": "maliki"
+  },
+  {
+   "id": "ashhab",
+   "name": {
+    "en": "Ashhab ibn ʿAbd al-ʿAzīz",
+    "tr": "Eşheb",
+    "ar": "أشهب بن عبد العزيز"
+   },
+   "generation": "atba_atba",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 204,
+   "cities": [
+    "fustat"
+   ],
+   "life": {
+    "en": "Faqīh of Egypt after Ibn al-Qāsim, pupil of Mālik.",
+    "tr": "İbnü'l-Kâsım'dan sonra Mısır fakihi, Mâlik'in talebesi.",
+    "ar": "فقيه الديار المصرية بعد ابن القاسم، صاحب مالك."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 500,
+     "quote": "أشهب بن عبد العزيز بن داود بن إبراهيم القيسي * (د، ت) الإمام، العلامة، مفتي مصر، أبو عمرو القيسي، العامري، المصري، الفقيه. يقال: اسمه مسكين، وأشهب: لقب له. مولده: سنة أربعين ومائة. سمع: مالك بن أنس، والليث بن سعد، ويحيى بن أيوب، وسليمان بن بلال، وبكر بن مضر، وداود بن عبد الرحمن العطار، وعدة. حدث …"
+    }
+   ],
+   "born": 140,
+   "school": "maliki"
+  },
+  {
+   "id": "asad",
+   "name": {
+    "en": "Asad ibn al-Furāt",
+    "tr": "Esed b. el-Furât",
+    "ar": "أسد بن الفرات"
+   },
+   "generation": "atba_atba",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 213,
+   "cities": [
+    "madina",
+    "kufa",
+    "fustat",
+    "kairouan"
+   ],
+   "life": {
+    "en": "Heard the Muwaṭṭaʾ from Mālik, studied with Muḥammad ibn al-Ḥasan in Iraq, then put his questions to Ibn al-Qāsim in Egypt: the Asadiyya, root of the Mudawwana.",
+    "tr": "Muvatta'ı Mâlik'ten dinledi, Irak'ta Muhammed b. el-Hasen'den okudu, sonra sorularını Mısır'da İbnü'l-Kâsım'a sordu: el-Esediyye, el-Müdevvene'nin kökü.",
+    "ar": "سمع الموطأ من مالك، وتفقه بمحمد بن الحسن بالعراق، ثم سأل ابن القاسم بمصر فكانت الأسدية أصل المدونة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 225,
+     "quote": "أسد بن الفرات أبو عبد الله الحراني ثم المغربي * الإمام، العلامة، القاضي، الأمير، مقدم المجاهدين، أبو عبد الله الحراني، ثم المغربي. مولده: بحران، سنة أربع وأربعين ومائة. قاله: ابن ماكولا . وقال غيره: سنة خمس. ودخل القيروان مع أبيه في الجهاد، وكان أبوه الفرات بن سنان من أعيان الجند. روى: أسد، عن مالك …"
+    }
+   ],
+   "born": 142,
+   "school": "maliki",
+   "works": [
+    {
+     "en": "al-Asadiyya",
+     "ar": "الأسدية"
+    }
+   ]
+  },
+  {
+   "id": "shafii",
+   "name": {
+    "en": "Muḥammad ibn Idrīs al-Shāfiʿī",
+    "tr": "İmam Şâfiî",
+    "ar": "محمد بن إدريس الشافعي"
+   },
+   "generation": "atba_atba",
+   "role": "founder",
+   "honor": "rh",
+   "died": 204,
+   "cities": [
+    "gaza",
+    "mecca",
+    "madina",
+    "baghdad",
+    "fustat"
+   ],
+   "life": {
+    "en": "Founder of the Shafiʿi school and of the science of uṣūl al-fiqh. Born in Gaza, raised in Mecca, he read the Muwaṭṭaʾ to Mālik, took the fiqh of Iraq from Muḥammad ibn al-Ḥasan, and taught his 'new' school in Egypt.",
+    "tr": "Şâfiî mezhebinin ve usûl-i fıkıh ilminin kurucusu. Gazze'de doğdu, Mekke'de büyüdü; Muvatta'ı Mâlik'e okudu, Irak fıkhını Muhammed b. el-Hasen'den aldı, \"yeni\" mezhebini Mısır'da okuttu.",
+    "ar": "إمام المذهب وواضع أصول الفقه، وُلد بغزة ونشأ بمكة، وقرأ الموطأ على مالك، وأخذ فقه العراق عن محمد بن الحسن، وأملى مذهبه الجديد بمصر."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 5,
+     "quote": "الإمام الشافعي محمد بن إدريس بن العباس * (خت ، 4) محمد بن إدريس بن العباس بن عثمان بن شافع بن السائب بن عبيد بن عبد يزيد بن هشام بن المطلب بن عبد مناف بن قصي بن كلاب بن مرة بن كعب بن لؤي بن غالب، الإمام، عالم العصر، ناصر الحديث، فقيه الملة، أبو عبد الله القرشي، ثم المطلبي، الشافعي، المكي، الغزي …"
+    },
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 76,
+     "quote": "قال هذا يوم الأحد، ومات يوم الخميس، وانصرفنا من جنازته ليلة الجمعة، فرأينا هلال شعبان سنة أربع ومائتين، وله نيف وخمسون سنة ."
+    }
+   ],
+   "born": 150,
+   "school": "shafii",
+   "works": [
+    {
+     "en": "al-Risāla",
+     "ar": "الرسالة"
+    },
+    {
+     "en": "al-Umm",
+     "ar": "الأم"
+    }
+   ],
+   "nasab": [
+    "محمد",
+    "إدريس",
+    "العباس",
+    "عثمان",
+    "شافع",
+    "السائب",
+    "عبيد",
+    "عبد يزيد",
+    "هاشم",
+    "المطلب",
+    "عبد مناف",
+    "قصي",
+    "كلاب",
+    "مرة",
+    "كعب",
+    "لؤي",
+    "غالب"
+   ]
+  },
+  {
+   "id": "ahmad",
+   "name": {
+    "en": "Aḥmad ibn Ḥanbal",
+    "tr": "İmam Ahmed b. Hanbel",
+    "ar": "أحمد بن حنبل"
+   },
+   "generation": "atba_atba",
+   "role": "founder",
+   "honor": "rh",
+   "died": 241,
+   "cities": [
+    "baghdad",
+    "basra",
+    "kufa",
+    "mecca",
+    "yemen"
+   ],
+   "life": {
+    "en": "Founder of the Hanbali school. He travelled for hadith to Kufa, Basra, Mecca and Yemen, learned from al-Shāfiʿī in Mecca and Baghdad, and gathered the Musnad.",
+    "tr": "Hanbelî mezhebinin kurucusu. Hadis için Kûfe, Basra, Mekke ve Yemen'e gitti; Şâfiî'den Mekke ve Bağdat'ta öğrendi; el-Müsned'i derledi.",
+    "ar": "إمام المذهب، رحل في الحديث إلى الكوفة والبصرة ومكة واليمن، وأخذ عن الشافعي بمكة وبغداد، وجمع المسند."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 177,
+     "quote": "أحمد بن حنبل أبو عبد الله * (ع) هو: الإمام حقا، وشيخ الإسلام صدقا، أبو عبد الله أحمد بن محمد بن حنبل بن هلال بن أسد بن إدريس بن عبد الله بن حيان بن عبد الله بن أنس بن عوف بن قاسط بن مازن بن شيبان بن ذهل بن ثعلبة بن عكابة بن صعب بن علي بن بكر وائل الذهلي، الشيباني، المروزي، ثم البغدادي، أحد الأئمة …"
+    },
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 334,
+     "quote": "وقال صالح: لما كان أول ربيع الأول من سنة إحدى وأربعين ومائتين، حم أبي ليلة الأربعاء، وبات وهو محموم، يتنفس تنفسا شديدا، وكنت قد عرفت علته، وكنت أمرضه إذا اعتل، فقلت له: يا أبة، على ما أفطرت البارحة؟ قال: على ماء باقلى."
+    }
+   ],
+   "born": 164,
+   "school": "hanbali",
+   "works": [
+    {
+     "en": "al-Musnad",
+     "ar": "المسند"
+    }
+   ],
+   "nasab": [
+    "أحمد",
+    "محمد",
+    "حنبل",
+    "هلال",
+    "أسد",
+    "إدريس",
+    "عبد الله",
+    "حيان",
+    "عبد الله",
+    "أنس",
+    "عوف",
+    "قاسط",
+    "مازن",
+    "شيبان",
+    "ذهل",
+    "ثعلبة",
+    "عكابة",
+    "صعب",
+    "علي",
+    "بكر بن وائل"
+   ]
+  },
+  {
+   "id": "ishaq",
+   "name": {
+    "en": "Isḥāq ibn Rāhawayh",
+    "tr": "İshak b. Râhûye",
+    "ar": "إسحاق بن راهويه"
+   },
+   "generation": "atba_atba",
+   "role": "own_school",
+   "honor": "rh",
+   "died": 238,
+   "cities": [
+    "nishapur",
+    "mecca",
+    "baghdad"
+   ],
+   "life": {
+    "en": "Imam of Khurasan, peer and friend of Aḥmad; he debated al-Shāfiʿī in Mecca.",
+    "tr": "Horasan'ın imamı, Ahmed'in akranı ve dostu; Mekke'de Şâfiî ile münazara etti.",
+    "ar": "عالم خراسان، قرين أحمد وصاحبه، وناظر الشافعي بمكة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 358,
+     "quote": "إسحاق بن راهويه أبو يعقوب * (خ، م، د، س) هو: الإمام الكبير، شيخ المشرق، سيد الحفاظ، أبو يعقوب. فأنبأني أبو الغنائم القيسي، أخبرنا الكندي، أخبرنا القزاز، أخبرنا الخطيب، قال: حدثني أبو الخطاب العلاء بن أبي المغيرة بن أحمد بن حزم، عن ابن عمه؛ أبي محمد علي بن أحمد بن سعيد بن حزم، قال: هو إسحاق بن …"
+    },
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 377,
+     "quote": "وتوفي: ليلة نصف شعبان، سنة ثمان وثلاثين ومائتين."
+    }
+   ],
+   "born": 161
+  },
+  {
+   "id": "sahnun",
+   "name": {
+    "en": "Saḥnūn",
+    "tr": "Sahnûn",
+    "ar": "سحنون"
+   },
+   "generation": "later",
+   "role": "teacher",
+   "honor": "rh",
+   "died": 240,
+   "cities": [
+    "kairouan",
+    "fustat"
+   ],
+   "life": {
+    "en": "Revised the Asadiyya with Ibn al-Qāsim in Egypt: the Mudawwana, the great book of the Maliki school; judge of Kairouan.",
+    "tr": "Esediyye'yi Mısır'da İbnü'l-Kâsım ile yeniden gözden geçirdi: Mâlikî mezhebinin büyük kitabı el-Müdevvene; Kayrevan kadısı.",
+    "ar": "عرض الأسدية على ابن القاسم بمصر فكانت المدونة، وولي قضاء القيروان."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 63,
+     "quote": "سحنون أبو سعيد عبد السلام بن حبيب التنوخي * الإمام، العلامة، فقيه المغرب، أبو سعيد عبد السلام بن حبيب بن حسان بن هلال بن بكار بن ربيعة بن عبد الله التنوخي، الحمصي الأصل، المغربي، القيرواني، المالكي، قاضي القيروان، وصاحب (المدونة ) ، ويلقب: بسحنون ، ارتحل وحج. وسمع من: سفيان بن عيينة، والوليد بن …"
+    },
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 68,
+     "quote": "توفي الإمام سحنون: في شهر رجب، سنة أربعين ومائتين ، وله ثمانون سنة، وخلفه ولده محمد."
+    }
+   ],
+   "born": 160,
+   "school": "maliki",
+   "works": [
+    {
+     "en": "al-Mudawwana",
+     "ar": "المدونة"
+    }
+   ]
+  },
+  {
+   "id": "muzani",
+   "name": {
+    "en": "al-Muzanī",
+    "tr": "Müzenî",
+    "ar": "المزني"
+   },
+   "generation": "later",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 264,
+   "cities": [
+    "fustat"
+   ],
+   "life": {
+    "en": "Al-Shāfiʿī's pupil in Egypt; his Mukhtaṣar carried the school for centuries.",
+    "tr": "Şâfiî'nin Mısır'daki talebesi; Muhtasar'ı mezhebi asırlarca taşıdı.",
+    "ar": "صاحب الشافعي بمصر، وعليه مدار مختصره في المذهب."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 492,
+     "quote": "المزني أبو إبراهيم إسماعيل بن يحيى بن إسماعيل ** الإمام، العلامة، فقيه الملة، علم الزهاد، أبو إبراهيم، إسماعيل بن يحيى بن إسماعيل بن عمرو بن مسلم، المزني ، المصري، تلميذ الشافعي. مولده: في سنة موت الليث بن سعد، سنة خمس وسبعين ومائة. حدث عن: الشافعي، وعن علي بن معبد بن شداد، ونعيم بن حماد، وغيرهم. …"
+    },
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 495,
+     "quote": "توفي: في رمضان، لست بقين منه، سنة أربع وستين ومائتين، وله تسع وثمانون سنة."
+    }
+   ],
+   "born": 175,
+   "school": "shafii",
+   "works": [
+    {
+     "en": "al-Mukhtaṣar",
+     "ar": "المختصر"
+    }
+   ]
+  },
+  {
+   "id": "buwayti",
+   "name": {
+    "en": "al-Buwayṭī",
+    "tr": "Büveytî",
+    "ar": "البويطي"
+   },
+   "generation": "later",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 231,
+   "cities": [
+    "fustat",
+    "baghdad"
+   ],
+   "life": {
+    "en": "Al-Shāfiʿī's successor in his circle in Egypt; he died in prison in Baghdad during the Inquisition.",
+    "tr": "Şâfiî'nin Mısır'daki halkasının vârisi; Mihne sırasında Bağdat'ta hapiste vefat etti.",
+    "ar": "خليفة الشافعي في حلقته بمصر، ومات في سجن المحنة ببغداد."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 58,
+     "quote": "البويطي يوسف أبو يعقوب بن يحيى المصري * الإمام، العلامة، سيد الفقهاء، يوسف أبو يعقوب بن يحيى المصري، البويطي، صاحب الإمام الشافعي، لازمه مدة، وتخرج به، وفاق الأقران. وحدث عن: ابن وهب، والشافعي، وغيرهما. روى عنه: الربيع المرادي، وإبراهيم الحربي، ومحمد بن إسماعيل الترمذي، وأبو محمد الدارمي، وأبو حاتم …"
+    },
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 61,
+     "quote": "ولن تكرم النفس التي لا تهينها مات الإمام البويطي: في قيده، مسجونا بالعراق، في سنة إحدى وثلاثين ومائتين."
+    }
+   ],
+   "school": "shafii"
+  },
+  {
+   "id": "rabi",
+   "name": {
+    "en": "al-Rabīʿ ibn Sulaymān al-Murādī",
+    "tr": "Rebî' b. Süleyman",
+    "ar": "الربيع بن سليمان المرادي"
+   },
+   "generation": "later",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 270,
+   "cities": [
+    "fustat"
+   ],
+   "life": {
+    "en": "Narrator of al-Shāfiʿī's books, al-Umm among them.",
+    "tr": "Şâfiî'nin kitaplarının, el-Ümm dahil, râvisi.",
+    "ar": "راوي كتب الشافعي، ومنها الأم."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 587,
+     "quote": "الربيع بن سليمان بن عبد الجبار بن كامل المرادي * (د، ق، س، ت) الإمام، المحدث، الفقيه الكبير، بقية الأعلام، أبو محمد المرادي مولاهم، المصري، المؤذن، صاحب الإمام الشافعي، وناقل علمه، وشيخ المؤذنين بجامع الفسطاط، ومستملي مشايخ وقته. مولده: في سنة أربع وسبعين ومائة، أو قبلها بعام. سمع: عبد الله بن وهب، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 590,
+     "quote": "مات الربيع مؤذن جامع الفسطاط في يوم الاثنين، ودفن يوم الثلاثاء لإحدى وعشرين ليلة خلت من شوال، سنة …"
+    }
+   ],
+   "born": 174,
+   "school": "shafii"
+  },
+  {
+   "id": "salih",
+   "name": {
+    "en": "Ṣāliḥ ibn Aḥmad",
+    "tr": "Sâlih b. Ahmed",
+    "ar": "صالح بن أحمد بن حنبل"
+   },
+   "generation": "later",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 266,
+   "cities": [
+    "baghdad",
+    "isfahan"
+   ],
+   "life": {
+    "en": "Elder son of Aḥmad, who narrated his father's answers; judge of Isfahan.",
+    "tr": "Ahmed'in büyük oğlu, babasının cevaplarını rivayet etti; İsfahan kadısı.",
+    "ar": "أكبر أولاد أحمد، روى مسائله، وولي قضاء أصبهان."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 529,
+     "quote": "صالح بن أحمد بن محمد بن حنبل أبو الفضل الشيباني ** ابن هلال بن أسد، الإمام، المحدث، الحافظ، الفقيه، القاضي، أبو الفضل الشيباني، البغدادي، قاضي أصبهان. سمع: أباه، وتفقه عليه. وسمع: عفان، وأبا الوليد، وإبراهيم بن أبي سويد، وعلي بن المديني، وطبقتهم. حدث عنه: ابنه؛ زهير، وأبو بكر بن أبي عاصم، والبغوي، …"
+    },
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 530,
+     "quote": "قال ابن المنادي: توفي بأصبهان، في رمضان، سنة ست وستين ومائتين."
+    }
+   ],
+   "born": 203,
+   "school": "hanbali"
+  },
+  {
+   "id": "abdullah_ahmad",
+   "name": {
+    "en": "ʿAbd Allāh ibn Aḥmad",
+    "tr": "Abdullah b. Ahmed",
+    "ar": "عبد الله بن أحمد بن حنبل"
+   },
+   "generation": "later",
+   "role": "companion_of_founder",
+   "honor": "rh",
+   "died": 290,
+   "cities": [
+    "baghdad"
+   ],
+   "life": {
+    "en": "Son of Aḥmad, narrator and editor of the Musnad.",
+    "tr": "Ahmed'in oğlu, el-Müsned'in râvisi ve düzenleyicisi.",
+    "ar": "ابن الإمام أحمد، راوي المسند."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 13,
+     "page": 516,
+     "quote": "عبد الله بن أحمد بن محمد بن حنبل بن هلال الشيباني ** (س) الإمام، الحافظ، الناقد، محدث بغداد، أبو عبد الرحمن ابن شيخ العصر أبي عبد الله الذهلي الشيباني، المروزي، ثم البغدادي. ولد سنة ثلاث عشرة ومائتين، فكان أصغر من أخيه صالح بن أحمد قاضي الأصبهانيين. روى عن أبيه شيئا كثيرا، من جملته (المسند) كله، و …"
+    },
+    {
+     "work": "siyar",
+     "vol": 13,
+     "page": 523,
+     "quote": "قال أبو علي بن الصواف: ولد: سنة ثلاث عشرة، ومات: سنة تسعين ومائتين ."
+    }
+   ],
+   "born": 213,
+   "school": "hanbali"
+  }
+ ],
+ "links": [
+  {
+   "from": "prophet",
+   "to": "umar",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "ali",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "ibn_masud",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "aisha",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "zayd",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "abu_hurayra",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "ibn_umar",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "ibn_abbas",
+   "kind": "suhba"
+  },
+  {
+   "from": "prophet",
+   "to": "anas",
+   "kind": "suhba"
+  },
+  {
+   "from": "ibn_masud",
+   "to": "alqama",
+   "kind": "studied",
+   "place": "kufa",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 53,
+     "quote": "في المخضرمين، وهاجر في طلب العلم والجهاد، ونزل الكوفة، ولازم ابن مسعود حتى رأس في العلم والعمل، وتفقه به العلماء، وبعد صيته."
+    }
+   ]
+  },
+  {
+   "from": "ali",
+   "to": "alqama",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 54,
+     "quote": "حدث عن: عمر، وعثمان، وعلي، وسليمان، وأبي الدرداء، وخالد بن الوليد، وحذيفة، وخباب، وعائشة، وسعد، وعمار، وأبي مسعود البدري، وأبي موسى، ومعقل بن سنان، وسلمة بن يزيد الجعفي، وشريح بن أرطاة، وقيس بن مروان، وطائفة سواهم."
+    }
+   ]
+  },
+  {
+   "from": "umar",
+   "to": "alqama",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 54,
+     "quote": "حدث عن: عمر، وعثمان، وعلي، وسليمان، وأبي الدرداء، وخالد بن الوليد، وحذيفة، وخباب، وعائشة، وسعد، وعمار، وأبي مسعود البدري، وأبي موسى، ومعقل بن سنان، وسلمة بن يزيد الجعفي، وشريح بن أرطاة، وقيس بن مروان، وطائفة سواهم."
+    }
+   ]
+  },
+  {
+   "from": "ibn_masud",
+   "to": "aswad",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 50,
+     "quote": "وحدث عن: معاذ بن جبل، وبلال، وابن مسعود، وعائشة، وحذيفة بن اليمان، وطائفة سواهم."
+    }
+   ]
+  },
+  {
+   "from": "aisha",
+   "to": "aswad",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 50,
+     "quote": "وحدث عن: معاذ بن جبل، وبلال، وابن مسعود، وعائشة، وحذيفة بن اليمان، وطائفة سواهم."
+    }
+   ]
+  },
+  {
+   "from": "aisha",
+   "to": "urwa",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 421,
+     "quote": "خالته؛ أم المؤمنين عائشة، ولازمها، وتفقه بها."
+    }
+   ]
+  },
+  {
+   "from": "aisha",
+   "to": "qasim",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 55,
+     "quote": "كانت عائشة قد استقلت بالفتوى في خلافة أبي بكر وعمر، وإلى أن ماتت، وكنت ملازما لها مع ترهاتي ، وكنت أجالس البحر ابن عباس، وقد جلست مع أبي هريرة، وابن عمر، فأكثرت."
+    }
+   ]
+  },
+  {
+   "from": "ibn_umar",
+   "to": "nafi",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 95,
+     "quote": "روى عن: ابن عمر، وعائشة، وأبي هريرة، ورافع بن خديج، وأبي سعيد الخدري، وأم سلمة، وأبي لبابة بن عبد المنذر، وصفية بنت أبي عبيد؛ زوجة مولاه، وسالم وعبد الله وعبيد الله وزيد؛ أولاد مولاه، وطائفة."
+    }
+   ]
+  },
+  {
+   "from": "ibn_umar",
+   "to": "salim",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 458,
+     "quote": "بن أشرس، حدثنا عقبة بن أبي الصهباء - وسألت يحيى بن معين عنه، فوثقه - عن سالم، عن أبيه: أن رسول الله -صلى الله عليه وسلم- صلى الصبح، ثم استقبل مطلع الشمس، فقال: (ألا إن الفتن من …"
+    }
+   ]
+  },
+  {
+   "from": "abu_hurayra",
+   "to": "said",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 218,
+     "quote": "وكان زوج بنت أبي هريرة، وأعلم الناس بحديثه."
+    }
+   ]
+  },
+  {
+   "from": "zayd",
+   "to": "said",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 218,
+     "quote": "رأى عمر، وسمع: عثمان، وعليا، وزيد بن ثابت، وأبا موسى، وسعدا، وعائشة، وأبا هريرة، وابن عباس، ومحمد بن مسلمة، وأم سلمة، وخلقا سواهم."
+    }
+   ]
+  },
+  {
+   "from": "umar",
+   "to": "said",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 218,
+     "quote": "رأى عمر، وسمع: عثمان، وعليا، وزيد بن ثابت، وأبا موسى، وسعدا، وعائشة، وأبا هريرة، وابن عباس، ومحمد بن مسلمة، وأم سلمة، وخلقا سواهم."
+    }
+   ]
+  },
+  {
+   "from": "ibn_abbas",
+   "to": "ata",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 79,
+     "quote": "حدث عن: عائشة، وأم سلمة، وأم هانئ، وأبي هريرة، وابن عباس، وحكيم بن حزام، ورافع بن خديج، وزيد بن أرقم، وزيد بن خالد الجهني، وصفوان بن أمية، وابن الزبير، وعبد الله بن عمرو، وابن عمر، وجابر، ومعاوية، وأبي سعيد، وعدة من الصحابة."
+    }
+   ]
+  },
+  {
+   "from": "aisha",
+   "to": "ata",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 79,
+     "quote": "حدث عن: عائشة، وأم سلمة، وأم هانئ، وأبي هريرة، وابن عباس، وحكيم بن حزام، ورافع بن خديج، وزيد بن أرقم، وزيد بن خالد الجهني، وصفوان بن أمية، وابن الزبير، وعبد الله بن عمرو، وابن عمر، وجابر، ومعاوية، وأبي سعيد، وعدة من الصحابة."
+    }
+   ]
+  },
+  {
+   "from": "ibn_abbas",
+   "to": "mujahid",
+   "kind": "studied",
+   "place": "mecca",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 450,
+     "quote": "روى عن: ابن عباس - فأكثر وأطاب - وعنه أخذ القرآن، والتفسير، والفقه."
+    }
+   ]
+  },
+  {
+   "from": "ibn_abbas",
+   "to": "ikrima",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 13,
+     "quote": "حدث عن: ابن عباس، وعائشة، وأبي هريرة، وابن عمر، وعبد الله بن عمرو، وعقبة بن عامر، وعلي بن أبي طالب - وذلك …"
+    }
+   ]
+  },
+  {
+   "from": "anas",
+   "to": "zuhri",
+   "kind": "narrated",
+   "place": "damascus",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 327,
+     "quote": "سهل بن سعد، وأنس بن مالك - ولقيه بدمشق - والسائب بن يزيد، وعبد الله بن ثعلبة بن صعير، ومحمود بن الربيع، ومحمود بن لبيد، وسنين أبي …"
+    }
+   ]
+  },
+  {
+   "from": "said",
+   "to": "zuhri",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 330,
+     "quote": "يذكر أن رسول الله -صلى الله عليه وسلم- مسح رأسه، ولا يدري ما هذا؟! فانطلقت مع السائل إلى سعيد بن المسيب، وتركت ابن ثعلبة، وجالست عروة، وعبيد الله، وأبا بكر بن عبد الرحمن حتى فقهت، فرحلت إلى الشام، …"
+    }
+   ]
+  },
+  {
+   "from": "urwa",
+   "to": "zuhri",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 330,
+     "quote": "يدري ما هذا؟! فانطلقت مع السائل إلى سعيد بن المسيب، وتركت ابن ثعلبة، وجالست عروة، وعبيد الله، وأبا بكر بن عبد الرحمن حتى فقهت، فرحلت إلى الشام، فدخلت مسجد دمشق في السحر، …"
+    }
+   ]
+  },
+  {
+   "from": "salim",
+   "to": "zuhri",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 337,
+     "quote": "سمع … عليك بابن شهاب، فإنه كان يلزمه."
+    }
+   ]
+  },
+  {
+   "from": "anas",
+   "to": "rabia",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 89,
+     "quote": "روى عن: أنس بن مالك، والسائب بن يزيد، وسعيد بن المسيب، والحارث بن بلال بن الحارث، ويزيد مولى المنبعث، وحنظلة بن قيس الزرقي، وعطاء بن يسار، والقاسم بن محمد، وسليمان بن يسار، وسالم بن عبد الله، وعبد الملك بن سعيد بن سويد الأنصاري، ومحمد بن يحيى بن حبان، وعبد الرحمن الأعرج، وعدة."
+    }
+   ]
+  },
+  {
+   "from": "said",
+   "to": "rabia",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 89,
+     "quote": "روى عن: أنس بن مالك، والسائب بن يزيد، وسعيد بن المسيب، والحارث بن بلال بن الحارث، ويزيد مولى المنبعث، وحنظلة بن قيس الزرقي، وعطاء بن يسار، والقاسم بن محمد، وسليمان بن يسار، وسالم بن عبد الله، وعبد الملك بن سعيد بن سويد الأنصاري، ومحمد بن يحيى بن حبان، وعبد الرحمن الأعرج، وعدة."
+    }
+   ]
+  },
+  {
+   "from": "qasim",
+   "to": "rabia",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 91,
+     "quote": "فجالس القاسم، فنطق بلب وعقل."
+    }
+   ]
+  },
+  {
+   "from": "alqama",
+   "to": "nakhai",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 520,
+     "quote": "خاله، ومسروق، وعلقمة بن قيس، وعبيدة السلماني، وأبي زرعة البجلي، وخيثمة بن عبد الرحمن، والربيع بن خثيم، وأبي الشعثاء المحاربي، …"
+    }
+   ]
+  },
+  {
+   "from": "aswad",
+   "to": "nakhai",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 525,
+     "quote": "أدخلني خالي الأسود على عائشة، وعلي أوضاح ."
+    }
+   ]
+  },
+  {
+   "from": "nakhai",
+   "to": "hammad",
+   "kind": "studied",
+   "place": "kufa",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 231,
+     "quote": "وتفقه: بإبراهيم النخعي، وهو أنبل أصحابه وأفقههم، وأقيسهم، وأبصرهم بالمناظرة والرأي."
+    }
+   ]
+  },
+  {
+   "from": "hammad",
+   "to": "abu_hanifa",
+   "kind": "studied",
+   "place": "kufa",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 391,
+     "quote": "وعلقمة بن مرثد، وعلي بن الأقمر، وعبد العزيز بن رفيع، وعطية العوفي، وحماد بن أبي سليمان - وبه تفقه - وزياد بن علاقة، وسلمة بن كهيل، وعاصم بن كليب، وسماك بن حرب، وعاصم بن بهدلة، …"
+    }
+   ]
+  },
+  {
+   "from": "ata",
+   "to": "abu_hanifa",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 391,
+     "quote": "عطاء بن أبي رباح، وهو أكبر شيخ له، وأفضلهم - على ما قال -."
+    }
+   ]
+  },
+  {
+   "from": "nafi",
+   "to": "abu_hanifa",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 391,
+     "quote": "وعبد الرحمن بن هرمز الأعرج، وعمرو بن دينار، وأبي سفيان طلحة بن نافع، ونافع مولى ابن عمر، وقتادة، وقيس بن مسلم، وعون بن عبد الله بن عتبة، والقاسم بن عبد الرحمن بن عبد الله بن مسعود، …"
+    }
+   ]
+  },
+  {
+   "from": "shabi",
+   "to": "abu_hanifa",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 391,
+     "quote": "وعن: الشعبي، وعن: طاووس - ولم يصح -."
+    }
+   ]
+  },
+  {
+   "from": "ibn_abbas",
+   "to": "amr_dinar",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 300,
+     "quote": "وسمع من: ابن عباس، وجابر بن عبد الله، وابن عمر، وأنس بن مالك، وعبد الله بن جعفر، وأبي الطفيل، وغيرهم من الصحابة."
+    }
+   ]
+  },
+  {
+   "from": "ibn_umar",
+   "to": "amr_dinar",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 300,
+     "quote": "وسمع من: ابن عباس، وجابر بن عبد الله، وابن عمر، وأنس بن مالك، وعبد الله بن جعفر، وأبي الطفيل، وغيرهم من الصحابة."
+    }
+   ]
+  },
+  {
+   "from": "anas",
+   "to": "hasan",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 4,
+     "page": 570,
+     "quote": "حدثنا أبو القاسم البغوي، حدثنا شيبان بن فروخ، حدثنا مبارك بن فضالة، حدثنا الحسن، عن أنس بن مالك، قال: كان رسول الله -صلى الله عليه وسلم- يخطب يوم الجمعة إلى جنب خشبة؛ يسند ظهره إليها، …"
+    }
+   ]
+  },
+  {
+   "from": "zuhri",
+   "to": "malik",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 49,
+     "quote": "عن: نافع، وسعيد المقبري، وعامر بن عبد الله بن الزبير، وابن المنكدر، والزهري، وعبد الله بن دينار، وخلق سنذكرهم على المعجم، وإلى جانب كل واحد منهم ما روى عنه في (الموطأ) ، كم عدده."
+    }
+   ]
+  },
+  {
+   "from": "nafi",
+   "to": "malik",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 49,
+     "quote": "فأخذ عن: نافع، وسعيد المقبري، وعامر بن عبد الله بن الزبير، وابن المنكدر، والزهري، وعبد الله بن دينار، وخلق …"
+    }
+   ]
+  },
+  {
+   "from": "rabia",
+   "to": "malik",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 49,
+     "quote": "، داود بن الحصين ، داود أبو ليلى بن عبد الله في القسامة ، ربيعة الرأي ، زيد بن أسلم ، زيد بن رباح ، زياد بن سعد ، زيد بن أبي …"
+    }
+   ]
+  },
+  {
+   "from": "jafar",
+   "to": "malik",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 256,
+     "quote": "حدث عن … ومعاوية بن عمار الدهني، وابن إسحاق - في طائفة من أقرانه - وسفيان، وشعبة، ومالك، وإسماعيل بن جعفر، ووهب بن خالد، وحاتم بن إسماعيل، وسليمان بن بلال، وسفيان بن عيينة، والحسن بن صالح، والحسن …"
+    }
+   ]
+  },
+  {
+   "from": "zuhri",
+   "to": "layth",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 137,
+     "quote": "سمع: … أبي رباح، وابن أبي مليكة، ونافعا العمري، وسعيد بن أبي سعيد المقبري، وابن شهاب الزهري، وأبا الزبير المكي، ومشرح بن هاعان، وأبا قبيل المعافري، ويزيد بن أبي حبيب، وجعفر بن ربيعة، …"
+    }
+   ]
+  },
+  {
+   "from": "nafi",
+   "to": "layth",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 137,
+     "quote": "عطاء بن أبي رباح، وابن أبي مليكة، ونافعا العمري، وسعيد بن أبي سعيد المقبري، وابن شهاب الزهري، وأبا الزبير المكي، ومشرح بن هاعان، وأبا قبيل …"
+    }
+   ]
+  },
+  {
+   "from": "ata",
+   "to": "layth",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 137,
+     "quote": "سمع: عطاء بن أبي رباح، وابن أبي مليكة، ونافعا العمري، وسعيد بن أبي سعيد المقبري، وابن شهاب الزهري، وأبا الزبير …"
+    }
+   ]
+  },
+  {
+   "from": "ata",
+   "to": "awzai",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 7,
+     "page": 107,
+     "quote": "حدث عن: عطاء بن أبي رباح، وأبي جعفر الباقر، وعمرو بن شعيب، ومكحول، وقتادة، والقاسم بن مخيمرة، وربيعة بن يزيد القصير، وبلال بن سعد، والزهري، وعبدة بن أبي لبابة، ويحيى بن"
+    }
+   ]
+  },
+  {
+   "from": "zuhri",
+   "to": "awzai",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 7,
+     "page": 108,
+     "quote": "روى عنه: ابن شهاب الزهري، ويحيى بن أبي كثير - وهما من شيوخه - وشعبة، والثوري، ويونس بن يزيد، وعبد الله بن العلاء بن زبر، ومالك، وسعيد بن عبد العزيز، وابن المبارك، وأبو إسحاق الفزا"
+    }
+   ]
+  },
+  {
+   "from": "zuhri",
+   "to": "ibn_uyayna",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 458,
+     "quote": "ما في أصحاب الزهري أحد أتقن من سفيان بن عيينة."
+    }
+   ]
+  },
+  {
+   "from": "amr_dinar",
+   "to": "ibn_uyayna",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 455,
+     "quote": "سمع في سنة تسع عشرة ومائة، وسنة عشرين، وبعد ذلك، فسمع من: عمرو بن دينار - وأكثر عنه -."
+    }
+   ]
+  },
+  {
+   "from": "jafar",
+   "to": "thawri",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 264,
+     "quote": "سمعت سفيان الثوري يقول: قدمت مكة، فإذا أنا بأبي عبد الله جعفر بن محمد قد أناخ بالأبطح، فقلت: يا ابن رسول الله! لم جعل الموقف …"
+    }
+   ]
+  },
+  {
+   "from": "abu_hanifa",
+   "to": "abu_yusuf",
+   "kind": "studied",
+   "place": "kufa",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 536,
+     "quote": "يا بني! لا تمدن رجلك مع أبي حنيفة، فأنت محتاج."
+    }
+   ]
+  },
+  {
+   "from": "abu_hanifa",
+   "to": "shaybani",
+   "kind": "studied",
+   "place": "kufa",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 134,
+     "quote": "وأخذ عن أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف."
+    }
+   ]
+  },
+  {
+   "from": "abu_hanifa",
+   "to": "zufar",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 8,
+     "page": 39,
+     "quote": "الأعمش، وإسماعيل بن أبي خالد، وأبي حنيفة، ومحمد بن إسحاق، وحجاج بن أرطاة، وطبقتهم."
+    }
+   ]
+  },
+  {
+   "from": "abu_yusuf",
+   "to": "shaybani",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 134,
+     "quote": "وأخذ عن أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "shaybani",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 134,
+     "quote": "وروى عن: أبي حنيفة، ومسعر، ومالك بن مغول، والأوزاعي، ومالك بن أنس."
+    }
+   ]
+  },
+  {
+   "from": "thawri",
+   "to": "waki",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 142,
+     "quote": "حدث عن … سفيان الثوري - أحد شيوخه - وعبد الله بن المبارك، والفضل بن موسى السيناني - وهما أكبر منه - ويحيى بن آدم، وعبد الرحمن …"
+    }
+   ]
+  },
+  {
+   "from": "thawri",
+   "to": "qattan",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 176,
+     "quote": "روى عنه: سفيان، وشعبة، ومعتمر بن سليمان - وهم من شيوخه - وعبد الرحمن بن مهدي، وعفان، ومسدد، وابنه؛ محمد بن يحيى، وعبيد الله القواريري، وأبو بكر …"
+    }
+   ]
+  },
+  {
+   "from": "thawri",
+   "to": "ibn_mahdi",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 193,
+     "quote": "سمع: … وإسماعيل بن مسلم العبدي قاضي جزيرة قيس، وأبا خلدة خالد بن دينار، وسفيان، وشعبة، والمسعودي، وعبد الله بن بديل بن ورقاء، وأبا يعلى عبد الله بن عبد الرحمن الثقفي، وعبد الجليل بن عطية …"
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "ibn_mahdi",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 193,
+     "quote": "سمع: … إسحاق، وأبا حرة واصل بن عبد الرحمن، وحماد بن سلمة، وأبان بن يزيد، ومالك بن أنس، وعبد العزيز بن الماجشون، وأمما سواهم."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "ibn_qasim",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 120,
+     "quote": "روى عن: مالك، وعبد الرحمن بن شريح، ونافع بن أبي نعيم المقرئ، وبكر بن مضر، وطائفة قليلة."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "ibn_wahb",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 223,
+     "quote": "ي بن رباح، وعبد الله بن عامر الأسلمي، وأبي صخر حميد بن زياد، وموسى بن أيوب الغافقي، وأفلح بن حميد، وعبد الله بن زياد بن سمعان، ومالك، والليث، وابن لهيعة، وحرملة بن عمران، وسلمة بن وردان المدني، والضحاك بن عثمان، وعبد الله بن عياش القتباني، وعبد الرحمن بن زياد الإفريقي، وخلق كثير."
+    }
+   ]
+  },
+  {
+   "from": "layth",
+   "to": "ibn_wahb",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 223,
+     "quote": "اح، وعبد الله بن عامر الأسلمي، وأبي صخر حميد بن زياد، وموسى بن أيوب الغافقي، وأفلح بن حميد، وعبد الله بن زياد بن سمعان، ومالك، والليث، وابن لهيعة، وحرملة بن عمران، وسلمة بن وردان المدني، والضحاك بن عثمان، وعبد الله بن عياش القتباني، وعبد الرحمن بن زياد الإفريقي، وخلق كثير."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "ashhab",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 9,
+     "page": 501,
+     "quote": "سمع: مالك بن أنس، والليث بن سعد، ويحيى بن أيوب، وسليمان بن بلال، وبكر بن مضر، وداود بن عبد الرحمن العطار، وعدة."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "asad",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 225,
+     "quote": "روى: أسد، عن مالك بن أنس (الموطأ) ، وعن: يحيى بن أبي زائدة، وجرير بن عبد الحميد، وأبي يوسف القاضي، ومحمد بن الحسن."
+    }
+   ]
+  },
+  {
+   "from": "shaybani",
+   "to": "asad",
+   "kind": "studied",
+   "place": "kufa",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 226,
+     "quote": "ابن القاسم نحو ثلاث مائة جلد مسائل عن مالك، وكان أسد من أهل المغرب سأل محمد بن الحسن عن مسائل، ثم سأل ابن وهب، فلم يجبه."
+    }
+   ]
+  },
+  {
+   "from": "ibn_qasim",
+   "to": "asad",
+   "kind": "studied",
+   "place": "fustat",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 226,
+     "quote": "وسأله أن يجيب فيها على مذهب مالك، فأبى، وتورع، فذهب بها إلى ابن القاسم، فأجابه بما حفظ عن مالك، وبما يعلم من قواعد مالك، وتسمى هذه المسائل: الأسدية ."
+    }
+   ]
+  },
+  {
+   "from": "malik",
+   "to": "shafii",
+   "kind": "studied",
+   "place": "madina",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 6,
+     "quote": "نيف وعشرين سنة، وقد أفتى وتأهل للإمامة - إلى المدينة، فحمل عن مالك بن أنس (الموطأ) ، عرضه من حفظه."
+    }
+   ]
+  },
+  {
+   "from": "shaybani",
+   "to": "shafii",
+   "kind": "studied",
+   "place": "baghdad",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 7,
+     "quote": "وببغداد عن: محمد بن الحسن؛ فقيه العراق، ولازمه، وحمل عنه وقر بعير."
+    }
+   ]
+  },
+  {
+   "from": "zanji",
+   "to": "shafii",
+   "kind": "studied",
+   "place": "mecca",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 6,
+     "quote": "وأخذ العلم ببلده عن: مسلم بن خالد الزنجي - مفتي مكة - وداود بن عبد الرحمن العطار، وعمه ؛ محمد بن علي بن شافع - فهو ابن عم …"
+    }
+   ]
+  },
+  {
+   "from": "ibn_uyayna",
+   "to": "shafii",
+   "kind": "studied",
+   "place": "mecca",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 6,
+     "quote": "وعمه ؛ محمد بن علي بن شافع - فهو ابن عم العباس جد الشافعي - وسفيان بن عيينة، وعبد الرحمن بن أبي بكر المليكي، وسعيد بن سالم، وفضيل بن عياض، وعدة."
+    }
+   ]
+  },
+  {
+   "from": "hushaym",
+   "to": "ahmad",
+   "kind": "studied",
+   "place": "baghdad",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 179,
+     "quote": "سمع … عبد الله يقول: طلبت الحديث سنة تسع وسبعين، فسمعت بموت حماد بن زيد وأنا في مجلس هشيم."
+    }
+   ]
+  },
+  {
+   "from": "waki",
+   "to": "ahmad",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 180,
+     "quote": "ويزيد بن هارون، وعلي بن عاصم، وشعيب بن حرب، ووكيع - فأكثر - ويحيى القطان - فبالغ - ومسكين بن بكير، وأنس بن عياض الليثي، وإسحاق الأزرق، ومعاذ بن …"
+    }
+   ]
+  },
+  {
+   "from": "qattan",
+   "to": "ahmad",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 180,
+     "quote": "ويزيد بن هارون، وعلي بن عاصم، وشعيب بن حرب، ووكيع - فأكثر - ويحيى القطان - فبالغ - ومسكين بن بكير، وأنس بن عياض الليثي، وإسحاق الأزرق، ومعاذ بن معاذ، ومعاذ بن …"
+    }
+   ]
+  },
+  {
+   "from": "ibn_mahdi",
+   "to": "ahmad",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 181,
+     "quote": "وعبد الرحمن بن مهدي، وعبد الله بن نمير، ومحمد بن بشر، وزيد بن الحباب، وعبد الله بن بكر، ومحمد بن إدريس …"
+    }
+   ]
+  },
+  {
+   "from": "ibn_uyayna",
+   "to": "ahmad",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 180,
+     "quote": "ومن: عباد بن عباد المهلبي، ومعتمر بن سليمان التيمي، وسفيان بن عيينة الهلالي، وأيوب بن النجار، ويحيى بن أبي زائدة، وعلي بن هاشم بن البريد ، وقران بن تمام، وعمار بن …"
+    }
+   ]
+  },
+  {
+   "from": "shafii",
+   "to": "ahmad",
+   "kind": "studied",
+   "place": "baghdad",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 181,
+     "quote": "الله بن نمير، ومحمد بن بشر، وزيد بن الحباب، وعبد الله بن بكر، ومحمد بن إدريس الشافعي، وأبي عاصم، وعبد الرزاق، وأبي نعيم، وعفان، وحسين بن علي الجعفي."
+    }
+   ]
+  },
+  {
+   "from": "abu_yusuf",
+   "to": "ahmad",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 306,
+     "quote": "سمع … أول ما طلبت اختلفت إلى أبي يوسف القاضي."
+    }
+   ]
+  },
+  {
+   "from": "ibn_uyayna",
+   "to": "ishaq",
+   "kind": "narrated",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 378,
+     "quote": "ما علمنا استغربوا من حديث ابن راهويه على سعة علمه سوى حديث واحد، وهو حديثه عن سفيان بن عيينة، عن الزهري، عن عبيد الله بن عبد الله، عن ابن عباس، عن ميمونة في الفأرة التي وقعت في سمن، …"
+    }
+   ]
+  },
+  {
+   "from": "shafii",
+   "to": "muzani",
+   "kind": "studied",
+   "place": "fustat",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 492,
+     "quote": "حدث عن: الشافعي، وعن علي بن معبد بن شداد، ونعيم بن حماد، وغيرهم."
+    }
+   ]
+  },
+  {
+   "from": "shafii",
+   "to": "buwayti",
+   "kind": "studied",
+   "place": "fustat",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 59,
+     "quote": "وحدث عن: ابن وهب، والشافعي، وغيرهما."
+    }
+   ]
+  },
+  {
+   "from": "shafii",
+   "to": "rabi",
+   "kind": "studied",
+   "place": "fustat",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 588,
+     "quote": "وروي عن الشافعي أنه قال للربيع: لو أمكنني أن أطعمك العلم لأطعمتك ."
+    }
+   ]
+  },
+  {
+   "from": "ibn_qasim",
+   "to": "sahnun",
+   "kind": "studied",
+   "place": "fustat",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 64,
+     "quote": "لازم: ابن وهب، وابن القاسم، وأشهب حتى صار من نظرائهم."
+    }
+   ]
+  },
+  {
+   "from": "ibn_wahb",
+   "to": "sahnun",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 64,
+     "quote": "لازم: ابن وهب، وابن القاسم، وأشهب حتى صار من نظرائهم."
+    }
+   ]
+  },
+  {
+   "from": "ashhab",
+   "to": "sahnun",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 12,
+     "page": 64,
+     "quote": "لازم: ابن وهب، وابن القاسم، وأشهب حتى صار من نظرائهم."
+    }
+   ]
+  },
+  {
+   "from": "ahmad",
+   "to": "salih",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 181,
+     "quote": "حدث عن … ولداه؛ صالح وعبد الله، وابن عمه؛ حنبل بن إسحاق، وشيوخه؛ عبد الرزاق، والحسن بن موسى الأشيب، وأبو عبد …"
+    }
+   ]
+  },
+  {
+   "from": "ahmad",
+   "to": "abdullah_ahmad",
+   "kind": "studied",
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 13,
+     "page": 517,
+     "quote": "روى عن أبيه شيئا كثيرا، من جملته (المسند) كله، و (الزهد) ، وعن يحيى بن عبدويه صاحب شعبة، وامتنع من الأخذ عن علي بن الجعد لوقفه …"
+    }
+   ]
+  }
+ ],
+ "meetings": [
+  {
+   "people": [
+    "anas",
+    "abu_hanifa"
+   ],
+   "place": "kufa",
+   "about": {
+    "en": "Abū Ḥanīfa saw Anas ibn Mālik when he came to Kufa; no word is firmly reported from him.",
+    "tr": "Ebû Hanîfe, Kûfe'ye geldiğinde Enes b. Mâlik'i gördü; ondan sağlam bir rivayeti yoktur.",
+    "ar": "رأى أبو حنيفة أنس بن مالك لما قدم الكوفة، ولم يثبت له عنه حرف."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 391,
+     "quote": "ورأى: أنس بن مالك لما قدم عليهم الكوفة، ولم يثبت له حرف عن أحد منهم."
+    }
+   ]
+  },
+  {
+   "people": [
+    "anas",
+    "zuhri"
+   ],
+   "place": "damascus",
+   "about": {
+    "en": "Al-Zuhrī met Anas in Damascus and narrated from him.",
+    "tr": "Zührî Enes ile Şam'da karşılaştı ve ondan rivayet etti.",
+    "ar": "لقي الزهري أنسًا بدمشق وروى عنه."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 5,
+     "page": 327,
+     "quote": "سهل بن سعد، وأنس بن مالك - ولقيه بدمشق - والسائب بن يزيد، وعبد الله بن ثعلبة بن صعير، ومحمود بن الربيع، ومحمود بن لبيد، وسنين أبي …"
+    }
+   ]
+  },
+  {
+   "people": [
+    "jafar",
+    "thawri"
+   ],
+   "place": "mecca",
+   "about": {
+    "en": "Al-Thawrī came upon Jaʿfar al-Ṣādiq in Mecca.",
+    "tr": "Sevrî, Ca'fer es-Sâdık ile Mekke'de karşılaştı.",
+    "ar": "لقي الثوري جعفرًا الصادق بمكة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 6,
+     "page": 264,
+     "quote": "سمعت سفيان الثوري يقول: قدمت مكة، فإذا أنا بأبي عبد الله جعفر بن محمد قد أناخ بالأبطح، فقلت: يا ابن رسول الله! لم جعل الموقف …"
+    }
+   ]
+  },
+  {
+   "people": [
+    "malik",
+    "shafii"
+   ],
+   "place": "madina",
+   "about": {
+    "en": "Al-Shāfiʿī, already giving fatwa in his twenties, went to Madina and recited the Muwaṭṭaʾ to Mālik from memory.",
+    "tr": "Yirmili yaşlarında fetva vermeye başlamış olan Şâfiî Medine'ye gitti ve Muvatta'ı ezberinden Mâlik'e okudu.",
+    "ar": "رحل الشافعي إلى المدينة وقد أفتى، فعرض الموطأ على مالك من حفظه."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 6,
+     "quote": "نيف وعشرين سنة، وقد أفتى وتأهل للإمامة - إلى المدينة، فحمل عن مالك بن أنس (الموطأ) ، عرضه من حفظه."
+    }
+   ]
+  },
+  {
+   "people": [
+    "ibn_uyayna",
+    "shafii"
+   ],
+   "place": "mecca",
+   "about": {
+    "en": "In Ibn ʿUyayna's circle in Mecca; Ibn ʿUyayna would send questions of exegesis and fatwa to the young al-Shāfiʿī.",
+    "tr": "Mekke'de İbn Uyeyne'nin halkasında; İbn Uyeyne tefsir ve fetva sorularını genç Şâfiî'ye havale ederdi.",
+    "ar": "في مجلس ابن عيينة بمكة، وكان ابن عيينة يحيل مسائل التفسير والفتيا على الشافعي."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 17,
+     "quote": "سمع … كنت عند سفيان، فجاء الشافعي، فسلم وجلس، فروى ابن عيينة حديثا رقيقا، فغشي على الشافعي."
+    }
+   ]
+  },
+  {
+   "people": [
+    "shaybani",
+    "shafii"
+   ],
+   "place": "baghdad",
+   "about": {
+    "en": "In Baghdad al-Shāfiʿī kept Muḥammad ibn al-Ḥasan and carried away 'a camel's load' of his writings.",
+    "tr": "Bağdat'ta Şâfiî, Muhammed b. el-Hasen'in yanında kaldı ve ondan \"bir deve yükü\" yazı aldı.",
+    "ar": "لازم الشافعي محمد بن الحسن ببغداد وحمل عنه وقر بعير."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 7,
+     "quote": "وببغداد عن: محمد بن الحسن؛ فقيه العراق، ولازمه، وحمل عنه وقر بعير."
+    }
+   ]
+  },
+  {
+   "people": [
+    "shafii",
+    "ahmad"
+   ],
+   "place": "baghdad",
+   "about": {
+    "en": "Al-Shāfiʿī saw the young Aḥmad in Baghdad: 'when he says “he told us”, everyone says: true'.",
+    "tr": "Şâfiî genç Ahmed'i Bağdat'ta gördü: \"'Bize anlattı' dediğinde herkes 'doğru' der.\"",
+    "ar": "رأى الشافعي أحمد شابًّا ببغداد: إذا قال حدثنا قال الناس كلهم صدق."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 195,
+     "quote": "رأيت ببغداد شابا، إذا قال: حدثنا، قال الناس كلهم: صدق."
+    }
+   ]
+  },
+  {
+   "people": [
+    "ibn_uyayna",
+    "ahmad"
+   ],
+   "place": "mecca",
+   "about": {
+    "en": "Aḥmad fainted in the crush at Ibn ʿUyayna's door in Mecca.",
+    "tr": "Ahmed, Mekke'de İbn Uyeyne'nin kapısındaki izdihamda bayıldı.",
+    "ar": "أغمي على أحمد من الزحام في دهليز ابن عيينة."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 11,
+     "page": 191,
+     "quote": "أكان أغمي عليك - أو غشي عليك - عند ابن عيينة؟ قال: نعم، في دهليزه، زحمني الناس، فأغمي علي."
+    }
+   ]
+  },
+  {
+   "people": [
+    "ibn_qasim",
+    "asad"
+   ],
+   "place": "fustat",
+   "about": {
+    "en": "Asad brought his questions to Ibn al-Qāsim in Egypt; the answers, from what he kept of Mālik, became the Asadiyya.",
+    "tr": "Esed sorularını Mısır'da İbnü'l-Kâsım'a getirdi; Mâlik'ten bellediklerine dayanan cevaplar el-Esediyye oldu.",
+    "ar": "حمل أسد مسائله إلى ابن القاسم بمصر فأجابه بما حفظ عن مالك، فكانت الأسدية."
+   },
+   "sources": [
+    {
+     "work": "siyar",
+     "vol": 10,
+     "page": 226,
+     "quote": "وسأله أن يجيب فيها على مذهب مالك، فأبى، وتورع، فذهب بها إلى ابن القاسم، فأجابه بما حفظ عن مالك، وبما يعلم من قواعد مالك، وتسمى هذه المسائل: الأسدية ."
+    }
+   ]
+  }
+ ]
+}

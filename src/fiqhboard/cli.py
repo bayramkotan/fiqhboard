@@ -93,6 +93,10 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("schools", help="the four schools: their imams, and the sources of law each builds on")
     p.add_argument("--usul", action="store_true", help="only the sources-of-law table")
     lang_and_json(p)
+    p = sub.add_parser("scholar", help="the scholars behind the schools: who learned from whom, who met whom, where")
+    p.add_argument("name", nargs="*", help="a person (any part of the name, in any language); none: everyone")
+    p.add_argument("--chain", metavar="OTHER", help="the line of teaching between NAME and OTHER")
+    lang_and_json(p)
     p = sub.add_parser("export", help="a topic, or one of its questions, as Markdown, HTML or PDF")
     p.add_argument("topic", help="topic id (see: topics)")
     p.add_argument("question", nargs="?", help="only this question")
@@ -459,6 +463,88 @@ def cmd_schools(args) -> int:
     return 0
 
 
+def cmd_scholar(args) -> int:
+    from fiqhboard.core.data import load, pick
+    from fiqhboard.core.scholars import ce
+
+    data = load()
+    s = data.scholars
+    if not s:
+        print("this data folder has no scholars (scholars.json)", file=sys.stderr)
+        return 2
+    lang = args.lang
+
+    def one(words: str) -> str | None:
+        hits = s.find(words, lang)
+        if not hits:
+            print(f"no one called {words!r}; try: fqb scholar", file=sys.stderr)
+        return hits[0] if hits else None
+
+    if not args.name:
+        if args.json:
+            _dump(s.raw)
+            return 0
+        for gen, people in s.layers().items():
+            print(pick(s.generations[gen]["name"], lang))
+            for pid in people:
+                p = s.people[pid]
+                print(f"  {s.name(pid, lang, honor=True):<44}{s.arabic(pid, honor=False):<28}† {p['died']} AH   ({pid})")
+        print(f"\n{len(s.people)} people, {len(s.links)} links, {len(s.meetings)} meetings — "
+              "fqb scholar NAME · fqb scholar NAME --chain OTHER")
+        return 0
+    pid = one(" ".join(args.name))
+    if not pid:
+        return 2
+    if args.chain:
+        other = one(args.chain)
+        if not other:
+            return 2
+        path = s.chain(pid, other)
+        if args.json:
+            _dump(path)
+            return 0
+        if not path:
+            print(f"no line of teaching between {s.name(pid, lang)} and {s.name(other, lang)} in this data")
+            return 1
+        for i, step in enumerate(path):
+            print(("  " * i) + ("↳ " if i else "") + f"{s.name(step, lang, honor=True)}  {s.arabic(step)}")
+        return 0
+    p = s.people[pid]
+    if args.json:
+        _dump({"person": p, "teachers": s.teachers(pid), "students": s.students(pid), "meetings": s.meetings_of(pid)})
+        return 0
+    where = s.work
+
+    def cite(src: dict) -> str:
+        place = f"{src['vol']}/{src['page']}" if src.get("page") else src.get("section", "")
+        return f"{where.get('author', '')}, {where.get('title', '')}, {place}"
+
+    print(f"{s.name(pid, lang, honor=True)}   {s.arabic(pid)}")
+    years = (f"{p['born']}–" if p.get("born") is not None else "") + f"{p['died']} AH ({ce(p['died'])} CE)"
+    gen = pick(s.generations[p["generation"]]["name"], lang)
+    print(f"  {gen} · {years}" + (f" · {pick(data.school(p['school'])['name'], lang)}" if p.get("school") else ""))
+    if p.get("cities"):
+        print("  " + " → ".join(pick(s.cities[c]["name"], lang) for c in p["cities"]))
+    print(f"\n  {pick(p['life'], lang)}")
+    for title, links, end in (("learned from", s.teachers(pid), "from"), ("taught", s.students(pid), "to")):
+        if links:
+            print(f"\n  {title}:")
+            for link in links:
+                kind = pick(s.kinds[link["kind"]]["name"], lang)
+                print(f"    {s.name(link[end], lang, honor=True)}  ({kind})")
+                for src in link.get("sources", []):
+                    print(f"      « {src['quote']} »  — {cite(src)}")
+    for m in s.meetings_of(pid):
+        others = ", ".join(s.name(o, lang) for o in m["people"] if o != pid)
+        print(f"\n  met {others} in {pick(s.cities[m['place']]['name'], lang)}: {pick(m['about'], lang)}")
+        for src in m["sources"]:
+            print(f"      « {src['quote']} »  — {cite(src)}")
+    print()
+    for src in p["sources"]:
+        print(f"  « {src['quote']} »  — {cite(src)}")
+    return 0
+
+
 def cmd_export(args) -> int:
     from fiqhboard.core import export
     from fiqhboard.core.data import load, pick
@@ -728,7 +814,7 @@ def cmd_update(args) -> int:
 
 
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
-            "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats, "schools": cmd_schools,
+            "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats, "schools": cmd_schools, "scholar": cmd_scholar,
             "export": cmd_export, "bookmark": cmd_bookmark, "diagram": cmd_diagram, "db": cmd_db,
             "doctor": cmd_doctor, "update": cmd_update}
 

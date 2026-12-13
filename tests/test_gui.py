@@ -124,3 +124,16 @@ def test_glossary_tree_drawer_and_diagram_export(app, window, tmp_path):
     for name in ("sahw.png", "sahw.pdf"):
         window.diagrams.save(tmp_path / name)
         assert (tmp_path / name).stat().st_size > 1000
+
+
+def test_scholars_page_draws_every_view(app, window, tmp_path):
+    window.show_page("scholars")
+    page = window.scholars
+    for mode in ("chains", "timeline", "map", "lineage"):
+        page._mode(mode)
+        assert page.scene.items()
+    page.select("abu_hanifa")
+    assert page.selected == "abu_hanifa" and page.items["abu_hanifa"].selected
+    page._mode("chains")
+    page.save(str(tmp_path / "chains.png"))
+    assert (tmp_path / "chains.png").stat().st_size > 10_000
