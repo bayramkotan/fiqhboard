@@ -1,10 +1,13 @@
 # One release, everywhere at once. A tag v* → check → build (Python package + desktop applications) → PyPI →
 # GitHub Release. Nothing is published unless the check and every build succeed, so GitHub, PyPI and the
 # applications never differ. The file name (publish.yml) and the "pypi" environment are what PyPI's trusted
-# publishing is tied to: keep them. npm and crates.io are published by hand after the release
-# (cd js && npm publish; cd rust && cargo publish).
-# PyPI only from bayramkotan/fiqhboard (2026-12-10): the Kotan Tech mirror (kotan-tech/fiqhboard) builds and makes its
-# own GitHub Release with the same files, and publishes nothing.
+# publishing is tied to: keep them.
+# npm is published here too, after PyPI, by npm's trusted publishing (OIDC: no token, no login, no browser), as in
+# isnady: npmjs.com → fiqhboard → Settings → Trusted publishing → GitHub Actions: bayramkotan / fiqhboard / publish.yml.
+# If only the npm step fails, "Re-run failed jobs" publishes it (the run keeps its title). crates.io stays by hand
+# (cd rust && cargo publish — a token, no browser).
+# PyPI and npm only from bayramkotan/fiqhboard (2026-12-10): the Kotan Tech mirror (kotan-tech/fiqhboard) builds and
+# makes its own GitHub Release with the same files, and publishes nothing.
 # No run-name: a run is titled with the tagged commit's first line, which for a release is "vX.Y.Z: what it brings",
 # the same on bayramkotan and on the mirror (as in isnady and VenvStudio).
 name: Release
@@ -127,3 +130,29 @@ jobs:
             --repo "${GITHUB_REPOSITORY}" \
             --title "fiqhboard ${GITHUB_REF_NAME#v}" \
             --notes-file artifacts/release-notes/release-notes.md
+
+  npm:
+    # after PyPI, so npm never carries a version PyPI does not
+    needs: publish
+    if: github.repository_owner == 'bayramkotan'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+      - name: npm new enough for trusted publishing
+        run: npm install -g npm@latest && npm --version
+      - name: Publish js/ unless npm already has this version
+        working-directory: js
+        run: |
+          version=$(node -p "require('./package.json').version")
+          if npm view "fiqhboard@${version}" version >/dev/null 2>&1; then
+            echo "fiqhboard ${version} is already on npm"
+          else
+            npm publish --provenance --access public
+          fi
