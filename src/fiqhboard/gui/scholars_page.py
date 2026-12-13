@@ -31,6 +31,19 @@ from fiqhboard.core.i18n import t
 from fiqhboard.core.scholars import ce
 from fiqhboard.gui import theme
 from fiqhboard.gui.diagram_page import DiagramView
+
+
+class ScholarView(DiagramView):
+    """The drawing's view: the wheel zooms (no Ctrl needed — dragging pans), from far out to close up."""
+
+    def wheelEvent(self, event) -> None:     # noqa: N802
+        if event.angleDelta().y():
+            self.zoom(1.15 if event.angleDelta().y() > 0 else 1 / 1.15)
+
+    def zoom(self, factor: float) -> None:
+        current = self.transform().m11()
+        if (factor > 1 and current < 4) or (factor < 1 and current > 0.04):    # never stuck beyond a limit
+            self.scale(factor, factor)
 from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, label
 
 NODE_W, NODE_H, NODE_GAP, ROW_STEP, BAND_PAD, PER_ROW, LABEL_W = 160, 60, 14, 92, 52, 9, 170
@@ -140,20 +153,28 @@ class PersonItem(QGraphicsItem):
             painter.setBrush(Qt.BrushStyle.NoBrush)
             painter.drawRoundedRect(rect.adjusted(3, 3, -3, -3), 7, 7)
         painter.setPen(QColor(ink))
-        size = 11.5 if self.h > 40 else 10
-        painter.setFont(amiri(size, bold=founder))
-        while size > 7 and painter.fontMetrics().horizontalAdvance(p["name"]["ar"]) > self.w - 14:
-            size -= 0.5
-            painter.setFont(amiri(size, bold=founder))
-        painter.drawText(QRectF(6, 3, self.w - 12, self.h * 0.52), Qt.AlignmentFlag.AlignCenter, p["name"]["ar"])
-        if self.h > 40:
-            painter.setFont(mono(7.6))
+        lang = self.page.lang
+        main = p["name"]["ar"] if lang == "ar" else s.name(self.pid, lang)
+        font = amiri if lang == "ar" else mono
+        size = (11.5 if lang == "ar" else 9.4) if self.h > 40 else (10 if lang == "ar" else 8.4)
+        painter.setFont(font(size, bold=founder or lang != "ar"))
+        while size > 6.5 and painter.fontMetrics().horizontalAdvance(main) > self.w - 14:
+            size -= 0.4
+            painter.setFont(font(size, bold=founder or lang != "ar"))
+        painter.drawText(QRectF(6, 3, self.w - 12, self.h * 0.52), Qt.AlignmentFlag.AlignCenter,
+                         painter.fontMetrics().elidedText(main, Qt.TextElideMode.ElideRight, int(self.w - 12)))
+        if self.h > 40:                                # the second line: the other script and the death year
             painter.setPen(QColor(tk.muted))
-            lang = self.page.lang if self.page.lang != "ar" else "en"
             died = f"  † {p['died']}" if p.get("died") is not None and p["generation"] != "prophet" else ""
+            if lang == "ar":
+                painter.setFont(mono(7.6))
+                other = s.name(self.pid, "en")
+            else:
+                painter.setFont(amiri(8.6))
+                other = p["name"]["ar"]
+            other = painter.fontMetrics().elidedText(other, Qt.TextElideMode.ElideRight, int(self.w - 60))
             painter.drawText(QRectF(6, self.h * 0.52, self.w - 12, self.h * 0.44), Qt.AlignmentFlag.AlignCenter,
-                             painter.fontMetrics().elidedText(s.name(self.pid, lang), Qt.TextElideMode.ElideRight,
-                                                              int(self.w - 60)) + died)
+                             "\u2066\u2068" + other + "\u2069" + died + "\u2069")    # isolated: the year stays after the name
 
 class ScholarScene(QGraphicsScene):
     """A click (not a drag) on anything that names a person selects them — cards, bars, names alike."""
@@ -198,7 +219,7 @@ class ScholarsPage(QWidget):
         self.head = QVBoxLayout()
         lay.addLayout(self.head)
         split = QSplitter(Qt.Orientation.Horizontal)
-        self.view = DiagramView()
+        self.view = ScholarView()
         self.scene = ScholarScene(self)
         self.view.setScene(self.scene)
         split.addWidget(self.view)
@@ -494,11 +515,15 @@ class ScholarsPage(QWidget):
                            f"{(str(p['born']) + '–') if known else t('born ?') + ' – '}{died} {t('AH')}")
             bar.setCursor(Qt.CursorShape.PointingHandCursor)
             bar.setData(0, pid)
-            name = self._text(p["name"]["ar"], x_of(died) + 8, y + 1, amiri(10.5, p.get("role") == "founder"), tk.ink)
+            if lang == "ar":
+                name = self._text(p["name"]["ar"], x_of(died) + 8, y + 1, amiri(10.5, p.get("role") == "founder"), tk.ink)
+                other, other_font, other_dy = s.name(pid, "en"), mono(7.6), 6
+            else:
+                name = self._text(s.name(pid, lang), x_of(died) + 8, y + 4, mono(8.8, p.get("role") == "founder"), tk.ink)
+                other, other_font, other_dy = p["name"]["ar"], amiri(9), 2
             name.setOpacity(0.3 if dim else 1)
             name.setData(0, pid)
-            latin = self._text(s.name(pid, lang if lang != "ar" else "en"), x_of(died) + 14 + name.boundingRect().width(),
-                               y + 6, mono(7.6), tk.muted)
+            latin = self._text(other, x_of(died) + 14 + name.boundingRect().width(), y + other_dy, other_font, tk.muted)
             latin.setOpacity(0.3 if dim else 1)
         for i, link in enumerate(s.links):
             a, b = link["from"], link["to"]
@@ -592,8 +617,12 @@ class ScholarsPage(QWidget):
                            "<br>".join(s.name(pid, lang, honor=True) for pid in people))
             dx, dy = LABEL_AT.get(cid, (0, -6))
             lx, ly = pt.x() + r + 3 + dx, pt.y() + dy
-            self._text(c["name"]["ar"], lx, ly - 10, amiri(11, True), tk.ink).setZValue(2)
-            self._text(pick(c["name"], lang if lang != "ar" else "en"), lx, ly + 8, mono(7.5), tk.muted).setZValue(2)
+            if lang == "ar":
+                self._text(c["name"]["ar"], lx, ly - 10, amiri(11, True), tk.ink).setZValue(2)
+                self._text(pick(c["name"], "en"), lx, ly + 8, mono(7.5), tk.muted).setZValue(2)
+            else:
+                self._text(pick(c["name"], lang), lx, ly - 7, mono(9, True), tk.ink).setZValue(2)
+                self._text(c["name"]["ar"], lx, ly + 8, amiri(8.5), tk.muted).setZValue(2)
         for m in s.meetings:                                 # where two met: a star
             on = self.selected in m["people"] if self.selected else True
             pt = self._xy(m["place"])
