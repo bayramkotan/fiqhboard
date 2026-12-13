@@ -2,6 +2,10 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [Unreleased]
+
+- **Desktop shortcut**: *File → Create desktop shortcut…* (or `fqb shortcut [--no-desktop] [--no-menu]`) puts fiqhboard on the desktop and in the applications menu with its own icon, starting it the way it is installed here — the AppImage, the Windows or macOS application, or the `fiqhboard-gui` command of a pip install. The desktop folder is asked of the system (Masaüstü on a Turkish Linux, OneDrive on Windows); the icon now ships inside the package.
+
 ## [0.0.6] — 2026-12-13
 
 The positions checked against the books: every cell gives the volume and page and quotes the passage.

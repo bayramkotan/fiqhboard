@@ -435,6 +435,11 @@ class MainWindow(QMainWindow):
         bundled.setEnabled(bool(config.get("data.folder")))
         file_menu.addAction(bundled)
         file_menu.addSeparator()
+        shortcut_action = QAction(t("Create desktop shortcut…"), self)
+        shortcut_action.setToolTip(t("Put fiqhboard on the desktop and in the applications menu, with its icon"))
+        shortcut_action.triggered.connect(self.create_shortcut)
+        file_menu.addAction(shortcut_action)
+        file_menu.addSeparator()
         quit_action = QAction(t("&Quit"), self)
         quit_action.setShortcut(QKeySequence.StandardKey.Quit)
         quit_action.triggered.connect(self.close)
@@ -650,6 +655,30 @@ class MainWindow(QMainWindow):
                     + ("\n\n" + t("To bring every copy up to date where it is, run:  fqb update") if report.fixes else ""))
         box.setDetailedText(doctor.as_text(report))
         box.setInformativeText(doctor.as_text(report).split("\n")[0])
+        box.exec()
+
+    def create_shortcut(self) -> None:
+        """File → Create desktop shortcut: the desktop and the applications menu, with fiqhboard's own icon."""
+        import html as _html
+
+        from fiqhboard.core import shortcut
+
+        program, args, how = shortcut.launch_command()
+        try:
+            made = shortcut.create()
+        except OSError as exc:
+            QMessageBox.warning(self, t("Create desktop shortcut"), t("The shortcut could not be created.") + f"\n\n{exc}")
+            return
+        where = {"desktop": t("On the desktop"), "menu": t("In the applications menu")}
+        lines = "".join(f"<li><b>{where.get(w, w)}</b>: <code>{_html.escape(str(p))}</code></li>" for w, p in made)
+        command = _html.escape(" ".join([program, *args]))
+        box = QMessageBox(self)
+        box.setWindowTitle(t("Create desktop shortcut"))
+        box.setTextFormat(Qt.TextFormat.RichText)
+        box.setText("<p>" + t("fiqhboard now has a shortcut, with its own icon:") + f"</p><ul>{lines}</ul>"
+                    "<p>" + t("It starts {how}:", how=_html.escape(how)) + f"<br><code>{command}</code></p>"
+                    "<p style='color:gray'>" + t("Making it again replaces it, so after moving fiqhboard or changing how "
+                                                 "it is installed, create it once more.") + "</p>")
         box.exec()
 
     def shortcuts(self) -> None:

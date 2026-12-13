@@ -376,3 +376,24 @@ def test_scholars_chains_meetings_and_sources(tmp_path):
     messages = " ".join(i.message for i in validate(folder).issues)
     assert "unknown person 'nobody'" in messages and "no source" in messages and "later generation" in messages
     assert cli.main(["scholar", "shafii", "--chain", "ibn masud"]) == 0
+
+
+def test_desktop_shortcut_writes_entries_with_the_icon(tmp_path, monkeypatch):
+    import sys
+    from pathlib import Path
+
+    from fiqhboard.core import shortcut
+
+    if sys.platform != "linux":
+        pytest.skip("the Linux .desktop files")
+    monkeypatch.setenv("HOME", str(tmp_path))
+    monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path / ".config"))
+    monkeypatch.setattr(shortcut.shutil, "which", lambda name: None)    # no xdg-user-dir, gio, fiqhboard-gui
+    made = dict(shortcut.create())
+    assert set(made) == {"desktop", "menu"}
+    for path in made.values():
+        text = path.read_text(encoding="utf-8")
+        assert "Name=fiqhboard" in text and "Exec=" in text
+        icon = next(line.split("=", 1)[1] for line in text.splitlines() if line.startswith("Icon="))
+        assert Path(icon).is_file()
+        assert path.stat().st_mode & 0o111

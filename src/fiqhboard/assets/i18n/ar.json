@@ -304,5 +304,14 @@
  "MEETINGS": "اللقاءات",
  "LINEAGE": "النسب",
  "Cities": "المدن",
- "born ?": "مولده ؟"
+ "born ?": "مولده ؟",
+ "Create desktop shortcut…": "إنشاء اختصار على سطح المكتب…",
+ "Put fiqhboard on the desktop and in the applications menu, with its icon": "ضع fiqhboard على سطح المكتب وفي قائمة التطبيقات بأيقونته",
+ "On the desktop": "على سطح المكتب",
+ "In the applications menu": "في قائمة التطبيقات",
+ "Create desktop shortcut": "إنشاء اختصار على سطح المكتب",
+ "Making it again replaces it, so after moving fiqhboard or changing how it is installed, create it once more.": "إنشاؤه مرة أخرى يستبدل القديم؛ فبعد نقل fiqhboard أو تغيير طريقة تثبيته أنشئه مرة أخرى.",
+ "The shortcut could not be created.": "تعذّر إنشاء الاختصار.",
+ "It starts {how}:": "يشغّل: {how}",
+ "fiqhboard now has a shortcut, with its own icon:": "صار لـ fiqhboard اختصار بأيقونته:"
 }

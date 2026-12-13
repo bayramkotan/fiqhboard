@@ -15,6 +15,7 @@ The window and the command line give the same answer, both from fiqhboard.core:
     fqb diagram sahw [--school hanafi]      decision diagrams, one tree per school
     fqb db build -o fiqhboard.db            the data as one SQLite file with a full-text index
     fqb doctor · fqb update                 every installed copy, and bringing each up to date where it is
+    fqb shortcut                            fiqhboard on the desktop and in the applications menu, with its icon
     fqb config [KEY [VALUE]]                the settings the window uses
 """
 
@@ -97,6 +98,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("name", nargs="*", help="a person (any part of the name, in any language); none: everyone")
     p.add_argument("--chain", metavar="OTHER", help="the line of teaching between NAME and OTHER")
     lang_and_json(p)
+    p = sub.add_parser("shortcut", help="put fiqhboard on the desktop and in the applications menu, with its icon")
+    p.add_argument("--no-desktop", action="store_true", help="only the applications menu")
+    p.add_argument("--no-menu", action="store_true", help="only the desktop")
     p = sub.add_parser("export", help="a topic, or one of its questions, as Markdown, HTML or PDF")
     p.add_argument("topic", help="topic id (see: topics)")
     p.add_argument("question", nargs="?", help="only this question")
@@ -463,6 +467,21 @@ def cmd_schools(args) -> int:
     return 0
 
 
+def cmd_shortcut(args) -> int:
+    from fiqhboard.core import shortcut
+
+    program, extra, how = shortcut.launch_command()
+    try:
+        made = shortcut.create(desktop=not args.no_desktop, menu=not args.no_menu)
+    except OSError as exc:
+        print(f"The shortcut could not be created: {exc}", file=sys.stderr)
+        return 1
+    for what, path in made:
+        print(f"  {what:8} {path}")
+    print(f"It starts {how}: {' '.join([program, *extra])}")
+    return 0
+
+
 def cmd_scholar(args) -> int:
     from fiqhboard.core.data import load, pick
     from fiqhboard.core.scholars import ce
@@ -816,7 +835,7 @@ def cmd_update(args) -> int:
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
             "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats, "schools": cmd_schools, "scholar": cmd_scholar,
             "export": cmd_export, "bookmark": cmd_bookmark, "diagram": cmd_diagram, "db": cmd_db,
-            "doctor": cmd_doctor, "update": cmd_update}
+            "doctor": cmd_doctor, "update": cmd_update, "shortcut": cmd_shortcut}
 
 
 def main(argv=None) -> int:
