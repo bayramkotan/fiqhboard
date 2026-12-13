@@ -2,7 +2,7 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
-## [Unreleased]
+## [0.0.6] — 2026-12-13
 
 The positions checked against the books: every cell gives the volume and page and quotes the passage.
 
@@ -10,6 +10,9 @@ The positions checked against the books: every cell gives the volume and page an
 - **Corrections from the texts**: the Hanafi intention in tayammum is *farḍ*, as al-Hidāya calls it; the Maliki raising of the hands and *āmīn* are *mandūb* (a new term, in the Maliki dictionary as well), as Khalīl lists them; the Maliki Fātiḥa note now says the school disputes whether it is due in every rakʿa or in most.
 - **The passage in the window**: under each school's source in the drawer, the quoted words in Arabic; the source's tooltip and the Sources page name the edition. `fqb topic TOPIC QUESTION` and `fiqhboard-rs topic` print it too; the PDF, HTML and Markdown exports name each work's edition. The status bar counts the positions checked against the text.
 - **The Scholars page** (Ctrl+5): the chains of learning behind the four schools — 55 people from the Prophet ﷺ and nine Companions down to the pupils of the four imams, 90 links of teaching and 9 meetings, every link and meeting quoting al-Dhahabī's *Siyar aʿlām al-nubalāʾ* (volume, page, passage). Four drawings: the generations one under another, the lifetimes on one line of hijri years, a map of the cities and the roads knowledge travelled, and the lineages (nasab) merged where they meet the Prophet's ﷺ. Clicking a person lights up their chains up and down; the panel gives their life, works, teachers and students (drawn small), meetings, lineage and sources. `fqb scholar [NAME] [--chain OTHER]`. New file `scholars.json`, checked by the validator.
+- **The Scholars page reads in your language**: on the cards, the timeline and the map the name is in the content language with the Arabic below it (in Arabic, the other way round); the wheel zooms the drawings without Ctrl, and zooming never locks however small the fitted drawing is.
+- **fiqhboard.com**: the project's site — the four schools, downloads that always follow the latest release, and *Compare online* (the matrix, the drawer, the glossary, search) — in the 19 interface languages of isnady, right to left for Arabic, Persian and Urdu.
+- **Actions**: code scanning moves to its own CodeQL workflow, every run titled with the version (`v0.0.6: CodeQL scan of main`), like the release runs; `tools/bump_version.py` writes that version and `tools/release_check.py` checks it.
 - **works.json** names each work's edition (editor, publisher, printing, volumes) and its OpenITI version. The validator accepts `quote`.
 
 ## [0.0.5] — 2026-12-12

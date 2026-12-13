@@ -1,7 +1,7 @@
 # Code scanning with CodeQL, in place of GitHub's "default setup" (whose runs can only be titled "Push on main").
 # The version in run-name is the app's version: tools/bump_version.py rewrites it, tools/release_check.py checks it.
 name: CodeQL
-run-name: "v0.0.5: CodeQL scan of ${{ github.event_name == 'schedule' && 'the week' || github.ref_name }}"
+run-name: "v0.0.6: CodeQL scan of ${{ github.event_name == 'schedule' && 'the week' || github.ref_name }}"
 
 on:
   push:
