@@ -485,5 +485,53 @@
   "see": [
    "sunna"
   ]
+ },
+ {
+  "id": "qada",
+  "latin": "qaḍāʾ",
+  "ar": "قضاء",
+  "kind": "concept",
+  "root": "ق ض ي",
+  "def": {
+   "en": "Making up an obligation after its time: a day of fasting for a day missed.",
+   "tr": "Bir yükümlülüğü vaktinden sonra yerine getirmek: tutulamayan güne karşılık bir gün oruç.",
+   "ar": "فعل الواجب بعد خروج وقته، كصوم يوم مكان يوم فات."
+  },
+  "see": [
+   "kaffara",
+   "fidya"
+  ]
+ },
+ {
+  "id": "kaffara",
+  "latin": "kaffāra",
+  "ar": "كفارة",
+  "kind": "concept",
+  "root": "ك ف ر",
+  "def": {
+   "en": "An expiation fixed by the law for a violation. For a day of Ramadan: freeing a slave, two consecutive months of fasting, or feeding sixty poor.",
+   "tr": "Bir ihlal için şer'an belirlenmiş keffâret. Bir Ramazan günü için: köle âzadı, art arda iki ay oruç ya da altmış fakiri doyurmak.",
+   "ar": "ما شرعه الله لمحو ذنب مخصوص، وهي في رمضان: عتق رقبة أو صيام شهرين متتابعين أو إطعام ستين مسكينًا."
+  },
+  "see": [
+   "qada",
+   "fidya"
+  ]
+ },
+ {
+  "id": "fidya",
+  "latin": "fidya",
+  "ar": "فدية",
+  "kind": "concept",
+  "root": "ف د ي",
+  "def": {
+   "en": "A redemption: feeding a poor person for each day of fasting, given by one who cannot fast or, in some schools, with a make-up.",
+   "tr": "Fidye: her oruç günü için bir fakiri doyurmak; oruç tutamayan, bazı mezheplerde de kazayla birlikte verir.",
+   "ar": "إطعام مسكين عن كل يوم، يخرجه العاجز عن الصوم، أو مع القضاء عند بعض المذاهب."
+  },
+  "see": [
+   "qada",
+   "kaffara"
+  ]
  }
 ]

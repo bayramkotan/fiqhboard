@@ -1,0 +1,354 @@
+{
+ "id": "sawm.makeup",
+ "path": {
+  "en": [
+   "Fasting",
+   "Making up and redeeming"
+  ],
+  "tr": [
+   "Oruç",
+   "Kaza ve fidye"
+  ],
+  "ar": [
+   "الصيام",
+   "القضاء والفدية"
+  ]
+ },
+ "title": {
+  "en": "Making up a fast, and redeeming it",
+  "tr": "Orucun kazası ve fidyesi",
+  "ar": "قضاء الصوم وفديته"
+ },
+ "lead": {
+  "en": "A day of Ramadan missed for a reason is made up. The four part over whether a voluntary fast once broken must be made up, over the one who lets the make-up run into the next Ramadan, and over the nursing mother who breaks her fast for fear for her child.",
+  "tr": "Özürle tutulamayan Ramazan günü kaza edilir. Dördü, bozulan nafile orucun kaza edilip edilmeyeceğinde, kazayı bir sonraki Ramazana bırakanda ve çocuğu için endişelenip orucunu açan emzikli annede ayrılırlar.",
+  "ar": "ما فات من رمضان بعذر يُقضى؛ واختلف الأربعة في قضاء التطوع إذا أُفسد، وفيمن أخر القضاء حتى دخل رمضان آخر، وفي المرضع تفطر خوفًا على ولدها."
+ },
+ "questions": [
+  {
+   "id": "voluntary",
+   "text": {
+    "en": "Must a voluntary fast that one breaks be made up?",
+    "tr": "Bozulan nafile oruç kaza edilmeli midir?",
+    "ar": "هل يجب قضاء صوم التطوع إذا أُفسد؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [
+    "qada"
+   ],
+   "evidence": [
+    "tirmidhi:732"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 64,
+       "quote": "ومن دخل في صوم التطوع أو صلاة التطوع ثم أفسده قضاه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Once begun, a voluntary fast or prayer becomes binding.",
+      "tr": "Başlanınca nafile oruç da namaz da bağlayıcı olur.",
+      "ar": "يلزم التطوع بالشروع صومًا كان أو صلاة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وفي النفل بالعمد الحرام ولو بطلاق بت إلا لوجه كوالد وشيخ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When it was broken deliberately and without right; not for a parent's or a teacher's sake, nor by forgetfulness.",
+      "tr": "Kasten ve haksız yere bozulduysa; anne-baba ya da hoca hatırına ya da unutarak bozulduysa değil.",
+      "ar": "إذا أفطر عمدًا حرامًا، لا لوجه كوالد وشيخ ولا ناسيًا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 79,
+       "quote": "ومن تلبس بصوم تطوع أو صلاته فله قطعهما ولا قضاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He may break it, and owes nothing.",
+      "tr": "Bozabilir ve bir şey borçlu olmaz.",
+      "ar": "له قطعه ولا قضاء عليه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 343,
+       "quote": "(لكن يكره قطعه بلا عذر) لما فيه من تفويت الأجر (وإن أفسده) أي: التطوع (فلا قضاء عليه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Breaking it without excuse is disliked; making it up is recommended, not owed. Ḥajj and ʿumra are the exception.",
+      "tr": "Özürsüz bozmak mekruhtur; kaza müstehaptır, borç değil. Hac ve umre istisnadır.",
+      "ar": "يكره قطعه بلا عذر، ويستحب قضاؤه ولا يجب، إلا الحج والعمرة."
+     }
+    }
+   }
+  },
+  {
+   "id": "delay",
+   "text": {
+    "en": "One who could have made up Ramadan but let the next Ramadan arrive first: does he owe more than the make-up?",
+    "tr": "Ramazan kazasına imkânı olduğu hâlde onu bir sonraki Ramazana bırakan, kazadan başka bir şey borçlanır mı?",
+    "ar": "من أخر قضاء رمضان مع إمكانه حتى دخل رمضان آخر، هل عليه غير القضاء؟"
+   },
+   "answers": [
+    {
+     "id": "make_up",
+     "label": {
+      "en": "the make-up only",
+      "tr": "yalnız kaza",
+      "ar": "القضاء فقط"
+     }
+    },
+    {
+     "id": "feed",
+     "label": {
+      "en": "make-up and feeding",
+      "tr": "kaza ve fidye",
+      "ar": "القضاء والإطعام"
+     }
+    }
+   ],
+   "terms": [
+    "qada",
+    "fidya"
+   ],
+   "evidence": [
+    "bukhari:1950"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "make_up",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 124,
+       "quote": "وإن أخره حتى دخل رمضان آخر صام الثاني لأنه في وقته وقضى الأول بعده لأنه وقت القضاء ولا فدية عليه لأن وجوب القضاء على التراخي حتى كان له أن يتطوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The make-up has no fixed time, so delaying it brings nothing more.",
+      "tr": "Kazanın belirli bir vakti yoktur; geciktirmek ilave bir şey gerektirmez.",
+      "ar": "وجوب القضاء على التراخي فلا يلزم بالتأخير شيء."
+     }
+    },
+    "maliki": {
+     "answer": "feed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 63,
+       "quote": "وإطعام مده عليه الصلاة والسلام لمفرط في قضاء رمضان لمثله: عن كل يوم لمسكين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A mudd of the Prophet's ﷺ measure for each day; not repeated for further years; not owed if an excuse lasted through Shaʿbān.",
+      "tr": "Her gün için Peygamber'in ﷺ müddüyle bir müd; sonraki yıllar için tekrarlanmaz; özür Şâban boyunca sürdüyse gerekmez.",
+      "ar": "مدّ بمدّه ﷺ عن كل يوم، ولا يتكرر، ولا يلزم إن اتصل عذره بشعبان."
+     }
+    },
+    "shafii": {
+     "answer": "feed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 78,
+       "quote": "ومن أخر قضاء رمضان مع إمكانه حتى دخل رمضان آخر لزمه مع القضاء لكل يوم مد والأصح تكرره بتكرر السنين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A mudd for each day, repeated with every year of delay, in the sounder view.",
+      "tr": "Her gün için bir müd; daha sahih görüşe göre her geciken yılla tekrarlanır.",
+      "ar": "مدّ لكل يوم، ويتكرر بتكرر السنين في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "feed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 42,
+       "quote": "ومن أخر القضاء لعذر حتى أدرك رمضان آخر فليس عليه غير القضاء وإن فرط أطعم مع القضاء لكل يوم مسكينا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Delay for an excuse brings nothing; delay through neglect brings the feeding with the make-up.",
+      "tr": "Özürle geciktirmek bir şey gerektirmez; ihmalle geciktirmek kazayla birlikte doyurmayı gerektirir.",
+      "ar": "التأخير لعذر لا شيء فيه، وللتفريط يطعم مع القضاء."
+     }
+    }
+   }
+  },
+  {
+   "id": "nursing",
+   "text": {
+    "en": "A nursing mother breaks her fast for fear for her child: what does she owe?",
+    "tr": "Emzikli anne çocuğu için endişeyle orucunu açarsa ne borçlanır?",
+    "ar": "المرضع إذا أفطرت خوفًا على ولدها، ماذا يلزمها؟"
+   },
+   "answers": [
+    {
+     "id": "make_up",
+     "label": {
+      "en": "the make-up only",
+      "tr": "yalnız kaza",
+      "ar": "القضاء فقط"
+     }
+    },
+    {
+     "id": "feed",
+     "label": {
+      "en": "make-up and feeding",
+      "tr": "kaza ve fidye",
+      "ar": "القضاء والإطعام"
+     }
+    }
+   ],
+   "terms": [
+    "qada",
+    "fidya"
+   ],
+   "evidence": [
+    "quran:2:184"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "make_up",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 124,
+       "quote": "والحامل والمرضع إذا خافتا على أنفسهما أو ولديهما أفطرتا وقضتا دفعا للحرج ولا كفارة عليهما لأنه إفطار بعذر ولا فدية عليهما خلافا للشافعي رحمه الله فيما إذا خافت على الولد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pregnant or nursing, for herself or for the child: the make-up, no expiation and no redemption — against al-Shāfiʿī where the fear is for the child.",
+      "tr": "Hamile ya da emzikli, kendisi ya da çocuğu için: kaza; keffâret de fidye de yok — korku çocuk için olduğunda Şâfiî'nin aksine.",
+      "ar": "الحامل والمرضع على أنفسهما أو ولديهما: القضاء بلا كفارة ولا فدية، خلافًا للشافعي فيما إذا خافت على الولد."
+     }
+    },
+    "maliki": {
+     "answer": "feed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 536,
+       "quote": "ولذا كانت الحامل لا إطعام عليها بخلاف المرضع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The nursing mother feeds as well as making up; the pregnant woman only makes up, for pregnancy is counted an illness.",
+      "tr": "Emzikli anne kazanın yanında doyurur da; hamile yalnız kaza eder, çünkü hamilelik hastalık sayılır.",
+      "ar": "المرضع تطعم مع القضاء، والحامل لا إطعام عليها لأن الحمل مرض."
+     }
+    },
+    "shafii": {
+     "answer": "feed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 78,
+       "quote": "وأما الحامل والمرضع فإن أفطرتا خوفا على نفسهما وجب القضاء بلا فدية أو على الولد لزمتهما الفدية في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For fear for herself: the make-up alone; for the child: the redemption too, in the stronger view.",
+      "tr": "Kendisi için korkarsa yalnız kaza; çocuk için korkarsa kuvvetli görüşe göre fidye de.",
+      "ar": "خوفًا على نفسها: القضاء فقط، وعلى الولد: الفدية أيضًا في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "feed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 313,
+       "quote": "(بل إن خافتا على ولديهما) فقط (أطعمتا مع القضاء) ؛ لأنه كالتكملة له (عن كل يوم مسكينا ما يجزئ في الكفارة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The feeding falls on whoever provides for the child.",
+      "tr": "Doyurma, çocuğun nafakasını üstlenene düşer.",
+      "ar": "والإطعام على من يمون الولد."
+     }
+    }
+   }
+  }
+ ]
+}

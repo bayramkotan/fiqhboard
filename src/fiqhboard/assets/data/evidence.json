@@ -306,5 +306,145 @@
    "en": "When the imam says āmīn, say āmīn: whoever's āmīn coincides with the angels' āmīn is forgiven his past sins.",
    "tr": "İmam âmîn dediğinde siz de âmîn deyin; kimin âmîni meleklerin âmînine denk gelirse geçmiş günahları bağışlanır."
   }
+ },
+ {
+  "id": "quran:2:184",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:184",
+   "tr": "Kur'ân, Bakara 2:184",
+   "ar": "البقرة ٢: ١٨٤"
+  },
+  "ar": "وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ",
+  "text": {
+   "en": "And upon those who can bear it with difficulty, a redemption: feeding a poor person.",
+   "tr": "Ona güç yetiremeyenlere bir fakir doyumu fidye gerekir."
+  }
+ },
+ {
+  "id": "bukhari:1909",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1909",
+   "tr": "Buhârî, 1909",
+   "ar": "صحيح البخاري ١٩٠٩"
+  },
+  "ar": "صُومُوا لِرُؤْيَتِهِ وَأَفْطِرُوا لِرُؤْيَتِهِ، فَإِنْ غُبِّيَ عَلَيْكُمْ فَأَكْمِلُوا عِدَّةَ شَعْبَانَ ثَلَاثِينَ",
+  "text": {
+   "en": "Fast when you see it and break the fast when you see it; if it is hidden from you, complete Shaʿbān as thirty days.",
+   "tr": "Onu görünce oruç tutun, onu görünce bayram edin; size kapalı kalırsa Şâban'ı otuza tamamlayın."
+  }
+ },
+ {
+  "id": "muslim:1087",
+  "kind": "hadith",
+  "ref": {
+   "en": "Muslim 1087 (Kurayb)",
+   "tr": "Müslim, 1087 (Küreyb)",
+   "ar": "صحيح مسلم ١٠٨٧ (حديث كريب)"
+  },
+  "ar": "لَا، هَكَذَا أَمَرَنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+  "text": {
+   "en": "Ibn ʿAbbās in Medina did not follow the sighting made in Syria: \"No — this is how the Messenger of God ﷺ commanded us.\"",
+   "tr": "İbn Abbas Medine'de Şam'daki rü'yete uymadı: \"Hayır, Resûlullah ﷺ bize böyle emretti.\""
+  }
+ },
+ {
+  "id": "abudawud:2454",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 2454 (Hafsa)",
+   "tr": "Ebû Dâvûd, 2454 (Hafsa)",
+   "ar": "سنن أبي داود ٢٤٥٤ (حفصة)"
+  },
+  "ar": "مَنْ لَمْ يُجْمِعِ الصِّيَامَ قَبْلَ الْفَجْرِ فَلَا صِيَامَ لَهُ",
+  "text": {
+   "en": "Whoever has not resolved on the fast before dawn has no fast.",
+   "tr": "Fecirden önce oruca niyet etmeyenin orucu yoktur."
+  }
+ },
+ {
+  "id": "bukhari:1933",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1933",
+   "tr": "Buhârî, 1933",
+   "ar": "صحيح البخاري ١٩٣٣"
+  },
+  "ar": "إِذَا نَسِيَ فَأَكَلَ وَشَرِبَ فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+  "text": {
+   "en": "If he forgets and eats and drinks, let him complete his fast: it was God who fed him and gave him drink.",
+   "tr": "Unutup yer içerse orucunu tamamlasın; onu ancak Allah yedirip içirmiştir."
+  }
+ },
+ {
+  "id": "bukhari:1936",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1936 (the man who had intercourse in Ramadan)",
+   "tr": "Buhârî, 1936 (Ramazanda eşiyle birlikte olan adam)",
+   "ar": "صحيح البخاري ١٩٣٦ (حديث الذي وقع على امرأته في رمضان)"
+  },
+  "ar": "هَلْ تَجِدُ رَقَبَةً تُعْتِقُهَا؟ … فَهَلْ تَسْتَطِيعُ أَنْ تَصُومَ شَهْرَيْنِ مُتَتَابِعَيْنِ؟ … فَهَلْ تَجِدُ إِطْعَامَ سِتِّينَ مِسْكِينًا؟",
+  "text": {
+   "en": "\"Can you find a slave to free?\" … \"Can you fast two consecutive months?\" … \"Can you find food for sixty poor?\"",
+   "tr": "\"Âzat edecek bir köle bulabilir misin?\" … \"Art arda iki ay oruç tutabilir misin?\" … \"Altmış fakiri doyuracak bir şey bulabilir misin?\""
+  }
+ },
+ {
+  "id": "abudawud:2367",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 2367 (Thawban)",
+   "tr": "Ebû Dâvûd, 2367 (Sevbân)",
+   "ar": "سنن أبي داود ٢٣٦٧ (ثوبان)"
+  },
+  "ar": "أَفْطَرَ الْحَاجِمُ وَالْمَحْجُومُ",
+  "text": {
+   "en": "The one cupping and the one cupped have broken their fast.",
+   "tr": "Hacamat yapan da yaptıran da orucunu bozdu."
+  }
+ },
+ {
+  "id": "bukhari:1938",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1938 (Ibn ʿAbbas)",
+   "tr": "Buhârî, 1938 (İbn Abbas)",
+   "ar": "صحيح البخاري ١٩٣٨ (ابن عباس)"
+  },
+  "ar": "أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ احْتَجَمَ وَهُوَ مُحْرِمٌ، وَاحْتَجَمَ وَهُوَ صَائِمٌ",
+  "text": {
+   "en": "The Prophet ﷺ was cupped while in iḥrām, and was cupped while fasting.",
+   "tr": "Peygamber ﷺ ihramlıyken hacamat oldu, oruçluyken de hacamat oldu."
+  }
+ },
+ {
+  "id": "tirmidhi:732",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Tirmidhi 732 (Umm Hani')",
+   "tr": "Tirmizî, 732 (Ümmü Hânî)",
+   "ar": "سنن الترمذي ٧٣٢ (أم هانئ)"
+  },
+  "ar": "الصَّائِمُ الْمُتَطَوِّعُ أَمِيرُ نَفْسِهِ، إِنْ شَاءَ صَامَ وَإِنْ شَاءَ أَفْطَرَ",
+  "text": {
+   "en": "The one fasting voluntarily is master of himself: if he wishes he fasts, and if he wishes he breaks it.",
+   "tr": "Nafile oruç tutan kendi nefsinin emiridir: dilerse tutar, dilerse açar."
+  }
+ },
+ {
+  "id": "bukhari:1950",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1950 (ʿA'isha)",
+   "tr": "Buhârî, 1950 (Âişe)",
+   "ar": "صحيح البخاري ١٩٥٠ (عائشة)"
+  },
+  "ar": "كَانَ يَكُونُ عَلَيَّ الصَّوْمُ مِنْ رَمَضَانَ فَمَا أَسْتَطِيعُ أَنْ أَقْضِيَ إِلَّا فِي شَعْبَانَ",
+  "text": {
+   "en": "I would owe days of Ramadan and could not make them up except in Shaʿbān.",
+   "tr": "Ramazandan üzerimde oruç borcu olurdu da onu ancak Şâban'da kaza edebilirdim."
+  }
  }
 ]

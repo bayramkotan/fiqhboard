@@ -1,0 +1,364 @@
+{
+ "id": "sawm.start",
+ "path": {
+  "en": [
+   "Fasting",
+   "The month and the intention"
+  ],
+  "tr": [
+   "Oruç",
+   "Ay ve niyet"
+  ],
+  "ar": [
+   "الصيام",
+   "الشهر والنية"
+  ]
+ },
+ "title": {
+  "en": "When Ramadan begins, and the intention",
+  "tr": "Ramazanın başlaması ve niyet",
+  "ar": "ثبوت الشهر والنية"
+ },
+ "lead": {
+  "en": "The four agree that Ramadan begins with the sighting of the new moon or with thirty days of Shaʿbān, and that the fast needs an intention. They part over when the intention must be made, whether a sighting in one land binds every land, and what is done when clouds hide the moon on the twenty-ninth night.",
+  "tr": "Dördü Ramazanın hilâlin görülmesiyle ya da Şâban'ın otuz güne tamamlanmasıyla başladığında ve orucun niyet gerektirdiğinde birleşir. Niyetin ne zaman yapılacağında, bir beldedeki rü'yetin her beldeyi bağlayıp bağlamadığında ve yirmi dokuzuncu gece hilâli bulut örttüğünde ne yapılacağında ayrılırlar.",
+  "ar": "اتفق الأربعة على ثبوت رمضان برؤية الهلال أو بإكمال شعبان ثلاثين، وعلى أن الصوم يفتقر إلى نية؛ واختلفوا في وقت النية، وفي لزوم رؤية بلد لسائر البلاد، وفي حكم ليلة الثلاثين إذا حال دون الهلال غيم."
+ },
+ "questions": [
+  {
+   "id": "intention",
+   "text": {
+    "en": "When must the intention for the Ramadan fast be made?",
+    "tr": "Ramazan orucunun niyeti ne zaman yapılmalıdır?",
+    "ar": "متى تجب نية صوم رمضان؟"
+   },
+   "answers": [
+    {
+     "id": "each_night",
+     "label": {
+      "en": "each night",
+      "tr": "her gece",
+      "ar": "كل ليلة"
+     }
+    },
+    {
+     "id": "once",
+     "label": {
+      "en": "once for the month",
+      "tr": "ay için bir kez",
+      "ar": "مرة للشهر"
+     }
+    },
+    {
+     "id": "before_midday",
+     "label": {
+      "en": "by night, or before midday",
+      "tr": "geceden ya da öğleden önce",
+      "ar": "من الليل أو قبل نصف النهار"
+     }
+    }
+   ],
+   "terms": [
+    "niyya"
+   ],
+   "evidence": [
+    "abudawud:2454"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "before_midday",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 116,
+       "quote": "فيجوز بنية من الليل وإن لم ينو حتى أصبح أجزأته النية ما بينه وبين الزوال … وفي الجامع الصغير قبل نصف النهار وهو الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For Ramadan and a vow tied to a day; the sound view counts to the middle of the legal day (from dawn), not to noon. A make-up fast or an open vow needs the intention by night.",
+      "tr": "Ramazan ve belli güne bağlı adak için; sahih görüşe göre sınır öğle değil, şer'î günün (fecirden itibaren) yarısıdır. Kaza ve belirsiz adak orucunda niyet geceden olmalıdır.",
+      "ar": "في رمضان والنذر المعين؛ والأصح أن الحدّ نصف النهار الشرعي من الفجر لا الزوال، أما القضاء والنذر المطلق فلا بد فيه من التبييت."
+     }
+    },
+    "maliki": {
+     "answer": "once",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وصحته مطلقا بنية مبيتة أو مع الفجر وكفت نية لما يجب تتابعه لا مسرود ويوم معين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One intention at the start suffices for a fast that must be consecutive, as Ramadan is — unless the run is broken by illness or travel.",
+      "tr": "Ramazan gibi peş peşe tutulması gereken oruçta başta bir niyet yeter — hastalık ya da yolculukla ara verilmedikçe.",
+      "ar": "تكفي نية واحدة لما يجب تتابعه كرمضان، ما لم ينقطع تتابعه بمرض أو سفر."
+     }
+    },
+    "shafii": {
+     "answer": "each_night",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 74,
+       "quote": "النية شرط للصوم ويشترط لفرضه التبييت"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 3,
+       "page": 387,
+       "quote": "ويشترط التبييت لكل يوم؛ لأنه عبادة مستقلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Each day is a worship of its own, so each needs its intention by night.",
+      "tr": "Her gün ayrı bir ibadettir; her biri için niyet geceden yapılır.",
+      "ar": "كل يوم عبادة مستقلة فيشترط تبييت النية له."
+     }
+    },
+    "hanbali": {
+     "answer": "each_night",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 315,
+       "quote": "(لكل يوم) من رمضان (نية مفردة؛ لأنها) أي: أيام رمضان (عبادات) فكل يوم عبادة مفردة فيحتاج إلى نية، (و) الدليل على أن كل يوم عبادة مفردة: أنه (لا يفسد) صوم (يوم بفساد) صوم يوم (آخر كالقضاء) أي: قضاء رمضان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A report from Aḥmad that one intention at the start of Ramadan suffices is mentioned but is not the madhhab.",
+      "tr": "Ahmed'den Ramazanın başında bir niyetin yeteceğine dair bir rivayet zikredilir, ama mezhep o değildir.",
+      "ar": "ذُكرت رواية عن أحمد بإجزاء نية واحدة في أول رمضان، وليست المذهب."
+     }
+    }
+   }
+  },
+  {
+   "id": "sighting",
+   "text": {
+    "en": "Does a sighting of the new moon in one land bind the people of every land?",
+    "tr": "Bir beldede hilâlin görülmesi her beldenin halkını bağlar mı?",
+    "ar": "هل تلزم رؤية الهلال في بلد أهلَ سائر البلاد؟"
+   },
+   "answers": [
+    {
+     "id": "all",
+     "label": {
+      "en": "yes, every land",
+      "tr": "evet, her beldeyi",
+      "ar": "نعم، جميع البلاد"
+     }
+    },
+    {
+     "id": "near",
+     "label": {
+      "en": "same horizon only",
+      "tr": "yalnız aynı matla'",
+      "ar": "متحد المطلع فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "bukhari:1909",
+    "muslim:1087"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "all",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 393,
+       "quote": "(واختلاف المطالع) ورؤيته نهارا قبل الزوال وبعده (غير معتبر على) ظاهر (المذهب) وعليه أكثر المشايخ وعليه الفتوى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The differing of horizons is not taken into account, on the manifest doctrine; this is the fatwā.",
+      "tr": "Zâhirü'r-rivâyeye göre matla' farkı itibara alınmaz; fetva buna göredir.",
+      "ar": "اختلاف المطالع غير معتبر على ظاهر المذهب، وعليه الفتوى."
+     }
+    },
+    "maliki": {
+     "answer": "all",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "أو مستفيضة وعم إن نقل بهما عنهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sighting established by two just witnesses or by wide report applies to all, when it is passed on in the same way.",
+      "tr": "İki âdil şahitle ya da yaygın haberle sabit olan rü'yet, aynı yolla nakledilince herkesi kapsar.",
+      "ar": "ما ثبت بعدلين أو بالاستفاضة عمّ إن نُقل بهما."
+     }
+    },
+    "shafii": {
+     "answer": "near",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 74,
+       "quote": "وإذا رؤى ببلد لزم حكمه البلد القريب دون البعيد في الأصح ومسافة البعيد مسافة القصر وقيل: باختلاف المطالع. قلت: هذا أصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Al-Nawawī corrects al-Rāfiʿī: what counts as near is a shared horizon, not the distance at which the prayer is shortened.",
+      "tr": "Nevevî, Râfiî'yi düzeltir: yakınlığın ölçüsü namazın kısaltıldığı mesafe değil, matla' birliğidir.",
+      "ar": "صحح النووي اعتبار اختلاف المطالع لا مسافة القصر."
+     }
+    },
+    "hanbali": {
+     "answer": "all",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 303,
+       "quote": "(وإذا ثبتت رؤية الهلال بمكان قريبا كان أو بعيدا لزم الناس كلهم الصوم، وحكم من لم يره حكم من رآه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Even where the horizons differ, as Aḥmad stated.",
+      "tr": "Ahmed'in nassına göre matla'lar farklı olsa bile.",
+      "ar": "ولو اختلفت المطالع، نصًّا."
+     }
+    }
+   }
+  },
+  {
+   "id": "cloud",
+   "text": {
+    "en": "When clouds hide the new moon on the night of the thirtieth of Shaʿbān, is the next day fasted as Ramadan?",
+    "tr": "Şâban'ın otuzuncu gecesi hilâli bulut örterse, ertesi gün Ramazan olarak tutulur mu?",
+    "ar": "إذا حال دون الهلال غيم ليلة الثلاثين من شعبان، أيُصام الغد عن رمضان؟"
+   },
+   "answers": [
+    {
+     "id": "must",
+     "label": {
+      "en": "yes, it must be fasted",
+      "tr": "evet, tutulması gerekir",
+      "ar": "نعم، يجب صومه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, complete Shaʿbān",
+      "tr": "hayır, Şâban tamamlanır",
+      "ar": "لا، يُكمل شعبان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "bukhari:1909"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 117,
+       "quote": "وإن غم عليهم أكملوا عدة شعبان ثلاثين يوما ثم صاموا … ولا يصومون يوم الشك إلا تطوعا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The day of doubt is fasted only as a voluntary fast.",
+      "tr": "Şek günü yalnız nafile olarak tutulur.",
+      "ar": "لا يُصام يوم الشك إلا تطوعًا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وإن غيمت ولم ير فصبيحته يوم الشك وصيم: عادة وتطوعا وقضاء وكفارة ولنذر صادف لا احتياطا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The day of doubt may be fasted out of habit, as a voluntary fast, a make-up or a vow — never as a precaution for Ramadan.",
+      "tr": "Şek günü âdet, nafile, kaza ya da adak olarak tutulabilir — Ramazan için ihtiyaten asla.",
+      "ar": "يُصام يوم الشك عادةً وتطوعًا وقضاءً ونذرًا، لا احتياطًا لرمضان."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 76,
+       "quote": "ولا يحل التطوع يوم الشك بلا سبب فلو صامه لم يصح في الأصح وله صومه عن القضاء والنذر وكذا لو وافق عادة تطوعه وهو يوم الثلاثين من شعبان إذا تحدث الناس برؤيته أو شهد بها صبيان أو عبيد أو فسقة وليس إطباق العيم بشك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A clouded sky does not even make the day a 'day of doubt': Shaʿbān is simply completed.",
+      "tr": "Bulutlu gökyüzü günü şek günü bile yapmaz: Şâban tamamlanır.",
+      "ar": "إطباق الغيم ليس بشك، فيُكمَل شعبان."
+     }
+    },
+    "hanbali": {
+     "answer": "must",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 301,
+       "quote": "(والمذهب: يجب صومه) أي صوم يوم الثلاثين من شعبان إن حال دون مطلعه غيم أو قتر ونحوهما (بنية رمضان حكما ظنيا بوجوبه احتياطا لا يقينا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fasted with the intention of Ramadan, as a precaution resting on likelihood, not certainty.",
+      "tr": "Kesinlik değil zan üzerine, ihtiyaten Ramazan niyetiyle tutulur.",
+      "ar": "يُصام بنية رمضان احتياطًا بحكم ظني لا يقيني."
+     }
+    }
+   }
+  }
+ ]
+}

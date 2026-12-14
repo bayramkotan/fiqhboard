@@ -1,0 +1,462 @@
+{
+ "id": "sawm.breaking",
+ "path": {
+  "en": [
+   "Fasting",
+   "What breaks it, and the expiation"
+  ],
+  "tr": [
+   "Oruç",
+   "Bozanlar ve keffâret"
+  ],
+  "ar": [
+   "الصيام",
+   "المفطرات والكفارة"
+  ]
+ },
+ "title": {
+  "en": "What breaks the fast, and its expiation",
+  "tr": "Orucu bozanlar ve keffâreti",
+  "ar": "مفسدات الصوم وكفارته"
+ },
+ "lead": {
+  "en": "The four agree that eating, drinking and intercourse by day break the fast, and that intercourse in a day of Ramadan brings the great expiation. They part over eating by forgetfulness, over cupping, over whether deliberate eating brings the expiation too, and over whether its three forms come in order.",
+  "tr": "Dördü gündüz yemenin, içmenin ve cinsel ilişkinin orucu bozduğunda ve Ramazan gündüzündeki ilişkinin büyük keffâreti gerektirdiğinde birleşir. Unutarak yemede, hacamatta, kasten yemenin de keffâret gerektirip gerektirmediğinde ve keffâretin üç şeklinin sırayla mı olduğunda ayrılırlar.",
+  "ar": "اتفق الأربعة على أن الأكل والشرب والجماع نهارًا تفسد الصوم، وأن الجماع في نهار رمضان يوجب الكفارة الكبرى؛ واختلفوا في الأكل نسيانًا، وفي الحجامة، وفي وجوب الكفارة بالأكل عمدًا، وفي ترتيب خصالها."
+ },
+ "questions": [
+  {
+   "id": "forgetting",
+   "text": {
+    "en": "Does eating or drinking by forgetfulness break the fast?",
+    "tr": "Unutarak yiyip içmek orucu bozar mı?",
+    "ar": "هل يفطر من أكل أو شرب ناسيًا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, the fast is whole",
+      "tr": "hayır, oruç tamamdır",
+      "ar": "لا، وصومه تام"
+     }
+    },
+    {
+     "id": "make_up",
+     "label": {
+      "en": "yes, it is made up",
+      "tr": "evet, kaza edilir",
+      "ar": "نعم، ويقضي"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "bukhari:1933"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 120,
+       "quote": "وإذا أكل الصائم أو شرب أو جامع نهارا ناسيا لم يفطر والقياس أن يفطر وهو قول مالك رحمه الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By istiḥsān, on the hadith; analogy alone would have said it breaks — the view the Hidāya gives to Mālik.",
+      "tr": "Hadis gereği istihsanla; kıyas tek başına bozar derdi — Hidâye bunu Mâlik'in görüşü olarak verir.",
+      "ar": "استحسانًا بالحديث، والقياس أن يفطر، وهو قول مالك كما في الهداية."
+     }
+    },
+    "maliki": {
+     "answer": "make_up",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وقضى في الفرض مطلقا … لا إن أفطر ناسيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In an obligatory fast it is made up in every case, forgetfulness included; the expiation does not fall on the one who ate forgetting.",
+      "tr": "Farz oruçta her durumda, unutma dahil, kaza edilir; unutarak yiyene keffâret yoktur.",
+      "ar": "يقضي في الفرض مطلقًا ولو ناسيًا، ولا كفارة على الناسي."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 76,
+       "quote": "وإن أكل ناسيا لم يفطر إلا أن يكثر في الأصح قلت: الأصح لا يفطر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Even if he ate much — al-Nawawī's correction of al-Rāfiʿī.",
+      "tr": "Çok yemiş olsa bile — Nevevî'nin Râfiî'ye düzeltmesi.",
+      "ar": "ولو كثر، على تصحيح النووي."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 320,
+       "quote": "فعل) الصائم (عامدا) أي: قاصدا للفعل (ذاكرا لصومه مختارا) لفعله (فسد صومه ولو جهل التحريم) لعموم ما سبق، (فلا يفطر غير قاصد الفعل كمن طار إلى حلقه غبار ونحوه) كذباب (أو ألقي في ماء فوصل إلى جوفه ونحوه) ؛ لأن غير القاصد غافل غير مكلف وإلا لزم تكليف ما لا يطاق. (ولا) يفطر (ناس)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only one who does it deliberately, remembering that he is fasting, breaks it; intercourse is the exception — it breaks the fast even by forgetfulness.",
+      "tr": "Yalnız oruçlu olduğunu hatırlayarak kasten yapan bozar; cinsel ilişki istisnadır — unutarak da olsa bozar.",
+      "ar": "لا يفطر إلا العامد الذاكر لصومه، ويُستثنى الجماع فيفطر به ولو ساهيًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "cupping",
+   "text": {
+    "en": "Does cupping (ḥijāma) break the fast?",
+    "tr": "Hacamat orucu bozar mı?",
+    "ar": "هل تفطر الحجامة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "abudawud:2367",
+    "bukhari:1938"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 62,
+       "quote": "وإن نام فاحتلم أو نظر إلى امرأة فأنزل أو ادهن أو احتجم أو اكتحل أو اكتحل أو قبل لم يفطره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With the night emission, oiling and kohl: none of them breaks it.",
+      "tr": "İhtilam, yağ sürünme ve sürme gibi: hiçbiri bozmaz.",
+      "ar": "كالاحتلام والادهان والاكتحال: لا يفطر شيء منها."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وكره البيض … وحجامة مريض فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Counted among what is disliked — and disliked only for the sick, who may be weakened by it; it does not break the fast.",
+      "tr": "Mekruhlar arasında sayılır — o da yalnız zayıf düşebilecek hasta için; orucu bozmaz.",
+      "ar": "عُدّت في المكروهات، وللمريض فقط، ولا تفطر."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 76,
+       "quote": "ولا يفطر بالقصد والحجامة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Bloodletting likewise; it is recommended to avoid them while fasting.",
+      "tr": "Kan aldırmak da öyle; oruçluyken sakınmak müstehaptır.",
+      "ar": "وكذا الفصد، ويستحب الاحتراز عنهما."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 319,
+       "quote": "(أو حجم أو احتجم) في القفا أو الساق نص عليه. (وظهر دم) نص عليه لقوله - صلى الله عليه وسلم -: «أفطر الحاجم والمحجوم»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When blood appears; Aḥmad stated it, on the hadith 'the one cupping and the one cupped have broken their fast'. Bloodletting and a nosebleed do not break it.",
+      "tr": "Kan çıkarsa; Ahmed nassen söyler, \"Hacamat yapan da yaptıran da orucunu bozdu\" hadisine dayanarak. Kan aldırmak ve burun kanaması bozmaz.",
+      "ar": "إذا ظهر دم، نصّ عليه أحمد لحديث «أفطر الحاجم والمحجوم»، ولا فطر بفصد ولا رعاف."
+     }
+    }
+   }
+  },
+  {
+   "id": "eating_expiation",
+   "text": {
+    "en": "Does deliberately eating or drinking in a day of Ramadan bring the great expiation?",
+    "tr": "Ramazan gündüzü kasten yiyip içmek büyük keffâreti gerektirir mi?",
+    "ar": "هل يوجب الأكل أو الشرب عمدًا في نهار رمضان الكفارة الكبرى؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, intercourse only",
+      "tr": "hayır, yalnız ilişki",
+      "ar": "لا، الجماع فقط"
+     }
+    }
+   ],
+   "terms": [
+    "kaffara"
+   ],
+   "evidence": [
+    "bukhari:1936"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 63,
+       "quote": "ومن جامع عامدا في أحد السبيلين أو أكل أو شرب ما يتغذى به أو يتداوى به فعليه القضاء والكفارة مثل كفارة الظهار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Food, drink or medicine taken on purpose, as well as intercourse.",
+      "tr": "Cinsel ilişki gibi, kasten alınan yiyecek, içecek ya da ilaç da.",
+      "ar": "ما يتغذى به أو يتداوى به عمدًا كالجماع."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وكفر إن تعمد بلا تأويل قريب وجهل في رمضان فقط: جماعا أو رفع نية نهارا أو أكلا أو شربا بفم فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In Ramadan only, when done on purpose, without a near interpretation and not out of ignorance; and only what goes in by the mouth.",
+      "tr": "Yalnız Ramazanda, kasten, yakın bir te'vil ve cehalet olmaksızın; ve yalnız ağızdan girenle.",
+      "ar": "في رمضان فقط، عمدًا بلا تأويل قريب ولا جهل، وما وصل من الفم فقط."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 78,
+       "quote": "تجب الكفارة فإفساد صوم يوم من رمضان بجماع أثم به بسبب الصوم فلا كفارة على ناس ولا مفسد غير رمضان أو بغير الجماع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The expiation is for corrupting a Ramadan day by intercourse alone.",
+      "tr": "Keffâret yalnız bir Ramazan gününü cinsel ilişkiyle bozmaya mahsustur.",
+      "ar": "الكفارة لإفساد صوم يوم من رمضان بالجماع وحده."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 327,
+       "quote": "(ولا تجب) الكفارة (بغير الجماع كأكل وشرب ونحوهما في صيام رمضان أداء) ؛ لأنه لم يرد به نص وغير الجماع لا يساويه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No text came for anything but intercourse, and nothing else equals it.",
+      "tr": "Cinsel ilişkiden başkası için nas gelmemiştir ve başka hiçbir şey ona denk değildir.",
+      "ar": "لم يرد نص في غير الجماع، ولا يساويه غيره."
+     }
+    }
+   }
+  },
+  {
+   "id": "expiation_order",
+   "text": {
+    "en": "Do the three forms of the Ramadan expiation — freeing a slave, two months' fast, feeding sixty poor — come in order?",
+    "tr": "Ramazan keffâretinin üç şekli — köle âzadı, iki ay oruç, altmış fakiri doyurmak — sırayla mıdır?",
+    "ar": "هل خصال كفارة رمضان — العتق وصيام شهرين وإطعام ستين — على الترتيب؟"
+   },
+   "answers": [
+    {
+     "id": "order",
+     "label": {
+      "en": "in order",
+      "tr": "sırayla",
+      "ar": "على الترتيب"
+     }
+    },
+    {
+     "id": "choice",
+     "label": {
+      "en": "by choice",
+      "tr": "seçmeli",
+      "ar": "على التخيير"
+     }
+    }
+   ],
+   "terms": [
+    "kaffara"
+   ],
+   "evidence": [
+    "bukhari:1936"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "order",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 122,
+       "quote": "والكفارة مثل كفارة الظهار"
+      },
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 266,
+       "quote": "وكفارة الظهار عتق رقبة فإن لم يجد فصيام شهرين متتابعين فإن لم يستطع فإطعام ستين مسكينا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Like the expiation of ẓihār, which the Qur'an orders: a slave, then the fast, then the feeding.",
+      "tr": "Kur'an'ın sıraladığı zıhâr keffâreti gibi: köle, sonra oruç, sonra doyurma.",
+      "ar": "مثل كفارة الظهار المرتبة بالنص."
+     }
+    },
+    "maliki": {
+     "answer": "choice",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "بإطعام ستين مسكينا لكل مد وهو الأفضل أو صيام شهرين أو عتق رقبة كالظهار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any of the three; feeding sixty poor, a mudd each, is the best.",
+      "tr": "Üçünden herhangi biri; altmış fakire birer müd vermek en faziletlisidir.",
+      "ar": "يخيّر بين الثلاث، والإطعام أفضل."
+     }
+    },
+    "shafii": {
+     "answer": "order",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 78,
+       "quote": "وهي عتق رقبة مؤمنة فإن لم يجد فصيام شهرين متتابعين فإن لم يستطع فإطعام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A believing slave; one who cannot do any of them owes it still, in the stronger view.",
+      "tr": "Mü'min bir köle; hiçbirine gücü yetmeyen, kuvvetli görüşe göre yine borçlu kalır.",
+      "ar": "رقبة مؤمنة، ومن عجز عن الجميع استقرت في ذمته في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "order",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 327,
+       "quote": "(والكفارة على الترتيب فيجب عتق رقبة) إن وجدها بشرطه ويأتي مفصلا في الظهار، (فإن لم يجد) الرقبة ولا ثمنها (فصيام شهرين متتابعين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "And one who cannot do any of them is free of it, as in the hadith of the Bedouin.",
+      "tr": "Hiçbirine gücü yetmeyenden düşer, bedevînin hadisinde olduğu gibi.",
+      "ar": "ومن عجز عن الجميع سقطت عنه كما في حديث الأعرابي."
+     }
+    }
+   }
+  }
+ ]
+}

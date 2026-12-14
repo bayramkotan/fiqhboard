@@ -189,7 +189,10 @@
   "topics/taharah/ghusl.obligatory.json",
   "topics/taharah/khuff.wiping.json",
   "topics/taharah/tayammum.json",
-  "topics/salat/salat.recitation.json"
+  "topics/salat/salat.recitation.json",
+  "topics/sawm/sawm.start.json",
+  "topics/sawm/sawm.breaking.json",
+  "topics/sawm/sawm.makeup.json"
  ],
  "diagrams": [
   "diagrams/sahw.json"
