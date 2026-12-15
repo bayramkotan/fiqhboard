@@ -533,5 +533,18 @@
    "qada",
    "kaffara"
   ]
+ },
+ {
+  "id": "nisab",
+  "latin": "niṣāb",
+  "ar": "نصاب",
+  "kind": "concept",
+  "root": "ن ص ب",
+  "def": {
+   "en": "The least amount of a kind of wealth on which zakat is due: two hundred dirhams of silver, twenty mithqāls of gold, five camels, thirty cattle, forty sheep.",
+   "tr": "Bir mal türünde zekâtın düştüğü en az miktar: iki yüz dirhem gümüş, yirmi miskal altın, beş deve, otuz sığır, kırk koyun.",
+   "ar": "أقل ما تجب فيه الزكاة من المال: مائتا درهم من الفضة وعشرون مثقالًا من الذهب وخمس من الإبل وثلاثون من البقر وأربعون من الغنم."
+  },
+  "see": []
  }
 ]

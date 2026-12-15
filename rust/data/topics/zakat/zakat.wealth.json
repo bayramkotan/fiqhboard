@@ -1,0 +1,551 @@
+{
+ "id": "zakat.wealth",
+ "path": {
+  "en": [
+   "Zakat",
+   "Whose wealth, and which"
+  ],
+  "tr": [
+   "Zekât",
+   "Kimin malı, hangi mal"
+  ],
+  "ar": [
+   "الزكاة",
+   "من تجب عليه وفيم تجب"
+  ]
+ },
+ "title": {
+  "en": "Whose wealth owes zakat, and which",
+  "tr": "Zekât kimin malına ve hangi mala düşer",
+  "ar": "من تجب عليه الزكاة وفيم تجب"
+ },
+ "lead": {
+  "en": "The four agree that zakat is owed by a free Muslim on a full nisab held a whole year, a fortieth of gold and silver. They part over the wealth of a child or an insane person, over women's jewellery that is worn, over whether gold and silver are added together to reach the nisab, over whether a debt cancels the zakat of money, and over animals kept for work.",
+  "tr": "Dördü zekâtın, tam bir nisaba bir yıl sahip olan hür Müslümana düştüğünde ve altın-gümüşte kırkta bir olduğunda birleşir. Çocuğun ve akıl hastasının malında, kullanılan kadın ziynetinde, nisabı tamamlamak için altınla gümüşün birleştirilip birleştirilmeyeceğinde, borcun paranın zekâtını düşürüp düşürmediğinde ve iş hayvanlarında ayrılırlar.",
+  "ar": "اتفق الأربعة على وجوب الزكاة على المسلم الحر المالك نصابًا حال عليه الحول، وأنها ربع العشر في الذهب والفضة؛ واختلفوا في مال الصبي والمجنون، وفي الحلي المباح، وفي ضم الذهب إلى الفضة، وفي منع الدين زكاة النقد، وفي الإبل والبقر العوامل."
+ },
+ "questions": [
+  {
+   "id": "child",
+   "text": {
+    "en": "Does the wealth of a child or an insane person owe zakat?",
+    "tr": "Çocuğun ya da akıl hastasının malına zekât düşer mi?",
+    "ar": "هل تجب الزكاة في مال الصبي والمجنون؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "tirmidhi:641"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 51,
+       "quote": "وليس على صبي ولا مجنون وال مكاتب زكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat is a worship, and they are not addressed by it; the tenth on crops is another matter.",
+      "tr": "Zekât bir ibadettir ve onlar muhatap değildir; mahsulün öşrü ayrı bir konudur.",
+      "ar": "لأنها عبادة وليسا من أهل الخطاب، بخلاف العشر."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 55,
+       "quote": "وفي مائتي درهم شرعي أو عشرين دينارا فأكثر أو مجمع منهما بالجزء: ربع العشر وإن لطفل أو مجنون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Their guardian pays it from their wealth.",
+      "tr": "Velileri onların malından öder.",
+      "ar": "يخرجها الولي من مالهما."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 71,
+       "quote": "شرط وجوب زكاة المال الإسلام والحرية وتلزم المرتد إن أبقينا ملكه دون المكاتب وتجب في مال الصبي والمجنون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Islam and freedom are the conditions — not maturity or sanity.",
+      "tr": "Şartlar İslâm ve hürriyettir — ergenlik ve akıl değil.",
+      "ar": "شرطها الإسلام والحرية لا البلوغ والعقل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 169,
+       "quote": "(وتجب) الزكاة (في مال الصبي والمجنون) وهو قول علي وابن عمر وجابر بن عبد الله وعائشة والحسن بن علي، حكاه عنهم ابن المنذر وكذا رواه مالك في موطئه والشافعي في مسنده عن عمر ورواه الأثرم في سننه عن ابن عباس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The view of ʿAlī, Ibn ʿUmar, Jābir and ʿĀʾisha; the guardian pays it.",
+      "tr": "Ali, İbn Ömer, Câbir ve Âişe'nin görüşü; veli öder.",
+      "ar": "وهو قول علي وابن عمر وجابر وعائشة، ويخرجها الولي."
+     }
+    }
+   }
+  },
+  {
+   "id": "jewellery",
+   "text": {
+    "en": "Does a woman's permitted jewellery, kept for wearing, owe zakat?",
+    "tr": "Kadının takmak için tuttuğu mubah ziyneti zekâta tâbi midir?",
+    "ar": "هل تجب الزكاة في الحلي المباح المعد للاستعمال؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "abudawud:1563"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 56,
+       "quote": "وفي تبر الذهب والفضة وحليهما والآنية منهما الزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Gold and silver owe zakat in any form: ingots, jewellery or vessels.",
+      "tr": "Altın ve gümüş her şekliyle zekâta tâbidir: külçe, ziynet ya da kap.",
+      "ar": "في الذهب والفضة الزكاة تبرًا وحليًا وآنية."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 56,
+       "quote": "ولا زكاة في عين فقط ورثت … ولا مال رقيق ومدين وسكة وصياغة وجودة وحلي وإن تكسر إن لم يتهشم ولم ينو عدم إصلاحه أو كان لرجل أو كراء إلا محرما أو معد لعاقبة أو صداق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Unless it is forbidden, kept against misfortune, kept for a dowry, or meant for trade.",
+      "tr": "Haram, darda kalmak için ya da mehir için saklanan veya ticaret niyetli olan hariç.",
+      "ar": "إلا المحرم والمعد لعاقبة أو صداق أو المنوي به التجارة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 68,
+       "quote": "ويزكى المحرم من حلي وغيره لا المباح في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forbidden jewellery — a vessel, or a man's anklet — does owe it.",
+      "tr": "Haram ziynet — kap ya da erkeğin halhalı — zekâta tâbidir.",
+      "ar": "ويزكى المحرم كالإناء والخلخال للرجل."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 37,
+       "quote": "ولا زكاة في الحلي المباح المعد للاستعمال والعارية ويباح للنساء كل ما جرت العادة بلبسه من الذهب والفضة ويباح للرجال من الفضة الخاتم وحلية السيف والمنطقة ونحوها فأما المعد للكراء أو الادخار والمحرم ففيه الزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is kept for hire or for saving, and what is forbidden, owes it.",
+      "tr": "Kiraya ya da biriktirmeye ayrılan ve haram olan zekâta tâbidir.",
+      "ar": "وما أُعد للكراء أو الادخار والمحرم ففيه الزكاة."
+     }
+    }
+   }
+  },
+  {
+   "id": "gold_silver",
+   "text": {
+    "en": "Are gold and silver added together to reach the nisab?",
+    "tr": "Nisabı tamamlamak için altın ile gümüş birleştirilir mi?",
+    "ar": "هل يضم الذهب إلى الفضة في تكميل النصاب؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 57,
+       "quote": "وكذلك يضم الذهب إلى الفضة بالقيمة حتى يتم النصاب عند أبي حنيفة وقال أبو يوسف ومحمد: لا يضم الذهب إلى الفضة بالقيمة ويضم بالأجزاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By value for Abū Ḥanīfa, by proportion for his two companions — added together either way.",
+      "tr": "Ebû Hanîfe'ye göre değerle, iki talebesine göre oranla — her hâlde birleştirilir.",
+      "ar": "بالقيمة عند أبي حنيفة وبالأجزاء عند صاحبيه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 55,
+       "quote": "وفي مائتي درهم شرعي أو عشرين دينارا فأكثر أو مجمع منهما بالجزء: ربع العشر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By proportion: a hundred dirhams and ten dinars make a nisab.",
+      "tr": "Oranla: yüz dirhem ile on dinar bir nisab eder.",
+      "ar": "بالجزء: مائة درهم وعشرة دنانير نصاب."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 3,
+       "page": 268,
+       "quote": "ولا يكمل أحد النقدين بالآخر ويكمل كل نوع من جنس بآخر منه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two kinds; only sorts of one kind are added to each other.",
+      "tr": "İki ayrı cinstir; yalnız bir cinsin türleri birbirine katılır.",
+      "ar": "جنسان، وإنما يكمل النوع بالنوع من جنس واحد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 233,
+       "quote": "(ويضم أحد النقدين إلى الآخر في تكميل النصاب ويخرج عنه) لأن مقاصدهما وزكاتهما متفقة، فهما كنوعي الجنس الواحد، ولا فرق بين حاضر ودين. (ويكون الضم بالأجزاء) كالنصف والربع، و (لا) يكون الضم (بالقيمة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By proportion, not by value.",
+      "tr": "Değerle değil, oranla.",
+      "ar": "بالأجزاء لا بالقيمة."
+     }
+    }
+   }
+  },
+  {
+   "id": "debt",
+   "text": {
+    "en": "Does a debt that eats up one's money cancel the zakat on it?",
+    "tr": "Parayı götürecek kadar borç onun zekâtını düşürür mü?",
+    "ar": "هل يمنع الدين المستغرق زكاة النقد؟"
+   },
+   "answers": [
+    {
+     "id": "cancels",
+     "label": {
+      "en": "yes, it cancels it",
+      "tr": "evet, düşürür",
+      "ar": "نعم، يمنعها"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [
+    "nisab"
+   ],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "cancels",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 51,
+       "quote": "ومن كان عليه دين يحيط فلا زكاة عليه وإن كان ماله أكثر من الدين زكى الفاضل إذا بلغ نصابا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is left over the debt owes zakat if it is a nisab.",
+      "tr": "Borçtan artan, nisaba ulaşırsa zekâta tâbidir.",
+      "ar": "ويزكي الفاضل عن الدين إذا بلغ نصابًا."
+     }
+    },
+    "maliki": {
+     "answer": "cancels",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 58,
+       "quote": "ولا تسقط زكاة حرث ومعدن وماشية: بدين أو فقد أو أسر وإن ساوى ما بيده إلا زكاة فطر عن عبد عليه مثله بخلاف العين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For money only: crops, mines and livestock still owe theirs.",
+      "tr": "Yalnız parada: mahsul, maden ve hayvan zekâtı düşmez.",
+      "ar": "في العين فقط، ولا تسقط زكاة الحرث والمعدن والماشية."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 72,
+       "quote": "ولا يمنع الدين وجوبها في أظهر الأقوال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On the stronger of the three opinions.",
+      "tr": "Üç görüşün en kuvvetlisine göre.",
+      "ar": "في أظهر الأقوال الثلاثة."
+     }
+    },
+    "hanbali": {
+     "answer": "cancels",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 38,
+       "quote": "ومن كان عليه دين يستغرق النصاب الذي معه أو ينقصه فلا زكاة فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whether it takes all the nisab or brings it below the nisab.",
+      "tr": "Nisabın tamamını götürsün ya da onu nisabın altına düşürsün.",
+      "ar": "سواء استغرق النصاب أو نقصه."
+     }
+    }
+   }
+  },
+  {
+   "id": "working_animals",
+   "text": {
+    "en": "Do camels and cattle kept for work owe zakat?",
+    "tr": "İşte kullanılan deve ve sığırlar zekâta tâbi midir?",
+    "ar": "هل تجب الزكاة في الإبل والبقر العوامل؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "abudawud:1572"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 55,
+       "quote": "وليس في العوامل والعلوفة صدقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor in those fed by their owner; only grazing livestock owes it.",
+      "tr": "Sahibinin beslediklerinde de yok; yalnız otlayan hayvan zekâta tâbidir.",
+      "ar": "ولا في العلوفة، وإنما تجب في السائمة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 53,
+       "quote": "تجب زكاة نصاب النعم بملك وحول كملا وإن معلوفة وعاملة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Even fed by their owner, and even working.",
+      "tr": "Sahibince beslense de, çalıştırılsa da.",
+      "ar": "وإن كانت معلوفة وعاملة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 66,
+       "quote": "ولو سامت بنفسها أو اعتلفت السائمة أو كانت عوامل في حرث ونضح ونحوه فلا زكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Working in ploughing or drawing water takes them out of zakat.",
+      "tr": "Çift sürmede ya da su çekmede çalışmak onları zekâttan çıkarır.",
+      "ar": "العوامل في الحرث والنضح لا زكاة فيها."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 183,
+       "quote": "(ولا تجب) الزكاة (في العوامل أكثر السنة، ولو لإجارة ولو كانت سائمة نصا كالإبل التي تكرى)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If they work most of the year, even when they graze — Aḥmad stated it.",
+      "tr": "Yılın çoğunda çalışıyorlarsa, otlasalar bile — Ahmed nassen söyler.",
+      "ar": "إذا عملت أكثر السنة ولو كانت سائمة، نصًّا."
+     }
+    }
+   }
+  }
+ ]
+}

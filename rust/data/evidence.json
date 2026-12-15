@@ -446,5 +446,89 @@
    "en": "I would owe days of Ramadan and could not make them up except in Shaʿbān.",
    "tr": "Ramazandan üzerimde oruç borcu olurdu da onu ancak Şâban'da kaza edebilirdim."
   }
+ },
+ {
+  "id": "quran:9:60",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Tawba 9:60",
+   "tr": "Kur'ân, Tevbe 9:60",
+   "ar": "التوبة ٩: ٦٠"
+  },
+  "ar": "إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِينَ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ",
+  "text": {
+   "en": "Alms are only for the poor, the needy, those who collect them, those whose hearts are to be won, freeing slaves, debtors, the cause of God and the wayfarer.",
+   "tr": "Sadakalar ancak fakirler, düşkünler, onları toplayan görevliler, kalpleri ısındırılacak olanlar, köleler, borçlular, Allah yolunda olanlar ve yolda kalmışlar içindir."
+  }
+ },
+ {
+  "id": "bukhari:1503",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Bukhari 1503 (Ibn ʿUmar)",
+   "tr": "Buhârî, 1503 (İbn Ömer)",
+   "ar": "صحيح البخاري ١٥٠٣ (ابن عمر)"
+  },
+  "ar": "فَرَضَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ زَكَاةَ الْفِطْرِ صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ شَعِيرٍ عَلَى الْعَبْدِ وَالْحُرِّ وَالذَّكَرِ وَالْأُنْثَى وَالصَّغِيرِ وَالْكَبِيرِ مِنَ الْمُسْلِمِينَ",
+  "text": {
+   "en": "The Messenger of God ﷺ made the alms of the Fiṭr a ṣāʿ of dates or a ṣāʿ of barley, due for slave and free, male and female, young and old among the Muslims.",
+   "tr": "Resûlullah ﷺ fıtır sadakasını Müslümanlardan köle ve hür, erkek ve kadın, küçük ve büyük herkes için bir sâ' hurma ya da bir sâ' arpa olarak farz kıldı."
+  }
+ },
+ {
+  "id": "abudawud:1563",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 1563 (the two bracelets)",
+   "tr": "Ebû Dâvûd, 1563 (iki bilezik)",
+   "ar": "سنن أبي داود ١٥٦٣ (المسكتان)"
+  },
+  "ar": "أَتُعْطِينَ زَكَاةَ هَذَا؟",
+  "text": {
+   "en": "To a woman whose daughter wore two heavy gold bracelets: \"Do you pay the zakat on these?\"",
+   "tr": "Kızının kolunda iki kalın altın bilezik bulunan kadına: \"Bunun zekâtını veriyor musun?\""
+  }
+ },
+ {
+  "id": "abudawud:1572",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 1572 (ʿAli)",
+   "tr": "Ebû Dâvûd, 1572 (Ali)",
+   "ar": "سنن أبي داود ١٥٧٢ (علي)"
+  },
+  "ar": "وَلَيْسَ عَلَى الْعَوَامِلِ شَيْءٌ",
+  "text": {
+   "en": "Nothing is due on working animals.",
+   "tr": "İş hayvanlarında bir şey yoktur."
+  }
+ },
+ {
+  "id": "abudawud:1599",
+  "kind": "hadith",
+  "ref": {
+   "en": "Abu Dawud 1599 (Muʿadh)",
+   "tr": "Ebû Dâvûd, 1599 (Muâz)",
+   "ar": "سنن أبي داود ١٥٩٩ (معاذ)"
+  },
+  "ar": "خُذِ الْحَبَّ مِنَ الْحَبِّ، وَالشَّاةَ مِنَ الْغَنَمِ، وَالْبَعِيرَ مِنَ الْإِبِلِ، وَالْبَقَرَ مِنَ الْبَقَرِ",
+  "text": {
+   "en": "Take grain from grain, a sheep from the flock, a camel from the camels and a cow from the cattle.",
+   "tr": "Tahıldan tahıl, koyundan koyun, deveden deve, sığırdan sığır al."
+  }
+ },
+ {
+  "id": "tirmidhi:641",
+  "kind": "hadith",
+  "ref": {
+   "en": "al-Tirmidhi 641",
+   "tr": "Tirmizî, 641",
+   "ar": "سنن الترمذي ٦٤١"
+  },
+  "ar": "أَلَا مَنْ وَلِيَ يَتِيمًا لَهُ مَالٌ فَلْيَتَّجِرْ فِيهِ، وَلَا يَتْرُكْهُ حَتَّى تَأْكُلَهُ الصَّدَقَةُ",
+  "text": {
+   "en": "Whoever is guardian of an orphan who has wealth, let him trade with it and not leave it for zakat to eat up.",
+   "tr": "Malı olan bir yetimin velisi o malla ticaret yapsın, onu zekât yiyip bitirsin diye bırakmasın."
+  }
  }
 ]
