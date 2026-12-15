@@ -313,5 +313,8 @@
  "Making it again replaces it, so after moving fiqhboard or changing how it is installed, create it once more.": "إنشاؤه مرة أخرى يستبدل القديم؛ فبعد نقل fiqhboard أو تغيير طريقة تثبيته أنشئه مرة أخرى.",
  "The shortcut could not be created.": "تعذّر إنشاء الاختصار.",
  "It starts {how}:": "يشغّل: {how}",
- "fiqhboard now has a shortcut, with its own icon:": "صار لـ fiqhboard اختصار بأيقونته:"
+ "fiqhboard now has a shortcut, with its own icon:": "صار لـ fiqhboard اختصار بأيقونته:",
+ "Four schools": "المذاهب الأربعة",
+ "One person": "شخص واحد",
+ "His students": "تلاميذه"
 }

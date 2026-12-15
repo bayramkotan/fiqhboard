@@ -209,7 +209,7 @@ class ScholarsPage(QWidget):
         self.setObjectName("Page")
         self.data, self.lang = data, lang
         self.s = data.scholars
-        self.mode = "chains"
+        self.mode = "schools"                            # the simplest drawing first; the others stay a click away
         self.selected: str | None = "shafii" if self.s and "shafii" in self.s.people else None
         self.school = "all"
         self.items: dict[str, PersonItem] = {}
@@ -268,7 +268,7 @@ class ScholarsPage(QWidget):
 
         controls = QHBoxLayout()
         controls.setSpacing(10)
-        views = Segments([("chains", t("Chains")), ("timeline", t("Timeline")), ("map", t("Map")),
+        views = Segments([("schools", t("Four schools")), ("person", t("One person")), ("chains", t("Chains")), ("timeline", t("Timeline")), ("map", t("Map")),
                           ("lineage", t("Lineage"))], self.mode)
         views.changed.connect(self._mode)
         self.views = views
@@ -373,7 +373,8 @@ class ScholarsPage(QWidget):
         self.items = {}
         tk = theme.current()
         self.scene.setBackgroundBrush(QBrush(QColor(tk.window)))
-        {"chains": self._chains, "timeline": self._timeline, "map": self._map, "lineage": self._lineage}[self.mode]()
+        {"schools": self._schools, "person": self._one_person, "chains": self._chains, "timeline": self._timeline,
+         "map": self._map, "lineage": self._lineage}[self.mode]()
         self.scene.setSceneRect(self.scene.itemsBoundingRect().adjusted(-30, -30, 30, 30))
         if keep_view and transform is not None:
             self.view.setTransform(transform)
@@ -409,6 +410,111 @@ class ScholarsPage(QWidget):
         item.setPos(x - (r.width() / 2 if center else 0), y)
         self.scene.addItem(item)
         return item
+
+    # ---- 0a. the four schools, each one line of learning from the Prophet ﷺ to its imam, and his students
+    def _schools(self) -> None:
+        tk = theme.current()
+        s, lang = self.s, self.lang
+        prophet = next((pid for pid, p in s.people.items() if p["generation"] == "prophet"), None)
+        founders = []
+        for sc in self.data.schools:
+            f = next((pid for pid, p in s.people.items() if p.get("school") == sc["id"] and p.get("role") == "founder"), None)
+            if f:
+                founders.append((sc, f))
+        if not prophet or not founders:
+            return
+        kind = {(link["from"], link["to"]): link["kind"] for link in s.links}
+        col_w, gap, step, small = NODE_W, 70, ROW_STEP, 62
+        total = len(founders) * col_w + (len(founders) - 1) * gap
+        order = list(reversed(founders)) if lang == "ar" else founders
+        top = self._person(prophet, (total - col_w) / 2, 0)
+        p_bottom = QPointF(top.x() + col_w / 2, NODE_H)
+        head_y, first_y = NODE_H + 46, NODE_H + 96
+        for c, (sc, founder) in enumerate(order):
+            x = c * (col_w + gap)
+            cx = x + col_w / 2
+            self._text(pick(sc["name"], lang), cx, head_y, mono(10.5, True), tk.ink, center=True)
+            line = s.teaching_chain(prophet, founder)[1:]
+            prev_pt = p_bottom
+            prev_id = prophet
+            y = first_y
+            for pid in line:
+                self._person(pid, x, y)
+                end = QPointF(cx, y)
+                if prev_id == prophet:                       # from the Prophet ﷺ to the column's name, then down
+                    arc = QPainterPath(prev_pt)
+                    mid = (prev_pt.y() + head_y) / 2
+                    arc.cubicTo(QPointF(prev_pt.x(), mid), QPointF(cx, mid - 6), QPointF(cx, head_y - 4))
+                    arc_item = QGraphicsPathItem(arc)
+                    arc_item.setPen(kind_pen(kind.get((prev_id, pid), "suhba"), True, False))
+                    self.scene.addItem(arc_item)
+                    prev_pt = QPointF(cx, head_y + 20)
+                path = QPainterPath(prev_pt)
+                path.lineTo(end)
+                item = QGraphicsPathItem(path)
+                item.setPen(kind_pen(kind.get((prev_id, pid), "studied"), True, False))
+                self.scene.addItem(item)
+                self._arrow(end, path.angleAtPercent(1), True, False)
+                prev_pt, prev_id = QPointF(cx, y + NODE_H), pid
+                y += step
+            students = [link["to"] for link in s.students(founder) if link["to"] in s.people]
+            if students:
+                self._text(t("His students"), cx, y - 18, mono(8.5), tk.muted, center=True)
+                sy = y + 8
+                for pid in students:
+                    self._person(pid, x + 10, sy, w=col_w - 20, h=50)
+                    sy += small
+                spine = QPainterPath(QPointF(x + 4, y + 8))     # a gilt rule binding the students to their imam
+                spine.lineTo(QPointF(x + 4, sy - small + 50))
+                self.scene.addPath(spine, QPen(QColor(tk.gold), 2))
+                stem = QPainterPath(prev_pt)
+                stem.lineTo(QPointF(cx, y - 24))
+                st = QGraphicsPathItem(stem)
+                st.setPen(QPen(QColor(tk.gold), 1.4, Qt.PenStyle.DashLine))
+                self.scene.addItem(st)
+
+    # ---- 0b. one person: only the chains that run through the person chosen
+    def _one_person(self) -> None:
+        tk = theme.current()
+        s, lang = self.s, self.lang
+        if not self.selected or self.selected not in s.people:
+            self.selected = "shafii" if "shafii" in s.people else next(iter(s.people))
+        focus, lit, _ = self.focus()
+        rows = [(gen, [pid for pid in people if pid in focus]) for gen, people in s.layers().items()]
+        rows = [(gen, people) for gen, people in rows if people]
+        width = max(len(p) for _, p in rows) * (NODE_W + NODE_GAP)
+        pos, y = {}, 0.0
+        for gen, people in rows:
+            g = s.generations.get(gen, {})
+            row_w = len(people) * (NODE_W + NODE_GAP)
+            x0 = (width - row_w) / 2
+            self._text(pick(g.get("name", {}), lang), -LABEL_W if lang != "ar" else width + 30, y + 18, mono(9, True), tk.muted)
+            for i, pid in enumerate(people):
+                x = x0 + i * (NODE_W + NODE_GAP)
+                if lang == "ar":
+                    x = width - x - NODE_W
+                pos[pid] = (x, y)
+                self._person(pid, x, y)
+            y += ROW_STEP + 26
+        for i, link in enumerate(s.links):
+            if i not in lit:
+                continue
+            a, b = link["from"], link["to"]
+            if a not in pos or b not in pos:
+                continue
+            (ax, ay), (bx, by) = pos[a], pos[b]
+            start, end = QPointF(ax + NODE_W / 2, ay + NODE_H), QPointF(bx + NODE_W / 2, by)
+            path = QPainterPath(start)
+            if by > ay:
+                mid = (start.y() + end.y()) / 2
+                path.cubicTo(QPointF(start.x(), mid), QPointF(end.x(), mid), end)
+            else:
+                end = QPointF(bx + NODE_W / 2, by + NODE_H)
+                path.cubicTo(QPointF(start.x(), start.y() + 40), QPointF(end.x(), end.y() + 40), end)
+            item = QGraphicsPathItem(path)
+            item.setPen(kind_pen(link["kind"], True, False))
+            self.scene.addItem(item)
+            self._arrow(end, path.angleAtPercent(1), True, False)
 
     # ---- 1. the chains, generation under generation
     def _chains(self) -> None:

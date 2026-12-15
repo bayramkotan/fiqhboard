@@ -120,6 +120,24 @@ class Scholars:
                         todo.append(link["to"])
         return []
 
+    def teaching_chain(self, a: str, b: str) -> list[str]:
+        """The shortest line from A down to B through companionship and study alone (no mere narration);
+        the plain shortest line when study alone does not reach."""
+        prev, todo = {a: None}, deque([a])
+        while todo:
+            cur = todo.popleft()
+            if cur == b:
+                path = []
+                while cur:
+                    path.append(cur)
+                    cur = prev[cur]
+                return path[::-1]
+            for link in self.links:
+                if link["from"] == cur and link["kind"] in ("suhba", "studied") and link["to"] not in prev:
+                    prev[link["to"]] = cur
+                    todo.append(link["to"])
+        return self.chain(a, b)
+
     def by_generation(self) -> dict[str, list[str]]:
         out = {g: [] for g in GENERATIONS}
         for pid, p in self.people.items():

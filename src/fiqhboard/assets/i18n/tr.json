@@ -313,5 +313,8 @@
  "Making it again replaces it, so after moving fiqhboard or changing how it is installed, create it once more.": "Yeniden oluşturmak eskisinin yerine geçer; fiqhboard'u taşıdıktan ya da kurulma biçimini değiştirdikten sonra bir kez daha oluşturun.",
  "The shortcut could not be created.": "Kısayol oluşturulamadı.",
  "It starts {how}:": "Başlattığı: {how}",
- "fiqhboard now has a shortcut, with its own icon:": "fiqhboard'un artık kendi simgesiyle bir kısayolu var:"
+ "fiqhboard now has a shortcut, with its own icon:": "fiqhboard'un artık kendi simgesiyle bir kısayolu var:",
+ "Four schools": "Dört mezhep",
+ "One person": "Tek kişi",
+ "His students": "Talebeleri"
 }

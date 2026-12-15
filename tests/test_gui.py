@@ -129,7 +129,7 @@ def test_glossary_tree_drawer_and_diagram_export(app, window, tmp_path):
 def test_scholars_page_draws_every_view(app, window, tmp_path):
     window.show_page("scholars")
     page = window.scholars
-    for mode in ("chains", "timeline", "map", "lineage"):
+    for mode in ("schools", "person", "chains", "timeline", "map", "lineage"):
         page._mode(mode)
         assert page.scene.items()
     page.select("abu_hanifa")

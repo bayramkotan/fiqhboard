@@ -397,3 +397,11 @@ def test_desktop_shortcut_writes_entries_with_the_icon(tmp_path, monkeypatch):
         icon = next(line.split("=", 1)[1] for line in text.splitlines() if line.startswith("Icon="))
         assert Path(icon).is_file()
         assert path.stat().st_mode & 0o111
+
+
+def test_teaching_chain_prefers_study_to_narration():
+    from fiqhboard.core.data import load
+
+    s = load().scholars
+    assert s.teaching_chain("prophet", "abu_hanifa") == ["prophet", "ibn_masud", "alqama", "nakhai", "hammad", "abu_hanifa"]
+    assert s.teaching_chain("prophet", "shafii")[-2:] == ["malik", "shafii"]
