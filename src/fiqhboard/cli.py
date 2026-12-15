@@ -16,6 +16,7 @@ The window and the command line give the same answer, both from fiqhboard.core:
     fqb db build -o fiqhboard.db            the data as one SQLite file with a full-text index
     fqb doctor · fqb update                 every installed copy, and bringing each up to date where it is
     fqb shortcut                            fiqhboard on the desktop and in the applications menu, with its icon
+    fqb data [update]                       the data downloaded from fiqhboard-data, and bringing it up to date
     fqb config [KEY [VALUE]]                the settings the window uses
 """
 
@@ -98,6 +99,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("name", nargs="*", help="a person (any part of the name, in any language); none: everyone")
     p.add_argument("--chain", metavar="OTHER", help="the line of teaching between NAME and OTHER")
     lang_and_json(p)
+    p = sub.add_parser("data", help="the data downloaded from fiqhboard-data: where it is, and update it now")
+    p.add_argument("action", nargs="?", choices=("status", "update", "manifest"), default="status")
+    p.add_argument("folder", nargs="?", help="manifest: the fiqhboard-data folder to write manifest.json into")
+    p.add_argument("--force", action="store_true", help="download every file again")
+    p.add_argument("--check", action="store_true", help="manifest: only say whether manifest.json is up to date")
     p = sub.add_parser("shortcut", help="put fiqhboard on the desktop and in the applications menu, with its icon")
     p.add_argument("--no-desktop", action="store_true", help="only the applications menu")
     p.add_argument("--no-menu", action="store_true", help="only the desktop")
@@ -464,6 +470,53 @@ def cmd_schools(args) -> int:
         for row, text in zip(data.usul["rows"], labels):
             print(f"{text:<{w}}" + "".join(f"{marks[row['positions'][s]['use']]:^{c}}" for s in SCHOOL_IDS))
         print("\nThe notes of each cell: fqb schools --usul --json")
+    return 0
+
+
+def cmd_data(args) -> int:
+    from fiqhboard.core import data as core_data
+    from fiqhboard.core import sync
+
+    if args.action == "manifest":
+        import json as _json
+        from pathlib import Path as _Path
+
+        root = _Path(args.folder or ".").expanduser()
+        made = sync.build_manifest(root, sync.REQUIRES)
+        path = root / sync.MANIFEST
+        try:
+            old = _json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            old = {}
+        same = old.get("files") == made["files"] and old.get("requires") == made["requires"]
+        if args.check:
+            print("manifest.json is up to date" if same else "manifest.json is out of date: run fqb data manifest")
+            return 0 if same else 1
+        if not same:
+            path.write_text(_json.dumps(made, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"{path}: {len(made['files'])} files" + ("" if not same else " (unchanged)"))
+        return 0
+    if args.action == "update":
+        def step(done, total):
+            print(f"\r  {done}/{total} files", end="", flush=True)
+
+        result = sync.update(force=args.force, progress=step)
+        print("\r", end="")
+        text = {"updated": f"updated: {result.changed} file(s) from {result.source} (built {result.built})",
+                "current": f"up to date (built {result.built}, from {result.source})",
+                }.get(result.status, f"{result.status}: {result.message}")
+        print(text)
+        return 0 if result.status in ("updated", "current") else 1
+    st = sync.state()
+    print(f"in use      {core_data.data_folder()}")
+    print(f"downloaded  {sync.folder()}" + ("" if sync.usable() else "  (not yet)"))
+    print(f"bundled     {core_data.DATA_DIR}")
+    if st.get("built"):
+        print(f"built       {st['built']}  from {st.get('source')}")
+    if st.get("checked"):
+        import time as _time
+        print(f"checked     {_time.strftime('%Y-%m-%d %H:%M', _time.localtime(float(st['checked'])))}")
+    print("sources     " + "  ".join(sync.remotes()))
     return 0
 
 
@@ -835,7 +888,7 @@ def cmd_update(args) -> int:
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
             "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats, "schools": cmd_schools, "scholar": cmd_scholar,
             "export": cmd_export, "bookmark": cmd_bookmark, "diagram": cmd_diagram, "db": cmd_db,
-            "doctor": cmd_doctor, "update": cmd_update, "shortcut": cmd_shortcut}
+            "doctor": cmd_doctor, "update": cmd_update, "shortcut": cmd_shortcut, "data": cmd_data}
 
 
 def main(argv=None) -> int:

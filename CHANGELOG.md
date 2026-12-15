@@ -2,8 +2,11 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
-## [Unreleased]
+## [0.0.7] — 2026-12-15
 
+- **The data comes from the network, as in isnady**: every copy of fiqhboard downloads fiqhboard-data into its own data folder — from the Kotan Tech mirror on GitHub, else from fiqhboard.com/data — and reads it from there. Once a day at start, quietly, or *File → Download the newest data*, or `fqb data update`; `fqb data` says which data is in use. Only the files whose checksum changed are fetched (manifest.json, written with `fqb data manifest`), and the new set must pass the validator before it replaces the old one; without the network the bundled data is read, so the window always opens. New topics now reach every reader without a new version.
+- **Fifteen interface languages, as in isnady**: English, Turkish, Arabic, Persian, Urdu, German, French, Spanish, Portuguese, Russian, Indonesian, Malay, Azerbaijani, Uzbek and Bengali; Persian and Urdu, like Arabic, turn the window right to left, and *System* picks the computer's language when fiqhboard has it. The content stays in English, Turkish and Arabic.
+- **One line in Actions for each version**: code scanning is a job of the release run, no longer a workflow of its own; every run is titled with the version's commit (`v0.0.7: …`), the same on bayramkotan and the Kotan Tech mirror, which builds the same files and publishes nowhere.
 - **Desktop shortcut**: *File → Create desktop shortcut…* (or `fqb shortcut [--no-desktop] [--no-menu]`) puts fiqhboard on the desktop and in the applications menu with its own icon, starting it the way it is installed here — the AppImage, the Windows or macOS application, or the `fiqhboard-gui` command of a pip install. The desktop folder is asked of the system (Masaüstü on a Turkish Linux, OneDrive on Windows); the icon now ships inside the package.
 - **npm from the release workflow**: npm is published by npm's trusted publishing after PyPI, as in isnady — no token, no login, no browser approval; only from bayramkotan, never from the Kotan Tech mirror.
 - **Two simpler drawings on the Scholars page**, first in the row: *Four schools* — one line of learning from the Prophet ﷺ to each imam, through companionship and study alone, with his students under him — and *One person* — only the chains that run through the person chosen. The other four drawings stay as they were.

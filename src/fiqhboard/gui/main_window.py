@@ -5,7 +5,9 @@ Pages: Home · Topics (the matrix and its drawer) · Diagrams · Schools · Glos
 History: every page and row visited, Alt+← and Alt+→ (the arrows in the sidebar).
 """
 
-from PySide6.QtCore import QSize, Qt, QTimer, QUrl
+import os
+
+from PySide6.QtCore import QSize, Qt, QThread, QTimer, QUrl, Signal
 from PySide6.QtGui import QAction, QActionGroup, QDesktopServices, QGuiApplication, QKeySequence, QShortcut
 from PySide6.QtWidgets import (
     QApplication,
@@ -26,7 +28,7 @@ from PySide6.QtWidgets import (
 )
 
 from fiqhboard import APP_NAME, __version__, config
-from fiqhboard.core import bookmarks, i18n, stats
+from fiqhboard.core import bookmarks, i18n, stats, sync
 from fiqhboard.core import data as core_data
 from fiqhboard.core.data import pick
 from fiqhboard.core.i18n import N_, t
@@ -58,6 +60,23 @@ def apply_interface_language(app: QApplication) -> str:
     i18n.set_language(code)
     app.setLayoutDirection(Qt.LayoutDirection.RightToLeft if i18n.rtl(code) else Qt.LayoutDirection.LeftToRight)
     return code
+
+
+class DataSync(QThread):
+    """core.sync.update() off the window's thread: the data from fiqhboard-data, downloaded into the data folder."""
+
+    finished_with = Signal(object)
+
+    def __init__(self, parent, force: bool = False) -> None:
+        super().__init__(parent)
+        self.force = force
+
+    def run(self) -> None:
+        try:
+            result = sync.update(force=self.force)
+        except Exception as error:      # noqa: BLE001 — a failed download must never take the window down
+            result = sync.Result("error", message=str(error))
+        self.finished_with.emit(result)
 
 
 class MainWindow(QMainWindow):
@@ -124,9 +143,11 @@ class MainWindow(QMainWindow):
         rbox.addWidget(self.stack, 1)
         row.addWidget(right, 1)
         self.setCentralWidget(root)
-        if self.data.folder != str(core_data.DATA_DIR):
+        if config.get("data.folder"):
             self.statusBar().showMessage(t("Reading the data in {folder}", folder=self.data.folder))
             return
+        if not os.environ.get("FIQHBOARD_NO_SYNC") and sync.due():
+            QTimer.singleShot(1500, self.sync_data)      # once a day, as in isnady: the newest data, quietly
         totals = stats.totals(self.data)
         self.statusBar().showMessage(t("{n} questions in {topics} topics · {checked} of {positions} positions "
                                        "checked against the text", n=totals["questions"], topics=totals["topics"],
@@ -434,6 +455,10 @@ class MainWindow(QMainWindow):
         bundled.triggered.connect(lambda: self.use_data_folder(""))
         bundled.setEnabled(bool(config.get("data.folder")))
         file_menu.addAction(bundled)
+        update_data = QAction(t("Download the newest data"), self)
+        update_data.setToolTip(t("Bring the data up to date from fiqhboard-data (kotan-tech on GitHub, or fiqhboard.com)"))
+        update_data.triggered.connect(lambda: self.sync_data(manual=True))
+        file_menu.addAction(update_data)
         file_menu.addSeparator()
         shortcut_action = QAction(t("Create desktop shortcut…"), self)
         shortcut_action.setToolTip(t("Put fiqhboard on the desktop and in the applications menu, with its icon"))
@@ -610,6 +635,31 @@ class MainWindow(QMainWindow):
             return
         self.history, self.position, self.state = [], -1, ("home",)
         self.rebuild()
+
+    def sync_data(self, manual: bool = False) -> None:
+        """Download the newest data in a thread; when it arrives, the window reads it at once."""
+        if getattr(self, "_sync", None) and self._sync.isRunning():
+            return
+        if manual:
+            self.statusBar().showMessage(t("Downloading the newest data…"))
+        self._sync = DataSync(self, force=False)
+        self._sync.finished_with.connect(lambda result: self._data_synced(result, manual))
+        self._sync.start()
+
+    def _data_synced(self, result, manual: bool) -> None:
+        if result.status == "updated" and not config.get("data.folder"):
+            try:
+                self.data = core_data.load()
+            except core_data.DataError:
+                return
+            self.rebuild()
+            self.statusBar().showMessage(t("The data was brought up to date: {n} file(s), built {built}",
+                                           n=result.changed, built=(result.built or "")[:10]), 12000)
+        elif manual:
+            text = {"current": t("The data is up to date (built {built})", built=(result.built or "")[:10]),
+                    "offline": t("The data could not be reached; the copy in use is kept"),
+                    "newer-app": t("The newest data needs a newer fiqhboard; the copy in use is kept")}
+            self.statusBar().showMessage(text.get(result.status, result.message), 12000)
 
     def preferences(self, tab: int = 0) -> None:
         from fiqhboard.gui.preferences import PreferencesDialog

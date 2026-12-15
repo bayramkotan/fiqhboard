@@ -405,3 +405,32 @@ def test_teaching_chain_prefers_study_to_narration():
     s = load().scholars
     assert s.teaching_chain("prophet", "abu_hanifa") == ["prophet", "ibn_masud", "alqama", "nakhai", "hammad", "abu_hanifa"]
     assert s.teaching_chain("prophet", "shafii")[-2:] == ["malik", "shafii"]
+
+
+def test_data_is_downloaded_checked_and_read_from_the_data_folder(tmp_path, monkeypatch):
+    """core.sync as in isnady: a manifest, only changed files fetched, validated before it replaces anything."""
+    import json
+    import shutil
+
+    from fiqhboard.core import data as core_data
+    from fiqhboard.core import sync
+
+    remote = tmp_path / "remote"
+    shutil.copytree(core_data.DATA_DIR, remote)
+    (remote / sync.MANIFEST).write_text(json.dumps(sync.build_manifest(remote, "0.0.1")), encoding="utf-8")
+    monkeypatch.setenv("FIQHBOARD_DATA_URL", remote.as_uri() + "/")
+    first = sync.update()
+    assert first.status == "updated" and first.changed == len(sync.data_files(remote))
+    assert core_data.data_folder() == sync.folder() and core_data.load().topics
+    assert sync.update().status == "current"
+    works = json.loads((remote / "works.json").read_text(encoding="utf-8"))
+    (remote / "works.json").write_text(json.dumps(works, ensure_ascii=False, indent=2), encoding="utf-8")
+    (remote / sync.MANIFEST).write_text(json.dumps(sync.build_manifest(remote, "0.0.1")), encoding="utf-8")
+    assert sync.update().changed == 1
+    (remote / sync.MANIFEST).write_text(json.dumps(sync.build_manifest(remote, "99.0.0")), encoding="utf-8")
+    assert sync.update().status == "newer-app"
+    broken = sync.build_manifest(remote, "0.0.1")
+    (remote / "catalog.json").write_text("{}", encoding="utf-8")
+    broken["files"]["catalog.json"] = {"sha256": sync.sha256(remote / "catalog.json"), "size": 2}
+    (remote / sync.MANIFEST).write_text(json.dumps(broken), encoding="utf-8")
+    assert sync.update().status == "invalid" and core_data.load().topics      # the good copy is kept

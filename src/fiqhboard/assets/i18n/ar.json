@@ -316,5 +316,12 @@
  "fiqhboard now has a shortcut, with its own icon:": "صار لـ fiqhboard اختصار بأيقونته:",
  "Four schools": "المذاهب الأربعة",
  "One person": "شخص واحد",
- "His students": "تلاميذه"
+ "His students": "تلاميذه",
+ "Download the newest data": "تنزيل أحدث البيانات",
+ "Bring the data up to date from fiqhboard-data (kotan-tech on GitHub, or fiqhboard.com)": "تحديث البيانات من fiqhboard-data (kotan-tech على GitHub أو fiqhboard.com)",
+ "Downloading the newest data…": "جارٍ تنزيل أحدث البيانات…",
+ "The data was brought up to date: {n} file(s), built {built}": "حُدّثت البيانات: {n} ملف، بناء {built}",
+ "The data is up to date (built {built})": "البيانات محدّثة (بناء {built})",
+ "The data could not be reached; the copy in use is kept": "تعذّر الوصول إلى البيانات؛ أُبقيت النسخة المستعملة",
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "أحدث البيانات تحتاج إصدارًا أحدث من fiqhboard؛ أُبقيت النسخة المستعملة"
 }

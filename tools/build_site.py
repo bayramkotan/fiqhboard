@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from fiqhboard import __version__  # noqa: E402
 from fiqhboard.core import compare  # noqa: E402
-from fiqhboard.core.data import SCHOOL_IDS, cite, load  # noqa: E402
+from fiqhboard.core.data import DATA_DIR, SCHOOL_IDS, cite, load  # noqa: E402
 
 SHOTS = ["matrix-light.png", "matrix-arabic.png", "matrix-dark.png", "diagram.png", "schools.png", "glossary.png",
          "search.png", "usul-turkish.png"]
@@ -86,6 +86,15 @@ def main() -> None:
     (OUT / "data").mkdir(exist_ok=True)
     payload = json.dumps(export(data), ensure_ascii=False, separators=(",", ":"))
     (OUT / "data" / "fiqhboard.json").write_text(payload, encoding="utf-8")
+    # the application's own data files and their manifest: fiqhboard.com/data/ is the second place every copy of
+    # fiqhboard downloads its data from (core/sync.py), after the kotan-tech mirror of fiqhboard-data
+    from fiqhboard.core import sync
+    for rel in sync.data_files(DATA_DIR):
+        (OUT / "data" / rel).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(DATA_DIR / rel, OUT / "data" / rel)
+    manifest = sync.build_manifest(DATA_DIR, sync.REQUIRES)
+    (OUT / "data" / sync.MANIFEST).write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n",
+                                              encoding="utf-8")
     (OUT / "img").mkdir(exist_ok=True)
     for name in SHOTS:
         shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)

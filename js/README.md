@@ -12,15 +12,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.6-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.7-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.6-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.7-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <a href="https://crates.io/crates/fiqhboard">
-    <img src="https://img.shields.io/badge/crates.io-v0.0.6-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.7-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.6).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface and the content in English, Turkish and Arabic; portable applications for Windows, Linux and macOS — on **pilot data**: five topics of purity, the recitation of the prayer and the prostration of forgetfulness, each cell gives the volume and page of its edition and quotes the passage — 135 of the 136 positions checked against the text, the diagrams still drafts. For learning, not fatwa.
+> **Pre-alpha (0.0.7).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; portable applications for Windows, Linux and macOS — on **pilot data**: eleven topics — purity, the prayer, zakat and fasting — and the prostration of forgetfulness; each cell gives the volume and page of its edition and quotes the passage — 211 of the 212 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -184,7 +184,8 @@ Everything the window shows, the command line shows too — from the same core, 
 | `fqb bookmark add wudu.obligatory niyya --note "…"` | Saved questions: `list`, `add`, `remove`, `note`, `export FILE`, `import FILE` — the window's star |
 | `fqb validate [FOLDER]` | Check a data folder (without one: the data in use); exit code 1 on an error |
 | `fqb db build -o fiqhboard.db` | The data as one SQLite file with a full-text index (`info`, `search`) |
-| `fqb config data.folder ~/fiqhboard-data` | Read the data from another folder (`default` for the bundled data) |
+| `fqb data` · `fqb data update` | Which data is in use, and download the newest from fiqhboard-data (the window does it once a day) |
+| `fqb config data.folder ~/fiqhboard-data` | Read the data from another folder (`default` for the downloaded data) |
 | `fqb config view.ui_language tr` | Show or change a setting (`view.theme`, `view.text_scale`, `view.arabic_scale`, `view.start`, `view.ui_language`, `content.language`, `data.folder`) |
 | `fqb doctor` · `fqb update` | Every installed copy and which command starts which · bring each up to date where it is |
 | `fqb -V` | The version (`-v`, `-V`, `--version`, `version`) |

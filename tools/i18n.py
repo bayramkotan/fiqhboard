@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "fiqhboard"
 I18N = SRC / "assets" / "i18n"
-LANGS = ("tr", "ar")
+LANGS = ("tr", "ar", "fa", "ur", "de", "fr", "es", "pt", "ru", "id", "ms", "az", "uz", "bn")
 CALLS = {"t", "tr", "N_", "n_"}
 
 

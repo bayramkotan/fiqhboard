@@ -119,16 +119,30 @@ def _position(school: str, raw: dict, status: str) -> Position:
 
 
 def data_folder() -> Path:
-    """The data the window and the command line read: the setting data.folder (a fiqhboard-data clone, say),
+    """The data the window and the command line read: the setting data.folder (a fiqhboard-data clone, say);
+    else the data downloaded from fiqhboard-data into the data folder (core.sync, as in isnady);
     else the data bundled with the application."""
     from fiqhboard import config
+    from fiqhboard.core import sync
 
     chosen = config.get("data.folder")
-    return Path(chosen).expanduser() if chosen else DATA_DIR
+    if chosen:
+        return Path(chosen).expanduser()
+    return sync.folder() if sync.usable() else DATA_DIR
 
 
 def load(folder: str | None = None) -> Data:
-    return _load(str(Path(folder).expanduser() if folder else data_folder()))
+    if folder:
+        return _load(str(Path(folder).expanduser()))
+    path = data_folder()
+    try:
+        return _load(str(path))
+    except DataError:
+        from fiqhboard.core import sync
+
+        if path == sync.folder():                       # a downloaded copy that no longer loads: the bundled data
+            return _load(str(DATA_DIR))
+        raise
 
 
 @lru_cache(maxsize=4)

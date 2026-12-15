@@ -10,6 +10,8 @@
 # makes its own GitHub Release with the same files, and publishes nothing.
 # No run-name: a run is titled with the tagged commit's first line, which for a release is "vX.Y.Z: what it brings",
 # the same on bayramkotan and on the mirror (as in isnady and VenvStudio).
+# One run per version (2026-12-15): code scanning is a job of this run (codeql), not a workflow of its own, so the
+# Actions list shows one line for each version and nothing for a plain push.
 name: Release
 
 on:
@@ -156,3 +158,24 @@ jobs:
           else
             npm publish --provenance --access public
           fi
+
+  codeql:
+    # code scanning of the tagged code, in the same run; a finding is reported under Security, it does not stop the release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [python, javascript-typescript, rust, actions]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"

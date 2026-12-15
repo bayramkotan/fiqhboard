@@ -9,7 +9,7 @@ The English text IS the key: a catalog is one JSON file per language in fiqhboar
 {"English text": "translation"}. A text a catalog does not have yet is shown in English, so a half-translated
 language still works (coverage() says how much is done).
 
-Two languages, as in isnady: the interface (this module; menus, pages, buttons) and the content (the questions,
+Two languages, as in isnady (and isnady's fifteen interface languages): the interface (this module; menus, pages, buttons) and the content (the questions,
 answers, notes and definitions of the data, in English, Turkish or Arabic: config "content.language").
 
 What is never translated: the Arabic of the sources, the titles of the works, a school's own terms (farḍ, wājib,
@@ -30,10 +30,22 @@ from pathlib import Path
 I18N_DIR = Path(__file__).resolve().parent.parent / "assets" / "i18n"
 
 # code → (its own name, its English name, written right to left)
-LANGUAGES: dict[str, tuple[str, str, bool]] = {
+LANGUAGES: dict[str, tuple[str, str, bool]] = {          # the interface languages of isnady
     "en": ("English", "English", False),
     "tr": ("Türkçe", "Turkish", False),
     "ar": ("العربية", "Arabic", True),
+    "fa": ("فارسی", "Persian", True),
+    "ur": ("اردو", "Urdu", True),
+    "de": ("Deutsch", "German", False),
+    "fr": ("Français", "French", False),
+    "es": ("Español", "Spanish", False),
+    "pt": ("Português", "Portuguese", False),
+    "ru": ("Русский", "Russian", False),
+    "id": ("Bahasa Indonesia", "Indonesian", False),
+    "ms": ("Bahasa Melayu", "Malay", False),
+    "az": ("Azərbaycanca", "Azerbaijani", False),
+    "uz": ("Oʻzbekcha", "Uzbek", False),
+    "bn": ("বাংলা", "Bengali", False),
 }
 
 _current = "en"

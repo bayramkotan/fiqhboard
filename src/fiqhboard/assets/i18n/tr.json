@@ -316,5 +316,12 @@
  "fiqhboard now has a shortcut, with its own icon:": "fiqhboard'un artık kendi simgesiyle bir kısayolu var:",
  "Four schools": "Dört mezhep",
  "One person": "Tek kişi",
- "His students": "Talebeleri"
+ "His students": "Talebeleri",
+ "Download the newest data": "En yeni veriyi indir",
+ "Bring the data up to date from fiqhboard-data (kotan-tech on GitHub, or fiqhboard.com)": "Veriyi fiqhboard-data'dan güncelle (GitHub'da kotan-tech ya da fiqhboard.com)",
+ "Downloading the newest data…": "En yeni veri indiriliyor…",
+ "The data was brought up to date: {n} file(s), built {built}": "Veri güncellendi: {n} dosya, derleme {built}",
+ "The data is up to date (built {built})": "Veri güncel (derleme {built})",
+ "The data could not be reached; the copy in use is kept": "Veriye ulaşılamadı; kullanılan kopya korunuyor",
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "En yeni veri daha yeni bir fiqhboard istiyor; kullanılan kopya korunuyor"
 }
