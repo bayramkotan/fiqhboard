@@ -2,6 +2,12 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [Unreleased]
+
+- **Hajj**: five questions in a first topic — whether ʿumra is owed, whether a woman needs a husband or a mahram, which of ifrād, tamattuʿ and qirān is best, whether the visiting circuit counts without wuḍūʾ, and whether the walk between al-Ṣafā and al-Marwa is a pillar — every position quoted from the school's own text (al-Qudūrī and al-Hidāya; Mukhtaṣar Khalīl and al-Sharḥ al-Kabīr; al-Minhāj; al-ʿUmda and Kashshāf al-Qināʿ), with al-ʿUmda's other Hanbali view on saʿy. Four verses as evidence.
+- **Scholars in the Rust crate**: `Data::scholars` (people, teaching links, meetings, each with its passage of the Siyar), `teaching_chain`, `chain`, `ancestors`, `find`; `fiqhboard-rs scholar [NAME] [--chain OTHER]`. The mobile app reads them from here.
+- **Scholars page: Export** saves the drawing on screen as a PNG.
+
 ## [0.0.7] — 2026-12-15
 
 - **The data comes from the network, as in isnady**: every copy of fiqhboard downloads fiqhboard-data into its own data folder — from the Kotan Tech mirror on GitHub, else from fiqhboard.com/data — and reads it from there. Once a day at start, quietly, or *File → Download the newest data*, or `fqb data update`; `fqb data` says which data is in use. Only the files whose checksum changed are fetched (manifest.json, written with `fqb data manifest`), and the new set must pass the validator before it replaces the old one; without the network the bundled data is read, so the window always opens. New topics now reach every reader without a new version.

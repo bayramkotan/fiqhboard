@@ -59,3 +59,19 @@ fn a_folder_reads_the_same_and_stays_inside() {
     assert_eq!(d.topics.len(), Data::bundled().unwrap().topics.len());
     assert!(Data::from_dir("/nonexistent-folder").is_err());
 }
+
+#[test]
+fn scholars_read_and_chains_run() {
+    let d = Data::bundled().unwrap();
+    let s = d.scholars.as_ref().expect("scholars.json is in the catalog");
+    assert!(s.people.len() >= 50);
+    for l in &s.links {
+        assert!(s.person(&l.from).is_some() && s.person(&l.to).is_some(), "{} → {}", l.from, l.to);
+    }
+    let line = s.teaching_chain("prophet", "abu_hanifa");
+    assert_eq!(line.first().map(String::as_str), Some("prophet"));
+    assert_eq!(line.last().map(String::as_str), Some("abu_hanifa"));
+    assert!(s.ancestors("abu_hanifa").contains("prophet"));
+    assert_eq!(s.find("hanifa").first().copied(), Some("abu_hanifa"));
+    assert_eq!(fiqhboard::scholars::ce(150), 767);
+}

@@ -15,6 +15,7 @@ USAGE
   fiqhboard-rs search WORDS… [--limit N]      questions, topics, terms, evidence and works
   fiqhboard-rs stats                          how often two schools give the same answer
   fiqhboard-rs schools                        the four imams and the sources of law of each school
+  fiqhboard-rs scholar [NAME] [--chain OTHER] the scholars by generation, one in full, or the line between two
   fiqhboard-rs version                        the version (also -V, --version)
 
 OPTIONS
@@ -33,10 +34,11 @@ struct Args {
     differ: bool,
     limit: usize,
     data: Option<String>,
+    chain: Option<String>,
 }
 
 fn parse(argv: Vec<String>) -> Result<Args, String> {
-    let mut a = Args { words: vec![], lang: "en".into(), json: false, agree: false, differ: false, limit: 30, data: None };
+    let mut a = Args { words: vec![], lang: "en".into(), json: false, agree: false, differ: false, limit: 30, data: None, chain: None };
     let mut it = argv.into_iter();
     while let Some(arg) = it.next() {
         match arg.as_str() {
@@ -54,6 +56,7 @@ fn parse(argv: Vec<String>) -> Result<Args, String> {
                 let v = it.next().ok_or("--limit needs a number")?;
                 a.limit = v.parse().ok().filter(|n| *n > 0).ok_or("--limit: give 1 or more")?;
             }
+            "--chain" => a.chain = Some(it.next().ok_or("--chain needs a name")?),
             "--data" => a.data = Some(it.next().ok_or("--data needs a folder")?),
             "-h" | "--help" => a.words.insert(0, "help".into()),
             "-V" | "-v" | "--version" => a.words.insert(0, "version".into()),
@@ -102,6 +105,7 @@ fn main() -> ExitCode {
         "search" => search(&data, &args),
         "stats" => stats(&data, &args),
         "schools" => schools(&data, &args),
+        "scholar" => scholar(&data, &args),
         other => {
             eprintln!("unknown command {other:?} (see: fiqhboard-rs --help)");
             2
@@ -349,6 +353,77 @@ fn schools(data: &Data, a: &Args) -> u8 {
             }
             println!();
         }
+    }
+    0
+}
+
+fn scholar(data: &Data, a: &Args) -> u8 {
+    let lang = a.lang.as_str();
+    let Some(s) = &data.scholars else {
+        eprintln!("this data has no scholars");
+        return 1;
+    };
+    let one = |words: &str| -> Result<String, u8> {
+        match s.find(words).first() {
+            Some(id) => Ok(id.to_string()),
+            None => {
+                eprintln!("no scholar matches {words:?}");
+                Err(1)
+            }
+        }
+    };
+    let words = a.words[1..].join(" ");
+    if words.is_empty() {
+        let groups = s.by_generation();
+        if a.json {
+            return dump(json!(groups.iter().map(|(g, ps)| json!({"generation": g,
+                "people": ps.iter().map(|p| json!({"id": p.id, "name": s.name(&p.id, lang, true), "died": p.died})).collect::<Vec<_>>()}))
+                .collect::<Vec<_>>()));
+        }
+        for (g, ps) in groups {
+            let title = s.generations.iter().find(|x| x.id == g).map(|x| pick(&x.name, lang)).unwrap_or(g);
+            println!("{title}");
+            for p in ps {
+                let died = p.died.map(|d| format!("  (d. {d} AH / {} CE)", fiqhboard::scholars::ce(d))).unwrap_or_default();
+                println!("  {}{died}", s.name(&p.id, lang, true));
+            }
+            println!();
+        }
+        return 0;
+    }
+    let id = match one(&words) { Ok(id) => id, Err(c) => return c };
+    if let Some(other) = &a.chain {
+        let to = match one(other) { Ok(id) => id, Err(c) => return c };
+        let line = s.teaching_chain(&id, &to);
+        if a.json {
+            return dump(json!(line));
+        }
+        if line.is_empty() {
+            println!("no line of teaching joins them in this data");
+            return 1;
+        }
+        println!("{}", line.iter().map(|p| s.name(p, lang, true)).collect::<Vec<_>>().join("  →  "));
+        return 0;
+    }
+    let p = s.person(&id).unwrap();
+    if a.json {
+        return dump(json!({"person": p, "teachers": s.teachers(&id), "students": s.students(&id), "meetings": s.meetings_of(&id)}));
+    }
+    println!("{}  {}", s.name(&id, lang, true), pick(&p.name, "ar"));
+    if let Some(d) = p.died {
+        println!("  died {d} AH / {} CE", fiqhboard::scholars::ce(d));
+    }
+    if !p.life.is_empty() {
+        println!("  {}", pick(&p.life, lang));
+    }
+    for (title, links, up) in [("teachers", s.teachers(&id), true), ("students", s.students(&id), false)] {
+        if !links.is_empty() {
+            let who: Vec<String> = links.iter().map(|l| s.name(if up { &l.from } else { &l.to }, lang, true)).collect();
+            println!("  {title}: {}", who.join(", "));
+        }
+    }
+    for m in s.meetings_of(&id) {
+        println!("  met: {}", pick(&m.about, lang));
     }
     0
 }

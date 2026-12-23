@@ -1,0 +1,591 @@
+{
+ "id": "hajj.essentials",
+ "path": {
+  "en": [
+   "Hajj",
+   "Duty, form and pillars"
+  ],
+  "tr": [
+   "Hac",
+   "Farziyet, şekil ve rükünler"
+  ],
+  "ar": [
+   "الحج",
+   "الوجوب والأنساك والأركان"
+  ]
+ },
+ "title": {
+  "en": "Hajj and ʿumra: who owes them, which form is best, and what the pilgrimage stands on",
+  "tr": "Hac ve umre: kime düşer, hangi şekil efdaldir, hac neyin üzerine kurulur",
+  "ar": "الحج والعمرة: على من يجبان، وأي الأنساك أفضل، وما أركان الحج"
+ },
+ "lead": {
+  "en": "The four agree that hajj is owed once in a lifetime by the free, adult, sane Muslim who is able, and that standing at ʿArafa and the visiting circuit are its pillars. They part over whether ʿumra is owed as well, whether a woman needs a mahram, which of the three forms is best, whether a circuit done without wuḍūʾ counts, and whether the walk between al-Ṣafā and al-Marwa is a pillar.",
+  "tr": "Dördü haccın, gücü yeten hür, ergen, akıllı Müslümana ömürde bir kez farz olduğunda, Arafat vakfesi ile ziyaret tavafının rükün olduğunda birleşir. Umrenin de borç olup olmadığında, kadının mahrem gerektirip gerektirmediğinde, üç şeklin hangisinin efdal olduğunda, abdestsiz tavafın geçerli olup olmadığında ve Safâ ile Merve arasındaki sa'yin rükün olup olmadığında ayrılırlar.",
+  "ar": "اتفق الأربعة على أن الحج يجب مرة في العمر على المسلم الحر البالغ العاقل المستطيع، وأن الوقوف بعرفة وطواف الزيارة ركنان؛ واختلفوا في وجوب العمرة، وفي اشتراط المحرم للمرأة، وفي أفضل الأنساك، وفي صحة الطواف بلا طهارة، وفي ركنية السعي بين الصفا والمروة."
+ },
+ "questions": [
+  {
+   "id": "umra",
+   "text": {
+    "en": "Is ʿumra owed, once in a lifetime, like hajj?",
+    "tr": "Umre de hac gibi ömürde bir kez borç mudur?",
+    "ar": "هل تجب العمرة مرة في العمر كالحج؟"
+   },
+   "answers": [
+    {
+     "id": "owed",
+     "label": {
+      "en": "yes, it is owed",
+      "tr": "evet, borçtur",
+      "ar": "نعم، تجب"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, it is a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، هي سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:196"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 76,
+       "quote": "والعمرة سنة وهي: الإحرام والطواف والسعي والحلق أو التقصير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "ʿUmra is the consecration, the circuit, the walk and the shaving or shortening; it may be done all year but five days.",
+      "tr": "Umre ihram, tavaf, sa'y ve tıraş ya da kısaltmadır; beş gün dışında yıl boyu yapılabilir.",
+      "ar": "العمرة: الإحرام والطواف والسعي والحلق أو التقصير، وتجوز في السنة كلها إلا خمسة أيام."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 66,
+       "quote": "فرض الحج وسنت العمرة مرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Hajj is obligatory and ʿumra a sunna, each once.",
+      "tr": "Hac farz, umre sünnettir; her biri bir kez.",
+      "ar": "فرض الحج، وسُنّت العمرة مرة."
+     }
+    },
+    "shafii": {
+     "answer": "owed",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 82,
+       "quote": "كتاب الحج هو فرض وكذا العمرة في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The clearer of al-Shāfiʿī's two sayings: ʿumra is obligatory like hajj.",
+      "tr": "Şâfiî'nin iki sözünden daha açık olanı: umre de hac gibi farzdır.",
+      "ar": "الأظهر من قولي الشافعي أن العمرة فرض كالحج."
+     }
+    },
+    "hanbali": {
+     "answer": "owed",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 45,
+       "quote": "يجب الحج والعمرة مرة في العمر على المسلم العاقل البالغ الحر إذا استطاع إليه سبيلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Owed once in a lifetime by the able; the Kashshāf reports Aḥmad's text that it is not owed by one living in Mecca.",
+      "tr": "Gücü yetene ömürde bir kez vaciptir; Keşşâf, Ahmed'in Mekkeli için vacip olmadığına dair nassını nakleder.",
+      "ar": "تجب مرة في العمر على المستطيع، ونقل الكشاف نص أحمد أنها لا تجب على المكي."
+     }
+    }
+   }
+  },
+  {
+   "id": "mahram",
+   "text": {
+    "en": "Must a woman have her husband or a mahram with her to owe the obligatory hajj?",
+    "tr": "Farz hac için kadının yanında kocası ya da bir mahremi bulunması şart mıdır?",
+    "ar": "هل يشترط لوجوب حج الفريضة على المرأة زوج أو محرم؟"
+   },
+   "answers": [
+    {
+     "id": "mahram",
+     "label": {
+      "en": "yes, a husband or a mahram",
+      "tr": "evet, koca ya da mahrem",
+      "ar": "نعم، زوج أو محرم"
+     }
+    },
+    {
+     "id": "company",
+     "label": {
+      "en": "no, a safe company is enough",
+      "tr": "hayır, güvenilir bir topluluk yeter",
+      "ar": "لا، تكفي رفقة مأمونة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:3:97"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "mahram",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 66,
+       "quote": "ويعتبر في المرأة أن يكون لها محرم يحج بها أو زوج ولا يجوز لها أن تحج بغيرهما إذا كان بينها وبين مكة مسيرة ثلاثة أيام ولياليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When Mecca is three days' journey or more away from her.",
+      "tr": "Mekke ile arasında üç gün ya da daha fazla yol varsa.",
+      "ar": "إذا كان بينها وبين مكة مسيرة ثلاثة أيام فأكثر."
+     }
+    },
+    "maliki": {
+     "answer": "company",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 66,
+       "quote": "والمرأة كالرجل إلا في بعيد مشي وركوب بحر إلا أن تختص بمكان وزيادة محرم أو زوج لها كرفقة أمنت بفرض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A husband or a mahram, or for the obligatory hajj a safe company; whether women alone or men alone suffice, Khalīl leaves undecided.",
+      "tr": "Koca ya da mahrem; farz hacda güvenilir bir topluluk da olur. Yalnız kadınların ya da yalnız erkeklerin yetip yetmediğinde Halîl tereddüt kaydeder.",
+      "ar": "زوج أو محرم، أو رفقة مأمونة في الفرض؛ وفي الاكتفاء بنساء أو رجال تردد."
+     }
+    },
+    "shafii": {
+     "answer": "company",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 83,
+       "quote": "وفي المرأة أن يخرج معها زوج أو محرم أو نسوة ثقات والأصح أنه لا يشترط وجود محرم لإحداهن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A husband, a mahram, or trustworthy women; none of the women needs a mahram of her own.",
+      "tr": "Koca, mahrem ya da güvenilir kadınlar; o kadınlardan birinin mahremi olması da gerekmez.",
+      "ar": "زوج أو محرم أو نسوة ثقات، ولا يشترط محرم لإحداهن."
+     }
+    },
+    "hanbali": {
+     "answer": "mahram",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 45,
+       "quote": "ويشترط للمرأة وجود محرمها وهو زوجها ومن تحرم عليه على التأبيد بنسب أو بسبب مباح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Her husband, or a man she may never marry through kinship or a permitted cause.",
+      "tr": "Kocası ya da nesep veya mubah bir sebeple ebediyen evlenemeyeceği bir erkek.",
+      "ar": "زوجها أو من تحرم عليه على التأبيد بنسب أو سبب مباح."
+     }
+    }
+   }
+  },
+  {
+   "id": "best_form",
+   "text": {
+    "en": "Which way of performing hajj and ʿumra is best?",
+    "tr": "Hac ile umreyi eda etmenin hangi şekli efdaldir?",
+    "ar": "أي الأنساك أفضل؟"
+   },
+   "answers": [
+    {
+     "id": "ifrad",
+     "label": {
+      "en": "ifrād: hajj alone",
+      "tr": "ifrâd: yalnız hac",
+      "ar": "الإفراد"
+     }
+    },
+    {
+     "id": "tamattu",
+     "label": {
+      "en": "tamattuʿ: ʿumra, then hajj",
+      "tr": "temettu: önce umre, sonra hac",
+      "ar": "التمتع"
+     }
+    },
+    {
+     "id": "qiran",
+     "label": {
+      "en": "qirān: both in one consecration",
+      "tr": "kıran: ikisi tek ihramla",
+      "ar": "القران"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:196"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "qiran",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 70,
+       "quote": "القران أفضل عندنا من التمتع والإفراد وصفة القران: أن يهمل بالعمرة والحج معا من الميقيات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Qirān is to enter consecration for ʿumra and hajj together at the mīqāt.",
+      "tr": "Kıran, mîkatta umre ve hac için birlikte ihrama girmektir.",
+      "ar": "القران أن يهل بالعمرة والحج معًا من الميقات."
+     }
+    },
+    "maliki": {
+     "answer": "ifrad",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 68,
+       "quote": "وندب: إفراد ثم قران"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ifrād, then qirān.",
+      "tr": "Önce ifrâd, sonra kıran.",
+      "ar": "الإفراد ثم القران."
+     }
+    },
+    "shafii": {
+     "answer": "ifrad",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 91,
+       "quote": "وأفضلها الإفراد ثم التمتع ثم القرآن وفي قول التمتع أفضل من الإفراد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ifrād, then tamattuʿ, then qirān; one saying of al-Shāfiʿī puts tamattuʿ first.",
+      "tr": "İfrâd, sonra temettu, sonra kıran; Şâfiî'nin bir sözünde temettu öndedir.",
+      "ar": "الإفراد ثم التمتع ثم القران، وفي قول التمتع أفضل."
+     }
+    },
+    "hanbali": {
+     "answer": "tamattu",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 46,
+       "quote": "وهو مخير بين التمتع والإفراد والقران وأفضلها التمتع ثم الإفراد ثم القران"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The pilgrim may choose any of the three; tamattuʿ is best, then ifrād, then qirān.",
+      "tr": "Hacı üçünden birini seçebilir; efdali temettu, sonra ifrâd, sonra kırandır.",
+      "ar": "مخيّر بين الثلاثة، وأفضلها التمتع ثم الإفراد ثم القران."
+     }
+    }
+   }
+  },
+  {
+   "id": "tawaf_purity",
+   "text": {
+    "en": "Does the visiting circuit (ṭawāf al-ifāḍa) count if it is done without wuḍūʾ?",
+    "tr": "Abdestsiz yapılan ziyaret tavafı (ifâda) geçerli olur mu?",
+    "ar": "هل يصح طواف الإفاضة بلا طهارة؟"
+   },
+   "answers": [
+    {
+     "id": "counts",
+     "label": {
+      "en": "yes, with an animal owed",
+      "tr": "evet, kurban gerekir",
+      "ar": "نعم، وعليه دم"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no, it does not count",
+      "tr": "hayır, geçerli olmaz",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:29"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "counts",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 72,
+       "quote": "ومن طاف طواف الزيارة محدثا فعليه شاة وإن كان جنبا فلعيه بدنة والأفضل أن يعيد الطواف ما دام بمكة ولا ذبح عليه"
+      },
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 161,
+       "quote": "ولنا قوله تعالى: {وليطوفوا بالبيت العتيق} [الحج: 29] من غير قيد الطهارة فلم تكن فرضا ثم قيل هي سنة والأصح أنها واجبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Purity in the circuit is a wājib, not a condition: without wuḍūʾ a sheep is owed, in major impurity a camel; better to repeat it while still in Mecca, and then nothing is owed.",
+      "tr": "Tavafta taharet şart değil vaciptir: abdestsiz yapılırsa koyun, cünüp yapılırsa deve gerekir; Mekke'de iken iade etmek efdaldir, o zaman bir şey gerekmez.",
+      "ar": "الطهارة في الطواف واجبة لا شرط؛ فعلى المحدث شاة وعلى الجنب بدنة، والأفضل أن يعيده ما دام بمكة ولا ذبح عليه."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 68,
+       "quote": "ثم الطواف لهما سبعا بالطهرين والستر وبطل بحدث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Seven rounds with both purities and covering; it is void if he loses wuḍūʾ in it.",
+      "tr": "Her iki taharet ve örtünmeyle yedi şavt; içinde abdest bozulursa batıl olur.",
+      "ar": "سبعًا بالطهرين والستر، ويبطل بالحدث."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 86,
+       "quote": "أما الواجبات: فيشترط ستر العورة وطهارة الحدث والنجس فلو أحدث فيه توضأ وبنى وفي قول يستأنف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he loses wuḍūʾ during it, he purifies and goes on; one saying has him start again.",
+      "tr": "İçinde abdesti bozulursa abdest alıp devam eder; bir söze göre baştan başlar.",
+      "ar": "فلو أحدث فيه توضأ وبنى، وفي قول يستأنف."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 485,
+       "quote": "ويشترط لصحة الطواف ثلاثة عشر شيئا الإسلام والعقل والنية) كسائر العبادات (وستر العورة) لما تقدم (وطهارة الحدث) ؛ لأنه صلاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Purity from ritual impurity is one of thirteen conditions of the circuit, because it is a prayer; not for a child below discernment.",
+      "tr": "Hadesten taharet, tavafın on üç şartından biridir, çünkü o bir namazdır; temyiz çağına gelmemiş çocuk hariç.",
+      "ar": "طهارة الحدث من شروط الطواف الثلاثة عشر لأنه صلاة، إلا للطفل دون التمييز."
+     }
+    }
+   }
+  },
+  {
+   "id": "say",
+   "text": {
+    "en": "Is the walk between al-Ṣafā and al-Marwa (saʿy) a pillar of hajj?",
+    "tr": "Safâ ile Merve arasındaki sa'y haccın rüknü müdür?",
+    "ar": "هل السعي بين الصفا والمروة ركن في الحج؟"
+   },
+   "answers": [
+    {
+     "id": "pillar",
+     "label": {
+      "en": "yes, a pillar: hajj is not complete without it",
+      "tr": "evet, rükündür: o olmadan hac tamam olmaz",
+      "ar": "نعم، ركن لا يتم الحج إلا به"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "no, a wājib: leaving it owes an animal",
+      "tr": "hayır, vaciptir: terk edene kurban gerekir",
+      "ar": "لا، واجب يجبر بدم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:158"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "wajib",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 139,
+       "quote": "ثم السعي بين الصفا والمروة واجب وليس بركن"
+      },
+      {
+       "work": "quduri",
+       "page": 73,
+       "quote": "ومن ترك السعي بين الصفا والمروة فعليه شاة وحجه تام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever leaves it owes a sheep, and his hajj is complete.",
+      "tr": "Terk eden bir koyun keser, haccı tamamdır.",
+      "ar": "من تركه فعليه شاة وحجه تام."
+     }
+    },
+    "maliki": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 34,
+       "quote": "( ثم ) الركن الثالث ( السعي ) لهما ( سبعا بين الصفا والمروة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The third pillar of both hajj and ʿumra.",
+      "tr": "Hac ve umrenin üçüncü rüknü.",
+      "ar": "الركن الثالث للحج والعمرة."
+     }
+    },
+    "shafii": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 90,
+       "quote": "أركان الحج خمسة: الإحرام، والوقوف، والطواف، والسعي، والحلق، إذا جعلناه نسكا ولا تجبر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The pillars are not made good by an animal.",
+      "tr": "Rükünler kurbanla telafi edilmez.",
+      "ar": "الأركان لا تجبر بدم."
+     }
+    },
+    "hanbali": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 506,
+       "quote": "والسعي ركن في الحج فلا يتحلل) التحلل الثاني (إلا بفعله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is not fully released from consecration until he does it.",
+      "tr": "Onu yapmadan ihramdan tam çıkmaz.",
+      "ar": "لا يتحلل التحلل الثاني إلا بفعله."
+     },
+     "other_views": [
+      {
+       "answer": "wajib",
+       "term": "wajib",
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "umda",
+         "page": 50,
+         "quote": "وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي"
+        }
+       ],
+       "note": {
+        "en": "In al-ʿUmda Ibn Qudāma counts saʿy among the wājibs, made good by an animal.",
+        "tr": "İbn Kudâme el-Umde'de sa'yi kurbanla telafi edilen vaciplerden sayar.",
+        "ar": "عدّ ابن قدامة في العمدة السعي من الواجبات التي تجبر بدم."
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -530,5 +530,61 @@
    "en": "Whoever is guardian of an orphan who has wealth, let him trade with it and not leave it for zakat to eat up.",
    "tr": "Malı olan bir yetimin velisi o malla ticaret yapsın, onu zekât yiyip bitirsin diye bırakmasın."
   }
+ },
+ {
+  "id": "quran:2:196",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:196",
+   "tr": "Kur'ân, Bakara 2:196",
+   "ar": "البقرة ٢: ١٩٦"
+  },
+  "ar": "وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ",
+  "text": {
+   "en": "And complete the hajj and the ʿumra for Allah.",
+   "tr": "Haccı ve umreyi Allah için tamamlayın."
+  }
+ },
+ {
+  "id": "quran:3:97",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, Āl ʿImrān 3:97",
+   "tr": "Kur'ân, Âl-i İmrân 3:97",
+   "ar": "آل عمران ٣: ٩٧"
+  },
+  "ar": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا",
+  "text": {
+   "en": "Pilgrimage to the House is a duty owed to Allah by people who are able to find a way to it.",
+   "tr": "Yoluna gücü yetenlerin Beyt'i haccetmesi, Allah'ın insanlar üzerindeki hakkıdır."
+  }
+ },
+ {
+  "id": "quran:22:29",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ḥajj 22:29",
+   "tr": "Kur'ân, Hac 22:29",
+   "ar": "الحج ٢٢: ٢٩"
+  },
+  "ar": "وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ",
+  "text": {
+   "en": "And let them go round the Ancient House.",
+   "tr": "Ve Kadîm Ev'i tavaf etsinler."
+  }
+ },
+ {
+  "id": "quran:2:158",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:158",
+   "tr": "Kur'ân, Bakara 2:158",
+   "ar": "البقرة ٢: ١٥٨"
+  },
+  "ar": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا",
+  "text": {
+   "en": "Al-Ṣafā and al-Marwa are among the signs of Allah; so whoever makes hajj to the House or ʿumra, there is no blame on him for going between them.",
+   "tr": "Safâ ile Merve Allah'ın nişanlarındandır; Beyt'i hac ya da umre ile ziyaret eden için onları tavaf etmesinde bir sakınca yoktur."
+  }
  }
 ]

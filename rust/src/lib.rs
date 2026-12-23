@@ -30,6 +30,9 @@ use std::path::Path;
 mod normalize;
 pub use normalize::normalize;
 
+pub mod scholars;
+pub use scholars::Scholars;
+
 mod bundled {
     include!(concat!(env!("OUT_DIR"), "/bundled.rs"));
 }
@@ -327,6 +330,8 @@ struct Catalog {
     topics: Vec<String>,
     #[serde(default)]
     usul: Option<String>,
+    #[serde(default)]
+    scholars: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -355,6 +360,8 @@ pub struct Data {
     pub school_terms: HashMap<String, HashMap<String, Text>>,
     pub topics: Vec<Topic>,
     pub usul: Option<Usul>,
+    /// The scholars page: people, teaching links and meetings (al-Dhahabī's Siyar).
+    pub scholars: Option<Scholars>,
 }
 
 impl Data {
@@ -398,6 +405,10 @@ impl Data {
             Some(rel) => Some(parse::<Usul>(rel, get(rel)?)?),
             None => None,
         };
+        let scholars = match &catalog.scholars {
+            Some(rel) => Some(parse::<Scholars>(rel, get(rel)?)?),
+            None => None,
+        };
         let mut schools = catalog.schools;
         schools.sort_by_key(|s| SCHOOLS.iter().position(|x| *x == s.id).unwrap_or(usize::MAX));
         Ok(Data {
@@ -411,6 +422,7 @@ impl Data {
             school_terms,
             topics,
             usul,
+            scholars,
         })
     }
 

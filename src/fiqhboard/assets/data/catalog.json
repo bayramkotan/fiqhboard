@@ -194,7 +194,8 @@
   "topics/zakat/zakat.giving.json",
   "topics/sawm/sawm.start.json",
   "topics/sawm/sawm.breaking.json",
-  "topics/sawm/sawm.makeup.json"
+  "topics/sawm/sawm.makeup.json",
+  "topics/hajj/hajj.essentials.json"
  ],
  "diagrams": [
   "diagrams/sahw.json"

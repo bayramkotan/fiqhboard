@@ -291,7 +291,8 @@ class ScholarsPage(QWidget):
         controls.addStretch(1)
         for text, tip, slot in (("−", t("Zoom out"), lambda: self.view.zoom(1 / 1.2)),
                                 ("+", t("Zoom in"), lambda: self.view.zoom(1.2)),
-                                (t("Fit"), t("Fit the drawing to the window"), self.fit)):
+                                (t("Fit"), t("Fit the drawing to the window"), self.fit),
+                                (t("Export"), t("Export the diagram"), self.export)):
             b = QPushButton(text)
             b.setToolTip(tip)
             b.clicked.connect(slot)
@@ -1026,6 +1027,20 @@ class ScholarsPage(QWidget):
                                                        DiagramView.resizeEvent(v, e))
         return view
 
+    def export(self) -> None:
+        """Ask where, then save the drawing as it stands (PNG), like the Diagrams page's export."""
+        from PySide6.QtWidgets import QFileDialog, QMessageBox
+        name = f"fiqhboard-scholars-{self.mode}"
+        path, _ = QFileDialog.getSaveFileName(self, t("Export the diagram"), f"{name}.png", "PNG (*.png)")
+        if not path:
+            return
+        if not path.lower().endswith(".png"):
+            path += ".png"
+        try:
+            self.save(path)
+        except OSError as error:
+            QMessageBox.warning(self, t("Export the diagram"), str(error))
+
     def save(self, path: str) -> None:
         """The drawing as it stands, as a PNG at twice the size."""
         from PySide6.QtGui import QImage
@@ -1036,5 +1051,6 @@ class ScholarsPage(QWidget):
         p.setRenderHints(QPainter.RenderHint.Antialiasing | QPainter.RenderHint.TextAntialiasing)
         self.scene.render(p, QRectF(img.rect()), rect)
         p.end()
-        img.save(path)
+        if not img.save(path):
+            raise OSError(path)
 
