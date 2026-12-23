@@ -1,0 +1,133 @@
+{
+ "id": "faraid.grandfather",
+ "path": {
+  "en": [
+   "Inheritance",
+   "The grandfather and the brothers"
+  ],
+  "tr": [
+   "Ferâiz",
+   "Dede ve kardeşler"
+  ],
+  "ar": [
+   "الفرائض",
+   "الجد والإخوة"
+  ]
+ },
+ "title": {
+  "en": "When the father has died before the deceased: does the father's father shut out the full and paternal brothers?",
+  "tr": "Baba ölenden önce vefat etmişse: babanın babası öz ve baba bir kardeşleri mirastan düşürür mü?",
+  "ar": "الجد أبو الأب مع الإخوة الأشقاء أو لأب: أيحجبهم أم يقاسمهم؟"
+ },
+ "lead": {
+  "en": "Three of the schools let the grandfather share with the brothers, taking whichever is more for him; Abū Ḥanīfa alone puts him in the father's place, while his two companions sided with the others.",
+  "tr": "Üç mezhep dedeyi kardeşlerle paylaştırır ve onun için hangisi fazlaysa onu verir; dedeyi baba yerine koyan yalnız Ebû Hanîfe'dir, iki talebesi ise diğerlerinin tarafındadır.",
+  "ar": "يقاسم الجدُّ الإخوةَ عند الثلاثة وله الأحظ، وانفرد أبو حنيفة بتنزيله منزلة الأب، ووافق صاحباه الجمهور."
+ },
+ "questions": [
+  {
+   "id": "shares",
+   "text": {
+    "en": "Does the grandfather shut the full and paternal brothers out of the estate?",
+    "tr": "Dede öz ve baba bir kardeşleri mirastan düşürür mü?",
+    "ar": "هل يحجب الجد الإخوة الأشقاء أو لأب؟"
+   },
+   "answers": [
+    {
+     "id": "excludes",
+     "label": {
+      "en": "yes, like the father",
+      "tr": "evet, baba gibi",
+      "ar": "نعم، كالأب"
+     }
+    },
+    {
+     "id": "shares",
+     "label": {
+      "en": "no, he shares with them",
+      "tr": "hayır, onlarla paylaşır",
+      "ar": "لا، يقاسمهم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:11"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "excludes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 247,
+       "quote": "والجد أولى بالميراث من الإخوة عند أبي حنيفة وقال أبو يوسف ومحمد: يقاسمهم إلا أن تنقصه المقاسمة من الثلث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa's view; Abū Yūsuf and Muḥammad had him share with them unless sharing left him less than a third.",
+      "tr": "Ebû Hanîfe'nin görüşü; Ebû Yûsuf ve Muhammed, paylaşım onu üçte birin altına düşürmedikçe kardeşlerle paylaştırır.",
+      "ar": "عند أبي حنيفة، وقال الصاحبان: يقاسمهم إلا أن تنقصه المقاسمة من الثلث."
+     }
+    },
+    "maliki": {
+     "answer": "shares",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 260,
+       "quote": "وله مع الإخوة أو الأخوات الأشقاء أو لأب الخير من الثلث أو المقاسمة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whichever is more for him: a third, or a brother's share.",
+      "tr": "Hangisi onun için hayırlıysa: üçte bir ya da bir kardeş payı.",
+      "ar": "له الخير من الثلث أو المقاسمة."
+     }
+    },
+    "shafii": {
+     "answer": "shares",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 184,
+       "quote": "فصل اجتمع جد وإخوة وأخوات لأبوين أو لأب فإن لم يكن معهم ذو فرض فله الأكثر من ثلث المال ومقاسمتهم كأخ فإن أخذ الثلث فالباقي لهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With no one owed a fixed share: the more of a third and sharing like a brother.",
+      "tr": "Belirli pay sahibi yoksa: üçte bir ile kardeş gibi paylaşmaktan fazlası.",
+      "ar": "إن لم يكن معهم ذو فرض فله الأكثر من ثلث المال ومقاسمتهم كأخ."
+     }
+    },
+    "hanbali": {
+     "answer": "shares",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 77,
+       "quote": "والجد كالأب في أحواله وله حال رابع وهو مع الأخوة والأخوات للأبوين أو للأب فله الأحظ من مقاسمتهم كأخ أو ثلث جميع المال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Like the father in every case but this fourth one: with brothers he takes the better of sharing as a brother or a third of the whole.",
+      "tr": "Her hâlde baba gibidir, bu dördüncü hâl hariç: kardeşlerle birlikte kardeş gibi paylaşmak ile malın üçte birinden iyisini alır.",
+      "ar": "كالأب إلا في حال رابع: مع الإخوة له الأحظ من المقاسمة أو ثلث المال."
+     }
+    }
+   }
+  }
+ ]
+}

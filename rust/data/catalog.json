@@ -195,7 +195,16 @@
   "topics/sawm/sawm.start.json",
   "topics/sawm/sawm.breaking.json",
   "topics/sawm/sawm.makeup.json",
-  "topics/hajj/hajj.essentials.json"
+  "topics/sawm/itikaf.json",
+  "topics/hajj/hajj.essentials.json",
+  "topics/hajj/hajj.rites.json",
+  "topics/udhiya/udhiya.json",
+  "topics/buyu/buyu.riba.json",
+  "topics/nikah/nikah.contract.json",
+  "topics/talaq/talaq.raja_idda.json",
+  "topics/faraid/faraid.grandfather.json",
+  "topics/jinayat/jinayat.qisas.json",
+  "topics/hudud/hudud.wine.json"
  ],
  "diagrams": [
   "diagrams/sahw.json"

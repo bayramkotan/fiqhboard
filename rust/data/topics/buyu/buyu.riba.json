@@ -1,0 +1,142 @@
+{
+ "id": "buyu.riba",
+ "path": {
+  "en": [
+   "Sales",
+   "Usury of excess (ribā al-faḍl)"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Fazlalık ribâsı"
+  ],
+  "ar": [
+   "البيوع",
+   "ربا الفضل"
+  ]
+ },
+ "title": {
+  "en": "Beyond the six things named in the ḥadīth: what makes a thing subject to the rule \"like for like, hand to hand\"?",
+  "tr": "Hadiste sayılan altı şeyin ötesinde: bir malı \"misli misline, peşin peşine\" kuralına ne tabi kılar?",
+  "ar": "ما علة ربا الفضل التي يتعدى بها حكم الأصناف الستة إلى غيرها؟"
+ },
+ "lead": {
+  "en": "All four take the ḥadīth of the six things — gold, silver, wheat, barley, dates and salt — and extend it by a cause (ʿilla), but each finds a different cause. The answer decides, for example, whether one egg may be sold for two.",
+  "tr": "Dördü de altı şey hadisini — altın, gümüş, buğday, arpa, hurma ve tuz — esas alır ve bir illetle genişletir; ama her biri farklı bir illet bulur. Cevap, örneğin bir yumurtanın iki yumurtaya satılıp satılamayacağını belirler.",
+  "ar": "يأخذ الأربعة بحديث الأصناف الستة ويعدّونه بعلة، ويختلفون في العلة، وعليها يبنى مثلًا جواز بيع بيضة ببيضتين."
+ },
+ "questions": [
+  {
+   "id": "cause",
+   "text": {
+    "en": "What is the cause (ʿilla) that makes a foodstuff subject to the rule of excess?",
+    "tr": "Bir yiyeceği fazlalık ribâsına tabi kılan illet nedir?",
+    "ar": "ما علة ربا الفضل في المطعومات؟"
+   },
+   "answers": [
+    {
+     "id": "measure",
+     "label": {
+      "en": "being sold by measure or weight, with sameness of kind",
+      "tr": "ölçü ya da tartıyla satılması ve cins birliği",
+      "ar": "الكيل أو الوزن مع الجنس"
+     }
+    },
+    {
+     "id": "staple",
+     "label": {
+      "en": "being a staple that keeps",
+      "tr": "saklanabilen temel gıda olması",
+      "ar": "الاقتيات والادخار"
+     }
+    },
+    {
+     "id": "food",
+     "label": {
+      "en": "being food",
+      "tr": "yiyecek olması",
+      "ar": "الطعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:275"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "measure",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 87,
+       "quote": "الربا محرم كل مكيل أو موزون إذا بيع بجنسه متفاضلا فالعلة فيه الكيل مع الجنس مع الجنس أو الوزن مع الجنس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Measure with sameness of kind, or weight with sameness of kind.",
+      "tr": "Cins birliğiyle ölçü ya da cins birliğiyle tartı.",
+      "ar": "الكيل مع الجنس أو الوزن مع الجنس."
+     }
+    },
+    "maliki": {
+     "answer": "staple",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 147,
+       "quote": "علة طعام الربا افتيات وادخار وهل لغلبة العيش؟ تأويلان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Being a staple and storable; whether it must also be what people mostly live on is read two ways.",
+      "tr": "Temel gıda ve saklanabilir olmak; çoğunlukla geçim kaynağı olması da gerekir mi, iki yorum vardır.",
+      "ar": "الاقتيات والادخار، وفي اشتراط غلبة العيش تأويلان."
+     }
+    },
+    "shafii": {
+     "answer": "food",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 96,
+       "quote": "إذا بيع الطعام بالطعام إن كانا جنسا اشترط الحلول والمماثلة والتقابض قبل التفرق أو جنسين كحنطة وشعير جاز التفاضل واشترط الحلول والتقابض والطعام ما قصد للطعم اقتياتا أو تفكها أو تداويا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any food: what is meant for eating as a staple, a fruit or a remedy.",
+      "tr": "Her yiyecek: temel gıda, meyve ya da ilaç olarak yenmek için olan.",
+      "ar": "الطعام ما قصد للطعم اقتياتًا أو تفكهًا أو تداويًا."
+     }
+    },
+    "hanbali": {
+     "answer": "measure",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 251,
+       "quote": "والأشهر عن إمامنا ومختار عامة الأصحاب: أن علة الربا في النقدين، كونهما موزوني جنس وفي الأعيان الباقية: كونها مكيلات جنس فيجري الربا في كل مكيل، أو موزون بجنسه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The best-known report from Aḥmad, chosen by most of the school: weight with kind for gold and silver, measure with kind for the rest.",
+      "tr": "Ahmed'den en meşhur rivayet ve mezhebin çoğunun tercihi: altın ve gümüşte cinsle tartı, diğerlerinde cinsle ölçü.",
+      "ar": "الأشهر عن أحمد ومختار عامة الأصحاب: الوزن مع الجنس في النقدين، والكيل مع الجنس في الباقي."
+     }
+    }
+   }
+  }
+ ]
+}

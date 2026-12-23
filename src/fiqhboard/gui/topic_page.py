@@ -8,6 +8,7 @@ Compare: all four schools, or two of them — the other two fade, and "agree / d
 Keys: ↑ ↓ move between rows, Esc closes the row, Ctrl+D saves it.
 """
 
+import html
 from itertools import combinations
 from urllib.parse import quote
 
@@ -586,14 +587,20 @@ class TopicPage(QWidget):
         self.box.addLayout(top)
 
         title_row = QHBoxLayout()
-        title = label(pick(tp.title, lang), "PageTitle")
+        # Both titles wrap, so a long title never makes the page wider than its window.
+        title = label(f'<div style="line-height:72%">{html.escape(pick(tp.title, lang))}</div>', "PageTitle",
+                      wrap=True, rich=True)
         if lang == "ar":
             title.setStyleSheet(f"QLabel#PageTitle {{ {content_css(lang, 20, bold=True)} }}")
-        title_row.addWidget(title)
-        title_row.addStretch(1)
+        title_row.addWidget(title, 3)
         if lang != "ar":
-            title_row.addWidget(arabic(pick(tp.title, "ar"), 20, color=theme.current().gold))
+            title_row.addSpacing(16)
+            heading = arabic(pick(tp.title, "ar"), 20, color=theme.current().gold)
+            heading.setWordWrap(True)
+            heading.setAlignment(Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignTop)
+            title_row.addWidget(heading, 2)
         self.box.addLayout(title_row)
+        self.box.addSpacing(6)
         if tp.lead:
             lead = label(pick(tp.lead, lang), "Lead", wrap=True)
             lead.setStyleSheet(f"QLabel#Lead {{ {content_css(lang, 10.5)} }}")

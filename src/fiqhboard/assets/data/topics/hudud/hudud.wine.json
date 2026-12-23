@@ -1,0 +1,152 @@
+{
+ "id": "hudud.wine",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "Drinking wine"
+  ],
+  "tr": [
+   "Hadler",
+   "İçki"
+  ],
+  "ar": [
+   "الحدود",
+   "حد الشرب"
+  ]
+ },
+ "title": {
+  "en": "How many lashes for drinking wine?",
+  "tr": "İçki içmenin haddi kaç celdedir?",
+  "ar": "كم حد شارب الخمر؟"
+ },
+ "lead": {
+  "en": "All four punish the Muslim who drinks an intoxicant knowingly and by choice, and halve it for a slave. The books trace the number to the Companions: al-ʿUmda reports forty from the Prophet ﷺ, and the Kashshāf reports that ʿUmar ؓ made it eighty after consulting them.",
+  "tr": "Dördü de sarhoş edici içkiyi bilerek ve isteyerek içen Müslümanı cezalandırır ve köle için yarıya indirir. Kitaplar sayıyı sahâbeye dayandırır: el-Umde Peygamber'den ﷺ kırkı, Keşşâf ise Hz. Ömer'in sahâbeye danıştıktan sonra seksen yaptığını nakleder.",
+  "ar": "يحد الأربعة الشارب المختار العالم وينصفونه على العبد؛ ونقلت العمدة أن النبي ﷺ جلد أربعين، ونقل الكشاف أن عمر ؓ جعله ثمانين بعد مشورة الصحابة."
+ },
+ "questions": [
+  {
+   "id": "lashes",
+   "text": {
+    "en": "How many lashes is the free drinker given?",
+    "tr": "Hür içki içene kaç celde vurulur?",
+    "ar": "كم يجلد الحر الشارب؟"
+   },
+   "answers": [
+    {
+     "id": "eighty",
+     "label": {
+      "en": "eighty",
+      "tr": "seksen",
+      "ar": "ثمانون"
+     }
+    },
+    {
+     "id": "forty",
+     "label": {
+      "en": "forty (the ruler may go to eighty)",
+      "tr": "kırk (devlet başkanı seksene çıkarabilir)",
+      "ar": "أربعون، وللإمام أن يبلغ ثمانين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:90"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "eighty",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 198,
+       "quote": "وحد الخمر والسكر في الحد ثمانون سوطا يفرق على بدنه كما ذكرنا في الزنا وإن كان عبدا فحده أربعون سوطا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Spread over the body; a slave forty.",
+      "tr": "Bedene dağıtılarak; köleye kırk.",
+      "ar": "يفرق على بدنه، وحد العبد أربعون."
+     }
+    },
+    "maliki": {
+     "answer": "eighty",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 246,
+       "quote": "ثمانون بعد صحوه وتشطر بالرق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After he is sober; halved for a slave.",
+      "tr": "Ayıldıktan sonra; köleye yarısı.",
+      "ar": "بعد صحوه، ويتشطر بالرق."
+     }
+    },
+    "shafii": {
+     "answer": "forty",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 303,
+       "quote": "وحد الحر أربعون ورقيق عشرون بسوط أو أيد أو نعال أو أطراف ثياب وقيل: يتعين سوط ولو رأى الإمام بلوغه ثمانين جاز في الأصح والزيادة تعزيرات وقيل: حد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With a whip, hands, sandals or the ends of garments; if the ruler sees fit he may reach eighty, the rest being discretionary punishment.",
+      "tr": "Kamçı, el, nalın ya da elbise uçlarıyla; devlet başkanı uygun görürse seksene çıkabilir, fazlası ta'zirdir.",
+      "ar": "بسوط أو أيد أو نعال أو أطراف ثياب، وللإمام بلوغه ثمانين والزيادة تعزيرات."
+     }
+    },
+    "hanbali": {
+     "answer": "eighty",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 117,
+       "quote": "(ثمانون جلدة) لإجماع الصحابة لما روي: أن عمر استشار الناس في حد الخمر؟ فقال عبد الرحمن: اجعله كأخف الحدود ثمانين جلدة فضرب عمر ثمانين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Kashshāf grounds it on what the Companions agreed when ʿUmar ؓ consulted them.",
+      "tr": "Keşşâf bunu Hz. Ömer'in danıştığı sahâbenin üzerinde birleştiği şeye dayandırır.",
+      "ar": "علّله الكشاف بما اتفق عليه الصحابة لما استشارهم عمر ؓ."
+     },
+     "other_views": [
+      {
+       "answer": "forty",
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "umda",
+         "page": 137,
+         "quote": "جلد لحد أربعين جلدة لأن عليا رضي الله عنه جلد الوليد بن عقبة في الخمر أربعين وقال جلد النبي أربعين وأبو بكر وعمر ثمانين وكل سنة وهذا أحب إلي"
+        }
+       ],
+       "note": {
+        "en": "Ibn Qudāma in al-ʿUmda prefers forty: \"each is a sunna, and this is dearer to me\".",
+        "tr": "İbn Kudâme el-Umde'de kırkı tercih eder: \"her biri sünnettir, bu bana daha sevimlidir\".",
+        "ar": "اختار ابن قدامة في العمدة الأربعين: وكلٌّ سنة وهذا أحب إلي."
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

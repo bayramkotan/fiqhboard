@@ -1,0 +1,363 @@
+{
+ "id": "hajj.rites",
+ "path": {
+  "en": [
+   "Hajj",
+   "Rites and consecration"
+  ],
+  "tr": [
+   "Hac",
+   "Menâsik ve ihram"
+  ],
+  "ar": [
+   "الحج",
+   "المناسك والإحرام"
+  ]
+ },
+ "title": {
+  "en": "ʿArafa, the farewell circuit, and marrying in consecration",
+  "tr": "Arafat, veda tavafı ve ihramlıyken nikâh",
+  "ar": "عرفة وطواف الوداع والنكاح في الإحرام"
+ },
+ "lead": {
+  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin and which hours of it carry the pillar, whether the farewell circuit is owed, and whether a marriage contracted in consecration holds.",
+  "tr": "Dördü de kurban bayramı sabahı fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin ne zaman başlayabileceğinde ve rüknün hangi vakte düştüğünde, veda tavafının borç olup olmadığında ve ihramlıyken kıyılan nikâhın geçerliliğinde ayrılırlar.",
+  "ar": "اتفق الأربعة على أن من لم يقف بعرفة حتى طلع فجر يوم النحر فاته الحج، واختلفوا في أول وقت الوقوف وفيما يقع به الركن، وفي وجوب طواف الوداع، وفي صحة النكاح في الإحرام."
+ },
+ "questions": [
+  {
+   "id": "arafa_time",
+   "text": {
+    "en": "When must the pilgrim be at ʿArafa for the standing to count?",
+    "tr": "Vakfenin geçerli olması için hacı Arafat'ta ne zaman bulunmalıdır?",
+    "ar": "متى يكون الوقوف بعرفة مجزئًا؟"
+   },
+   "answers": [
+    {
+     "id": "noon",
+     "label": {
+      "en": "any moment from noon on the 9th to dawn on the 10th",
+      "tr": "9'u öğleden 10'u fecre kadar herhangi bir an",
+      "ar": "أي لحظة من زوال التاسع إلى فجر العاشر"
+     }
+    },
+    {
+     "id": "night",
+     "label": {
+      "en": "a moment of the night before the 10th",
+      "tr": "10'una bağlanan geceden bir an",
+      "ar": "لحظة من ليلة النحر"
+     }
+    },
+    {
+     "id": "dawn",
+     "label": {
+      "en": "any moment from dawn on the 9th to dawn on the 10th",
+      "tr": "9'u fecirden 10'u fecre kadar herhangi bir an",
+      "ar": "أي لحظة من فجر التاسع إلى فجر العاشر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:198"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "noon",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 69,
+       "quote": "ومن أدرك الوقوف بعرفة ما بين زوال الشمس من يوم عرفة إلى طلوع الفجر من يوم النحر فقد أدرك الحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Passing through asleep, in a faint, or not knowing it is ʿArafa also counts.",
+      "tr": "Uyurken, baygınken ya da Arafat olduğunu bilmeden geçmek de yeter.",
+      "ar": "ويجزئه إن اجتاز بها نائمًا أو مغمى عليه أو لم يعلم أنها عرفة."
+     }
+    },
+    "maliki": {
+     "answer": "night",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 69,
+       "quote": "وللحج حضور جزء عرفة ساعة ليلة النحر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The pillar is being present on ʿArafa for a moment of the night before the day of sacrifice.",
+      "tr": "Rükün, kurban gününe bağlanan gecenin bir anında Arafat'ta bulunmaktır.",
+      "ar": "الركن حضور جزء من عرفة ساعة من ليلة النحر."
+     }
+    },
+    "shafii": {
+     "answer": "noon",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 88,
+       "quote": "ووقت الوقوف من الزوال يوم عرفة والصحيح بقاؤه إلى الفجر يوم النحر ولو وقف نهارا ثم فارق عرفة قبل الغروب ولم يعد أراق دما استحبابا وفي قول يجب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One who leaves before sunset and does not come back sheds blood, as a recommendation; one saying makes it owed.",
+      "tr": "Güneş batmadan ayrılıp dönmeyen kan akıtır; bu müstehaptır, bir söze göre vaciptir.",
+      "ar": "من فارقها قبل الغروب ولم يعد أراق دمًا استحبابًا، وفي قول وجوبًا."
+     }
+    },
+    "hanbali": {
+     "answer": "dawn",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 494,
+       "quote": "(ووقت الوقوف: من طلوع الفجر يوم عرفة)"
+      },
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "ومن لم يقف بعرفة حتى طلع الفجر يوم النحر فقد فاته الحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From dawn on the day of ʿArafa; whoever has not stood by dawn on the day of sacrifice has missed the hajj.",
+      "tr": "Arefe günü fecirden başlar; kurban günü fecrine kadar vakfe yapmayan haccı kaçırmıştır.",
+      "ar": "من طلوع فجر يوم عرفة، ومن لم يقف حتى طلع فجر يوم النحر فاته الحج."
+     }
+    }
+   }
+  },
+  {
+   "id": "farewell",
+   "text": {
+    "en": "Is the farewell circuit (ṭawāf al-wadāʿ) owed by the pilgrim who leaves Mecca?",
+    "tr": "Mekke'den ayrılan hacıya veda tavafı borç mudur?",
+    "ar": "هل يجب طواف الوداع على الحاج الخارج من مكة؟"
+   },
+   "answers": [
+    {
+     "id": "owed",
+     "label": {
+      "en": "yes: leaving it owes an animal",
+      "tr": "evet: terk edene kurban gerekir",
+      "ar": "نعم، ويجبر تركه بدم"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "no, it is recommended",
+      "tr": "hayır, menduptur",
+      "ar": "لا، هو مندوب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "owed",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 69,
+       "quote": "وهذا طواف الصدر هو واجب إلا على أهل مكة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not owed by the people of Mecca.",
+      "tr": "Mekkelilere gerekmez.",
+      "ar": "إلا على أهل مكة."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": "mandub",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 53,
+       "quote": "( و ) ندب لمن خرج من مكة ولو مكيا أو قدم إليها بتجارة ( طواف الوداع إن خرج ) أي أراد الخروج ( لكالجحفة ) ونحوها من بقية المواقيت أراد العود أم لا إلا المتردد لمكة لحطب ونحوه فلا وداع عليه ( لا ) لقريب ( كالتنعيم )"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended for whoever leaves for a mīqāt or farther, even a Meccan; not for one going only as near as al-Tanʿīm.",
+      "tr": "Mîkata ya da daha uzağa çıkan herkese, Mekkeli olsa bile menduptur; Ten'îm gibi yakına gidene değil.",
+      "ar": "يندب لمن خرج إلى ميقات فأبعد ولو مكيًا، لا لقريب كالتنعيم."
+     }
+    },
+    "shafii": {
+     "answer": "owed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 90,
+       "quote": "وإذا أراد الخروج من مكة طاف للوداع ولا يمكث بعده وهو واجب يجبر تركه بدم وفي قول سنة لا يجبر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One saying of al-Shāfiʿī makes it a sunna that is not made good by an animal.",
+      "tr": "Şâfiî'nin bir sözüne göre kurbanla telafi edilmeyen bir sünnettir.",
+      "ar": "وفي قول سنة لا تجبر."
+     }
+    },
+    "hanbali": {
+     "answer": "owed",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 50,
+       "quote": "وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع"
+      },
+      {
+       "work": "umda",
+       "page": 50,
+       "quote": "فمن خرج قبل الوداع رجع إليه إن كان قريبا وإن بعد بعث بدم إلا الحائض والنفساء فلا وداع عليهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One who left without it goes back if near, else sends an animal; not owed by a woman in menses or after childbirth.",
+      "tr": "Vedasız çıkan yakınsa döner, uzaksa kurban gönderir; hayızlı ve lohusaya gerekmez.",
+      "ar": "من خرج قبله رجع إن كان قريبًا وإلا بعث بدم، ولا وداع على الحائض والنفساء."
+     }
+    }
+   }
+  },
+  {
+   "id": "muhrim_nikah",
+   "text": {
+    "en": "Does a marriage contracted while the groom, the bride or the guardian is in consecration (iḥrām) hold?",
+    "tr": "Damat, gelin ya da velî ihramlıyken kıyılan nikâh geçerli olur mu?",
+    "ar": "هل يصح النكاح وأحد الزوجين أو الولي محرم؟"
+   },
+   "answers": [
+    {
+     "id": "holds",
+     "label": {
+      "en": "yes, it holds",
+      "tr": "evet, geçerlidir",
+      "ar": "نعم، يصح"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no, consecration prevents it",
+      "tr": "hayır, ihram buna engeldir",
+      "ar": "لا، الإحرام يمنعه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "holds",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "ويجوز للمحرم والمحرمة أن يتزوجا في حال الإحرام"
+      },
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 189,
+       "quote": "ويجوز للمحرم والمحرمة أن يتزوجا في حالة الإحرام وقال الشافعي رحمه الله لا يجوز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "al-Hidāya states it and reports that al-Shāfiʿī held otherwise.",
+      "tr": "Hidâye bunu söyler ve Şâfiî'nin aksini savunduğunu nakleder.",
+      "ar": "وذكر صاحب الهداية خلاف الشافعي."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 97,
+       "quote": "ومنع إحرام من أحد الثلاثة ككفر لمسلمة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The consecration of any of the three — guardian, husband, wife — prevents the contract.",
+      "tr": "Üçünden birinin — velî, koca, kadın — ihramı akde engeldir.",
+      "ar": "إحرام أحد الثلاثة: الولي والزوج والزوجة يمنع العقد."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 207,
+       "quote": "وإحرام أحد العاقدين أو الزوجة يمنع صحة النكاح ولا ينقل الولاية في الأصح فيتزوج السلطان عند إحرام الولي لا الأبعد. قلت: ولو أحرم الولي أو الزوج فعقد وكيله الحلال لم يصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Even a proxy out of consecration cannot contract for a guardian or husband who is in it.",
+      "tr": "İhramlı velî ya da koca adına ihramsız vekilin kıydığı nikâh da geçersizdir.",
+      "ar": "ولو عقد وكيله الحلال لم يصح."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 46,
+       "quote": "السابع: عقد النكاح حرام ولا فدية فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The seventh of the things consecration forbids; no ransom is owed for it.",
+      "tr": "İhramın yasakladıklarının yedincisi; bunun için fidye gerekmez.",
+      "ar": "السابع من محظورات الإحرام، ولا فدية فيه."
+     }
+    }
+   }
+  }
+ ]
+}

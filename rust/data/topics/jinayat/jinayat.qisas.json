@@ -1,0 +1,133 @@
+{
+ "id": "jinayat.qisas",
+ "path": {
+  "en": [
+   "Crimes",
+   "Retaliation"
+  ],
+  "tr": [
+   "Cinâyât",
+   "Kısas"
+  ],
+  "ar": [
+   "الجنايات",
+   "القصاص"
+  ]
+ },
+ "title": {
+  "en": "Retaliation for deliberate killing: is a Muslim killed for a non-Muslim under the state's protection?",
+  "tr": "Kasten öldürmede kısas: Müslüman, zimmî bir gayrimüslimi öldürdüğü için kısasla öldürülür mü?",
+  "ar": "القصاص في القتل العمد: هل يقتل المسلم بالذمي؟"
+ },
+ "lead": {
+  "en": "All four require retaliation for the deliberate killing of one whose blood is protected, and none takes a father's life for his child. They part over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
+  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür ve hiçbiri babayı çocuğu için öldürmez. Dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
+  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، ولا يقتل والد بولده؛ واختلفوا في التكافؤ في الدين: فأوجبه الحنفية بالذمي، ومنعه الثلاثة لحديث لا يقتل مؤمن بكافر."
+ },
+ "questions": [
+  {
+   "id": "muslim_for_dhimmi",
+   "text": {
+    "en": "Is a Muslim put to death in retaliation for deliberately killing a dhimmī?",
+    "tr": "Bir zimmîyi kasten öldüren Müslümana kısas uygulanır mı?",
+    "ar": "هل يقتل المسلم بالذمي قصاصًا؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; blood money is owed",
+      "tr": "hayır; diyet gerekir",
+      "ar": "لا، وتجب الدية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:178"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 184,
+       "quote": "والقصاص واجب بقتل كل محقون الدم على التأبيد إذا قتل عمدا ويقتل الحر بالحر والحر بالعبد والمسلم بالذمي ولا يقتل والمسلم بالمستأمن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For every person whose blood is protected for ever; but not for a non-Muslim on a temporary safe-conduct.",
+      "tr": "Kanı ebediyen korunan her kişi için; ama geçici emanla gelen gayrimüslim için değil.",
+      "ar": "بكل محقون الدم على التأبيد، ولا يقتل بالمستأمن."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 229,
+       "quote": "إن أتلف مكلف وإن رق غير حربي ولا زائد حرية أو إسلام حين القتل إلا لغيلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not when the killer is above the victim in freedom or Islam at the time of killing — except a killing by treachery (ghīla).",
+      "tr": "Öldürme anında katil hürriyet ya da İslâm bakımından üstünse kısas yoktur — hile ile öldürme (gîle) hariç.",
+      "ar": "لا قود إن زاد القاتل حرية أو إسلامًا حين القتل إلا في الغيلة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 271,
+       "quote": "فلا يقتل مسلم بذمي ويقتل ذمي به وبذمي وإن اختلفت ملتهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A dhimmī is killed for a Muslim and for another dhimmī.",
+      "tr": "Zimmî, Müslüman için de başka bir zimmî için de öldürülür.",
+      "ar": "ويقتل الذمي بالمسلم وبالذمي."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 128,
+       "quote": "ولا يقتل حر بعبد ولا مسلم بكافر لقول رسول الله صلى الله عليه وسلم: لا يقتل مؤمن بكافر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Citing the Prophet's ﷺ words, \"A believer is not killed for an unbeliever.\"",
+      "tr": "Peygamber'in ﷺ \"Mümin kâfir için öldürülmez\" sözüyle.",
+      "ar": "لقوله ﷺ: لا يقتل مؤمن بكافر."
+     }
+    }
+   }
+  }
+ ]
+}

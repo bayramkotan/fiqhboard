@@ -1,0 +1,237 @@
+{
+ "id": "udhiya",
+ "path": {
+  "en": [
+   "Sacrifice",
+   "Uḍḥiya"
+  ],
+  "tr": [
+   "Kurban",
+   "Udhiye"
+  ],
+  "ar": [
+   "الأضحية",
+   "الأضحية"
+  ]
+ },
+ "title": {
+  "en": "The sacrifice of the Feast: owed or a sunna, and until when",
+  "tr": "Bayram kurbanı: vacip mi sünnet mi, ne zamana kadar",
+  "ar": "أضحية العيد: واجبة أم سنة، وإلى متى"
+ },
+ "lead": {
+  "en": "All four agree that the sacrifice is slaughtered after the Feast prayer on the day of sacrifice and that a camel or a cow suffices for seven. Abū Ḥanīfa alone makes it owed by the resident who can afford it; they also part over its last day.",
+  "tr": "Dördü kurbanın bayram namazından sonra kesildiğinde ve deve ile sığırın yedi kişi yerine geçtiğinde birleşir. Gücü yeten mukime vacip sayan yalnız Ebû Hanîfe'dir; son gününde de ayrılırlar.",
+  "ar": "اتفقوا على أنها تذبح بعد صلاة العيد يوم النحر وأن البدنة والبقرة تجزئ عن سبعة؛ وانفرد أبو حنيفة بإيجابها على المقيم الموسر، واختلفوا في آخر وقتها."
+ },
+ "questions": [
+  {
+   "id": "ruling",
+   "text": {
+    "en": "Is the sacrifice of the Feast owed by one who can afford it?",
+    "tr": "Gücü yetene bayram kurbanı vacip midir?",
+    "ar": "هل تجب الأضحية على الموسر؟"
+   },
+   "answers": [
+    {
+     "id": "owed",
+     "label": {
+      "en": "yes, it is owed (wājib)",
+      "tr": "evet, vaciptir",
+      "ar": "نعم، واجبة"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, it is a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:108:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "owed",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 208,
+       "quote": "الأضحية واجبة على كل حر مسلم مقيم موسر في يوم الأضحى عن نفسه وولده الصغار يذبح عن كل واحد منهم شاة أو يذبح بدنة أو بقرة عن سبعة وليس على الفقير والمسافر أضحية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On every free, Muslim, resident person of means, for himself and his small children; not on the poor or the traveller.",
+      "tr": "Her hür, Müslüman, mukim ve varlıklı kişiye, kendisi ve küçük çocukları için; fakire ve yolcuya değil.",
+      "ar": "على كل حر مسلم مقيم موسر عن نفسه وولده الصغار، وليس على الفقير والمسافر."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "سن لحر غير حاج بمنى ضحية لا تجحف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sunna for the free person not on hajj at Minā, when it does not strain him.",
+      "tr": "Minâ'da hacda olmayan hür kişiye, onu sıkıntıya sokmadıkça sünnettir.",
+      "ar": "تسن لحر غير حاج بمنى إن لم تجحف به."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 320,
+       "quote": "كتاب الأضحية هي سنة لا تجب إلا بالتزام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Owed only by a vow.",
+      "tr": "Yalnız adakla borç olur.",
+      "ar": "لا تجب إلا بالتزام."
+     }
+    },
+    "hanbali": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "والهدي والأضحية سنة لا تجب إلا بالنذر والتضحية أفضل من الصدقة بثمنها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Owed only by a vow; sacrificing is better than giving its price in alms.",
+      "tr": "Yalnız adakla borç olur; kurban kesmek bedelini sadaka vermekten efdaldir.",
+      "ar": "لا تجب إلا بالنذر، والتضحية أفضل من الصدقة بثمنها."
+     }
+    }
+   }
+  },
+  {
+   "id": "last_day",
+   "text": {
+    "en": "Until when may the sacrifice be slaughtered?",
+    "tr": "Kurban ne zamana kadar kesilebilir?",
+    "ar": "إلى متى يمتد وقت الأضحية؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three days: the day of sacrifice and the two after it",
+      "tr": "üç gün: bayramın ilk günü ve ondan sonraki iki gün",
+      "ar": "ثلاثة أيام: يوم النحر ويومان بعده"
+     }
+    },
+    {
+     "id": "four",
+     "label": {
+      "en": "four days: until sunset on the last day of tashrīq",
+      "tr": "dört gün: teşrîkin son günü güneş batana kadar",
+      "ar": "أربعة أيام: إلى غروب آخر أيام التشريق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:28"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 208,
+       "quote": "إلا أنه لا يجوز لأهل الأمصار الذبح حتى يصلي الإمام صلاة العيد فأما أهل السواد فيذبحون بعد الفجر وهي جائزة في ثلاثة أيام: يوم النحر ويومان بعده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In towns not before the imam has prayed the Feast prayer.",
+      "tr": "Şehirlerde imam bayram namazını kılmadan önce değil.",
+      "ar": "ولا يذبح أهل الأمصار حتى يصلي الإمام العيد."
+     }
+    },
+    "maliki": {
+     "answer": "three",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "من ذبح الإمام لآخر الثالث - وهل هو العباسي أو إمام الصلاة؟ قولان ولا يراعى قدره في غير الأول وأعاد سابقه إلا المتحري أقرب إمام: كأن لم يبرزها وتوانى بلا عذر قدره وبه انتظر للزوال والنهار شرط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From the imam's sacrifice to the end of the third day, by day only.",
+      "tr": "İmamın kurbanından üçüncü günün sonuna kadar, yalnız gündüz.",
+      "ar": "من ذبح الإمام إلى آخر الثالث، والنهار شرط."
+     }
+    },
+    "shafii": {
+     "answer": "four",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 320,
+       "quote": "ويدخل وقتها إذا ارتفعت الشمس كرمح يوم النحر ثم مضى قدر ركعتين وخطبتين خفيفتين ويبقى حتى تغرب آخر التشريق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From the time of two short rakʿas and two sermons after sunrise on the day of sacrifice.",
+      "tr": "Kurban günü güneş doğduktan sonra iki kısa rekât ve iki kısa hutbe süresi geçince başlar.",
+      "ar": "يدخل بمضي قدر ركعتين وخطبتين خفيفتين بعد طلوع الشمس يوم النحر."
+     }
+    },
+    "hanbali": {
+     "answer": "three",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "ووقت الذبح يوم العيد بعد صلاة العيد إلى آخر يومين من أيام التشريق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The day of the Feast after its prayer, and the first two days of tashrīq.",
+      "tr": "Bayram günü namazdan sonra ve teşrîkin ilk iki günü.",
+      "ar": "يوم العيد بعد الصلاة إلى آخر يومين من أيام التشريق."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -2,15 +2,26 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
-## [Unreleased]
+## [0.0.8] — 2026-12-23
 
 - **Hajj**: five questions in a first topic — whether ʿumra is owed, whether a woman needs a husband or a mahram, which of ifrād, tamattuʿ and qirān is best, whether the visiting circuit counts without wuḍūʾ, and whether the walk between al-Ṣafā and al-Marwa is a pillar — every position quoted from the school's own text (al-Qudūrī and al-Hidāya; Mukhtaṣar Khalīl and al-Sharḥ al-Kabīr; al-Minhāj; al-ʿUmda and Kashshāf al-Qināʿ), with al-ʿUmda's other Hanbali view on saʿy. Four verses as evidence.
 - **Scholars in the Rust crate**: `Data::scholars` (people, teaching links, meetings, each with its passage of the Siyar), `teaching_chain`, `chain`, `ancestors`, `find`; `fiqhboard-rs scholar [NAME] [--chain OTHER]`. The mobile app reads them from here.
 - **Scholars page: Export** saves the drawing on screen as a PNG.
 - **Folders for the saved questions**: each saved question can go in a folder of the reader's own; the Saved page shows one folder at a time and renames a folder; `fqb bookmark folder TOPIC QUESTION --folder NAME`, `fqb bookmark list --folder NAME`. Exported files carry the folders.
-- **Section by section** on the start page and in `fqb stats`: for Purity, Prayer, Zakat, Fasting and Hajj, how many questions the four agree on and which two schools part most often.
+- **Section by section** on the start page and in `fqb stats`: for every section of the books — Purity, Prayer, Zakat, Fasting, Hajj, Sacrifice, Sales, Marriage, Divorce, Inheritance, Crimes and Fixed punishments — how many questions the four agree on and which two schools part most often.
 - **Scholars**: on Timeline and Map a year slider and *Play* show the chains spreading year by year; a double click opens a person in a window of their own.
 - **The Rust crate reads the decision diagrams** (`Data::diagrams`), for the mobile app.
+- **Hajj, second topic**: the time of standing at ʿArafa, the farewell circuit, and whether a pilgrim in iḥrām may marry or give in marriage.
+- **ʿItikāf**: whether it needs a fast, and whether a woman may make it in the prayer place of her house.
+- **The sacrifice (uḍḥiya)**: whether it is owed, and its last day.
+- **Usury (ribā al-faḍl)**: the cause that extends the ḥadīth of the six things — measure and weight with kind, staple and storable, or food.
+- **Marriage**: the guardian, the witnesses, and whether a father may marry off his adult virgin daughter without her consent.
+- **Divorce**: whether intimacy takes a wife back, and whether the *qurūʾ* of the waiting period are periods of purity or menstruation.
+- **Inheritance**: the grandfather with full and paternal brothers.
+- **Retaliation**: whether a Muslim is killed for a non-Muslim under protection.
+- **Fixed punishments**: the lashes for drinking wine, with al-ʿUmda's other Hanbali report.
+- **Long topic titles wrap** instead of pushing the page sideways.
+- Every one of these positions is quoted from the school's own text with volume and page, as before; ten new verses as evidence. 21 topics, 74 questions, 296 positions — 295 checked against the text.
 
 ## [0.0.7] — 2026-12-15
 

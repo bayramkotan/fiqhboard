@@ -1,0 +1,339 @@
+{
+ "id": "nikah.contract",
+ "path": {
+  "en": [
+   "Marriage",
+   "The contract"
+  ],
+  "tr": [
+   "Nikâh",
+   "Akit"
+  ],
+  "ar": [
+   "النكاح",
+   "العقد"
+  ]
+ },
+ "title": {
+  "en": "Who contracts a marriage: the guardian, the witnesses, and the bride's consent",
+  "tr": "Nikâhı kim kıyar: velî, şahitler ve gelinin rızası",
+  "ar": "من يعقد النكاح: الولي والشهود ورضا المرأة"
+ },
+ "lead": {
+  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation rather than at the contract; and only the Hanafis forbid a father to marry off his adult virgin daughter against her will.",
+  "tr": "Dördü nikâhın icap ve kabulle kurulduğunda ve dul kadının rızası olmadan evlendirilemeyeceğinde birleşir. Ergin kadının kendi nikâhını kıymasına yalnız Ebû Hanîfe izin verir; şahitliği akitte değil zifaftan önce yeterli sayan yalnız Mâlik'tir; babanın ergin bakire kızını rızası olmadan evlendirmesini yalnız Hanefîler yasaklar.",
+  "ar": "اتفق الأربعة على أن النكاح ينعقد بالإيجاب والقبول وأن الثيب لا تزوج إلا برضاها؛ وانفرد أبو حنيفة بتصحيح نكاح البالغة نفسها، ومالك بالاكتفاء بالإشهاد قبل الدخول، والحنفية بمنع الأب من إجبار البكر البالغة."
+ },
+ "questions": [
+  {
+   "id": "guardian",
+   "text": {
+    "en": "May an adult woman contract her own marriage without a guardian (walī)?",
+    "tr": "Ergin kadın velîsiz kendi nikâhını kıyabilir mi?",
+    "ar": "هل للمرأة البالغة أن تزوج نفسها بغير ولي؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, it holds",
+      "tr": "evet, geçerlidir",
+      "ar": "نعم، ينعقد"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, a guardian must contract it",
+      "tr": "hayır, onu velî kıymalıdır",
+      "ar": "لا، لا بد من الولي"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:232"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "وينعقد نكاح المرأة الحرة البالغة العاقلة برضاها وإن لم يعقد عليها ولي عند أبي حنيفة بكر كانت أو ثيبا وقال أبو يوسف ومحمد: لا ينعقد إلا بولي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa's view, virgin or not; Abū Yūsuf and Muḥammad held that it needs a guardian.",
+      "tr": "Bakire olsun olmasın Ebû Hanîfe'nin görüşü; Ebû Yûsuf ve Muhammed velî gerektiğini söyledi.",
+      "ar": "عند أبي حنيفة بكرًا كانت أو ثيبًا، وقال أبو يوسف ومحمد: لا ينعقد إلا بولي."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وركنه ولي وصداق ومحل وصيغة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The guardian is one of the contract's pillars, with the dower, the parties and the words.",
+      "tr": "Velî; mehir, taraflar ve sözle birlikte akdin rükünlerindendir.",
+      "ar": "الولي ركن من أركانه مع الصداق والمحل والصيغة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "لا تزوج امرأة نفسها بإذن ولا غيرها بوكالة ولا تقبل نكاحا لأحد والوطء في نكاح بلا ولي يوجب مهر المثل لا الحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not even with permission; consummation in a marriage without a guardian owes the fair dower, not the punishment.",
+      "tr": "İzinle bile olmaz; velîsiz nikâhta birleşme mehr-i misil gerektirir, had değil.",
+      "ar": "ولو بإذن، والوطء في نكاح بلا ولي يوجب مهر المثل لا الحد."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "لا نكاح إلا بولي وشاهدين من المسلمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No marriage without a guardian and two Muslim witnesses.",
+      "tr": "Velî ve iki Müslüman şahit olmadan nikâh olmaz.",
+      "ar": "لا نكاح إلا بولي وشاهدين من المسلمين."
+     }
+    }
+   }
+  },
+  {
+   "id": "witnesses",
+   "text": {
+    "en": "Must the witnesses be present at the contract itself?",
+    "tr": "Şahitler akit anında hazır bulunmalı mı?",
+    "ar": "هل يشترط حضور الشاهدين عند العقد؟"
+   },
+   "answers": [
+    {
+     "id": "contract",
+     "label": {
+      "en": "yes, at the contract",
+      "tr": "evet, akitte",
+      "ar": "نعم، عند العقد"
+     }
+    },
+    {
+     "id": "before",
+     "label": {
+      "en": "no: recommended at the contract, required before consummation",
+      "tr": "hayır: akitte mendup, zifaftan önce gerekli",
+      "ar": "لا: يندب عند العقد ويجب قبل الدخول"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "contract",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 145,
+       "quote": "ولا يعقد نكاح المسلمين إلا بحضور شاهدين حرين بالغين عاقلين مسلمين أو رجل وامرأتين عدولا كانوا غيرا عدول أو محدودين في قذف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two free, adult, sane Muslim men, or a man and two women; whether upright or not.",
+      "tr": "İki hür, ergin, akıllı Müslüman erkek ya da bir erkek iki kadın; adil olsunlar olmasınlar.",
+      "ar": "شاهدان حران بالغان عاقلان مسلمان أو رجل وامرأتان، عدولًا كانوا أو غير عدول."
+     }
+    },
+    "maliki": {
+     "answer": "before",
+     "term": "mandub",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وإشهاد عدلين غير الولي بعقده وفسخ إن دخلا بلا هو ولا حد إن فشا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the things recommended; if the couple consummate without it the marriage is annulled, with no punishment if it was made known.",
+      "tr": "Menduplar arasında sayılır; şahitsiz birleşirlerse nikâh feshedilir; duyurulmuşsa had yoktur.",
+      "ar": "من المندوبات، فإن دخلا بلا إشهاد فسخ، ولا حد إن فشا."
+     }
+    },
+    "shafii": {
+     "answer": "contract",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "ولا يصح إلا بحضرة شاهدين وشرطهما حرية وذكورة وعدالة وسمع وبصر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two free, male, upright witnesses who hear and see.",
+      "tr": "Hür, erkek, adil, işiten ve gören iki şahit.",
+      "ar": "شاهدان حران ذكران عدلان سميعان بصيران."
+     }
+    },
+    "hanbali": {
+     "answer": "contract",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "لا نكاح إلا بولي وشاهدين من المسلمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two Muslim witnesses are part of the contract.",
+      "tr": "İki Müslüman şahit akdin parçasıdır.",
+      "ar": "الشاهدان المسلمان من شروط العقد."
+     }
+    }
+   }
+  },
+  {
+   "id": "compel_virgin",
+   "text": {
+    "en": "May a father marry off his adult virgin daughter without her consent?",
+    "tr": "Baba ergin bakire kızını rızası olmadan evlendirebilir mi?",
+    "ar": "هل للأب إجبار ابنته البكر البالغة على النكاح؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, her consent is needed",
+      "tr": "hayır, rızası gerekir",
+      "ar": "لا، لا بد من إذنها"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; asking her is recommended",
+      "tr": "evet; ona danışmak müstehaptır",
+      "ar": "نعم، ويستحب استئذانها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "ولا يجوز للولي إجبار البكر البالغة على النكاح وإذا استأذنها فسكتت أو ضحكت أو بكت فذلك إذن منها وإن أبت لم يزوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Her silence, laughter or tears when asked is her consent; if she refuses he does not marry her off.",
+      "tr": "Sorulduğunda susması, gülmesi ya da ağlaması izindir; reddederse evlendirmez.",
+      "ar": "سكوتها أو ضحكها أو بكاؤها إذن، وإن أبت لم يزوجها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "ثم أب وجبر المجنونة والبكر ولو عانسا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The father may compel the insane daughter and the virgin, even one long past the usual age of marriage.",
+      "tr": "Baba deli kızı ve bakireyi, evlilik yaşını çoktan geçmiş olsa bile, evlendirebilir.",
+      "ar": "للأب جبر المجنونة والبكر ولو عانسًا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "وللأب تزويج البكر صغيرة وكبيرة بغير إذنها ويستحب استئذانها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grandfather is like the father; asking her is recommended.",
+      "tr": "Dede baba gibidir; ona danışmak müstehaptır.",
+      "ar": "والجد كالأب، ويستحب استئذانها."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "وللأب تزويج أولاده الصغار ذكورهم وإناثهم وبناته الأبكار بغير إذنهم ويستحب استئذان البالغة وليس له تزويج البالغ من بنيه وبناته الثيب إلا بإذنهم وليس لسائر الأولياء تزويج صغير ولا صغيرة ولا تزويج كبيرة إلا بإذنها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Asking the adult one is recommended; no other guardian may marry off an adult woman without her consent.",
+      "tr": "Ergin olana danışmak müstehaptır; başka hiçbir velî ergin kadını rızası olmadan evlendiremez.",
+      "ar": "ويستحب استئذان البالغة، وليس لسائر الأولياء تزويج كبيرة إلا بإذنها."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "id": "talaq.raja_idda",
+ "path": {
+  "en": [
+   "Divorce",
+   "Taking back and the waiting period"
+  ],
+  "tr": [
+   "Talâk",
+   "Ric'at ve iddet"
+  ],
+  "ar": [
+   "الطلاق",
+   "الرجعة والعدة"
+  ]
+ },
+ "title": {
+  "en": "After a revocable divorce: how the husband takes his wife back, and what the three periods of her waiting are",
+  "tr": "Ric'î talâktan sonra: koca karısına nasıl döner, iddetin üç kur'u nedir",
+  "ar": "بعد الطلاق الرجعي: بم تحصل الرجعة، وما الأقراء الثلاثة"
+ },
+ "lead": {
+  "en": "All four agree that a husband may take back his wife within her waiting period after a first or second divorce without her consent, and that a divorced woman who menstruates waits three qurūʾ. They part over whether intercourse alone takes her back and whether a qurʾ is a menstruation or the purity between two.",
+  "tr": "Dördü, birinci ya da ikinci talâktan sonra kocanın iddet içinde karısının rızası olmadan dönebileceğinde ve hayız gören boşanmış kadının üç kur' bekleyeceğinde birleşir. Yalnız birleşmenin ric'at olup olmadığında ve kur'un hayız mı yoksa iki hayız arasındaki temizlik mi olduğunda ayrılırlar.",
+  "ar": "اتفقوا على أن للزوج مراجعة زوجته في العدة بعد الطلقة الأولى والثانية دون رضاها، وأن المطلقة ذات الحيض تعتد ثلاثة قروء؛ واختلفوا في حصول الرجعة بالوطء، وفي القرء: أهو الحيض أم الطهر."
+ },
+ "questions": [
+  {
+   "id": "raja_by_act",
+   "text": {
+    "en": "Does intercourse during the waiting period take the wife back, without words?",
+    "tr": "İddet içinde söz olmadan birleşmek ric'at sayılır mı?",
+    "ar": "هل تحصل الرجعة بالوطء دون قول؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, the act takes her back",
+      "tr": "evet, fiil ric'attir",
+      "ar": "نعم، يكون رجعة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, only words (with the intention) do",
+      "tr": "hayır, yalnız söz (niyetle) olur",
+      "ar": "لا، لا تحصل إلا بالقول"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:228"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 159,
+       "quote": "والرجعة أن يقول: راجعتك أو راجعت امرأتي أو يطأها أو يقبلها أو يلمسها شهوة أو ينظر إلى فرجها بشهوة ويستحب أن يشهد على الرجعة شاهدين فإن لم يشهد صحت الرجعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Words, or intercourse, a kiss, a touch or a look with desire; witnessing it is recommended, not required.",
+      "tr": "Söz ya da birleşme, şehvetle öpme, dokunma veya bakma; şahit tutmak müstehaptır, şart değildir.",
+      "ar": "بالقول أو الوطء أو التقبيل أو اللمس أو النظر بشهوة، ويستحب الإشهاد ولا يشترط."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 121,
+       "quote": "لا بقول محتمل بلا نية كأعدت الحل ورفعت التحريم ولا بفعل دونها كوطء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not by an act without the intention, such as intercourse.",
+      "tr": "Niyet olmadan birleşme gibi bir fiille olmaz.",
+      "ar": "لا بفعل دون نية كالوطء."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 241,
+       "quote": "والجديد أنه لا يشترط الإشهاد فتصح بكناية ولا تقبل تعليقا ولا تحصل بفعل كوطء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not by an act such as intercourse; in the new doctrine witnesses are not required.",
+      "tr": "Birleşme gibi bir fiille olmaz; yeni görüşe göre şahit şart değildir.",
+      "ar": "لا تحصل بفعل كوطء، والجديد أنه لا يشترط الإشهاد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 105,
+       "quote": "والرجعة أن يقول لرجلين من المسلمين اشهدا أنني قد راجعت زوجتي أو رددتها أو أمسكتها من غير ولي ولا صداق يزيده ولا رضائها وإن وطئها كان رجعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By saying it before two Muslim men, without guardian, dower or her consent; and if he has intercourse with her, that is taking her back.",
+      "tr": "İki Müslüman erkeğin önünde söyleyerek, velî, mehir ve rızası olmadan; birleşirse bu da ric'attir.",
+      "ar": "أن يقول لرجلين من المسلمين اشهدا، بلا ولي ولا صداق ولا رضاها، وإن وطئها كان رجعة."
+     }
+    }
+   }
+  },
+  {
+   "id": "quru",
+   "text": {
+    "en": "Is a qurʾ of the waiting period a menstruation or a purity?",
+    "tr": "İddetteki kur' hayız mıdır, temizlik mi?",
+    "ar": "القرء في العدة: الحيض أم الطهر؟"
+   },
+   "answers": [
+    {
+     "id": "menses",
+     "label": {
+      "en": "a menstruation",
+      "tr": "hayız",
+      "ar": "الحيض"
+     }
+    },
+    {
+     "id": "purity",
+     "label": {
+      "en": "a purity between two menstruations",
+      "tr": "iki hayız arasındaki temizlik",
+      "ar": "الطهر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:228"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "menses",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 169,
+       "quote": "فعدتها ثلاثة أقراء والأقراء: الحيض وإن كانت لا تحيض من صغر أو كبر فعدتها ثلاثة أشهر وإن كانت حاملا فعدتها أن تضع حملها وإن كانت أمة فعدتها حيضتان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three menstruations; a slave woman waits two.",
+      "tr": "Üç hayız; câriye iki hayız bekler.",
+      "ar": "ثلاث حيض، والأمة حيضتان."
+     }
+    },
+    "maliki": {
+     "answer": "purity",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 130,
+       "quote": "بثلاثة أقراء أطهار"
+      },
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 469,
+       "quote": "فالقرء بفتح القاف وتضم هو الطهر لا الحيض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The qurʾ is the purity, not the menstruation.",
+      "tr": "Kur' temizliktir, hayız değil.",
+      "ar": "القرء هو الطهر لا الحيض."
+     }
+    },
+    "shafii": {
+     "answer": "purity",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 253,
+       "quote": "وعدة حرة ذات أقراء ثلاثة والقرء الطهر فإن طلقت طاهرا انقضت بالطعن في حيضة ثالثة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Divorced while pure, her waiting ends as her third menstruation begins.",
+      "tr": "Temizken boşanan kadının iddeti üçüncü hayzın başlamasıyla biter.",
+      "ar": "فإن طلقت طاهرًا انقضت بالطعن في حيضة ثالثة."
+     }
+    },
+    "hanbali": {
+     "answer": "menses",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 106,
+       "quote": "المطلقات من ذوات القروء يتربصن بأنفسهن ثلاثة قروء وقرء الأمة حيضتان"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 243,
+       "quote": "والقرء الحيض ويطلق أيضا على الطهر بين الحيضتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The slave woman's qurʾ is two menstruations; the word can also mean the purity, but in the school it is the menstruation.",
+      "tr": "Câriyenin kur'u iki hayızdır; kelime temizlik anlamına da gelir, ama mezhepte hayızdır.",
+      "ar": "وقرء الأمة حيضتان، والقرء الحيض ويطلق على الطهر."
+     }
+    }
+   }
+  }
+ ]
+}
