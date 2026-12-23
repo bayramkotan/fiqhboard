@@ -434,3 +434,30 @@ def test_data_is_downloaded_checked_and_read_from_the_data_folder(tmp_path, monk
     broken["files"]["catalog.json"] = {"sha256": sync.sha256(remote / "catalog.json"), "size": 2}
     (remote / sync.MANIFEST).write_text(json.dumps(broken), encoding="utf-8")
     assert sync.update().status == "invalid" and core_data.load().topics      # the good copy is kept
+
+
+def test_bookmark_folders():
+    assert bookmarks.add("wudu.obligatory", "niyya", folder="  ablution ")
+    assert bookmarks.add("sawm.start", "intention")
+    assert bookmarks.folders() == ["ablution"]
+    assert bookmarks.set_folder("sawm.start", "intention", "Fasting")
+    assert bookmarks.folders() == ["ablution", "Fasting"]
+    assert not bookmarks.set_folder("sawm.start", "nothing", "x")
+    assert bookmarks.rename_folder("ablution", "Wudu") == 1
+    assert {b.question: b.folder for b in bookmarks.items()} == {"niyya": "Wudu", "intention": "Fasting"}
+    assert bookmarks.set_folder("sawm.start", "intention", "")
+    assert [b.folder for b in bookmarks.items()] == ["Wudu", ""]
+
+
+def test_sections_follow_the_books():
+    from fiqhboard.core.data import load
+
+    data = load()
+    sections = stats.by_section(data)
+    assert [c.key for c in sections][:2] == ["Purity", "Prayer"]
+    assert sum(c.questions for c in sections) == stats.totals(data)["questions"]
+    for c in sections:
+        assert c.agree + c.differ == c.questions
+        if c.apart:
+            same, total = stats.pairwise(data, set(c.topics))[c.apart]
+            assert total - same == c.apart_count

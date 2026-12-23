@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Данные обновлены: файлов {n}, сборка {built}",
  "The data is up to date (built {built})": "Данные актуальны (сборка {built})",
  "The data could not be reached; the copy in use is kept": "Данные недоступны; используемая копия сохранена",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "Самым свежим данным нужен более новый fiqhboard; используемая копия сохранена"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "Самым свежим данным нужен более новый fiqhboard; используемая копия сохранена",
+ "Move to a folder": "Переместить в папку",
+ "Folder name, or empty for none:": "Имя папки (пусто: без папки):",
+ "Rename the folder…": "Переименовать папку…",
+ "New name for {name}:": "Новое имя для {name}:",
+ "All folders": "Все папки",
+ "In no folder": "Без папки",
+ "Folder…": "Папка…",
+ "Section by section": "По разделам",
+ "most often apart: {a} and {b} ({n})": "чаще всего расходятся: {a} и {b} ({n})",
+ "Up to the year": "До года",
+ "Play": "Воспроизвести",
+ "Stop": "Остановить",
+ "All years": "Все годы",
+ "Up to {y} AH ({c} CE)": "До {y} г. х. ({c} н. э.)"
 }

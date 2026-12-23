@@ -75,3 +75,10 @@ fn scholars_read_and_chains_run() {
     assert_eq!(s.find("hanifa").first().copied(), Some("abu_hanifa"));
     assert_eq!(fiqhboard::scholars::ce(150), 767);
 }
+
+#[test]
+fn diagrams_are_read() {
+    let d = Data::bundled().unwrap();
+    assert!(!d.diagrams.is_empty());
+    assert!(d.diagrams[0]["trees"]["hanafi"]["root"].is_object());
+}

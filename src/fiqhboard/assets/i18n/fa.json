@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "داده‌ها به‌روز شد: {n} پرونده، ساخته‌شده در {built}",
  "The data is up to date (built {built})": "داده‌ها به‌روزند (ساخته‌شده در {built})",
  "The data could not be reached; the copy in use is kept": "به داده‌ها دسترسی نشد؛ نسخهٔ در حال استفاده نگه داشته شد",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "تازه‌ترین داده‌ها به fiqhboard تازه‌تری نیاز دارند؛ نسخهٔ در حال استفاده نگه داشته شد"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "تازه‌ترین داده‌ها به fiqhboard تازه‌تری نیاز دارند؛ نسخهٔ در حال استفاده نگه داشته شد",
+ "Move to a folder": "انتقال به پوشه",
+ "Folder name, or empty for none:": "نام پوشه (خالی: بدون پوشه):",
+ "Rename the folder…": "تغییر نام پوشه…",
+ "New name for {name}:": "نام تازه برای {name}:",
+ "All folders": "همهٔ پوشه‌ها",
+ "In no folder": "بدون پوشه",
+ "Folder…": "پوشه…",
+ "Section by section": "باب به باب",
+ "most often apart: {a} and {b} ({n})": "بیشترین جدایی: {a} و {b} ({n})",
+ "Up to the year": "تا سال",
+ "Play": "پخش",
+ "Stop": "توقف",
+ "All years": "همهٔ سال‌ها",
+ "Up to {y} AH ({c} CE)": "تا سال {y} ق ({c} م)"
 }

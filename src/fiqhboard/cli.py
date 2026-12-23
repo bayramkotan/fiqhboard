@@ -11,7 +11,7 @@ The window and the command line give the same answer, both from fiqhboard.core:
     fqb search niyya                        questions, topics, terms, evidence and works (Arabic folded)
     fqb stats                               how often two schools agree; who stands alone; each topic
     fqb export wudu.obligatory -f pdf       a topic (or one question) as Markdown, HTML or PDF
-    fqb bookmark [add|remove|note] …        the saved questions, the same as the window's star
+    fqb bookmark [add|remove|note|folder] … the saved questions, the same as the window's star; --folder NAME
     fqb diagram sahw [--school hanafi]      decision diagrams, one tree per school
     fqb db build -o fiqhboard.db            the data as one SQLite file with a full-text index
     fqb doctor · fqb update                 every installed copy, and bringing each up to date where it is
@@ -113,11 +113,14 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("-f", "--format", choices=["md", "html", "pdf", "png"], default="md")
     p.add_argument("-o", "--output", help="the file (default: TOPIC[-QUESTION].FORMAT; md and html: - for the screen)")
     p.add_argument("--lang", choices=config.CONTENT_LANGUAGES, default=config.get("content.language"))
-    p = sub.add_parser("bookmark", help="saved questions: list, add, remove, note, export, import")
-    p.add_argument("action", nargs="?", default="list", choices=["list", "add", "remove", "note", "export", "import"])
+    p = sub.add_parser("bookmark", help="saved questions: list, add, remove, note, folder, export, import")
+    p.add_argument("action", nargs="?", default="list",
+                   choices=["list", "add", "remove", "note", "folder", "export", "import"])
     p.add_argument("topic", nargs="?", help="a topic id (add, remove, note), or the FILE (export, import)")
     p.add_argument("question", nargs="?")
     p.add_argument("--note", default="", help="your note (add, note)")
+    p.add_argument("--folder", default=None, help="a folder: put the question in it (add, folder; empty: none), "
+                                                  "or list only that folder (list)")
     lang_and_json(p)
     p = sub.add_parser("diagram", help="decision diagrams, one tree per school (the prostration of forgetfulness)")
     p.add_argument("diagram", nargs="?", help="diagram id (without one: the list)")
@@ -421,7 +424,10 @@ def cmd_stats(args) -> int:
         _dump({"totals": stats.totals(data),
                "pairs": {f"{a}/{b}": {"same": v[0], "of": v[1]} for (a, b), v in pairs.items() if a < b},
                "alone": alone,
-               "topics": [{"topic": c.topic, "questions": c.questions, "agree": c.agree} for c in per_topic]})
+               "topics": [{"topic": c.topic, "questions": c.questions, "agree": c.agree} for c in per_topic],
+               "sections": [{"section": c.key, "topics": list(c.topics), "questions": c.questions, "agree": c.agree,
+                             "apart": list(c.apart) if c.apart else None, "apart_count": c.apart_count}
+                            for c in stats.by_section(data)]})
         return 0
     names = {s: pick(data.school(s)["name"], args.lang) for s in SCHOOL_IDS}
     w = max(len(n) for n in names.values()) + 2
@@ -436,6 +442,12 @@ def cmd_stats(args) -> int:
     print("\nStanding alone (one school against the other three)\n")
     for s in SCHOOL_IDS:
         print(f"  {names[s]:<{w}}{'█' * alone[s]} {alone[s]}")
+    if topics is None:
+        print("\nSection by section\n")
+        for c in stats.by_section(data):
+            apart = (f"   most often apart: {names[c.apart[0]]} and {names[c.apart[1]]} ({c.apart_count})"
+                     if c.apart else "")
+            print(f"  {c.key:<20} {c.questions:>3} questions   {c.differ:>3} differ{apart}")
     print("\nTopics\n")
     for c in per_topic:
         print(f"  {c.topic:<20} {c.questions:>3} questions   {c.agree:>3} the four agree   {c.differ:>3} differ")
@@ -700,13 +712,21 @@ def cmd_bookmark(args) -> int:
             return 2
         data = load()
         topic = data.topic(args.topic)
-        if args.action in ("add", "note") and (not topic or args.question not in [q.id for q in topic.questions]):
+        if args.action in ("add", "note", "folder") and (not topic or args.question not in [q.id for q in topic.questions]):
             print(f"no question {args.topic} {args.question} (see: fqb topics)", file=sys.stderr)
             return 2
         try:
             if args.action == "add":
-                new = bookmarks.add(args.topic, args.question, args.note)
+                new = bookmarks.add(args.topic, args.question, args.note, args.folder or "")
                 print("saved" if new else "already saved" + (" (note updated)" if args.note else ""))
+            elif args.action == "folder":
+                if args.folder is None:
+                    print("fqb bookmark folder TOPIC QUESTION --folder NAME   (an empty NAME: no folder)", file=sys.stderr)
+                    return 2
+                if not bookmarks.set_folder(args.topic, args.question, args.folder):
+                    print(f"{args.topic} {args.question} is not saved (fqb bookmark add …)", file=sys.stderr)
+                    return 1
+                print(f"in the folder {args.folder}" if args.folder.strip() else "in no folder")
             elif args.action == "remove":
                 print("removed" if bookmarks.remove(args.topic, args.question) else "it was not saved")
             elif bookmarks.set_note(args.topic, args.question, args.note):
@@ -719,6 +739,8 @@ def cmd_bookmark(args) -> int:
             return 1
         return 0
     items = bookmarks.items()
+    if args.folder is not None:
+        items = [b for b in items if b.folder == " ".join(args.folder.split())]
     if args.json:
         _dump([b.__dict__ for b in items])
         return 0
@@ -730,7 +752,8 @@ def cmd_bookmark(args) -> int:
         topic = data.topic(b.topic)
         q = next((x for x in topic.questions if x.id == b.question), None) if topic else None
         text = pick(q.text, args.lang) if q else "(no longer in the data)"
-        print(f"{b.topic} {b.question}   {text}" + (f"\n    note: {b.note}" if b.note else ""))
+        print(f"{b.topic} {b.question}   {text}" + (f"   [{b.folder}]" if b.folder else "")
+              + (f"\n    note: {b.note}" if b.note else ""))
     print(f"\n(kept in {config.bookmarks_path()})")
     return 0
 

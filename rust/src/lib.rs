@@ -332,6 +332,8 @@ struct Catalog {
     usul: Option<String>,
     #[serde(default)]
     scholars: Option<String>,
+    #[serde(default)]
+    diagrams: Vec<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -362,6 +364,8 @@ pub struct Data {
     pub usul: Option<Usul>,
     /// The scholars page: people, teaching links and meetings (al-Dhahabī's Siyar).
     pub scholars: Option<Scholars>,
+    /// The decision diagrams (diagrams/*.json), one tree per school, as the data gives them.
+    pub diagrams: Vec<Value>,
 }
 
 impl Data {
@@ -409,6 +413,11 @@ impl Data {
             Some(rel) => Some(parse::<Scholars>(rel, get(rel)?)?),
             None => None,
         };
+        let diagrams = catalog
+            .diagrams
+            .iter()
+            .map(|rel| parse::<Value>(rel, get(rel)?))
+            .collect::<Result<Vec<_>, _>>()?;
         let mut schools = catalog.schools;
         schools.sort_by_key(|s| SCHOOLS.iter().position(|x| *x == s.id).unwrap_or(usize::MAX));
         Ok(Data {
@@ -423,6 +432,7 @@ impl Data {
             topics,
             usul,
             scholars,
+            diagrams,
         })
     }
 

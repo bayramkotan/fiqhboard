@@ -51,6 +51,48 @@ def alone(data: Data, topics=None) -> dict[str, int]:
     return out
 
 
+@dataclass(frozen=True)
+class SectionCount:
+    """One section of the books (the first step of the topics' path: Purification, Prayer, Zakat …)."""
+    key: str                      # the section's English name, the same in every language
+    topics: tuple[str, ...]
+    questions: int
+    agree: int
+    apart: tuple[str, str] | None     # the two schools that give different answers most often here
+    apart_count: int
+
+    @property
+    def differ(self) -> int:
+        return self.questions - self.agree
+
+
+def by_section(data: Data) -> list[SectionCount]:
+    """The topics grouped by section, in the books' order, each with how often the four agree and which two
+    schools part most often in it (the first pair in the schools' order when several part as often)."""
+    order: list[str] = []
+    members: dict[str, list[str]] = {}
+    for t in data.topics:
+        path = t.path.get("en") if isinstance(t.path, dict) else None
+        key = (path[0] if isinstance(path, list) and path else path) or t.id.split(".")[0]
+        if key not in members:
+            order.append(key)
+            members[key] = []
+        members[key].append(t.id)
+    out = []
+    for key in order:
+        ids = set(members[key])
+        qs = list(_questions(data, ids))
+        agree = sum(1 for q in qs if compare.agreement(q) == compare.AGREE)
+        pairs = pairwise(data, ids)
+        best, most = None, 0
+        for a, b in combinations(SCHOOL_IDS, 2):
+            same, total = pairs[(a, b)]
+            if total - same > most:
+                best, most = (a, b), total - same
+        out.append(SectionCount(key, tuple(members[key]), len(qs), agree, best, most))
+    return out
+
+
 def by_topic(data: Data) -> list[TopicCount]:
     return [topic_count(t) for t in data.topics]
 

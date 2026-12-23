@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Los datos se han actualizado: {n} archivo(s), generados el {built}",
  "The data is up to date (built {built})": "Los datos están al día (generados el {built})",
  "The data could not be reached; the copy in use is kept": "No se pudo acceder a los datos; se conserva la copia en uso",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "Los datos más recientes necesitan un fiqhboard más nuevo; se conserva la copia en uso"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "Los datos más recientes necesitan un fiqhboard más nuevo; se conserva la copia en uso",
+ "Move to a folder": "Mover a una carpeta",
+ "Folder name, or empty for none:": "Nombre de la carpeta (vacío: ninguna):",
+ "Rename the folder…": "Cambiar el nombre de la carpeta…",
+ "New name for {name}:": "Nuevo nombre para {name}:",
+ "All folders": "Todas las carpetas",
+ "In no folder": "Sin carpeta",
+ "Folder…": "Carpeta…",
+ "Section by section": "Sección por sección",
+ "most often apart: {a} and {b} ({n})": "discrepan más a menudo: {a} y {b} ({n})",
+ "Up to the year": "Hasta el año",
+ "Play": "Reproducir",
+ "Stop": "Detener",
+ "All years": "Todos los años",
+ "Up to {y} AH ({c} CE)": "Hasta {y} H ({c} d. C.)"
 }

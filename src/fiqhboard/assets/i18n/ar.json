@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "حُدّثت البيانات: {n} ملف، بناء {built}",
  "The data is up to date (built {built})": "البيانات محدّثة (بناء {built})",
  "The data could not be reached; the copy in use is kept": "تعذّر الوصول إلى البيانات؛ أُبقيت النسخة المستعملة",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "أحدث البيانات تحتاج إصدارًا أحدث من fiqhboard؛ أُبقيت النسخة المستعملة"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "أحدث البيانات تحتاج إصدارًا أحدث من fiqhboard؛ أُبقيت النسخة المستعملة",
+ "Move to a folder": "نقل إلى مجلد",
+ "Folder name, or empty for none:": "اسم المجلد (فارغ: بلا مجلد):",
+ "Rename the folder…": "إعادة تسمية المجلد…",
+ "New name for {name}:": "اسم جديد لـ {name}:",
+ "All folders": "كل المجلدات",
+ "In no folder": "بلا مجلد",
+ "Folder…": "مجلد…",
+ "Section by section": "بابًا بابًا",
+ "most often apart: {a} and {b} ({n})": "أكثر من يفترقان: {a} و{b} ({n})",
+ "Up to the year": "حتى سنة",
+ "Play": "تشغيل",
+ "Stop": "إيقاف",
+ "All years": "كل السنين",
+ "Up to {y} AH ({c} CE)": "حتى سنة {y} هـ ({c} م)"
 }

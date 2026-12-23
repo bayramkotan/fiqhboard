@@ -3,7 +3,9 @@ same list as `fqb bookmark`)."""
 
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import (
+    QComboBox,
     QFileDialog,
+    QInputDialog,
     QFrame,
     QHBoxLayout,
     QLineEdit,
@@ -30,6 +32,7 @@ class BookmarksPage(QWidget):
         super().__init__()
         self.setObjectName("Page")
         self.data, self.lang = data, lang
+        self.shown_folder = None                      # None: every folder; "": the questions in no folder
         scroll = QScrollArea()
         scroll.setObjectName("Scroll")
         scroll.setWidgetResizable(True)
@@ -65,6 +68,29 @@ class BookmarksPage(QWidget):
         head.addWidget(arabic("المحفوظات", 20, color=theme.current().gold))
         self.box.addLayout(head)
         items = bookmarks.items()
+        names = bookmarks.folders()
+        if self.shown_folder and self.shown_folder not in names:
+            self.shown_folder = None
+        if names:
+            row = QHBoxLayout()
+            pickr = QComboBox()
+            pickr.setObjectName("FolderFilter")
+            pickr.addItem(t("All folders"), None)
+            for name in names:
+                pickr.addItem(f"{name}  ({sum(1 for b in items if b.folder == name)})", name)
+            pickr.addItem(t("In no folder"), "")
+            pickr.setCurrentIndex(max(0, pickr.findData(self.shown_folder)) if self.shown_folder is not None else 0)
+            pickr.currentIndexChanged.connect(lambda _i: self._show_folder(pickr.currentData()))
+            row.addWidget(pickr)
+            if self.shown_folder:
+                rename = QPushButton(t("Rename the folder…"))
+                rename.setObjectName("Ghost")
+                rename.clicked.connect(self._rename)
+                row.addWidget(rename)
+            row.addStretch(1)
+            self.box.addLayout(row)
+        if self.shown_folder is not None:
+            items = [b for b in items if b.folder == self.shown_folder]
         self.box.addWidget(label(n_("{n} question saved. Save a question with the star on its row, or Ctrl+D.",
                                     "{n} questions saved. Save a question with the star on its row, or Ctrl+D.",
                                     len(items)), "Lead", wrap=True))
@@ -75,6 +101,25 @@ class BookmarksPage(QWidget):
         for b in items:
             self.box.addWidget(self._card(b, lang))
         self.box.addStretch(1)
+
+    def _show_folder(self, name) -> None:
+        self.shown_folder = name
+        self.render()
+
+    def _move(self, b) -> None:
+        names = bookmarks.folders()
+        name, ok = QInputDialog.getItem(self, t("Move to a folder"), t("Folder name, or empty for none:"),
+                                        [b.folder] + [n for n in names if n != b.folder] if b.folder else [""] + names,
+                                        0, True)
+        if ok:
+            self._safely(bookmarks.set_folder, b.topic, b.question, name)
+
+    def _rename(self) -> None:
+        old = self.shown_folder
+        name, ok = QInputDialog.getText(self, t("Rename the folder…"), t("New name for {name}:", name=old), text=old)
+        if ok and name.strip() != old:
+            self.shown_folder = " ".join(name.split()) or None
+            self._safely(bookmarks.rename_folder, old, name)
 
     def _safely(self, change, *args) -> None:
         try:
@@ -142,6 +187,11 @@ class BookmarksPage(QWidget):
             go.setObjectName("Ghost")
             go.clicked.connect(lambda: self.open_question.emit(b.topic, b.question))
             top.addWidget(go, 0, Qt.AlignmentFlag.AlignTop)
+        move = QPushButton(b.folder or t("Folder…"))
+        move.setObjectName("Ghost")
+        move.setToolTip(t("Move to a folder"))
+        move.clicked.connect(lambda: self._move(b))
+        top.addWidget(move, 0, Qt.AlignmentFlag.AlignTop)
         drop = QPushButton(t("Remove"))
         drop.setObjectName("Ghost")
         drop.clicked.connect(lambda: self._safely(bookmarks.remove, b.topic, b.question))

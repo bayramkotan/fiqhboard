@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Ma’lumotlar yangilandi: {n} fayl, yig‘ilgan {built}",
  "The data is up to date (built {built})": "Ma’lumotlar dolzarb (yig‘ilgan {built})",
  "The data could not be reached; the copy in use is kept": "Ma’lumotlarga ulanib bo‘lmadi; ishlatilayotgan nusxa saqlanadi",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "Eng yangi ma’lumotlar yangiroq fiqhboard talab qiladi; ishlatilayotgan nusxa saqlanadi"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "Eng yangi ma’lumotlar yangiroq fiqhboard talab qiladi; ishlatilayotgan nusxa saqlanadi",
+ "Move to a folder": "Jildga koʻchirish",
+ "Folder name, or empty for none:": "Jild nomi (boʻsh: jildsiz):",
+ "Rename the folder…": "Jild nomini oʻzgartirish…",
+ "New name for {name}:": "{name} uchun yangi nom:",
+ "All folders": "Barcha jildlar",
+ "In no folder": "Jildsiz",
+ "Folder…": "Jild…",
+ "Section by section": "Boʻlimma-boʻlim",
+ "most often apart: {a} and {b} ({n})": "eng koʻp ajraladiganlar: {a} va {b} ({n})",
+ "Up to the year": "Yilgacha",
+ "Play": "Ijro",
+ "Stop": "Toʻxtatish",
+ "All years": "Barcha yillar",
+ "Up to {y} AH ({c} CE)": "{y} h. yilgacha ({c} m.)"
 }

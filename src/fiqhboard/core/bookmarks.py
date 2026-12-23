@@ -2,7 +2,10 @@
 
 Kept in bookmarks.json in the data folder (next to settings.json), written atomically:
 
-    {"format": 1, "items": [{"topic": "wudu.obligatory", "question": "niyya", "note": "", "added": "2026-12-03"}]}
+    {"format": 1, "items": [{"topic": "wudu.obligatory", "question": "niyya", "note": "", "added": "2026-12-03",
+                             "folder": "ablution"}]}
+
+A folder is a plain name the reader gives; "" (or none) means the question is in no folder.
 
 A bookmark whose question no longer exists in the data is kept (the data may come back) and shown as missing.
 """
@@ -20,6 +23,7 @@ class Bookmark:
     question: str
     note: str = ""
     added: str = ""
+    folder: str = ""
 
     @property
     def key(self) -> str:
@@ -48,25 +52,71 @@ def items() -> list[Bookmark]:
     def text(value) -> str:
         return value if isinstance(value, str) else ""
 
-    return [Bookmark(i["topic"], i["question"], text(i.get("note")), text(i.get("added"))) for i in _read()]
+    return [Bookmark(i["topic"], i["question"], text(i.get("note")), text(i.get("added")), text(i.get("folder")).strip())
+            for i in _read()]
+
+
+def folders() -> list[str]:
+    """Every folder name in use, sorted without regard to case."""
+    return sorted({b.folder for b in items() if b.folder}, key=str.casefold)
+
+
+def set_folder(topic: str, question: str, folder: str) -> bool:
+    """Put a saved question in a folder ("" takes it out of any); False when it is not saved."""
+    folder = " ".join(folder.split())
+    with config.locked(config.bookmarks_path()):
+        data = _read(strict=True)
+        for i in data:
+            if i["topic"] == topic and i["question"] == question:
+                if (i.get("folder") or "") != folder:
+                    if folder:
+                        i["folder"] = folder
+                    else:
+                        i.pop("folder", None)
+                    _write(data)
+                return True
+        return False
+
+
+def rename_folder(old: str, new: str) -> int:
+    """Rename a folder for every question in it (an empty new name empties the folder); returns how many moved."""
+    new = " ".join(new.split())
+    moved = 0
+    with config.locked(config.bookmarks_path()):
+        data = _read(strict=True)
+        for i in data:
+            if (i.get("folder") or "") == old:
+                if new:
+                    i["folder"] = new
+                else:
+                    i.pop("folder", None)
+                moved += 1
+        if moved:
+            _write(data)
+    return moved
 
 
 def has(topic: str, question: str) -> bool:
     return any(i["topic"] == topic and i["question"] == question for i in _read())
 
 
-def add(topic: str, question: str, note: str = "") -> bool:
-    """False when it was already saved (its note is then left as it is unless a note is given)."""
+def add(topic: str, question: str, note: str = "", folder: str = "") -> bool:
+    """False when it was already saved (its note and folder are then left as they are unless given)."""
     with config.locked(config.bookmarks_path()):
         data = _read(strict=True)
         for i in data:
             if i["topic"] == topic and i["question"] == question:
-                if note:
-                    i["note"] = note
+                if note or folder:
+                    if note:
+                        i["note"] = note
+                    if folder:
+                        i["folder"] = " ".join(folder.split())
                     _write(data)
                 return False
-        data.append({"topic": topic, "question": question, "note": note,
-                     "added": datetime.date.today().isoformat()})
+        entry = {"topic": topic, "question": question, "note": note, "added": datetime.date.today().isoformat()}
+        if folder.strip():
+            entry["folder"] = " ".join(folder.split())
+        data.append(entry)
         _write(data)
         return True
 
@@ -117,8 +167,8 @@ def export_to(path) -> int:
 
 
 def import_from(path) -> tuple[int, int]:
-    """Add the saved questions of an exported file; a question already saved keeps its note unless it had none.
-    Returns (added, updated)."""
+    """Add the saved questions of an exported file; a question already saved keeps its note (and folder) unless it
+    had none. Returns (added, updated)."""
     from pathlib import Path
 
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -133,14 +183,24 @@ def import_from(path) -> tuple[int, int]:
                     and i["topic"] and i["question"]):
                 continue
             note = i.get("note") if isinstance(i.get("note"), str) else ""
+            folder = " ".join(i["folder"].split()) if isinstance(i.get("folder"), str) else ""
             mine = next((m for m in data if m["topic"] == i["topic"] and m["question"] == i["question"]), None)
             if mine is None:
                 added_on = i.get("added") if isinstance(i.get("added"), str) else ""
-                data.append({"topic": i["topic"], "question": i["question"], "note": note,
-                             "added": added_on or datetime.date.today().isoformat()})
+                entry = {"topic": i["topic"], "question": i["question"], "note": note,
+                         "added": added_on or datetime.date.today().isoformat()}
+                if folder:
+                    entry["folder"] = folder
+                data.append(entry)
                 added += 1
-            elif note and not mine.get("note"):
-                mine["note"] = note
-                updated += 1
+            else:
+                changed = False
+                if note and not mine.get("note"):
+                    mine["note"] = note
+                    changed = True
+                if folder and not mine.get("folder"):
+                    mine["folder"] = folder
+                    changed = True
+                updated += changed
         _write(data)
     return added, updated

@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Məlumatlar yeniləndi: {n} fayl, quruluş {built}",
  "The data is up to date (built {built})": "Məlumatlar aktualdır (quruluş {built})",
  "The data could not be reached; the copy in use is kept": "Məlumatlara çatmaq olmadı; istifadə olunan nüsxə saxlanılır",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "Ən yeni məlumatlar daha yeni fiqhboard tələb edir; istifadə olunan nüsxə saxlanılır"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "Ən yeni məlumatlar daha yeni fiqhboard tələb edir; istifadə olunan nüsxə saxlanılır",
+ "Move to a folder": "Qovluğa köçür",
+ "Folder name, or empty for none:": "Qovluğun adı (boş: qovluqsuz):",
+ "Rename the folder…": "Qovluğun adını dəyiş…",
+ "New name for {name}:": "{name} üçün yeni ad:",
+ "All folders": "Bütün qovluqlar",
+ "In no folder": "Qovluqsuz",
+ "Folder…": "Qovluq…",
+ "Section by section": "Bölmə-bölmə",
+ "most often apart: {a} and {b} ({n})": "ən çox ayrılanlar: {a} və {b} ({n})",
+ "Up to the year": "İlə qədər",
+ "Play": "Oynat",
+ "Stop": "Dayandır",
+ "All years": "Bütün illər",
+ "Up to {y} AH ({c} CE)": "{y} h. ilinə qədər ({c} m.)"
 }

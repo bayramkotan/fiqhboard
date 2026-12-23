@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "ڈیٹا تازہ ہو گیا: {n} فائلیں، تیاری {built}",
  "The data is up to date (built {built})": "ڈیٹا تازہ ہے (تیاری {built})",
  "The data could not be reached; the copy in use is kept": "ڈیٹا تک رسائی نہیں ہوئی؛ زیرِ استعمال نقل برقرار رکھی گئی",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "تازہ ترین ڈیٹا کو نیا fiqhboard درکار ہے؛ زیرِ استعمال نقل برقرار رکھی گئی"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "تازہ ترین ڈیٹا کو نیا fiqhboard درکار ہے؛ زیرِ استعمال نقل برقرار رکھی گئی",
+ "Move to a folder": "فولڈر میں منتقل کریں",
+ "Folder name, or empty for none:": "فولڈر کا نام (خالی: کوئی فولڈر نہیں):",
+ "Rename the folder…": "فولڈر کا نام بدلیں…",
+ "New name for {name}:": "{name} کا نیا نام:",
+ "All folders": "تمام فولڈر",
+ "In no folder": "بغیر فولڈر",
+ "Folder…": "فولڈر…",
+ "Section by section": "باب بہ باب",
+ "most often apart: {a} and {b} ({n})": "سب سے زیادہ مختلف: {a} اور {b} ({n})",
+ "Up to the year": "سال تک",
+ "Play": "چلائیں",
+ "Stop": "روکیں",
+ "All years": "تمام سال",
+ "Up to {y} AH ({c} CE)": "سن {y} ھ تک ({c} ء)"
 }

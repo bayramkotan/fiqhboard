@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "ডেটা হালনাগাদ হয়েছে: {n}টি ফাইল, তৈরি {built}",
  "The data is up to date (built {built})": "ডেটা হালনাগাদ আছে (তৈরি {built})",
  "The data could not be reached; the copy in use is kept": "ডেটায় পৌঁছানো যায়নি; ব্যবহৃত কপিটি রাখা হয়েছে",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "সর্বশেষ ডেটার জন্য নতুন fiqhboard দরকার; ব্যবহৃত কপিটি রাখা হয়েছে"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "সর্বশেষ ডেটার জন্য নতুন fiqhboard দরকার; ব্যবহৃত কপিটি রাখা হয়েছে",
+ "Move to a folder": "ফোল্ডারে সরান",
+ "Folder name, or empty for none:": "ফোল্ডারের নাম (খালি: কোনো ফোল্ডার নয়):",
+ "Rename the folder…": "ফোল্ডারের নাম বদলান…",
+ "New name for {name}:": "{name}-এর নতুন নাম:",
+ "All folders": "সব ফোল্ডার",
+ "In no folder": "ফোল্ডার ছাড়া",
+ "Folder…": "ফোল্ডার…",
+ "Section by section": "অধ্যায় অনুযায়ী",
+ "most often apart: {a} and {b} ({n})": "সবচেয়ে বেশি ভিন্নমত: {a} ও {b} ({n})",
+ "Up to the year": "বছর পর্যন্ত",
+ "Play": "চালান",
+ "Stop": "থামান",
+ "All years": "সব বছর",
+ "Up to {y} AH ({c} CE)": "{y} হি. পর্যন্ত ({c} খ্রি.)"
 }

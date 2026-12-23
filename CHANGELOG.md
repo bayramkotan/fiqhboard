@@ -7,6 +7,10 @@ Every release of fiqhboard, newest first. The same version number is published o
 - **Hajj**: five questions in a first topic — whether ʿumra is owed, whether a woman needs a husband or a mahram, which of ifrād, tamattuʿ and qirān is best, whether the visiting circuit counts without wuḍūʾ, and whether the walk between al-Ṣafā and al-Marwa is a pillar — every position quoted from the school's own text (al-Qudūrī and al-Hidāya; Mukhtaṣar Khalīl and al-Sharḥ al-Kabīr; al-Minhāj; al-ʿUmda and Kashshāf al-Qināʿ), with al-ʿUmda's other Hanbali view on saʿy. Four verses as evidence.
 - **Scholars in the Rust crate**: `Data::scholars` (people, teaching links, meetings, each with its passage of the Siyar), `teaching_chain`, `chain`, `ancestors`, `find`; `fiqhboard-rs scholar [NAME] [--chain OTHER]`. The mobile app reads them from here.
 - **Scholars page: Export** saves the drawing on screen as a PNG.
+- **Folders for the saved questions**: each saved question can go in a folder of the reader's own; the Saved page shows one folder at a time and renames a folder; `fqb bookmark folder TOPIC QUESTION --folder NAME`, `fqb bookmark list --folder NAME`. Exported files carry the folders.
+- **Section by section** on the start page and in `fqb stats`: for Purity, Prayer, Zakat, Fasting and Hajj, how many questions the four agree on and which two schools part most often.
+- **Scholars**: on Timeline and Map a year slider and *Play* show the chains spreading year by year; a double click opens a person in a window of their own.
+- **The Rust crate reads the decision diagrams** (`Data::diagrams`), for the mobile app.
 
 ## [0.0.7] — 2026-12-15
 

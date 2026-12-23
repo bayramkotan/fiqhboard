@@ -136,6 +136,34 @@ class HomePage(QWidget):
         box.addLayout(grid)
 
         box.addSpacing(14)
+        box.addWidget(label(t("Section by section"), "Section"))
+        sections = QFrame()
+        sections.setObjectName("Card")
+        sections.setLayoutDirection(direction(lang))
+        sb = QVBoxLayout(sections)
+        sb.setContentsMargins(20, 14, 20, 14)
+        sb.setSpacing(4)
+        for c in stats.by_section(data):
+            first = data.topic(c.topics[0])
+            path = pick(first.path, lang) if first else c.key
+            name = path[0] if isinstance(path, list) and path else str(path)
+            row = QHBoxLayout()
+            title = label(name, "CardTitle")
+            title.setStyleSheet(f"QLabel#CardTitle {{ {content_css(lang, 11, bold=True)} }}")
+            row.addWidget(title)
+            row.addStretch(1)
+            row.addWidget(label(n_("{n} question", "{n} questions", c.questions), "Hint"))
+            sb.addLayout(row)
+            sb.addWidget(SplitBar(c.agree, c.questions))
+            text = t("{agree} the four agree · {differ} differ", agree=c.agree, differ=c.differ)
+            if c.apart:
+                text += "  ·  " + t("most often apart: {a} and {b} ({n})", a=pick(data.school(c.apart[0])["name"], lang),
+                                     b=pick(data.school(c.apart[1])["name"], lang), n=c.apart_count)
+            sb.addWidget(label(text, "Hint", wrap=True))
+            sb.addSpacing(8)
+        box.addWidget(sections)
+
+        box.addSpacing(14)
         pics = QHBoxLayout()
         pics.setSpacing(16)
         names = [pick(data.school(s)["name"], lang) for s in SCHOOL_IDS]

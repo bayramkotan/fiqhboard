@@ -11,6 +11,7 @@ from PySide6.QtCore import QPointF, QRectF, Qt, QTimer, Signal
 from PySide6.QtGui import QBrush, QColor, QFont, QPainter, QPainterPath, QPen, QPolygonF
 from PySide6.QtWidgets import (
     QComboBox,
+    QDialog,
     QFrame,
     QGraphicsItem,
     QGraphicsPathItem,
@@ -21,6 +22,7 @@ from PySide6.QtWidgets import (
     QPushButton,
     QScrollArea,
     QSizePolicy,
+    QSlider,
     QSplitter,
     QVBoxLayout,
     QWidget,
@@ -188,6 +190,14 @@ class ScholarScene(QGraphicsScene):
         self._down = event.scenePos()
         super().mousePressEvent(event)
 
+    def mouseDoubleClickEvent(self, event) -> None:     # noqa: N802 — a double click opens the person on their own
+        super().mouseDoubleClickEvent(event)
+        for item in self.items(event.scenePos()):
+            pid = item.data(0)
+            if pid:
+                QTimer.singleShot(0, lambda p=pid: self.page.popup(p))
+                return
+
     def mouseReleaseEvent(self, event) -> None:     # noqa: N802
         super().mouseReleaseEvent(event)
         if self._down is None or (event.scenePos() - self._down).manhattanLength() > 4:
@@ -212,6 +222,10 @@ class ScholarsPage(QWidget):
         self.mode = "schools"                            # the simplest drawing first; the others stay a click away
         self.selected: str | None = "shafii" if self.s and "shafii" in self.s.people else None
         self.school = "all"
+        self.until: int | None = None                    # Timeline and Map: only those whose life had begun by then
+        self.player = QTimer(self)
+        self.player.setInterval(140)
+        self.player.timeout.connect(self._step)
         self.items: dict[str, PersonItem] = {}
         lay = QVBoxLayout(self)
         lay.setContentsMargins(32, 22, 28, 18)
@@ -287,7 +301,29 @@ class ScholarsPage(QWidget):
         self.find.setClearButtonEnabled(True)
         self.find.returnPressed.connect(self._find)
         self.find.setMaximumWidth(240)
+        self.find.setMinimumWidth(150)
         controls.addWidget(self.find)
+        self.years = QWidget()
+        yl = QHBoxLayout(self.years)
+        yl.setContentsMargins(8, 0, 0, 0)
+        yl.setSpacing(6)
+        self.year_slider = QSlider(Qt.Orientation.Horizontal)
+        self.year_slider.setRange(0, YEAR_TO + 5)           # the last step means every year
+        self.year_slider.setSingleStep(5)
+        self.year_slider.setPageStep(20)
+        self.year_slider.setMinimumWidth(160)
+        self.year_slider.setValue(YEAR_TO + 5 if self.until is None else self.until)
+        self.year_slider.setToolTip(t("Up to the year"))
+        self.year_slider.valueChanged.connect(self._year)
+        self.year_label = label("", "Hint")
+        self.play = QPushButton(t("Play"))
+        self.play.clicked.connect(self._play)
+        yl.addWidget(self.play)
+        yl.addWidget(self.year_slider)
+        yl.addWidget(self.year_label)
+        self._year_text()
+        controls.addWidget(self.years)
+        self.years.setVisible(self.mode in ("timeline", "map"))
         controls.addStretch(1)
         for text, tip, slot in (("−", t("Zoom out"), lambda: self.view.zoom(1 / 1.2)),
                                 ("+", t("Zoom in"), lambda: self.view.zoom(1.2)),
@@ -326,7 +362,48 @@ class ScholarsPage(QWidget):
         self.mode = key
         if getattr(self, "views", None):
             self.views.set_current(key)
+        if getattr(self, "years", None):
+            self.years.setVisible(key in ("timeline", "map"))
+            if key not in ("timeline", "map"):
+                self.player.stop()
+                self.play.setText(t("Play"))
         self.draw()
+
+    # ---------------------------------------------------------------- the years (Timeline, Map)
+    def _year_text(self) -> None:
+        self.year_label.setText(t("All years") if self.until is None
+                                else t("Up to {y} AH ({c} CE)", y=self.until, c=ce(self.until)))
+
+    def _year(self, value: int) -> None:
+        self.until = None if value > YEAR_TO else value
+        self._year_text()
+        if self.mode in ("timeline", "map"):
+            self.draw(keep_view=True)
+
+    def _play(self) -> None:
+        if self.player.isActive():
+            self.player.stop()
+            self.play.setText(t("Play"))
+            return
+        if self.until is None or self.until >= YEAR_TO:
+            self.year_slider.setValue(0)
+        self.play.setText(t("Stop"))
+        self.player.start()
+
+    def _step(self) -> None:
+        value = self.year_slider.value() + 5
+        self.year_slider.setValue(value)
+        if value > YEAR_TO:
+            self.player.stop()
+            self.play.setText(t("Play"))
+
+    def began(self, pid: str) -> bool:
+        """True when, by the chosen year, the person's life had begun (no year chosen: everyone)."""
+        if self.until is None:
+            return True
+        p = self.s.people[pid]
+        start = p.get("born") if p.get("born") is not None else (p.get("died") or 0) - 65
+        return start <= self.until
 
     def _school(self, key: str) -> None:
         self.school = key or "all"
@@ -612,6 +689,8 @@ class ScholarsPage(QWidget):
             known = born is not None
             born = born if known else died - 65
             fill, border, _ink = colors_of(p)
+            if not self.began(pid):
+                continue
             dim = pid not in focus
             bar = self.scene.addRect(QRectF(x_of(born), y + 5, max(6, x_of(died) - x_of(born)), ROW_H - 10),
                                      QPen(QColor(border), 2.4 if pid == self.selected else 1,
@@ -632,8 +711,13 @@ class ScholarsPage(QWidget):
             name.setData(0, pid)
             latin = self._text(other, x_of(died) + 14 + name.boundingRect().width(), y + other_dy, other_font, tk.muted)
             latin.setOpacity(0.3 if dim else 1)
+        if self.until is not None:                       # the chosen year, a gold line across the rows
+            x = x_of(self.until)
+            self.scene.addLine(x, top - 10, x, height, QPen(QColor(tk.gold), 2.4)).setZValue(3)
         for i, link in enumerate(s.links):
             a, b = link["from"], link["to"]
+            if not (self.began(a) and self.began(b)):
+                continue
             pa, pb = s.people[a], s.people[b]
             a0 = pa.get("born") if pa.get("born") is not None else (pa.get("died") or 0) - 65
             b0 = pb.get("born") if pb.get("born") is not None else (pb.get("died") or 0) - 65
@@ -681,6 +765,8 @@ class ScholarsPage(QWidget):
 
         flows: dict[tuple, list[int]] = {}
         for i, link in enumerate(s.links):              # knowledge carried from where it was learned to where it was taught
+            if not (self.began(link["from"]) and self.began(link["to"])):
+                continue
             src = place_of(link)
             dst = (s.people[link["to"]].get("cities") or [None])[-1]
             if src and dst and src != dst:
@@ -709,6 +795,8 @@ class ScholarsPage(QWidget):
                 item.setToolTip(t("The cities of their life, in order"))
         residents: dict[str, list[str]] = {}
         for pid, p in s.people.items():
+            if not self.began(pid):
+                continue
             for c in p.get("cities", []):
                 residents.setdefault(c, []).append(pid)
         for cid, c in s.cities.items():
@@ -731,6 +819,8 @@ class ScholarsPage(QWidget):
                 self._text(pick(c["name"], lang), lx, ly - 7, mono(9, True), tk.ink).setZValue(2)
                 self._text(c["name"]["ar"], lx, ly + 8, amiri(8.5), tk.muted).setZValue(2)
         for m in s.meetings:                                 # where two met: a star
+            if not all(self.began(pid) for pid in m["people"]):
+                continue
             on = self.selected in m["people"] if self.selected else True
             pt = self._xy(m["place"])
             star = self._star(QPointF(pt.x() - 14, pt.y() - 14), 8 if on else 5)
@@ -858,6 +948,31 @@ class ScholarsPage(QWidget):
 
     # ---------------------------------------------------------------- the panel: one person
     def show_person(self) -> None:
+        self.panel.setWidget(self.person_card(self.selected))
+
+    def popup(self, pid: str) -> None:
+        """The person on their own, in a window beside the drawing (a double click); the clicks inside it still
+        move the drawing's selection."""
+        if not self.s or pid not in self.s.people:
+            return
+        self.select(pid)
+        dialog = QDialog(self)
+        dialog.setObjectName("Page")
+        dialog.setWindowTitle(self.s.name(pid, self.lang, honor=True))
+        dialog.resize(560, 720)
+        scroll = QScrollArea(dialog)
+        scroll.setObjectName("Drawer")
+        scroll.setWidgetResizable(True)
+        scroll.setFrameShape(QFrame.Shape.NoFrame)
+        scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
+        scroll.setWidget(self.person_card(pid))
+        lay = QVBoxLayout(dialog)
+        lay.setContentsMargins(0, 0, 0, 0)
+        lay.addWidget(scroll)
+        dialog.setAttribute(Qt.WidgetAttribute.WA_DeleteOnClose)
+        dialog.show()
+
+    def person_card(self, pid: str | None) -> QWidget:
         tk = theme.current()
         s, lang = self.s, self.lang
         box = QWidget()
@@ -865,12 +980,10 @@ class ScholarsPage(QWidget):
         lay = QVBoxLayout(box)
         lay.setContentsMargins(18, 14, 18, 18)
         lay.setSpacing(8)
-        if not s or not self.selected or self.selected not in s.people:
+        if not s or not pid or pid not in s.people:
             lay.addWidget(label(t("Click a person in the drawing."), "Hint", wrap=True))
             lay.addStretch(1)
-            self.panel.setWidget(box)
-            return
-        pid = self.selected
+            return box
         p = s.people[pid]
         name = arabic(s.arabic(pid), 19, bold=True, color=tk.ink)
         name.setAlignment(RIGHT)
@@ -949,7 +1062,7 @@ class ScholarsPage(QWidget):
         for src in p.get("sources", []):
             lay.addWidget(self._passage(src))
         lay.addStretch(1)
-        self.panel.setWidget(box)
+        return box
 
     def _where(self, src: dict) -> str:
         w = self.s.work

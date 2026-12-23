@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Data telah diperbarui: {n} berkas, dibuat {built}",
  "The data is up to date (built {built})": "Data sudah terbaru (dibuat {built})",
  "The data could not be reached; the copy in use is kept": "Data tidak dapat dijangkau; salinan yang dipakai dipertahankan",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "Data terbaru memerlukan fiqhboard yang lebih baru; salinan yang dipakai dipertahankan"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "Data terbaru memerlukan fiqhboard yang lebih baru; salinan yang dipakai dipertahankan",
+ "Move to a folder": "Pindahkan ke folder",
+ "Folder name, or empty for none:": "Nama folder (kosong: tanpa folder):",
+ "Rename the folder…": "Ganti nama folder…",
+ "New name for {name}:": "Nama baru untuk {name}:",
+ "All folders": "Semua folder",
+ "In no folder": "Tanpa folder",
+ "Folder…": "Folder…",
+ "Section by section": "Bab demi bab",
+ "most often apart: {a} and {b} ({n})": "paling sering berbeda: {a} dan {b} ({n})",
+ "Up to the year": "Sampai tahun",
+ "Play": "Putar",
+ "Stop": "Hentikan",
+ "All years": "Semua tahun",
+ "Up to {y} AH ({c} CE)": "Sampai {y} H ({c} M)"
 }

@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Data telah dikemas kini: {n} fail, dibina {built}",
  "The data is up to date (built {built})": "Data adalah terkini (dibina {built})",
  "The data could not be reached; the copy in use is kept": "Data tidak dapat dicapai; salinan yang digunakan dikekalkan",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "Data terkini memerlukan fiqhboard yang lebih baharu; salinan yang digunakan dikekalkan"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "Data terkini memerlukan fiqhboard yang lebih baharu; salinan yang digunakan dikekalkan",
+ "Move to a folder": "Pindahkan ke folder",
+ "Folder name, or empty for none:": "Nama folder (kosong: tiada folder):",
+ "Rename the folder…": "Namakan semula folder…",
+ "New name for {name}:": "Nama baharu untuk {name}:",
+ "All folders": "Semua folder",
+ "In no folder": "Tanpa folder",
+ "Folder…": "Folder…",
+ "Section by section": "Bab demi bab",
+ "most often apart: {a} and {b} ({n})": "paling kerap berbeza: {a} dan {b} ({n})",
+ "Up to the year": "Hingga tahun",
+ "Play": "Main",
+ "Stop": "Henti",
+ "All years": "Semua tahun",
+ "Up to {y} AH ({c} CE)": "Hingga {y} H ({c} M)"
 }

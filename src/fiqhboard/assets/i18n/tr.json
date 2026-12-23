@@ -323,5 +323,19 @@
  "The data was brought up to date: {n} file(s), built {built}": "Veri güncellendi: {n} dosya, derleme {built}",
  "The data is up to date (built {built})": "Veri güncel (derleme {built})",
  "The data could not be reached; the copy in use is kept": "Veriye ulaşılamadı; kullanılan kopya korunuyor",
- "The newest data needs a newer fiqhboard; the copy in use is kept": "En yeni veri daha yeni bir fiqhboard istiyor; kullanılan kopya korunuyor"
+ "The newest data needs a newer fiqhboard; the copy in use is kept": "En yeni veri daha yeni bir fiqhboard istiyor; kullanılan kopya korunuyor",
+ "Move to a folder": "Bir klasöre taşı",
+ "Folder name, or empty for none:": "Klasör adı (boş: klasörsüz):",
+ "Rename the folder…": "Klasörü yeniden adlandır…",
+ "New name for {name}:": "{name} için yeni ad:",
+ "All folders": "Bütün klasörler",
+ "In no folder": "Klasörsüz",
+ "Folder…": "Klasör…",
+ "Section by section": "Bölüm bölüm",
+ "most often apart: {a} and {b} ({n})": "en sık ayrılanlar: {a} ve {b} ({n})",
+ "Up to the year": "Yıla kadar",
+ "Play": "Oynat",
+ "Stop": "Durdur",
+ "All years": "Bütün yıllar",
+ "Up to {y} AH ({c} CE)": "{y} h. yılına kadar ({c} m.)"
 }
