@@ -1,0 +1,133 @@
+{
+ "id": "talaq.lian",
+ "path": {
+  "en": [
+   "Divorce",
+   "The oath of mutual cursing"
+  ],
+  "tr": [
+   "Talâk",
+   "Liân"
+  ],
+  "ar": [
+   "الطلاق",
+   "اللعان"
+  ]
+ },
+ "title": {
+  "en": "After the oath of mutual cursing (liʿān): a divorce, or a prohibition for ever?",
+  "tr": "Liândan sonra: talâk mı, ebedî haramlık mı?",
+  "ar": "الفرقة باللعان: طلاق أم تحريم مؤبد؟"
+ },
+ "lead": {
+  "en": "When a husband accuses his wife and the two swear the oaths of liʿān, all four separate them. They differ on whether the separation is a divorce or a prohibition that never lifts.",
+  "tr": "Koca karısına zina isnat eder ve ikisi liân yeminlerini ederse, dördü de onları ayırır. Ayrılığın talâk mı yoksa hiç kalkmayan bir haramlık mı olduğunda ayrılırlar.",
+  "ar": "إذا تلاعن الزوجان فرق بينهما عند الأربعة، واختلفوا: أهي تطليقة بائنة أم تحريم مؤبد؟"
+ },
+ "questions": [
+  {
+   "id": "separation",
+   "text": {
+    "en": "Is the separation after liʿān a divorce, or a prohibition for ever?",
+    "tr": "Liândan sonraki ayrılık talâk mıdır, yoksa ebedî haramlık mı?",
+    "ar": "هل فرقة اللعان طلاق أم تحريم مؤبد؟"
+   },
+   "answers": [
+    {
+     "id": "talaq",
+     "label": {
+      "en": "an irrevocable divorce",
+      "tr": "bâin talâk",
+      "ar": "تطليقة بائنة"
+     }
+    },
+    {
+     "id": "forever",
+     "label": {
+      "en": "a prohibition for ever",
+      "tr": "ebedî haramlık",
+      "ar": "تحريم مؤبد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:24:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "talaq",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 167,
+       "quote": "فإذا التعنا فرق القاضي بينهما وكانت الفرقة تطليقه بائنة عند أبي حنيفة ومحمد وقال أبو يوسف: تحريم مؤبد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The judge separates them, an irrevocable divorce for Abū Ḥanīfa and Muḥammad; Abū Yūsuf: a prohibition for ever.",
+      "tr": "Hâkim onları ayırır; Ebû Hanîfe ve Muhammed'e göre bâin talâktır; Ebû Yûsuf: ebedî haramlık.",
+      "ar": "تطليقة بائنة عند أبي حنيفة ومحمد، وقال أبو يوسف: تحريم مؤبد."
+     }
+    },
+    "maliki": {
+     "answer": "forever",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 129,
+       "quote": "وبلعانها: تأبيد حرمتها وإن ملكت أو انفش حملها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Her oath makes her forbidden to him for ever, even if he comes to own her or her pregnancy proves false.",
+      "tr": "Kadının liânı onu ebediyen haram kılar; sonradan ona malik olsa ya da gebeliği yanlış çıksa bile.",
+      "ar": "بلعانها تأبيد حرمتها."
+     }
+    },
+    "shafii": {
+     "answer": "forever",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 251,
+       "quote": "ويتعلق بلعانه فرقة وحرمة مؤبدة وإن أكذب نفسه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "His oath brings separation and a prohibition for ever, even if he later says he lied.",
+      "tr": "Kocanın liânı ayrılık ve ebedî haramlık doğurur; sonradan yalan söylediğini itiraf etse bile.",
+      "ar": "يتعلق بلعانه فرقة وحرمة مؤبدة وإن أكذب نفسه."
+     }
+    },
+    "hanbali": {
+     "answer": "forever",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 111,
+       "quote": "ثم يقول الحاكم قد فرقت بينكما فتحرم عليه تحريما مؤبدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The judge says 'I have separated you', and she is forbidden to him for ever.",
+      "tr": "Hâkim 'sizi ayırdım' der ve kadın ona ebediyen haram olur.",
+      "ar": "يفرق الحاكم بينهما فتحرم عليه تحريمًا مؤبدًا."
+     }
+    }
+   }
+  }
+ ]
+}

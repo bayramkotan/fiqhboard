@@ -1,0 +1,133 @@
+{
+ "id": "hudud.ridda",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "Apostasy"
+  ],
+  "tr": [
+   "Hadler",
+   "İrtidat"
+  ],
+  "ar": [
+   "الحدود",
+   "الردة"
+  ]
+ },
+ "title": {
+  "en": "The woman who leaves Islam",
+  "tr": "İslâm'dan dönen kadın",
+  "ar": "المرتدة"
+ },
+ "lead": {
+  "en": "All four ask the apostate to repent before any punishment. They differ on whether a woman who leaves Islam is put to death like a man.",
+  "tr": "Dördü de mürtedi cezadan önce tövbeye çağırır. İslâm'dan dönen kadının erkek gibi öldürülüp öldürülmeyeceğinde ayrılırlar.",
+  "ar": "يستتاب المرتد عند الأربعة، ويختلفون في قتل المرأة المرتدة."
+ },
+ "questions": [
+  {
+   "id": "woman",
+   "text": {
+    "en": "Is a woman who leaves Islam and refuses to return put to death?",
+    "tr": "İslâm'dan dönüp geri dönmeyi reddeden kadın öldürülür mü?",
+    "ar": "هل تقتل المرتدة إن أصرت؟"
+   },
+   "answers": [
+    {
+     "id": "prison",
+     "label": {
+      "en": "no; she is imprisoned until she returns",
+      "tr": "hayır; dönene dek hapsedilir",
+      "ar": "لا، تحبس حتى تسلم"
+     }
+    },
+    {
+     "id": "killed",
+     "label": {
+      "en": "yes, as a man",
+      "tr": "evet, erkek gibi",
+      "ar": "نعم كالرجل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:217"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "prison",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 237,
+       "quote": "فأما المرأة إذا ارتدت فلا تقتل ولكن تحبس حتى تسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "She is not killed but imprisoned until she accepts Islam.",
+      "tr": "Öldürülmez; Müslüman olana dek hapsedilir.",
+      "ar": "لا تقتل ولكن تحبس حتى تسلم."
+     }
+    },
+    "maliki": {
+     "answer": "killed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 238,
+       "quote": "واستتيب ثلاثة أيام بلا جوع وعطش ومعاقبة وإن لم يتب فإن تاب وإلا: قتل واستبرئت بحيضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Asked to repent for three days without hunger, thirst or punishment; if not, killed — a woman after one menstruation has shown she is not pregnant.",
+      "tr": "Açlık, susuzluk ve ceza olmaksızın üç gün tövbeye çağrılır; dönmezse öldürülür — kadın, bir hayızla gebe olmadığı anlaşıldıktan sonra.",
+      "ar": "يستتاب ثلاثة أيام وإلا قتل، واستبرئت بحيضة."
+     }
+    },
+    "shafii": {
+     "answer": "killed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 293,
+       "quote": "وتجب استتابة المرتد والمرتدة وفي قول تستحب وهي في الحال وفي قول ثلاثة أيام فإن أصرا قتلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Both the apostate man and woman must be asked to repent; if they persist, both are killed.",
+      "tr": "Mürted erkek de kadın da tövbeye çağrılmalıdır; ısrar ederlerse ikisi de öldürülür.",
+      "ar": "تجب استتابة المرتد والمرتدة فإن أصرا قتلا."
+     }
+    },
+    "hanbali": {
+     "answer": "killed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 138,
+       "quote": "باب حكم المرتد ومن ارتد عن الإسلام من الرجال والنساء وجب قتله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever leaves Islam, man or woman, must be killed.",
+      "tr": "İslâm'dan dönen, erkek olsun kadın olsun, öldürülür.",
+      "ar": "من ارتد من الرجال والنساء وجب قتله."
+     }
+    }
+   }
+  }
+ ]
+}

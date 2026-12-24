@@ -1,0 +1,133 @@
+{
+ "id": "hunting",
+ "path": {
+  "en": [
+   "Food",
+   "Hunting"
+  ],
+  "tr": [
+   "Yiyecekler",
+   "Av"
+  ],
+  "ar": [
+   "الأطعمة",
+   "الصيد"
+  ]
+ },
+ "title": {
+  "en": "When a trained hunting dog eats from its catch",
+  "tr": "Eğitilmiş av köpeği avından yerse",
+  "ar": "إذا أكل الكلب المعلم من الصيد"
+ },
+ "lead": {
+  "en": "All four allow game caught by a trained dog sent with Allah's name. They differ on game the dog has eaten from.",
+  "tr": "Dördü de Allah'ın adıyla salınan eğitilmiş köpeğin yakaladığı avı helâl sayar. Köpeğin yediği avda ayrılırlar.",
+  "ar": "يحل عند الأربعة صيد الكلب المعلم المرسل مع التسمية، ويختلفون فيما أكل منه."
+ },
+ "questions": [
+  {
+   "id": "dog_ate",
+   "text": {
+    "en": "May game be eaten if the trained dog ate from it?",
+    "tr": "Eğitilmiş köpeğin yediği av yenir mi?",
+    "ar": "هل يحل الصيد إذا أكل منه الكلب المعلم؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 205,
+       "quote": "وإن أكل منه الكلب لم يؤكل وأن أكل منه البازي أكل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not if a dog ate from it; a falcon's eating does not matter.",
+      "tr": "Köpek yemişse yenmez; doğanın yemesi zarar vermez.",
+      "ar": "إن أكل منه الكلب لم يؤكل، وإن أكل البازي أكل."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 78,
+       "quote": "وحيوان علم بإرسال من يده بلا ظهور ترك ولو تعدد مصيده أو أكل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Game killed by a trained animal sent from his hand is lawful, even if it caught several or ate.",
+      "tr": "Elinden salınan eğitilmiş hayvanın avı, birden çok yakalasa ya da yese bile helâldir.",
+      "ar": "يحل ولو تعدد مصيده أو أكل."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 318,
+       "quote": "ولو ظهر كونه معلما ثم أكل من لحم صيد لم يحل ذلك الصيد في الأظهر فيشترط تعليم جديد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a dog known to be trained then eats from the game, that game is unlawful and it must be trained anew.",
+      "tr": "Eğitimli olduğu bilinen köpek sonra avdan yerse o av haramdır ve yeniden eğitilmesi gerekir.",
+      "ar": "لم يحل ذلك الصيد في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 119,
+       "quote": "ويعتبر في الكلب والفهد خاصة أنه إذا أمسك لم يأكل ولا يعتبر ذلك في الطائر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For dogs and cheetahs, being trained means not eating once it catches; not required of birds.",
+      "tr": "Köpek ve çitada eğitimli olmak, yakalayınca yememektir; kuşlarda aranmaz.",
+      "ar": "يعتبر في الكلب والفهد أنه إذا أمسك لم يأكل."
+     }
+    }
+   }
+  }
+ ]
+}

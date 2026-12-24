@@ -61,8 +61,12 @@ jobs:
 
   desktop:
     needs: check
+    # GitHub sometimes has no macOS runner to give (v0.0.8 waited 15 minutes for one that never came): a macOS build
+    # that fails or never starts must not hold back PyPI, npm and the other downloads, so it may fail on its own
+    continue-on-error: ${{ startsWith(matrix.os, 'macos') }}
+    timeout-minutes: 45
     strategy:
-      fail-fast: true
+      fail-fast: false
       matrix:
         include:
           - os: windows-latest

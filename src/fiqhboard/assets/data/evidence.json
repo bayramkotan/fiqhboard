@@ -740,5 +740,579 @@
    "en": "Allah has made trade lawful and forbidden usury.",
    "tr": "Allah alışverişi helâl, ribâyı haram kılmıştır."
   }
+ },
+ {
+  "id": "quran:25:48",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Furqān 25:48",
+   "tr": "Kur'ân, Furkân 25:48",
+   "ar": "الفرقان ٢٥: ٤٨"
+  },
+  "ar": "وَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً طَهُورًا",
+  "text": {
+   "en": "And We sent down from the sky pure water.",
+   "tr": "Gökten tertemiz bir su indirdik."
+  }
+ },
+ {
+  "id": "quran:74:4",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Muddaththir 74:4",
+   "tr": "Kur'ân, Müddessir 74:4",
+   "ar": "المدثر ٧٤: ٤"
+  },
+  "ar": "وَثِيَابَكَ فَطَهِّرْ",
+  "text": {
+   "en": "And purify your clothing.",
+   "tr": "Elbiseni temizle."
+  }
+ },
+ {
+  "id": "quran:2:222",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:222",
+   "tr": "Kur'ân, Bakara 2:222",
+   "ar": "البقرة ٢: ٢٢٢"
+  },
+  "ar": "وَيَسْأَلُونَكَ عَنِ الْمَحِيضِ قُلْ هُوَ أَذًى فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ",
+  "text": {
+   "en": "They ask you about menstruation. Say: it is a harm, so keep away from women during menstruation.",
+   "tr": "Sana kadınların aybaşı hâlini soruyorlar. De ki: O bir ezadır; aybaşı hâlinde kadınlardan uzak durun."
+  }
+ },
+ {
+  "id": "quran:4:103",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:103",
+   "tr": "Kur'ân, Nisâ 4:103",
+   "ar": "النساء ٤: ١٠٣"
+  },
+  "ar": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا",
+  "text": {
+   "en": "Prayer is prescribed for the believers at fixed times.",
+   "tr": "Namaz müminlere vakitleri belirli bir farz kılınmıştır."
+  }
+ },
+ {
+  "id": "quran:17:78",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Isrāʾ 17:78",
+   "tr": "Kur'ân, İsrâ 17:78",
+   "ar": "الإسراء ١٧: ٧٨"
+  },
+  "ar": "أَقِمِ الصَّلَاةَ لِدُلُوكِ الشَّمْسِ إِلَى غَسَقِ اللَّيْلِ وَقُرْآنَ الْفَجْرِ",
+  "text": {
+   "en": "Establish the prayer from the sun's decline to the darkness of night, and the recitation at dawn.",
+   "tr": "Güneşin batıya kaymasından gecenin karanlığına kadar namazı kıl, sabah namazını da."
+  }
+ },
+ {
+  "id": "quran:5:58",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:58",
+   "tr": "Kur'ân, Mâide 5:58",
+   "ar": "المائدة ٥: ٥٨"
+  },
+  "ar": "وَإِذَا نَادَيْتُمْ إِلَى الصَّلَاةِ اتَّخَذُوهَا هُزُوًا وَلَعِبًا",
+  "text": {
+   "en": "When you call to prayer, they take it in mockery and play.",
+   "tr": "Namaza çağırdığınızda onu alay ve eğlence konusu edinirler."
+  }
+ },
+ {
+  "id": "quran:33:56",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Aḥzāb 33:56",
+   "tr": "Kur'ân, Ahzâb 33:56",
+   "ar": "الأحزاب ٣٣: ٥٦"
+  },
+  "ar": "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا",
+  "text": {
+   "en": "Allah and His angels bless the Prophet. O you who believe, bless him and greet him with peace.",
+   "tr": "Allah ve melekleri Peygamber'e salât ederler. Ey iman edenler, siz de ona salât edin ve tam bir teslimiyetle selâm verin."
+  }
+ },
+ {
+  "id": "quran:2:43",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:43",
+   "tr": "Kur'ân, Bakara 2:43",
+   "ar": "البقرة ٢: ٤٣"
+  },
+  "ar": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ",
+  "text": {
+   "en": "Establish the prayer, give the zakat, and bow with those who bow.",
+   "tr": "Namazı kılın, zekâtı verin, rükû edenlerle birlikte rükû edin."
+  }
+ },
+ {
+  "id": "quran:4:101",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:101",
+   "tr": "Kur'ân, Nisâ 4:101",
+   "ar": "النساء ٤: ١٠١"
+  },
+  "ar": "وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ",
+  "text": {
+   "en": "When you travel in the land, there is no blame on you for shortening the prayer.",
+   "tr": "Yeryüzünde yolculuğa çıktığınızda namazı kısaltmanızda size bir günah yoktur."
+  }
+ },
+ {
+  "id": "quran:62:9",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Jumuʿa 62:9",
+   "tr": "Kur'ân, Cuma 62:9",
+   "ar": "الجمعة ٦٢: ٩"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ",
+  "text": {
+   "en": "O you who believe, when the call is made to prayer on Friday, hasten to the remembrance of Allah and leave trade.",
+   "tr": "Ey iman edenler! Cuma günü namaza çağrıldığınızda Allah'ı anmaya koşun ve alışverişi bırakın."
+  }
+ },
+ {
+  "id": "quran:9:5",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Tawba 9:5",
+   "tr": "Kur'ân, Tevbe 9:5",
+   "ar": "التوبة ٩: ٥"
+  },
+  "ar": "فَإِنْ تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ",
+  "text": {
+   "en": "If they repent, establish the prayer and give the zakat, let them go their way.",
+   "tr": "Tövbe eder, namazı kılar, zekâtı verirlerse yollarını serbest bırakın."
+  }
+ },
+ {
+  "id": "quran:9:84",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Tawba 9:84",
+   "tr": "Kur'ân, Tevbe 9:84",
+   "ar": "التوبة ٩: ٨٤"
+  },
+  "ar": "وَلَا تُصَلِّ عَلَى أَحَدٍ مِنْهُمْ مَاتَ أَبَدًا وَلَا تَقُمْ عَلَى قَبْرِهِ",
+  "text": {
+   "en": "Never pray over any of them who dies, nor stand at his grave.",
+   "tr": "Onlardan ölen hiçbirinin namazını asla kılma, kabrinin başında da durma."
+  }
+ },
+ {
+  "id": "quran:6:141",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Anʿām 6:141",
+   "tr": "Kur'ân, En'âm 6:141",
+   "ar": "الأنعام ٦: ١٤١"
+  },
+  "ar": "كُلُوا مِنْ ثَمَرِهِ إِذَا أَثْمَرَ وَآتُوا حَقَّهُ يَوْمَ حَصَادِهِ",
+  "text": {
+   "en": "Eat of its fruit when it bears fruit, and give its due on the day of its harvest.",
+   "tr": "Meyve verdiğinde meyvesinden yiyin, hasat günü de hakkını verin."
+  }
+ },
+ {
+  "id": "quran:2:267",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:267",
+   "tr": "Kur'ân, Bakara 2:267",
+   "ar": "البقرة ٢: ٢٦٧"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَنْفِقُوا مِنْ طَيِّبَاتِ مَا كَسَبْتُمْ وَمِمَّا أَخْرَجْنَا لَكُمْ مِنَ الْأَرْضِ",
+  "text": {
+   "en": "O you who believe, spend of the good things you have earned and of what We have brought forth for you from the earth.",
+   "tr": "Ey iman edenler! Kazandıklarınızın iyilerinden ve sizin için yerden çıkardıklarımızdan infak edin."
+  }
+ },
+ {
+  "id": "quran:5:95",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:95",
+   "tr": "Kur'ân, Mâide 5:95",
+   "ar": "المائدة ٥: ٩٥"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْتُلُوا الصَّيْدَ وَأَنْتُمْ حُرُمٌ وَمَنْ قَتَلَهُ مِنْكُمْ مُتَعَمِّدًا فَجَزَاءٌ مِثْلُ مَا قَتَلَ مِنَ النَّعَمِ يَحْكُمُ بِهِ ذَوَا عَدْلٍ مِنْكُمْ",
+  "text": {
+   "en": "O you who believe, do not kill game while in iḥrām. Whoever of you kills it deliberately, the penalty is the like of what he killed, from livestock, as two just men among you judge.",
+   "tr": "Ey iman edenler! İhramlıyken av hayvanı öldürmeyin. Sizden kim onu kasten öldürürse, cezası, öldürdüğünün dengi bir hayvandır; ona içinizden iki adil kişi hükmeder."
+  }
+ },
+ {
+  "id": "quran:2:197",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:197",
+   "tr": "Kur'ân, Bakara 2:197",
+   "ar": "البقرة ٢: ١٩٧"
+  },
+  "ar": "فَمَنْ فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ",
+  "text": {
+   "en": "Whoever undertakes the Hajj in them: no intimacy, no wrongdoing, no quarrelling during the Hajj.",
+   "tr": "Kim o aylarda hacca niyet ederse, hacda kadına yaklaşmak, günaha sapmak ve kavga etmek yoktur."
+  }
+ },
+ {
+  "id": "quran:6:121",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Anʿām 6:121",
+   "tr": "Kur'ân, En'âm 6:121",
+   "ar": "الأنعام ٦: ١٢١"
+  },
+  "ar": "وَلَا تَأْكُلُوا مِمَّا لَمْ يُذْكَرِ اسْمُ اللَّهِ عَلَيْهِ وَإِنَّهُ لَفِسْقٌ",
+  "text": {
+   "en": "Do not eat of that over which Allah's name has not been mentioned; it is disobedience.",
+   "tr": "Üzerine Allah'ın adı anılmayandan yemeyin; o, yoldan çıkmaktır."
+  }
+ },
+ {
+  "id": "quran:5:96",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:96",
+   "tr": "Kur'ân, Mâide 5:96",
+   "ar": "المائدة ٥: ٩٦"
+  },
+  "ar": "أُحِلَّ لَكُمْ صَيْدُ الْبَحْرِ وَطَعَامُهُ مَتَاعًا لَكُمْ وَلِلسَّيَّارَةِ",
+  "text": {
+   "en": "The game of the sea and its food are made lawful for you, a provision for you and for travellers.",
+   "tr": "Denizin avı ve yiyeceği, size ve yolculara bir faydalanma olmak üzere helâl kılındı."
+  }
+ },
+ {
+  "id": "quran:16:8",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Naḥl 16:8",
+   "tr": "Kur'ân, Nahl 16:8",
+   "ar": "النحل ١٦: ٨"
+  },
+  "ar": "وَالْخَيْلَ وَالْبِغَالَ وَالْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةً",
+  "text": {
+   "en": "And horses, mules and donkeys for you to ride, and as adornment.",
+   "tr": "Binmeniz ve süs için atları, katırları ve eşekleri de yarattı."
+  }
+ },
+ {
+  "id": "quran:5:89",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:89",
+   "tr": "Kur'ân, Mâide 5:89",
+   "ar": "المائدة ٥: ٨٩"
+  },
+  "ar": "لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ وَلَكِنْ يُؤَاخِذُكُمْ بِمَا عَقَّدْتُمُ الْأَيْمَانَ فَكَفَّارَتُهُ إِطْعَامُ عَشَرَةِ مَسَاكِينَ",
+  "text": {
+   "en": "Allah does not take you to task for idle oaths, but for the oaths you bind yourselves by; its expiation is to feed ten poor people.",
+   "tr": "Allah sizi rastgele yeminlerinizden sorumlu tutmaz; fakat bağladığınız yeminlerden sorumlu tutar. Bunun kefareti on fakiri doyurmaktır."
+  }
+ },
+ {
+  "id": "quran:4:29",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:29",
+   "tr": "Kur'ân, Nisâ 4:29",
+   "ar": "النساء ٤: ٢٩"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلَّا أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ",
+  "text": {
+   "en": "O you who believe, do not consume one another's wealth unjustly, but only by trade by mutual consent.",
+   "tr": "Ey iman edenler! Mallarınızı aranızda haksızlıkla yemeyin; ancak karşılıklı rızaya dayanan ticaret olursa başka."
+  }
+ },
+ {
+  "id": "quran:5:1",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:1",
+   "tr": "Kur'ân, Mâide 5:1",
+   "ar": "المائدة ٥: ١"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ",
+  "text": {
+   "en": "O you who believe, fulfil the contracts.",
+   "tr": "Ey iman edenler! Akitlerinizi yerine getirin."
+  }
+ },
+ {
+  "id": "quran:5:2",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:2",
+   "tr": "Kur'ân, Mâide 5:2",
+   "ar": "المائدة ٥: ٢"
+  },
+  "ar": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى",
+  "text": {
+   "en": "Help one another in goodness and piety.",
+   "tr": "İyilik ve takva üzerinde yardımlaşın."
+  }
+ },
+ {
+  "id": "quran:4:4",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:4",
+   "tr": "Kur'ân, Nisâ 4:4",
+   "ar": "النساء ٤: ٤"
+  },
+  "ar": "وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً",
+  "text": {
+   "en": "Give women their bridal gifts freely.",
+   "tr": "Kadınlara mehirlerini gönül hoşluğuyla verin."
+  }
+ },
+ {
+  "id": "quran:4:23",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:23",
+   "tr": "Kur'ân, Nisâ 4:23",
+   "ar": "النساء ٤: ٢٣"
+  },
+  "ar": "وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُمْ مِنَ الرَّضَاعَةِ",
+  "text": {
+   "en": "And your mothers who nursed you, and your sisters through nursing.",
+   "tr": "Sizi emziren analarınız ve süt kardeşleriniz de size haram kılındı."
+  }
+ },
+ {
+  "id": "quran:2:226",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:226",
+   "tr": "Kur'ân, Bakara 2:226",
+   "ar": "البقرة ٢: ٢٢٦"
+  },
+  "ar": "لِلَّذِينَ يُؤْلُونَ مِنْ نِسَائِهِمْ تَرَبُّصُ أَرْبَعَةِ أَشْهُرٍ فَإِنْ فَاءُوا فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ",
+  "text": {
+   "en": "For those who swear off their wives there is a wait of four months; if they return, Allah is Forgiving, Merciful.",
+   "tr": "Kadınlarına yaklaşmamaya yemin edenler için dört ay beklemek vardır; eğer dönerlerse şüphesiz Allah bağışlayandır, merhamet edendir."
+  }
+ },
+ {
+  "id": "quran:16:106",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Naḥl 16:106",
+   "tr": "Kur'ân, Nahl 16:106",
+   "ar": "النحل ١٦: ١٠٦"
+  },
+  "ar": "إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ",
+  "text": {
+   "en": "Except one who is forced while his heart is at rest in faith.",
+   "tr": "Kalbi imanla dolu olduğu hâlde zorlanan kimse müstesna."
+  }
+ },
+ {
+  "id": "quran:8:75",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Anfāl 8:75",
+   "tr": "Kur'ân, Enfâl 8:75",
+   "ar": "الأنفال ٨: ٧٥"
+  },
+  "ar": "وَأُولُو الْأَرْحَامِ بَعْضُهُمْ أَوْلَى بِبَعْضٍ فِي كِتَابِ اللَّهِ",
+  "text": {
+   "en": "Blood relatives are nearer to one another in the Book of Allah.",
+   "tr": "Akrabalar, Allah'ın kitabına göre birbirlerine daha yakındır."
+  }
+ },
+ {
+  "id": "quran:4:7",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:7",
+   "tr": "Kur'ân, Nisâ 4:7",
+   "ar": "النساء ٤: ٧"
+  },
+  "ar": "لِلرِّجَالِ نَصِيبٌ مِمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ",
+  "text": {
+   "en": "For men is a share of what parents and close relatives leave.",
+   "tr": "Ana-babanın ve yakınların bıraktığından erkeklere bir pay vardır."
+  }
+ },
+ {
+  "id": "quran:4:92",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:92",
+   "tr": "Kur'ân, Nisâ 4:92",
+   "ar": "النساء ٤: ٩٢"
+  },
+  "ar": "وَمَنْ قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُؤْمِنَةٍ وَدِيَةٌ مُسَلَّمَةٌ إِلَى أَهْلِهِ",
+  "text": {
+   "en": "Whoever kills a believer by mistake: the freeing of a believing slave, and blood-money handed to his family.",
+   "tr": "Kim bir mümini yanlışlıkla öldürürse, mümin bir köle azat etmesi ve ailesine teslim edilecek bir diyet gerekir."
+  }
+ },
+ {
+  "id": "quran:5:38",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:38",
+   "tr": "Kur'ân, Mâide 5:38",
+   "ar": "المائدة ٥: ٣٨"
+  },
+  "ar": "وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا",
+  "text": {
+   "en": "As for the thief, man or woman, cut off their hands in recompense for what they earned.",
+   "tr": "Hırsız erkek ve hırsız kadının, yaptıklarına karşılık olarak ellerini kesin."
+  }
+ },
+ {
+  "id": "quran:24:2",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nūr 24:2",
+   "tr": "Kur'ân, Nûr 24:2",
+   "ar": "النور ٢٤: ٢"
+  },
+  "ar": "الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِائَةَ جَلْدَةٍ",
+  "text": {
+   "en": "The woman and the man guilty of fornication: flog each of them a hundred lashes.",
+   "tr": "Zina eden kadın ve zina eden erkeğin her birine yüz değnek vurun."
+  }
+ },
+ {
+  "id": "quran:2:217",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:217",
+   "tr": "Kur'ân, Bakara 2:217",
+   "ar": "البقرة ٢: ٢١٧"
+  },
+  "ar": "وَمَنْ يَرْتَدِدْ مِنْكُمْ عَنْ دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَئِكَ حَبِطَتْ أَعْمَالُهُمْ",
+  "text": {
+   "en": "Whoever of you turns back from his religion and dies a disbeliever, their deeds have come to nothing.",
+   "tr": "Sizden kim dininden döner de kâfir olarak ölürse, onların amelleri boşa gitmiştir."
+  }
+ },
+ {
+  "id": "quran:2:282",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:282",
+   "tr": "Kur'ân, Bakara 2:282",
+   "ar": "البقرة ٢: ٢٨٢"
+  },
+  "ar": "وَاسْتَشْهِدُوا شَهِيدَيْنِ مِنْ رِجَالِكُمْ فَإِنْ لَمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَامْرَأَتَانِ",
+  "text": {
+   "en": "Call two witnesses from among your men; if there are not two men, then a man and two women.",
+   "tr": "Erkeklerinizden iki şahit tutun; eğer iki erkek yoksa, bir erkek ve iki kadın."
+  }
+ },
+ {
+  "id": "quran:9:29",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Tawba 9:29",
+   "tr": "Kur'ân, Tevbe 9:29",
+   "ar": "التوبة ٩: ٢٩"
+  },
+  "ar": "حَتَّى يُعْطُوا الْجِزْيَةَ عَنْ يَدٍ وَهُمْ صَاغِرُونَ",
+  "text": {
+   "en": "Until they pay the jizya by hand, subdued.",
+   "tr": "Boyun eğmiş olarak kendi elleriyle cizye verinceye kadar."
+  }
+ },
+ {
+  "id": "quran:5:4",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:4",
+   "tr": "Kur'ân, Mâide 5:4",
+   "ar": "المائدة ٥: ٤"
+  },
+  "ar": "فَكُلُوا مِمَّا أَمْسَكْنَ عَلَيْكُمْ وَاذْكُرُوا اسْمَ اللَّهِ عَلَيْهِ",
+  "text": {
+   "en": "So eat of what they catch for you, and mention Allah's name over it.",
+   "tr": "Sizin için tuttuklarından yiyin ve üzerine Allah'ın adını anın."
+  }
+ },
+ {
+  "id": "quran:4:58",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:58",
+   "tr": "Kur'ân, Nisâ 4:58",
+   "ar": "النساء ٤: ٥٨"
+  },
+  "ar": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا",
+  "text": {
+   "en": "Allah commands you to render trusts to whom they are due.",
+   "tr": "Allah size emanetleri ehline vermenizi emreder."
+  }
+ },
+ {
+  "id": "quran:2:283",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:283",
+   "tr": "Kur'ân, Bakara 2:283",
+   "ar": "البقرة ٢: ٢٨٣"
+  },
+  "ar": "فَرِهَانٌ مَقْبُوضَةٌ",
+  "text": {
+   "en": "Then a pledge taken into possession.",
+   "tr": "Teslim alınmış bir rehin."
+  }
+ },
+ {
+  "id": "quran:7:10",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Aʿrāf 7:10",
+   "tr": "Kur'ân, A'râf 7:10",
+   "ar": "الأعراف ٧: ١٠"
+  },
+  "ar": "وَلَقَدْ مَكَّنَّاكُمْ فِي الْأَرْضِ وَجَعَلْنَا لَكُمْ فِيهَا مَعَايِشَ",
+  "text": {
+   "en": "We have established you on the earth and made for you in it means of living.",
+   "tr": "Andolsun sizi yeryüzüne yerleştirdik ve orada size geçim vasıtaları verdik."
+  }
+ },
+ {
+  "id": "quran:24:6",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nūr 24:6",
+   "tr": "Kur'ân, Nûr 24:6",
+   "ar": "النور ٢٤: ٦"
+  },
+  "ar": "وَالَّذِينَ يَرْمُونَ أَزْوَاجَهُمْ وَلَمْ يَكُنْ لَهُمْ شُهَدَاءُ إِلَّا أَنْفُسُهُمْ فَشَهَادَةُ أَحَدِهِمْ أَرْبَعُ شَهَادَاتٍ بِاللَّهِ",
+  "text": {
+   "en": "Those who accuse their wives and have no witnesses but themselves: the testimony of one of them is four testimonies by Allah.",
+   "tr": "Eşlerine zina isnat edip de kendilerinden başka şahitleri olmayanların her birinin şahitliği, Allah adına dört kez yemin etmesidir."
+  }
+ },
+ {
+  "id": "quran:2:280",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:280",
+   "tr": "Kur'ân, Bakara 2:280",
+   "ar": "البقرة ٢: ٢٨٠"
+  },
+  "ar": "وَإِنْ كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ",
+  "text": {
+   "en": "If the debtor is in hardship, then a delay until ease.",
+   "tr": "Eğer borçlu darlık içindeyse, ona genişlik zamanına kadar mühlet verin."
+  }
  }
 ]

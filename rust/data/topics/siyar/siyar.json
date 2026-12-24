@@ -1,0 +1,141 @@
+{
+ "id": "siyar",
+ "path": {
+  "en": [
+   "War and peace",
+   "The protection tax"
+  ],
+  "tr": [
+   "Siyer",
+   "Cizye"
+  ],
+  "ar": [
+   "السير",
+   "الجزية"
+  ]
+ },
+ "title": {
+  "en": "Who may be given protection for the jizya?",
+  "tr": "Kimlere cizye karşılığında zimmet verilir?",
+  "ar": "ممن تقبل الجزية؟"
+ },
+ "lead": {
+  "en": "All four accept the jizya from Jews, Christians and Magians. They differ on other non-Muslims.",
+  "tr": "Dördü de Yahudi, Hristiyan ve Mecûsîlerden cizye kabul eder. Diğer gayrimüslimlerde ayrılırlar.",
+  "ar": "تقبل الجزية من اليهود والنصارى والمجوس عند الأربعة، ويختلفون فيمن سواهم."
+ },
+ "questions": [
+  {
+   "id": "from_whom",
+   "text": {
+    "en": "Is the jizya accepted from idolaters?",
+    "tr": "Putperestlerden cizye kabul edilir mi?",
+    "ar": "هل تقبل الجزية من عبدة الأوثان؟"
+   },
+   "answers": [
+    {
+     "id": "non_arab",
+     "label": {
+      "en": "yes, except Arab idolaters",
+      "tr": "evet, Arap putperestler hariç",
+      "ar": "نعم إلا من عبدة الأوثان من العرب"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "yes, from any non-Muslim who may be captured",
+      "tr": "evet, esir alınabilen her gayrimüslimden",
+      "ar": "نعم من كل كافر صح سباؤه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; only from people of the Book and Magians",
+      "tr": "hayır; yalnız Kitap ehli ve Mecûsîlerden",
+      "ar": "لا، إلا من أهل الكتاب والمجوس"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:29"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "non_arab",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 236,
+       "quote": "وتوضع الجزية على أهل الكتاب والمجوس وعبدة الأوثان من العجم ولا توضع على عبدة الأوثان من العرب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On the people of the Book, the Magians and non-Arab idolaters; not on Arab idolaters.",
+      "tr": "Kitap ehline, Mecûsîlere ve Arap olmayan putperestlere; Arap putperestlere değil.",
+      "ar": "توضع على أهل الكتاب والمجوس وعبدة الأوثان من العجم."
+     }
+    },
+    "maliki": {
+     "answer": "all",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 92,
+       "quote": "عقد الجزية: إذن الإمام لكافر صح سباؤه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The contract is the ruler's permission to a non-Muslim whose capture is valid.",
+      "tr": "Akit, esir alınması geçerli olan bir gayrimüslime devlet başkanının izin vermesidir.",
+      "ar": "إذن الإمام لكافر صح سباؤه."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 312,
+       "quote": "ولا تعقد إلا لليهود والنصارى والمجوس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Made only with Jews, Christians and Magians, and those who took up those faiths before abrogation.",
+      "tr": "Yalnız Yahudi, Hristiyan ve Mecûsîlerle ve bu dinlere nesihten önce girenlerle yapılır.",
+      "ar": "لا تعقد إلا لليهود والنصارى والمجوس."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 145,
+       "quote": "باب الجزية ولا تؤخذ الجزية إلا من أهل الكتاب وهم اليهود ومن دان بالتوراة والنصارى ومن دان بالإنجيل والمجوس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only from the people of the Book — Jews and Christians and those who follow their scriptures — and the Magians.",
+      "tr": "Yalnız Kitap ehlinden — Yahudiler, Hristiyanlar ve onların kitaplarına uyanlar — ve Mecûsîlerden.",
+      "ar": "لا تؤخذ إلا من أهل الكتاب والمجوس."
+     }
+    }
+   }
+  }
+ ]
+}

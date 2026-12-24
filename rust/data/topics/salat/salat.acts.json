@@ -1,0 +1,448 @@
+{
+ "id": "salat.acts",
+ "path": {
+  "en": [
+   "Prayer",
+   "Pillars and sunnas"
+  ],
+  "tr": [
+   "Namaz",
+   "Rükünler ve sünnetler"
+  ],
+  "ar": [
+   "الصلاة",
+   "الأركان والسنن"
+  ]
+ },
+ "title": {
+  "en": "What the prayer stands on: the last tashahhud, blessing the Prophet ﷺ, the closing salām, and the qunūt at dawn",
+  "tr": "Namazın dayandığı şeyler: son teşehhüd, Peygamber'e ﷺ salavat, son selâm ve sabahta kunut",
+  "ar": "أركان الصلاة: التشهد الأخير والصلاة على النبي ﷺ والسلام والقنوت في الفجر"
+ },
+ "lead": {
+  "en": "A pillar left out undoes the prayer; a sunna does not. The schools draw the line differently for the last part of the prayer, and differ on the supplication standing (qunūt) in the dawn prayer.",
+  "tr": "Rükün terk edilirse namaz bozulur, sünnet terk edilirse bozulmaz. Mezhepler namazın son kısmında bu çizgiyi farklı çizer ve sabah namazındaki kunutta ayrılır.",
+  "ar": "الركن يبطل الصلاة تركه والسنة لا تبطلها، واختلفت المذاهب في آخر الصلاة، وفي القنوت في الفجر."
+ },
+ "questions": [
+  {
+   "id": "tashahhud",
+   "text": {
+    "en": "Is reciting the last tashahhud a pillar of the prayer?",
+    "tr": "Son teşehhüdü okumak namazın rüknü müdür?",
+    "ar": "هل التشهد الأخير ركن؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the sitting is, the words are not",
+      "tr": "hayır; oturuş farzdır, okumak değil",
+      "ar": "لا، الفرض القعود لا القراءة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 27,
+       "quote": "فرائض الصلاة ستة: التحريمة والقيام والقرءة والركوع والسجود والقعدة الأخيرة مقدار التشهد وما زاد على ذلك فهو سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sixth obligation is the last sitting for as long as the tashahhud; what goes beyond the six is sunna.",
+      "tr": "Altıncı farz teşehhüd miktarı son oturuştur; altının dışındakiler sünnettir.",
+      "ar": "الفرض القعدة الأخيرة مقدار التشهد، وما زاد فسنة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "وكل تشهد والجلوس الأول والزائد على قدر السلام من الثاني"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every tashahhud is a sunna; only sitting long enough for the salām is obligatory.",
+      "tr": "Her teşehhüd sünnettir; farz olan yalnız selâm verecek kadar oturmaktır.",
+      "ar": "كل تشهد سنة، والفرض الجلوس بقدر السلام."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 28,
+       "quote": "التاسع والعاشر والحادي عشر: التشهد وقعوده والصلاة على النبي صلى الله عليه وسلم فالتشهد وقعوده إن عقبهما سلام ركنان وإلا فسنتان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The tashahhud and its sitting are two pillars when the salām follows them.",
+      "tr": "Selâm onları izliyorsa teşehhüd ve oturuşu iki rükündür.",
+      "ar": "التشهد وقعوده إن عقبهما سلام ركنان."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 26,
+       "quote": "أركانها اثنا عشر: القيام مع القدرة وتكبيرة الإحرام وقراءة الفاتحة والركوع والرفع منه والسجود على السبعة الأعضاء والجلوس عنه والطمأنينة في هذه الأركان والتشهد الأخير والجلوس له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The last tashahhud and its sitting are among the twelve pillars.",
+      "tr": "Son teşehhüd ve oturuşu on iki rükün arasındadır.",
+      "ar": "التشهد الأخير والجلوس له من الأركان."
+     }
+    }
+   }
+  },
+  {
+   "id": "salawat",
+   "text": {
+    "en": "Is blessing the Prophet ﷺ in the last tashahhud obligatory?",
+    "tr": "Son teşehhüdde Peygamber'e ﷺ salavat getirmek farz mıdır?",
+    "ar": "هل الصلاة على النبي ﷺ في التشهد الأخير واجبة؟"
+   },
+   "answers": [
+    {
+     "id": "pillar",
+     "label": {
+      "en": "yes, a pillar",
+      "tr": "evet, rükün",
+      "ar": "ركن"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, obligatory but not a pillar",
+      "tr": "evet, vacip ama rükün değil",
+      "ar": "واجبة لا ركن"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, a sunna",
+      "tr": "hayır, sünnet",
+      "ar": "سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:33:56"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 27,
+       "quote": "فرائض الصلاة ستة: التحريمة والقيام والقرءة والركوع والسجود والقعدة الأخيرة مقدار التشهد وما زاد على ذلك فهو سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not among the six obligations; whatever is beyond them is sunna.",
+      "tr": "Altı farz arasında değildir; onların dışındakiler sünnettir.",
+      "ar": "ليست من الفرائض الست، وما زاد عليها سنة."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "وهل لفظ التشهد والصلاة على النبي صلى الله عليه وسلم سنة أو فضيلة؟ خلاف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whether it is a sunna or a merit is disputed; either way not obligatory.",
+      "tr": "Sünnet mi fazilet mi olduğu ihtilaflıdır; her iki hâlde de farz değildir.",
+      "ar": "مختلف أهي سنة أم فضيلة."
+     }
+    },
+    "shafii": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 28,
+       "quote": "التاسع والعاشر والحادي عشر: التشهد وقعوده والصلاة على النبي صلى الله عليه وسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The eleventh pillar.",
+      "tr": "On birinci rükündür.",
+      "ar": "الركن الحادي عشر."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 26,
+       "quote": "وواجباتها سبعة التكبير غير تكبيرة الإحرام والتسبيح في الركوع والسجود مرة مرة والتسبيح والتحميد في الرفع من الركوع وقول ربي اغفر لي بين السجدتين والتشهد الأول والجلوس له والصلاة على النبي صلى الله عليه وسلم في التشهد الأخير فهذه إن تركها عمدا بطلت صلاته وإن تركها سهوا سجد لها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One of the seven obligatory acts: left deliberately it undoes the prayer, left by forgetting it is made up by prostration.",
+      "tr": "Yedi vacipten biridir: kasten terk edilirse namaz bozulur, unutularak terk edilirse sehiv secdesi yapılır.",
+      "ar": "من الواجبات السبعة: تبطل بتركها عمدًا ويسجد لها سهوًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "salam",
+   "text": {
+    "en": "Is the closing salām a pillar of the prayer?",
+    "tr": "Namazı bitiren selâm rükün müdür?",
+    "ar": "هل التسليم ركن؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, the first salām",
+      "tr": "evet, birinci selâm",
+      "ar": "نعم، التسليمة الأولى"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 27,
+       "quote": "فرائض الصلاة ستة: التحريمة والقيام والقرءة والركوع والسجود والقعدة الأخيرة مقدار التشهد وما زاد على ذلك فهو سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The salām is not among the six obligations.",
+      "tr": "Selâm altı farz arasında değildir.",
+      "ar": "ليس من الفرائض الست."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "وجلوس لسلام وسلام عرف بأل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the obligations: sitting for the salām, and a salām with the definite article.",
+      "tr": "Farzlar arasında: selâm için oturmak ve harf-i tarifli selâm.",
+      "ar": "من الفرائض: الجلوس للسلام والسلام المعرف بأل."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 29,
+       "quote": "الثاني عشر: السلام وأقله السلام عليكم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The twelfth pillar; its least is 'al-salāmu ʿalaykum'.",
+      "tr": "On ikinci rükündür; en azı 'es-selâmu aleyküm'dür.",
+      "ar": "الركن الثاني عشر وأقله السلام عليكم."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 26,
+       "quote": "أركانها اثنا عشر: القيام مع القدرة وتكبيرة الإحرام وقراءة الفاتحة والركوع والرفع منه والسجود على السبعة الأعضاء والجلوس عنه والطمأنينة في هذه الأركان والتشهد الأخير والجلوس له والتسليمة الأولى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The first salām is a pillar.",
+      "tr": "Birinci selâm rükündür.",
+      "ar": "التسليمة الأولى ركن."
+     }
+    }
+   }
+  },
+  {
+   "id": "qunut",
+   "text": {
+    "en": "Is the supplication standing (qunūt) prescribed in the dawn prayer?",
+    "tr": "Sabah namazında kunut meşru mudur?",
+    "ar": "هل يشرع القنوت في الفجر؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; qunūt is for witr",
+      "tr": "hayır; kunut vitirdedir",
+      "ar": "لا، القنوت في الوتر"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "فإذا أراد أن يقنت كبر ورفع يديه ثم قنت ولا يقنت في صلاة غيرها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Qunūt in the witr, and in no other prayer.",
+      "tr": "Kunut vitirde yapılır, başka namazda yapılmaz.",
+      "ar": "يقنت في الوتر ولا يقنت في صلاة غيرها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": "mandub",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "وقنوت سرا بصبح فقط وقبل الركوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended: silently, in the dawn prayer only, before bowing.",
+      "tr": "Mendubdur: sessizce, yalnız sabah namazında, rükûdan önce.",
+      "ar": "يندب سرًا بالصبح فقط قبل الركوع."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 27,
+       "quote": "ويسن القنوت في اعتدال ثانية الصبح وهو اللهم اهدني فيمن هديت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sunna, standing up from bowing in the second unit of dawn.",
+      "tr": "Sünnettir; sabahın ikinci rekâtında rükûdan doğrulunca.",
+      "ar": "يسن في اعتدال ثانية الصبح."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 421,
+       "quote": "(ويكره قنوته في غير الوتر) روي ذلك عن ابن مسعود وابن عباس وابن عمر وأبي الدرداء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Disliked outside the witr; the Kashshāf reports this from Ibn Masʿūd, Ibn ʿAbbās, Ibn ʿUmar and Abū al-Dardāʾ.",
+      "tr": "Vitir dışında mekruhtur; Keşşâf bunu İbn Mes'ûd, İbn Abbâs, İbn Ömer ve Ebü'd-Derdâ'dan nakleder.",
+      "ar": "يكره في غير الوتر، روي عن ابن مسعود وابن عباس وابن عمر وأبي الدرداء."
+     }
+    }
+   }
+  }
+ ]
+}

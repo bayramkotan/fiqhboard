@@ -1,0 +1,141 @@
+{
+ "id": "hudud.theft",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "Theft"
+  ],
+  "tr": [
+   "Hadler",
+   "Hırsızlık"
+  ],
+  "ar": [
+   "الحدود",
+   "السرقة"
+  ]
+ },
+ "title": {
+  "en": "The least amount for which a thief's hand is cut",
+  "tr": "Hırsızın elinin kesilmesi için en az miktar",
+  "ar": "نصاب السرقة"
+ },
+ "lead": {
+  "en": "All four cut the thief's hand only for a stolen amount reaching a minimum, taken from a place of safekeeping. They differ on that minimum.",
+  "tr": "Dördü de hırsızın elini ancak korunan yerden alınan ve belli bir alt sınıra ulaşan mal için keser. Bu alt sınırda ayrılırlar.",
+  "ar": "لا تقطع اليد عند الأربعة إلا في نصاب من حرز، واختلفوا في قدر النصاب."
+ },
+ "questions": [
+  {
+   "id": "nisab",
+   "text": {
+    "en": "What is the least value for which the hand is cut?",
+    "tr": "El kesmeyi gerektiren en az değer nedir?",
+    "ar": "ما نصاب القطع في السرقة؟"
+   },
+   "answers": [
+    {
+     "id": "ten",
+     "label": {
+      "en": "ten dirhams",
+      "tr": "on dirhem",
+      "ar": "عشرة دراهم"
+     }
+    },
+    {
+     "id": "quarter_or_three",
+     "label": {
+      "en": "a quarter dinar or three dirhams",
+      "tr": "çeyrek dinar ya da üç dirhem",
+      "ar": "ربع دينار أو ثلاثة دراهم"
+     }
+    },
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter dinar",
+      "tr": "çeyrek dinar",
+      "ar": "ربع دينار"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:38"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "ten",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 201,
+       "quote": "إذا سرق العاقل البالغ عشرة دارهم أو ما قيمته عشرة دراهم مضروبة أو غير مضروبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ten dirhams, or what is worth ten minted dirhams.",
+      "tr": "On dirhem ya da on basılmış dirhem değerinde olan.",
+      "ar": "عشرة دراهم أو ما قيمته عشرة دراهم."
+     }
+    },
+    "maliki": {
+     "answer": "quarter_or_three",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 243,
+       "quote": "أو ربع دينار أو ثلاثة دراهم خالصة أو ما يساويها بالبلد شرعا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A quarter dinar, or three pure dirhams, or what equals them in the town.",
+      "tr": "Çeyrek dinar, ya da üç saf dirhem, ya da beldede onlara denk olan.",
+      "ar": "ربع دينار أو ثلاثة دراهم خالصة أو ما يساويها."
+     }
+    },
+    "shafii": {
+     "answer": "quarter",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 298,
+       "quote": "يشترط لوجوبه في المسروق أمور كونه ربع دينار خالصا أو قيمته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A quarter of a pure dinar or its value.",
+      "tr": "Saf bir dinarın dörtte biri ya da değeri.",
+      "ar": "ربع دينار خالص أو قيمته."
+     }
+    },
+    "hanbali": {
+     "answer": "quarter_or_three",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 137,
+       "quote": "ومن سرق ربع دينار من العين أو ثلاثة دراهم من الورق أو ما يساوي أحدهما من سائر المال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A quarter dinar of gold, or three dirhams of silver, or goods worth either.",
+      "tr": "Altından çeyrek dinar, ya da gümüşten üç dirhem, ya da bunlardan birine denk mal.",
+      "ar": "ربع دينار أو ثلاثة دراهم أو ما يساوي أحدهما."
+     }
+    }
+   }
+  }
+ ]
+}

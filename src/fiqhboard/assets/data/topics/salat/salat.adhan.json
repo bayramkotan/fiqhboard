@@ -1,0 +1,345 @@
+{
+ "id": "salat.adhan",
+ "path": {
+  "en": [
+   "Prayer",
+   "The call to prayer"
+  ],
+  "tr": [
+   "Namaz",
+   "Ezan ve kamet"
+  ],
+  "ar": [
+   "الصلاة",
+   "الأذان والإقامة"
+  ]
+ },
+ "title": {
+  "en": "The call to prayer and the iqāma",
+  "tr": "Ezan ve kamet",
+  "ar": "الأذان والإقامة"
+ },
+ "lead": {
+  "en": "All four hold the call and the iqāma to be prescribed for the five prayers. They differ on repeating the two testimonies (tarjīʿ), on whether the iqāma's phrases are said once or twice, and on calling before dawn.",
+  "tr": "Dördü de ezan ve kameti beş vakit için meşru sayar. Şehadetlerin tekrarlanmasında (terci'), kamet lafızlarının tek mi çift mi söylendiğinde ve sabah için vaktinden önce ezan okunmasında ayrılırlar.",
+  "ar": "يتفق الأربعة على مشروعية الأذان والإقامة للخمس، ويختلفون في الترجيع، وفي إفراد الإقامة وتثنيتها، وفي الأذان للفجر قبل وقتها."
+ },
+ "questions": [
+  {
+   "id": "tarji",
+   "text": {
+    "en": "Are the two testimonies of the call said first quietly and then repeated aloud (tarjīʿ)?",
+    "tr": "Ezandaki iki şehadet önce alçak sesle söylenip sonra yüksek sesle tekrarlanır mı (terci')?",
+    "ar": "هل في الأذان ترجيع؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا ترجيع"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم يرجع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:58"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 25,
+       "quote": "وصفة الأذان: أن يقول: الله أكبر الله أكبر - إلى آخره ولا ترجيع فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No tarjīʿ in it.",
+      "tr": "Ezanda terci' yoktur.",
+      "ar": "لا ترجيع فيه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 28,
+       "quote": "وهو مثنى ولو: الصلاة خير من النوم مرجع الشهادتين بأرفع من صوته أولا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its phrases are doubled, the two testimonies repeated in a voice louder than the first time.",
+      "tr": "Lafızları çifttir; iki şehadet ilkinden daha yüksek sesle tekrarlanır.",
+      "ar": "مثنى مرجع الشهادتين بأرفع من صوته أولًا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 23,
+       "quote": "ويسن إدراجها وترتيله والترجيع فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Tarjīʿ is sunna.",
+      "tr": "Terci' sünnettir.",
+      "ar": "يسن الترجيع فيه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 21,
+       "quote": "والأذان خمس عشرة كلمة لا ترجيع فيه والإقامة إحدى عشرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifteen phrases with no tarjīʿ; the iqāma eleven.",
+      "tr": "On beş lafız, terci' yok; kamet on bir.",
+      "ar": "خمس عشرة كلمة لا ترجيع فيه."
+     }
+    }
+   }
+  },
+  {
+   "id": "iqama",
+   "text": {
+    "en": "Are the phrases of the iqāma said once or twice?",
+    "tr": "Kametin lafızları tek mi çift mi söylenir?",
+    "ar": "هل الإقامة مثنى أو فرادى؟"
+   },
+   "answers": [
+    {
+     "id": "twice",
+     "label": {
+      "en": "twice, like the call, with 'the prayer has begun' added twice",
+      "tr": "ezan gibi çift, 'kad kâmeti's-salât' iki kez eklenerek",
+      "ar": "مثنى كالأذان مع قد قامت الصلاة مرتين"
+     }
+    },
+    {
+     "id": "once_but",
+     "label": {
+      "en": "once, except 'the prayer has begun', said twice",
+      "tr": "tek, yalnız 'kad kâmeti's-salât' iki kez",
+      "ar": "فرادى إلا لفظ الإقامة"
+     }
+    },
+    {
+     "id": "once",
+     "label": {
+      "en": "once, all of them",
+      "tr": "hepsi tek",
+      "ar": "فرادى كلها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "twice",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 25,
+       "quote": "والإقامة مثل الأذان إلا أنه يزيد فيها بعد الفلاح: قد قامت الصلاة مرتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Like the call, with 'the prayer has begun' twice after the call to success.",
+      "tr": "Ezan gibidir; felâhtan sonra iki kez 'kad kâmeti's-salât' eklenir.",
+      "ar": "مثل الأذان ويزيد بعد الفلاح قد قامت الصلاة مرتين."
+     }
+    },
+    "maliki": {
+     "answer": "once",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 28,
+       "quote": "وتسن إقامة مفردة وثني تكبيرها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Single, with its takbīr doubled.",
+      "tr": "Tek; tekbiri çift.",
+      "ar": "مفردة وثني تكبيرها."
+     }
+    },
+    "shafii": {
+     "answer": "once_but",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 23,
+       "quote": "والأذان مثنى والإقامة فرادى إلا لفظ الإقامة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The call doubled, the iqāma single except 'the prayer has begun'.",
+      "tr": "Ezan çift, kamet tek; yalnız 'kad kâmeti's-salât' hariç.",
+      "ar": "الأذان مثنى والإقامة فرادى إلا لفظ الإقامة."
+     }
+    },
+    "hanbali": {
+     "answer": "once_but",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 21,
+       "quote": "والأذان خمس عشرة كلمة لا ترجيع فيه والإقامة إحدى عشرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The iqāma is eleven phrases, against fifteen for the call.",
+      "tr": "Kamet on bir lafızdır; ezan on beş.",
+      "ar": "الإقامة إحدى عشرة كلمة والأذان خمس عشرة."
+     }
+    }
+   }
+  },
+  {
+   "id": "before_dawn",
+   "text": {
+    "en": "May the call for the dawn prayer be made before dawn?",
+    "tr": "Sabah ezanı fecirden önce okunabilir mi?",
+    "ar": "هل يؤذن للفجر قبل وقتها؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, as for every prayer",
+      "tr": "hayır, her namaz gibi",
+      "ar": "لا كسائر الصلوات"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, for dawn alone",
+      "tr": "evet, yalnız sabah için",
+      "ar": "نعم للفجر خاصة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 25,
+       "quote": "ولا يؤذن لصلاة قبل دخول وقتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No prayer is called before its time comes in.",
+      "tr": "Hiçbir namaz için vakti girmeden ezan okunmaz.",
+      "ar": "لا يؤذن لصلاة قبل دخول وقتها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 28,
+       "quote": "غير مقدم على الوقت إلا الصبح فبسدس الليل الأخير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not before the time, except dawn: in the last sixth of the night.",
+      "tr": "Vaktinden önce değil; sabah hariç: gecenin son altıda birinde.",
+      "ar": "إلا الصبح فبسدس الليل الأخير."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 23,
+       "quote": "وشرطه الوقت إلا الصبح فمن نصف الليل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its condition is the time, except dawn: from the middle of the night.",
+      "tr": "Şartı vakittir; sabah hariç: gece yarısından itibaren.",
+      "ar": "شرطه الوقت إلا الصبح فمن نصف الليل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 21,
+       "quote": "ولا يؤذن قبل الأوقات إلا لها لقول رسول الله صلى الله عليه وسلم: إن بلالا يؤذن بليل فكلوا واشربوا حتى يؤذن ابن أم مكتوم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only for dawn, citing \"Bilāl calls at night, so eat and drink until Ibn Umm Maktūm calls.\"",
+      "tr": "Yalnız sabah için; \"Bilâl gece ezan okur, İbn Ümmi Mektûm okuyuncaya kadar yiyip için\" hadisiyle.",
+      "ar": "لا يؤذن قبل الوقت إلا للفجر لحديث إن بلالًا يؤذن بليل."
+     }
+    }
+   }
+  }
+ ]
+}

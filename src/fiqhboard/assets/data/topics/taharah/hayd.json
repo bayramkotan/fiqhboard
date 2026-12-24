@@ -1,0 +1,447 @@
+{
+ "id": "hayd",
+ "path": {
+  "en": [
+   "Purity",
+   "Menstruation and childbirth"
+  ],
+  "tr": [
+   "Taharet",
+   "Hayız ve nifas"
+  ],
+  "ar": [
+   "الطهارة",
+   "الحيض والنفاس"
+  ]
+ },
+ "title": {
+  "en": "Menstruation and childbirth bleeding: their shortest and longest",
+  "tr": "Hayız ve nifas: en azı ve en çoğu",
+  "ar": "الحيض والنفاس: أقله وأكثره"
+ },
+ "lead": {
+  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ.",
+  "tr": "Bu sınırlar kadının namaz ve orucu ne zaman bırakıp ne zaman başlayacağını belirler. Her mezhep onları kadınların gördüğünden çıkarır ve sayılar farklıdır.",
+  "ar": "بهذه الحدود تعرف المرأة متى تترك الصلاة والصوم ومتى تعود إليهما، وقد اختلفت المذاهب في مقاديرها."
+ },
+ "questions": [
+  {
+   "id": "least",
+   "text": {
+    "en": "What is the shortest menstruation?",
+    "tr": "Hayzın en azı nedir?",
+    "ar": "ما أقل الحيض؟"
+   },
+   "answers": [
+    {
+     "id": "three_days",
+     "label": {
+      "en": "three days and nights",
+      "tr": "üç gün üç gece",
+      "ar": "ثلاثة أيام بلياليها"
+     }
+    },
+    {
+     "id": "day_night",
+     "label": {
+      "en": "a day and a night",
+      "tr": "bir gün bir gece",
+      "ar": "يوم وليلة"
+     }
+    },
+    {
+     "id": "spurt",
+     "label": {
+      "en": "no least: a single spurt",
+      "tr": "en azı yok: tek bir akıntı",
+      "ar": "لا حد لأقله: دفعة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:222"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "three_days",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 19,
+       "quote": "أقل الحيض ثلاثة أيام ولياليها وما نقض عن ذلك فليس بحيض وهو استحاضة وأكثر الحيض عشرة أيام ولياليها وما زاد على ذلك فهو استحاضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Less than that is not menstruation but istiḥāḍa.",
+      "tr": "Bundan azı hayız değil istihazadır.",
+      "ar": "ما نقص عن ذلك استحاضة."
+     }
+    },
+    "maliki": {
+     "answer": "spurt",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "الحيض: دم كصفرة أو كدرة خرج بنفسه من قبل من تحمل عادة وإن دفعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Blood, or yellow or murky discharge, from one who can bear children — even a single spurt.",
+      "tr": "Çocuk doğurabilecek kadından çıkan kan ya da sarı, bulanık akıntı — tek bir akıntı bile olsa.",
+      "ar": "دم خرج بنفسه من قبل من تحمل عادة وإن دفعة."
+     }
+    },
+    "shafii": {
+     "answer": "day_night",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 19,
+       "quote": "باب الحيض أقل سنه تسع سنين وأقله يوم وليلة وأكثره خمسة عشر بلياليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "At least a day and a night.",
+      "tr": "En az bir gün bir gece.",
+      "ar": "أقله يوم وليلة."
+     }
+    },
+    "hanbali": {
+     "answer": "day_night",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "وأقل الحيض يوم وليلة وأكثره خمسة عشر يوما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "At least a day and a night.",
+      "tr": "En az bir gün bir gece.",
+      "ar": "أقله يوم وليلة."
+     }
+    }
+   }
+  },
+  {
+   "id": "most",
+   "text": {
+    "en": "What is the longest menstruation?",
+    "tr": "Hayzın en çoğu nedir?",
+    "ar": "ما أكثر الحيض؟"
+   },
+   "answers": [
+    {
+     "id": "ten",
+     "label": {
+      "en": "ten days",
+      "tr": "on gün",
+      "ar": "عشرة أيام"
+     }
+    },
+    {
+     "id": "fifteen",
+     "label": {
+      "en": "fifteen days",
+      "tr": "on beş gün",
+      "ar": "خمسة عشر يومًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "ten",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 19,
+       "quote": "وأكثر الحيض عشرة أيام ولياليها وما زاد على ذلك فهو استحاضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ten days and nights; beyond it is istiḥāḍa.",
+      "tr": "On gün on gece; fazlası istihazadır.",
+      "ar": "عشرة أيام ولياليها، وما زاد استحاضة."
+     }
+    },
+    "maliki": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "وأكثره لمبتدأة نصف شهر: كأقل الطهر ولمعتادة ثلاثة استظهارا على أكثر عادتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Half a month for one bleeding for the first time; one with a habit adds three days beyond her longest habit.",
+      "tr": "İlk kez görene yarım ay; âdeti olan, en uzun âdetinin üzerine üç gün ihtiyaten bekler.",
+      "ar": "أكثره لمبتدأة نصف شهر، ولمعتادة ثلاثة استظهارًا على أكثر عادتها."
+     }
+    },
+    "shafii": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 19,
+       "quote": "وأقله يوم وليلة وأكثره خمسة عشر بلياليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifteen days with their nights.",
+      "tr": "Geceleriyle on beş gün.",
+      "ar": "خمسة عشر بلياليها."
+     }
+    },
+    "hanbali": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "وأقل الحيض يوم وليلة وأكثره خمسة عشر يوما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifteen days.",
+      "tr": "On beş gün.",
+      "ar": "خمسة عشر يومًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "purity",
+   "text": {
+    "en": "What is the shortest purity between two menstruations?",
+    "tr": "İki hayız arasındaki temizliğin en azı nedir?",
+    "ar": "ما أقل الطهر بين الحيضتين؟"
+   },
+   "answers": [
+    {
+     "id": "fifteen",
+     "label": {
+      "en": "fifteen days",
+      "tr": "on beş gün",
+      "ar": "خمسة عشر يومًا"
+     }
+    },
+    {
+     "id": "thirteen",
+     "label": {
+      "en": "thirteen days",
+      "tr": "on üç gün",
+      "ar": "ثلاثة عشر يومًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 19,
+       "quote": "وأقل الطهر خمسة عشر يوما ولا غاية لأكثره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifteen days, with no upper limit.",
+      "tr": "On beş gün; çoğunun sınırı yoktur.",
+      "ar": "خمسة عشر يومًا ولا غاية لأكثره."
+     }
+    },
+    "maliki": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "وأكثره لمبتدأة نصف شهر: كأقل الطهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Half a month, the same as the longest menstruation.",
+      "tr": "Yarım ay; hayzın en çoğu kadar.",
+      "ar": "نصف شهر كأكثر الحيض."
+     }
+    },
+    "shafii": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 19,
+       "quote": "وأقل طهر بين الحيضتين خمسة عشر ولا حد لأكثره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifteen days, with no upper limit.",
+      "tr": "On beş gün; çoğunun sınırı yoktur.",
+      "ar": "خمسة عشر ولا حد لأكثره."
+     }
+    },
+    "hanbali": {
+     "answer": "thirteen",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "وأقل الطهر بين الحيضتين ثلاثة عشر يوما ولا حد لأكثره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Thirteen days, with no upper limit.",
+      "tr": "On üç gün; çoğunun sınırı yoktur.",
+      "ar": "ثلاثة عشر يومًا ولا حد لأكثره."
+     }
+    }
+   }
+  },
+  {
+   "id": "nifas",
+   "text": {
+    "en": "What is the longest bleeding after childbirth (nifās)?",
+    "tr": "Lohusalık kanının (nifas) en çoğu nedir?",
+    "ar": "ما أكثر النفاس؟"
+   },
+   "answers": [
+    {
+     "id": "forty",
+     "label": {
+      "en": "forty days",
+      "tr": "kırk gün",
+      "ar": "أربعون يومًا"
+     }
+    },
+    {
+     "id": "sixty",
+     "label": {
+      "en": "sixty days",
+      "tr": "altmış gün",
+      "ar": "ستون يومًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "forty",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 20,
+       "quote": "وأقل النفاس لا حد له وأكثره أربعون يوما وما زاد على ذلك فهو استحاضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No least; forty days at most, beyond which is istiḥāḍa.",
+      "tr": "En azı yoktur; en çoğu kırk gündür, fazlası istihazadır.",
+      "ar": "لا حد لأقله وأكثره أربعون."
+     }
+    },
+    "maliki": {
+     "answer": "sixty",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "والنفاس دم خرج للولادة ولو بين توأمين وأكثره ستون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Blood that comes out for the birth, sixty days at most.",
+      "tr": "Doğum sebebiyle çıkan kan; en çoğu altmış gün.",
+      "ar": "دم خرج للولادة وأكثره ستون."
+     }
+    },
+    "shafii": {
+     "answer": "sixty",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 20,
+       "quote": "وأقل النفاس لحظة وأكثره ستون وغالبه أربعون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A moment at least, sixty days at most, forty usually.",
+      "tr": "En azı bir an, en çoğu altmış gün, çoğunlukla kırk.",
+      "ar": "أقله لحظة وأكثره ستون وغالبه أربعون."
+     }
+    },
+    "hanbali": {
+     "answer": "forty",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 19,
+       "quote": "باب النفاس وهو الدم الخارج بسبب الولادة وحكمها حكم الحيض فيما يحل ويحرم ويجب ويسقط به وأكثره أربعون يوما ولا حد لأقله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forty days at most, no least.",
+      "tr": "En çoğu kırk gün; en azı yoktur.",
+      "ar": "أكثره أربعون ولا حد لأقله."
+     }
+    }
+   }
+  }
+ ]
+}

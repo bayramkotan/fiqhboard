@@ -1,0 +1,237 @@
+{
+ "id": "hajj.penalties",
+ "path": {
+  "en": [
+   "Hajj",
+   "Violations in iḥrām"
+  ],
+  "tr": [
+   "Hac",
+   "İhram cinayetleri"
+  ],
+  "ar": [
+   "الحج",
+   "محظورات الإحرام وجزاؤها"
+  ]
+ },
+ "title": {
+  "en": "Violations in iḥrām: intimacy after ʿArafa, and the penalty for game",
+  "tr": "İhram yasakları: Arafat'tan sonra cinsel ilişki ve av cezası",
+  "ar": "محظورات الإحرام: الجماع بعد عرفة، وجزاء الصيد"
+ },
+ "lead": {
+  "en": "All four hold that intimacy before ʿArafa spoils the Hajj and that killing game in iḥrām brings a penalty. They differ over intimacy after ʿArafa but before the first release, and over whether game is repaid with its like among livestock or with its value.",
+  "tr": "Dördü de Arafat'tan önceki cinsel ilişkinin haccı bozduğunda ve ihramda av öldürmenin ceza gerektirdiğinde birleşir. Arafat'tan sonra ama ilk tahallülden önceki ilişkide ve avın hayvan cinsinden dengiyle mi yoksa değeriyle mi ödeneceğinde ayrılırlar.",
+  "ar": "يتفق الأربعة على فساد الحج بالجماع قبل عرفة، ووجوب الجزاء في قتل الصيد، ويختلفون في الجماع بعد الوقوف قبل التحلل الأول، وفي الجزاء: أهو المثل من النعم أم القيمة."
+ },
+ "questions": [
+  {
+   "id": "intimacy",
+   "text": {
+    "en": "Does intimacy after the standing at ʿArafa, before the first release, spoil the Hajj?",
+    "tr": "Arafat vakfesinden sonra, ilk tahallülden önce cinsel ilişki haccı bozar mı?",
+    "ar": "هل يفسد الحج بالجماع بعد الوقوف وقبل التحلل الأول؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a camel is owed",
+      "tr": "hayır; bir deve gerekir",
+      "ar": "لا، وعليه بدنة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم يفسد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:197"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 72,
+       "quote": "ومن جامع بعد الوقوف بعرفة لم يفسد حجه وعليه بدنة فإن جامع بعد الحلق فعليه شاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not spoiled; a camel is owed — a sheep if after shaving.",
+      "tr": "Bozulmaz; bir deve gerekir — tıraştan sonra ise bir koyun.",
+      "ar": "لم يفسد حجه وعليه بدنة، وبعد الحلق شاة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 73,
+       "quote": "وأفسد مطلقا: كاستدعاء مني وإن بنظر إن وقع قبل الوقوف مطلقا أو بعده إن وقع قبل إفاضة وعقبة: يوم النحر أو قبله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Spoiled if before ʿArafa, or after it if before the visiting circuit and the stoning of al-ʿAqaba on the Day of Sacrifice or earlier.",
+      "tr": "Arafat'tan önce ise ya da ondan sonra kurban günü veya öncesinde ifâda tavafı ve Akabe cemresinden önce ise bozulur.",
+      "ar": "يفسد إن وقع قبل الوقوف أو بعده قبل إفاضة وعقبة يوم النحر أو قبله."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 92,
+       "quote": "الرابع: الجماع وتفسد به العمرة وكذا الحج قبل التحلل الأول ويجب به بدنة والمضي في فاسده والقضاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Spoils the Hajj before the first release; a camel is owed, he completes the spoiled Hajj and makes it up.",
+      "tr": "İlk tahallülden önce haccı bozar; bir deve gerekir, bozuk haccı tamamlar ve kaza eder.",
+      "ar": "يفسد الحج قبل التحلل الأول وتجب بدنة والمضي والقضاء."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 47,
+       "quote": "التاسع: الوطء في الفرج فإن كان قبل التحلل الأول فسد الحج ووجب المضي في فاسده والحج من قابل ويجب على المجامع بدنه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Before the first release it spoils the Hajj: he completes it, performs it again the next year, and owes a camel.",
+      "tr": "İlk tahallülden önce haccı bozar: tamamlar, ertesi yıl yeniden yapar ve bir deve borçlanır.",
+      "ar": "فسد الحج ووجب المضي فيه والحج من قابل وبدنة."
+     }
+    }
+   }
+  },
+  {
+   "id": "game",
+   "text": {
+    "en": "How is game killed in iḥrām repaid?",
+    "tr": "İhramda öldürülen av nasıl ödenir?",
+    "ar": "بم يجزى الصيد يقتله المحرم؟"
+   },
+   "answers": [
+    {
+     "id": "value",
+     "label": {
+      "en": "by its value, assessed by two just men",
+      "tr": "iki adil kişinin biçtiği değeriyle",
+      "ar": "بقيمته يقومها ذوا عدل"
+     }
+    },
+    {
+     "id": "like",
+     "label": {
+      "en": "by its like among livestock, or food or fasting in its place",
+      "tr": "hayvanlardan dengiyle, ya da onun yerine yemek veya oruçla",
+      "ar": "بمثله من النعم أو الطعام أو الصيام"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:95"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "value",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 73,
+       "quote": "والجزاء عند أبي حنيفة وأبي يوسف أن يقوم الصيد في المكان الذي قتله فيه أو في أقرب المواضع منه إن كان في برية يقومه ذوا عدل ثم هو مخير في القيمة إن شاء ابتاع بها هديا وإن شاء اشترى بها طعاما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa and Abū Yūsuf: the game is valued where it was killed by two just men, and he buys an offering or food with the value.",
+      "tr": "Ebû Hanîfe ve Ebû Yûsuf: av öldürüldüğü yerde iki adil kişi tarafından değerlenir; bu değerle kurbanlık ya da yiyecek alır.",
+      "ar": "يقوم الصيد في مكانه يقومه ذوا عدل ثم يبتاع بالقيمة هديًا أو طعامًا."
+     }
+    },
+    "maliki": {
+     "answer": "like",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 75,
+       "quote": "والجزاء بحكم عدلين فقيهين بذلك مثله من النعم أو إطعام بقيمة الصيد يوم التلف بمحله وإلا فبقربه ولا يجزىء بغيره ولا زائد على مد لمسكين إلا أن يساوي سعره فتأويلان أو لكل مد صوم يوم وكمل لكسره فالنعامة بدنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By the judgement of two just jurists: its like among livestock, or food to its value, or a day's fast for each mudd; an ostrich is a camel.",
+      "tr": "İki adil fakihin hükmüyle: hayvanlardan dengi, ya da değeri kadar yemek, ya da her müd için bir gün oruç; devekuşu için deve.",
+      "ar": "مثله من النعم أو إطعام بقيمته أو صوم يوم لكل مد."
+     }
+    },
+    "shafii": {
+     "answer": "like",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 92,
+       "quote": "ويتخير في الصيد المثلى بين ذبح مثله والصدقة به على مساكين الحرم وبين أن يقوم المثلى دراهم ويشتري به طعاما لهم أو عن كل مد يوما وغير المثلى يتصدق بقيمته طعاما أو يصوم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For game that has a like: slaughter its like, or food to its value, or a day's fast per mudd; game without a like is paid by its value.",
+      "tr": "Dengi olan avda: dengini kesmek, ya da değeri kadar yemek, ya da her müd için bir gün oruç; dengi olmayanın değeri ödenir.",
+      "ar": "يتخير في المثلي بين ذبح مثله والطعام والصيام، وغير المثلي بقيمته."
+     }
+    },
+    "hanbali": {
+     "answer": "like",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 47,
+       "quote": "وجزاء الصيد مثل ما قتل من النمم إلا الطائر فإن فيه قيمته إلا الحمامة ففيها شاة والنعامة فيها بدنة ويتخير بين إخراج المثل وتقويمه بطعام فيطعم كل مسكين مدا أو يصوم عن كل مد يوما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its like among livestock, except birds, which are valued — but a dove is a sheep and an ostrich a camel.",
+      "tr": "Hayvanlardan dengi; kuşlar hariç, onların değeri ödenir — ama güvercine koyun, devekuşuna deve.",
+      "ar": "مثل ما قتل من النعم إلا الطائر ففيه قيمته."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "buyu.lukata",
+ "path": {
+  "en": [
+   "Sales",
+   "Lost property"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Lukata"
+  ],
+  "ar": [
+   "البيوع",
+   "اللقطة"
+  ]
+ },
+ "title": {
+  "en": "Lost property: may the finder keep it after a year?",
+  "tr": "Buluntu mal: bulan bir yıl sonra onu sahiplenebilir mi?",
+  "ar": "اللقطة: هل يتملكها الملتقط بعد الحول؟"
+ },
+ "lead": {
+  "en": "All four require a valuable find to be announced for a year. They differ on whether, afterwards, a finder who is not poor may take it as his own.",
+  "tr": "Dördü de değerli buluntunun bir yıl ilan edilmesini şart koşar. Sonrasında fakir olmayan bulanın onu sahiplenip sahiplenemeyeceğinde ayrılırlar.",
+  "ar": "يتفق الأربعة على تعريف اللقطة حولًا، ويختلفون في تملك الملتقط الغني لها بعده."
+ },
+ "questions": [
+  {
+   "id": "keep",
+   "text": {
+    "en": "After announcing it for a year, may a finder who is well off take the find as his own?",
+    "tr": "Bir yıl ilan ettikten sonra, varlıklı bulan buluntuyu kendine mal edebilir mi?",
+    "ar": "هل يتملك الملتقط الغني اللقطة بعد تعريفها حولًا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he gives it in charity",
+      "tr": "hayır; sadaka olarak verir",
+      "ar": "لا، يتصدق بها"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 136,
+       "quote": "وإن كان الملتقط غنيا لم يجز له أن ينتفع بها وإن كان فقيرا فلا بأس أن ينتفع بها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A well-off finder may not benefit from it; a poor one may.",
+      "tr": "Varlıklı bulan ondan yararlanamaz; fakir olan yararlanabilir.",
+      "ar": "إن كان غنيًا لم يجز له الانتفاع بها، وإن كان فقيرًا فلا بأس."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 216,
+       "quote": "وله حبسها بعده أو التصدق أو التملك ولو بمكة ضامنا فيهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After the year he may keep it, give it in charity, or take it as his own — liable in the last two.",
+      "tr": "Yıldan sonra saklayabilir, sadaka verebilir ya da sahiplenebilir — son ikisinde sorumludur.",
+      "ar": "له حبسها أو التصدق أو التملك ضامنًا فيهما."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 175,
+       "quote": "فصل إذا عرف سنة لم يملكها حتى يختاره بلفظ كتملكت وقيل: تكفي النية وقيل: يملك بمضي السنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After a year he does not own it until he chooses to, saying 'I take it as mine'.",
+      "tr": "Bir yıldan sonra 'sahiplendim' diyerek seçmedikçe ona sahip olmaz.",
+      "ar": "لم يملكها حتى يختاره بلفظ كتملكت."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 61,
+       "quote": "ويجب تعريفه حولا في مجامع الناس كالأسواق وأبواب المساجد فمتى جاء طالبه فوصفه دفعه إليه بغير بينة وإن لم يعرف فهو كسائر ماله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Announced for a year where people gather; if not claimed, it is like the rest of his property.",
+      "tr": "İnsanların toplandığı yerlerde bir yıl ilan edilir; sahibi çıkmazsa diğer malları gibidir.",
+      "ar": "يعرف حولًا فإن لم يعرف فهو كسائر ماله."
+     }
+    }
+   }
+  }
+ ]
+}

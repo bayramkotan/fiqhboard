@@ -1,0 +1,133 @@
+{
+ "id": "nikah.rada",
+ "path": {
+  "en": [
+   "Marriage",
+   "Nursing"
+  ],
+  "tr": [
+   "Nikâh",
+   "Süt emme"
+  ],
+  "ar": [
+   "النكاح",
+   "الرضاع"
+  ]
+ },
+ "title": {
+  "en": "Nursing (raḍāʿ): how much makes a child a relative one may not marry?",
+  "tr": "Süt emme: ne kadarı çocuğu evlenilemeyen akraba yapar?",
+  "ar": "الرضاع: كم يحرم منه؟"
+ },
+ "lead": {
+  "en": "All four make nursing in infancy forbid marriage as kinship does. They differ on how many feeds it takes.",
+  "tr": "Dördü de bebeklikte emmenin nesep gibi evliliği haram kıldığını kabul eder. Kaç emzirmeyle olduğunda ayrılırlar.",
+  "ar": "يحرم من الرضاع في الصغر ما يحرم من النسب عند الأربعة، واختلفوا في عدده."
+ },
+ "questions": [
+  {
+   "id": "count",
+   "text": {
+    "en": "How many feeds make the nursing forbid marriage?",
+    "tr": "Kaç emzirme evliliği haram kılar?",
+    "ar": "كم رضعة تحرم؟"
+   },
+   "answers": [
+    {
+     "id": "any",
+     "label": {
+      "en": "any amount, little or much",
+      "tr": "az ya da çok, herhangi bir miktar",
+      "ar": "قليله وكثيره سواء"
+     }
+    },
+    {
+     "id": "five",
+     "label": {
+      "en": "five distinct feeds",
+      "tr": "beş ayrı emzirme",
+      "ar": "خمس رضعات"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:23"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "any",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 152,
+       "quote": "قليل الرضاع وكثيره سواء إذا حصل في مدة الرضاع تعلق به التحريم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Little and much alike, if within the nursing period.",
+      "tr": "Emzirme süresi içindeyse azı da çoğu da birdir.",
+      "ar": "قليله وكثيره سواء إذا حصل في مدة الرضاع."
+     }
+    },
+    "maliki": {
+     "answer": "any",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 135,
+       "quote": "باب في أحكام الرضاع حصول لبن امرة وإن ميتة وصغيرة بوجور أو سعوط أو حقنة تكون غذاء أو خلط لا غلب ولا كماء أصفر وبهيمة واكتحال به: محرم إن حصل في الحولين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The reaching of a woman's milk — even by drip or nose — forbids if within the two years, with no number set.",
+      "tr": "Kadın sütünün ulaşması — damla ya da burundan bile — iki yıl içindeyse haram kılar; sayı yoktur.",
+      "ar": "حصول لبن امرأة محرم إن حصل في الحولين."
+     }
+    },
+    "shafii": {
+     "answer": "five",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 259,
+       "quote": "وشرطه رضيع حي لم يبلغ سنتين وخمس رضعات وضبطهن بالعرف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A living infant under two, and five feeds, counted by custom.",
+      "tr": "İki yaşına basmamış canlı bir bebek ve örfe göre sayılan beş emzirme.",
+      "ar": "رضيع لم يبلغ سنتين وخمس رضعات."
+     }
+    },
+    "hanbali": {
+     "answer": "five",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 93,
+       "quote": "الثالث: أن يرتضع خمس رضعات لقول عائشة أنزل في القرآن عشر رضعات يحرمن فنسخ من ذلك خمس فصار إلى خمس رضعات معلومات يحرمن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Five feeds, citing ʿĀʾisha's report that ten were revealed and replaced by five.",
+      "tr": "Beş emzirme; Hz. Âişe'nin on emzirmenin indirilip beşle neshedildiği rivayetine dayanır.",
+      "ar": "خمس رضعات لحديث عائشة."
+     }
+    }
+   }
+  }
+ ]
+}

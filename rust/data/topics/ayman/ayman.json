@@ -1,0 +1,246 @@
+{
+ "id": "ayman",
+ "path": {
+  "en": [
+   "Oaths",
+   "Oaths and expiation"
+  ],
+  "tr": [
+   "Yeminler",
+   "Yemin ve kefaret"
+  ],
+  "ar": [
+   "الأيمان",
+   "اليمين والكفارة"
+  ]
+ },
+ "title": {
+  "en": "Oaths: the false oath about the past, and expiating before breaking",
+  "tr": "Yeminler: geçmişe dair yalan yemin ve bozmadan önce kefaret",
+  "ar": "الأيمان: اليمين الغموس، وتقديم الكفارة على الحنث"
+ },
+ "lead": {
+  "en": "A binding oath about the future is expiated when broken, by all four. They differ over the deliberately false oath about the past (al-ghamūs) and over paying the expiation before the oath is broken.",
+  "tr": "Gelecek hakkında bağlanan yemin bozulunca dördüne göre de kefaret gerekir. Geçmişe dair kasıtlı yalan yeminde (gamûs) ve kefaretin yemin bozulmadan önce ödenmesinde ayrılırlar.",
+  "ar": "يكفر الأربعة اليمين المنعقدة على المستقبل إذا حنث فيها، ويختلفون في الغموس، وفي تقديم الكفارة على الحنث."
+ },
+ "questions": [
+  {
+   "id": "ghamus",
+   "text": {
+    "en": "Does a deliberately false oath about the past (al-ghamūs) owe expiation?",
+    "tr": "Geçmişe dair kasten yalan yemin (gamûs) kefaret gerektirir mi?",
+    "ar": "هل في اليمين الغموس كفارة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; only repentance",
+      "tr": "hayır; yalnız tövbe",
+      "ar": "لا، إلا الاستغفار"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:89"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 209,
+       "quote": "فاليمين الغموس هي: الحلف على أمر ماض يتعمد الكذب فيه فهذه اليمين يأثم بها صاحبها ولا كفارة فيها إلا الاستغفار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sin with no expiation but asking forgiveness.",
+      "tr": "Günahtır; istiğfardan başka kefareti yoktur.",
+      "ar": "يأثم بها ولا كفارة فيها إلا الاستغفار."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 82,
+       "quote": "وغموس: بأن شك أو ظن وحلف بلا تبين صدق وليستغفر الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Listed with what owes no expiation: swearing in doubt or conjecture without its truth being clear — let him ask Allah's forgiveness.",
+      "tr": "Kefaret gerektirmeyenler arasında sayılır: şüphe ya da zanla, doğruluğu belli olmadan yemin etmek — Allah'tan bağışlanma dilesin.",
+      "ar": "الغموس أن يحلف شاكًا أو ظانًا، وليستغفر الله."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 9,
+       "page": 178,
+       "quote": "وقد يجامع التعزير الكفارة كمجامع حليلته نهار رمضان وإن أطال البلقيني في رده وكالمظاهر وحالف يمين غموس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Tuḥfa names the one who swears al-ghamūs among those on whom a discretionary punishment can fall together with expiation.",
+      "tr": "Tuhfe, gamûs yemini edeni ta'zir ile kefaretin bir arada olabileceği kişiler arasında sayar.",
+      "ar": "يجامع التعزير الكفارة في حالف يمين غموس."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 123,
+       "quote": "ولا كفارة في الحلف على ماض سواء تعمد الكذب أو ظنه كما حلف فلم يكن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No expiation for swearing about the past, whether lying deliberately or mistaken.",
+      "tr": "Geçmişe dair yeminde kefaret yoktur; kasten yalan söylemiş ya da yanılmış olsun.",
+      "ar": "لا كفارة في الحلف على ماض تعمد الكذب أو ظنه."
+     }
+    }
+   }
+  },
+  {
+   "id": "before",
+   "text": {
+    "en": "May the expiation be paid before the oath is broken?",
+    "tr": "Kefaret yemin bozulmadan önce ödenebilir mi?",
+    "ar": "هل يجوز تقديم الكفارة على الحنث؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "yes_not_fast",
+     "label": {
+      "en": "yes, except by fasting",
+      "tr": "evet, oruç hariç",
+      "ar": "نعم إلا الصوم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 320,
+       "quote": "وإن قدم الكفارة على الحنث لم يجزه . وقال الشافعي رحمه الله يجزيه بالمال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It does not count; al-Shāfiʿī allowed it with wealth.",
+      "tr": "Geçerli olmaz; Şâfiî malla ödenmesine izin vermiştir.",
+      "ar": "إن قدمها على الحنث لم تجزه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 82,
+       "quote": "وأجزأت قبل حنثه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It counts before the breaking.",
+      "tr": "Bozmadan önce de geçerlidir.",
+      "ar": "أجزأت قبل حنثه."
+     }
+    },
+    "shafii": {
+     "answer": "yes_not_fast",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 327,
+       "quote": "وله تقديم كفارة بغير صوم على حنث جائز وحرام. قلت: هذا أصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed for expiation other than fasting, whether the breaking is permitted or forbidden — al-Nawawī's correction.",
+      "tr": "Oruç dışındaki kefarette, bozma caiz de olsa haram da olsa, caizdir — Nevevî'nin düzeltmesi.",
+      "ar": "له تقديم كفارة بغير صوم على حنث جائز وحرام."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 243,
+       "quote": "(وإن شاء) الحالف (كفر قبل الحنث فتكون) الكفارة (محللة لليمين وإن شاء) كفر (بعده) أي الحنث (فتكون مكفرة) وممن روي عنه تقديم الكفارة قبل الحنث: عمر وابنه وابن عباس وسلمان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he wishes he expiates before breaking, which releases the oath; reported from ʿUmar, his son, Ibn ʿAbbās and Salmān.",
+      "tr": "Dilerse bozmadan önce kefaret öder, bu yemini çözer; Ömer, oğlu, İbn Abbâs ve Selmân'dan rivayet edilmiştir.",
+      "ar": "إن شاء كفر قبل الحنث فتكون محللة لليمين."
+     }
+    }
+   }
+  }
+ ]
+}

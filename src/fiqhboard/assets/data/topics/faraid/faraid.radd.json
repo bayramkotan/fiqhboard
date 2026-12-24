@@ -1,0 +1,339 @@
+{
+ "id": "faraid.radd",
+ "path": {
+  "en": [
+   "Inheritance",
+   "The remainder and the wider kin"
+  ],
+  "tr": [
+   "Ferâiz",
+   "Reddiye ve zevi'l-erhâm"
+  ],
+  "ar": [
+   "الفرائض",
+   "الرد وذوو الأرحام"
+  ]
+ },
+ "title": {
+  "en": "When the shares do not use up the estate: returning the surplus, the wider kin, and the killer",
+  "tr": "Paylar mirası tüketmeyince: fazlanın iadesi, zevi'l-erhâm ve katil",
+  "ar": "الرد، وتوريث ذوي الأرحام، وميراث القاتل"
+ },
+ "lead": {
+  "en": "When the fixed shares leave something over and there is no agnatic heir, two schools return the surplus to the sharers and let the wider kin inherit, while the other two send it to the public treasury. A further difference: whether one who killed by mistake inherits.",
+  "tr": "Sabit paylardan bir şey artar ve asabe yoksa, iki mezhep fazlayı pay sahiplerine iade eder ve zevi'l-erhâmı mirasçı yapar; diğer ikisi onu beytülmâle verir. Bir başka ihtilaf: hataen öldürenin mirasçı olup olmadığı.",
+  "ar": "إذا فضل عن الفروض ولا عصبة رد الحنفية والحنابلة على ذوي الفروض وورثوا ذوي الأرحام، وجعله المالكية والشافعية لبيت المال؛ واختلفوا في ميراث القاتل خطأ."
+ },
+ "questions": [
+  {
+   "id": "radd",
+   "text": {
+    "en": "When the fixed shares leave a surplus and there is no agnatic heir, is it returned to the sharers?",
+    "tr": "Sabit paylar fazla bırakır ve asabe yoksa, fazla pay sahiplerine iade edilir mi?",
+    "ar": "هل يرد الفاضل عن الفروض على ذوي السهام؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, except to the spouses",
+      "tr": "evet, eşler hariç",
+      "ar": "نعم إلا على الزوجين"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it goes to the public treasury",
+      "tr": "hayır; beytülmâle gider",
+      "ar": "لا، لبيت المال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:8:75"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 246,
+       "quote": "باب الرد والفاضل عن فرض ذوي السهام إذا لم يكن عصبة مردود عليهم بمقدار سهامهم إلا على الزوجين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Returned to them in proportion to their shares, except the spouses.",
+      "tr": "Paylarına göre onlara iade edilir; eşler hariç.",
+      "ar": "مردود عليهم بمقدار سهامهم إلا على الزوجين."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 261,
+       "quote": "ثم المعتق كما تقدم ثم بيت المال ولا يرد ولا يدفع لذوي الأرحام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After the agnates and the freer comes the public treasury; nothing is returned and nothing goes to the wider kin.",
+      "tr": "Asabe ve âzat edenden sonra beytülmâl gelir; iade yoktur, zevi'l-erhâma da verilmez.",
+      "ar": "ثم بيت المال ولا يرد ولا يدفع لذوي الأرحام."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 180,
+       "quote": "فأصل المذهب أنه لا يورث ذوو الأرحام ولا يرد على أهل الفرض بل المال لبيت المال وأفتى المتأخرون إذا لم ينتظم أمر بيت المال بالرد على أهل الفرض غير الزوجين ما فضل عن فروضهم بالنسبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The original school: no return, the estate goes to the treasury; the later scholars gave fatwas to return it, except to the spouses, when the treasury is not in order.",
+      "tr": "Mezhebin aslı: iade yok, mal beytülmâlindir; müteahhirler beytülmâl düzensizse eşler hariç iadeye fetva vermiştir.",
+      "ar": "أصل المذهب لا رد، وأفتى المتأخرون بالرد إذا لم ينتظم بيت المال."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 81,
+       "quote": "باب الرد 1 وإن لم تستغرق الفروض المال ولم يكن عصبة فالباقي يرد عليهم على قدر فروضهم إلا الزوجين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The remainder is returned to them according to their shares, except the spouses.",
+      "tr": "Kalan, paylarına göre onlara iade edilir; eşler hariç.",
+      "ar": "الباقي يرد عليهم على قدر فروضهم إلا الزوجين."
+     }
+    }
+   }
+  },
+  {
+   "id": "arham",
+   "text": {
+    "en": "Do the wider kin (dhawū al-arḥām), such as a daughter's children, inherit when there is no sharer or agnate?",
+    "tr": "Pay sahibi ve asabe yoksa kızın çocukları gibi zevi'l-erhâm mirasçı olur mu?",
+    "ar": "هل يرث ذوو الأرحام؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the treasury takes it",
+      "tr": "hayır; beytülmâl alır",
+      "ar": "لا، لبيت المال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:7"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 247,
+       "quote": "باب ذوي الأرحام وإذا لم يكن للميت عصبة ولا ذو سهم ورثه ذوو أرحامه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the dead has no agnate and no sharer, his wider kin inherit.",
+      "tr": "Ölünün asabesi ve pay sahibi yoksa zevi'l-erhâmı mirasçı olur.",
+      "ar": "إذا لم يكن عصبة ولا ذو سهم ورثه ذوو أرحامه."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 261,
+       "quote": "ثم المعتق كما تقدم ثم بيت المال ولا يرد ولا يدفع لذوي الأرحام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nothing is given to the wider kin; the treasury takes it.",
+      "tr": "Zevi'l-erhâma bir şey verilmez; beytülmâl alır.",
+      "ar": "لا يدفع لذوي الأرحام."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 180,
+       "quote": "فأصل المذهب أنه لا يورث ذوو الأرحام ولا يرد على أهل الفرض بل المال لبيت المال وأفتى المتأخرون إذا لم ينتظم أمر بيت المال بالرد على أهل الفرض غير الزوجين ما فضل عن فروضهم بالنسبة فإن لم يكونوا صرف إلى ذوي الأرحام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In the original school they do not inherit; the later fatwa gives them the estate when the treasury is not in order and there is no sharer to return to.",
+      "tr": "Mezhebin aslında mirasçı olmazlar; müteahhirlerin fetvası, beytülmâl düzensizse ve iade edilecek pay sahibi yoksa onlara verir.",
+      "ar": "أصل المذهب لا يورثون، وأفتى المتأخرون بالصرف إليهم."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 80,
+       "quote": "باب ذوي الأرحام وهم كل قرابة ليس بعصبة ولا ذي فرض ولا ميراث لهم مع عصبة ولا ذي فرض إلا مع أحد الزوجين فإن لهم ما فضل عنه من غير حجب ولا معاولة ويرثون بالتنزيل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They inherit, each in the place of the one through whom he is related, when there is no agnate or sharer but a spouse.",
+      "tr": "Asabe ve (eş dışında) pay sahibi yoksa, her biri kendisini mirasçıya bağlayanın yerine konarak mirasçı olur.",
+      "ar": "يرثون بالتنزيل إذا لم يكن عصبة ولا ذو فرض إلا أحد الزوجين."
+     }
+    }
+   }
+  },
+  {
+   "id": "killer",
+   "text": {
+    "en": "Does one who killed the deceased by mistake inherit from him?",
+    "tr": "Murisini hataen öldüren ondan mirasçı olur mu?",
+    "ar": "هل يرث القاتل خطأ؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "not_diya",
+     "label": {
+      "en": "yes, but not from the blood-money",
+      "tr": "evet, ama diyetten değil",
+      "ar": "نعم إلا من الدية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 245,
+       "quote": "ولا يرث أربعة: المملوك والقاتل من المقتول والمرتد وأهل الملتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Four do not inherit: the slave, the killer from the one he killed, the apostate, and the followers of two religions from each other.",
+      "tr": "Dört kişi mirasçı olmaz: köle, öldürdüğünden katil, mürted ve iki ayrı dinin mensupları birbirinden.",
+      "ar": "لا يرث القاتل من المقتول."
+     }
+    },
+    "maliki": {
+     "answer": "not_diya",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 263,
+       "quote": "ولا قاتل عمدا عدوانا وإن أتى بشبهة كمخطىء من الدية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one who kills deliberately and wrongfully does not inherit; one who kills by mistake does not inherit from the blood-money.",
+      "tr": "Kasten ve haksız öldüren mirasçı olmaz; hataen öldüren diyetten mirasçı olmaz.",
+      "ar": "لا يرث قاتل عمد عدوان، والمخطئ لا يرث من الدية."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 185,
+       "quote": "والجديد أن من بعضه حر يورث ولا قاتل وقيل: إن لم يضمن ورث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No killer inherits; one view lets him inherit if he is not liable for the killing.",
+      "tr": "Hiçbir katil mirasçı olmaz; bir görüşe göre öldürmeden sorumlu değilse mirasçı olur.",
+      "ar": "لا يرث قاتل، وقيل: إن لم يضمن ورث."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 83,
+       "quote": "الثالث: القتل فلا يرث القاتل المقتول بغير حق وإن قتله بحق كالقتل حدا أو قصاصا أو قتل العادل الباغي عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The killer does not inherit from one he killed without right; killing by right, as a punishment or retaliation, does not bar him.",
+      "tr": "Haksız yere öldürdüğünden katil mirasçı olmaz; had ya da kısas gibi hakla öldürme engel değildir.",
+      "ar": "لا يرث القاتل المقتول بغير حق."
+     }
+    }
+   }
+  }
+ ]
+}

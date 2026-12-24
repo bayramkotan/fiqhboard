@@ -1,0 +1,439 @@
+{
+ "id": "najasa",
+ "path": {
+  "en": [
+   "Purity",
+   "Impurities"
+  ],
+  "tr": [
+   "Taharet",
+   "Necasetler"
+  ],
+  "ar": [
+   "الطهارة",
+   "النجاسات"
+  ]
+ },
+ "title": {
+  "en": "Impurities: hides, semen, the urine of animals one may eat, and what removes an impurity",
+  "tr": "Necasetler: deriler, meni, eti yenen hayvanın idrarı ve necaseti neyin giderdiği",
+  "ar": "النجاسات: الجلود، والمني، وبول مأكول اللحم، وما تزال به النجاسة"
+ },
+ "lead": {
+  "en": "The four agree that an impurity must be removed from the body, clothes and place of prayer. They differ over which things are impure and over what may wash it away.",
+  "tr": "Dördü de necasetin bedenden, elbiseden ve namaz yerinden giderilmesinde birleşir; hangi şeylerin necis olduğunda ve onu neyin giderebileceğinde ayrılırlar.",
+  "ar": "يتفق الأربعة على إزالة النجاسة عن البدن والثوب والمكان، ويختلفون في أعيان النجاسات وفيما تزال به."
+ },
+ "questions": [
+  {
+   "id": "tanning",
+   "text": {
+    "en": "Does tanning make the hide of a dead animal pure?",
+    "tr": "Tabaklamak ölü hayvanın derisini temizler mi?",
+    "ar": "هل يطهر جلد الميتة بالدباغ؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 13,
+       "quote": "وكل إهاب دبغ فقد ظهر وجازت الصلاة فيه والوضوء منه إلا جلد الخنزير والآدمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every tanned hide, except the pig's and a human's; one may pray on it and make wuḍūʾ from it.",
+      "tr": "Domuz ve insan derisi hariç her tabaklanmış deri; üzerinde namaz kılınır, ondan abdest alınır.",
+      "ar": "كل إهاب دبغ فقد طهر إلا جلد الخنزير والآدمي."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 16,
+       "quote": "وجلد ولو دبغ ورخص فيه مطلقا إلا من خنزير بعد دبغه في يابس وماء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Impure even when tanned; its use is allowed, after tanning, for dry things and water — except the pig's.",
+      "tr": "Tabaklansa da necistir; tabaktan sonra kuru şeylerde ve suda kullanılmasına ruhsat vardır — domuzunki hariç.",
+      "ar": "نجس ولو دبغ، ويرخص فيه بعد دبغه في اليابس والماء إلا جلد الخنزير."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 15,
+       "quote": "وجلد نجس بالموت فيطهر بدبغه ظاهره وكذا باطنه على المشهور والدبغ نزع فضوله بحريف لا شمس وتراب ولا يجب الماء في أثنائه في الأصح والمدبوغ كثوب نجس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A hide made impure by death becomes pure by tanning, outside and, in the well-known view, inside; tanning removes its excess with something sharp, not with sun or earth.",
+      "tr": "Ölümle necis olan deri tabakla dışı ve meşhur görüşe göre içi temizlenir; tabak, fazlalığı keskin bir şeyle gidermektir, güneş ve toprakla değil.",
+      "ar": "يطهر بالدبغ ظاهره وكذا باطنه على المشهور."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 14,
+       "quote": "وكل جلد ميتة دبغ أو لم يدبغ فهو نجس وكذلك عظامها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every hide of a dead animal is impure, tanned or not, and so are its bones.",
+      "tr": "Ölü hayvanın her derisi tabaklansın tabaklanmasın necistir, kemikleri de.",
+      "ar": "كل جلد ميتة دبغ أو لم يدبغ نجس، وكذلك عظامها."
+     }
+    }
+   }
+  },
+  {
+   "id": "semen",
+   "text": {
+    "en": "Is human semen impure?",
+    "tr": "İnsanın menisi necis midir?",
+    "ar": "هل مني الآدمي نجس؟"
+   },
+   "answers": [
+    {
+     "id": "impure",
+     "label": {
+      "en": "impure",
+      "tr": "necis",
+      "ar": "نجس"
+     }
+    },
+    {
+     "id": "pure",
+     "label": {
+      "en": "pure",
+      "tr": "temiz",
+      "ar": "طاهر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "impure",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 21,
+       "quote": "والمني نجس يجب غسل رطبه فإذا جف على الثوب أجزأ فيه الفرك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wet, it must be washed; dried on a garment, rubbing it off is enough.",
+      "tr": "Yaşı yıkanır; elbise üzerinde kurumuşsa ovalamak yeter.",
+      "ar": "يجب غسل رطبه، ويجزئ فرك يابسه."
+     }
+    },
+    "maliki": {
+     "answer": "impure",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 16,
+       "quote": "والنجس ما استثني وميت غير ما ذكر ولو قملة أو آدميا والأظهر طهارته وما أبين من حي وميت من قرن وظلف وعظم وظفر وعاج وقصب ريش وجلد ولو دبغ ورخص فيه مطلقا إلا من خنزير بعد دبغه في يابس وماء وفيها كراهة العاج والتوقف في الكيمخت ومني ومذي وودي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the impurities Khalīl lists: semen, prostatic and urethral fluid.",
+      "tr": "Halîl'in saydığı necasetler arasında: meni, mezi ve vedi.",
+      "ar": "عده خليل في النجاسات مع المذي والودي."
+     }
+    },
+    "shafii": {
+     "answer": "pure",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 15,
+       "quote": "باب النجاسة هي كل مسكر مائع وكلب وخنزير وفرعهما وميتة غير الآدمي والسمك والجراد ودم وقيح قيء وروث وبول ومذي وودي وكذا منى غير الآدمي في الأصح. قلت: الأصح طهارة منى غير الكلب والخنزير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The list of impurities names only the semen of animals other than humans — and al-Nawawī adds that even theirs is pure except the dog's and the pig's; human semen is not on it.",
+      "tr": "Necaset listesi yalnız insan dışındakilerin menisini sayar — Nevevî onların da köpek ve domuz dışındakilerinin temiz olduğunu ekler; insan menisi listede yoktur.",
+      "ar": "لم يعد في النجاسات إلا مني غير الآدمي، وصحح النووي طهارته إلا من الكلب والخنزير."
+     }
+    },
+    "hanbali": {
+     "answer": "pure",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "ومني الآدمي وبول ما يؤكل لحمه طاهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Human semen is pure.",
+      "tr": "İnsan menisi temizdir.",
+      "ar": "مني الآدمي طاهر."
+     }
+    }
+   }
+  },
+  {
+   "id": "urine",
+   "text": {
+    "en": "Is the urine of an animal whose meat may be eaten impure?",
+    "tr": "Eti yenen hayvanın idrarı necis midir?",
+    "ar": "هل بول ما يؤكل لحمه نجس؟"
+   },
+   "answers": [
+    {
+     "id": "impure",
+     "label": {
+      "en": "impure",
+      "tr": "necis",
+      "ar": "نجس"
+     }
+    },
+    {
+     "id": "pure",
+     "label": {
+      "en": "pure",
+      "tr": "temiz",
+      "ar": "طاهر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "impure",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 21,
+       "quote": "وإن أصابته نجاسة مخففة كبول ما يؤكل لحمه جازت الصلاة معه ما لم يبلغ ربع الثوب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A light impurity: prayer in the garment is valid until it reaches a quarter of it.",
+      "tr": "Hafif necasettir: elbisenin dörtte birine ulaşmadıkça onunla namaz geçerlidir.",
+      "ar": "نجاسة مخففة تجوز الصلاة معها ما لم تبلغ ربع الثوب."
+     }
+    },
+    "maliki": {
+     "answer": "pure",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 16,
+       "quote": "الطاهر ميت ما لا دم له … وبول وعذرة من مباح إلا المغتذي بنجس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pure — unless the animal feeds on impurities.",
+      "tr": "Temizdir — hayvan necaset yiyorsa hariç.",
+      "ar": "طاهر إلا من المتغذي بنجس."
+     }
+    },
+    "shafii": {
+     "answer": "impure",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 15,
+       "quote": "باب النجاسة هي كل مسكر مائع وكلب وخنزير وفرعهما وميتة غير الآدمي والسمك والجراد ودم وقيح قيء وروث وبول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Urine and dung are among the impurities, without exception for edible animals.",
+      "tr": "İdrar ve tezek, eti yenen hayvan ayrımı yapılmadan necasetler arasındadır.",
+      "ar": "البول والروث من النجاسات بلا استثناء."
+     }
+    },
+    "hanbali": {
+     "answer": "pure",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "ومني الآدمي وبول ما يؤكل لحمه طاهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pure.",
+      "tr": "Temizdir.",
+      "ar": "طاهر."
+     }
+    }
+   }
+  },
+  {
+   "id": "liquids",
+   "text": {
+    "en": "May an impurity be washed away with a pure liquid other than water, such as vinegar or rose-water?",
+    "tr": "Necaset, sirke ya da gül suyu gibi sudan başka temiz bir sıvıyla giderilebilir mi?",
+    "ar": "هل تزال النجاسة بمائع طاهر غير الماء كالخل وماء الورد؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, only with water",
+      "tr": "hayır, yalnız suyla",
+      "ar": "لا، إلا بالماء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:74:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 21,
+       "quote": "ويجوز تطهير النجاسة بالماء وبكل مائع طاهر يمكن إزالتها به كالخل وماء الورد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With water and with any pure liquid that can remove it.",
+      "tr": "Suyla ve onu giderebilen her temiz sıvıyla.",
+      "ar": "بالماء وبكل مائع طاهر يمكن إزالتها به."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 15,
+       "quote": "يرفع الحدث وحكم الخبث بالمطلق وهو ما صدق عليه اسم ماء بلا قيد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ruling of an impurity is lifted only by plain water.",
+      "tr": "Necasetin hükmü ancak mutlak suyla kalkar.",
+      "ar": "يرفع حكم الخبث بالمطلق."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 9,
+       "quote": "يشترط لرفع الحدث والنجس ماء مطلق وهو ما يقع عليه اسم ماء بلا قيد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Plain water is a condition for lifting both ritual impurity and an impurity.",
+      "tr": "Hem hadesi hem necaseti kaldırmak için mutlak su şarttır.",
+      "ar": "يشترط لرفع الحدث والنجس ماء مطلق."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "خلق الماء طهورا يطهر من الأحداث والنجاسات فلا تحصل الطهارة بمائع غيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Purity is not had with any other liquid.",
+      "tr": "Başka sıvıyla temizlik olmaz.",
+      "ar": "لا تحصل الطهارة بمائع غيره."
+     }
+    }
+   }
+  }
+ ]
+}

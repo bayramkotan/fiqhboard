@@ -1,0 +1,346 @@
+{
+ "id": "salat.travel",
+ "path": {
+  "en": [
+   "Prayer",
+   "The traveller"
+  ],
+  "tr": [
+   "Namaz",
+   "Yolcu namazı"
+  ],
+  "ar": [
+   "الصلاة",
+   "صلاة المسافر"
+  ]
+ },
+ "title": {
+  "en": "The traveller's prayer: distance, shortening and joining",
+  "tr": "Yolcunun namazı: mesafe, kısaltma ve birleştirme",
+  "ar": "صلاة المسافر: المسافة والقصر والجمع"
+ },
+ "lead": {
+  "en": "All four let the traveller shorten the four-unit prayers. They differ on the distance, on whether shortening is a duty or a choice, and on joining two prayers in one time.",
+  "tr": "Dördü de yolcunun dört rekâtlı namazları kısaltmasına izin verir. Mesafede, kısaltmanın borç mu tercih mi olduğunda ve iki namazı bir vakitte birleştirmede ayrılırlar.",
+  "ar": "يقصر المسافر الرباعية عند الأربعة، ويختلفون في المسافة، وفي القصر أعزيمة هو أم رخصة، وفي الجمع بين الصلاتين."
+ },
+ "questions": [
+  {
+   "id": "distance",
+   "text": {
+    "en": "How far must the journey be to shorten the prayer?",
+    "tr": "Namazı kısaltmak için yolculuk ne kadar uzun olmalı?",
+    "ar": "ما مسافة القصر؟"
+   },
+   "answers": [
+    {
+     "id": "three_days",
+     "label": {
+      "en": "three days' journey",
+      "tr": "üç günlük yol",
+      "ar": "مسيرة ثلاثة أيام"
+     }
+    },
+    {
+     "id": "four_burud",
+     "label": {
+      "en": "four barīds — two days, forty-eight miles",
+      "tr": "dört berîd — iki gün, kırk sekiz mil",
+      "ar": "أربعة برد: يومان، ثمانية وأربعون ميلًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:101"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "three_days",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 38,
+       "quote": "السفر الذي تتغير به الأحكام: أن يقصد الإنسان موضا بينه وبين ذلك الموضع مسيرة ثلاثة أيام ولياليها بسير الإبل ومشي الأقدام ولا يعتبر ذلك بالسير في الماء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three days and nights at the pace of camels and walkers.",
+      "tr": "Deve ve yaya yürüyüşüyle üç gün üç gece.",
+      "ar": "مسيرة ثلاثة أيام ولياليها بسير الإبل ومشي الأقدام."
+     }
+    },
+    "maliki": {
+     "answer": "four_burud",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 43,
+       "quote": "سن لمسافر غير عاص به ولاه أربعة برد ولو ببحر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Four barīds, even by sea.",
+      "tr": "Denizde bile dört berîd.",
+      "ar": "أربعة برد ولو ببحر."
+     }
+    },
+    "shafii": {
+     "answer": "four_burud",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 44,
+       "quote": "طويل السفر ثمانية وأربعون ميلاها شمية. قلت: وهي مرحلتان بسير الأثقال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forty-eight Hāshimī miles: two stages at the pace of laden beasts.",
+      "tr": "Kırk sekiz Hâşimî mil: yüklü hayvanla iki konak.",
+      "ar": "ثمانية وأربعون ميلًا هاشمية، مرحلتان."
+     }
+    },
+    "hanbali": {
+     "answer": "four_burud",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 30,
+       "quote": "وإذا كانت مسافة سفره ستة عشر فرسخا وهي مسيرة يومين قاصدين وكان مباحا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sixteen farsakhs — two days' steady travel — on a permitted journey.",
+      "tr": "On altı fersah — iki günlük yol — mubah bir yolculukta.",
+      "ar": "ستة عشر فرسخًا مسيرة يومين قاصدين."
+     }
+    }
+   }
+  },
+  {
+   "id": "shortening",
+   "text": {
+    "en": "Must the traveller shorten, or may he pray in full?",
+    "tr": "Yolcu namazı kısaltmak zorunda mı, yoksa tam kılabilir mi?",
+    "ar": "هل القصر عزيمة أم رخصة؟"
+   },
+   "answers": [
+    {
+     "id": "duty",
+     "label": {
+      "en": "he must shorten; two units are his obligation",
+      "tr": "kısaltmak zorundadır; farzı iki rekâttır",
+      "ar": "فرضه ركعتان"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "shortening is a sunna",
+      "tr": "kısaltmak sünnettir",
+      "ar": "القصر سنة"
+     }
+    },
+    {
+     "id": "better",
+     "label": {
+      "en": "he may complete, but shortening is better",
+      "tr": "tam kılabilir, kısaltmak efdaldir",
+      "ar": "له الإتمام والقصر أفضل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "duty",
+     "term": "fard",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 38,
+       "quote": "وفرض المسافر عندنا: في كل صلاة رباعية ركعتان لا تجوز له الزيادة عليهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two units are his obligation; he may not add to them.",
+      "tr": "Farzı iki rekâttır; üzerine ekleyemez.",
+      "ar": "فرضه ركعتان لا تجوز الزيادة عليهما."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 43,
+       "quote": "سن لمسافر غير عاص به ولاه أربعة برد ولو ببحر ذهابا قصدت دفعة إن عدى البلدي: البساتين المسكونة وتؤولت أيضا على مجاوزة ثلاثة أميال بقرية الجمعة والعمودي حلته وانفصل غيرهما قصر رباعية وقتية أو فائتة فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sunna for a traveller not travelling in sin: shortening a four-unit prayer, due or missed during it.",
+      "tr": "Günah yolculuğunda olmayan yolcuya sünnettir: vakti gelen ya da o yolculukta kaçan dört rekâtlıyı kısaltmak.",
+      "ar": "سن لمسافر غير عاص قصر رباعية."
+     }
+    },
+    "shafii": {
+     "answer": "better",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 45,
+       "quote": "وأقصر أفضل من الإتمام على المشهور إذا بلغ ثلاث مراحل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shortening is better than completing once the journey reaches three stages.",
+      "tr": "Yolculuk üç konağa ulaşınca kısaltmak tam kılmaktan efdaldir.",
+      "ar": "القصر أفضل من الإتمام إذا بلغ ثلاث مراحل."
+     }
+    },
+    "hanbali": {
+     "answer": "better",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 30,
+       "quote": "وللمسافر أن يتم والقصر أفضل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He may complete; shortening is better.",
+      "tr": "Tam kılabilir; kısaltmak efdaldir.",
+      "ar": "له أن يتم والقصر أفضل."
+     }
+    }
+   }
+  },
+  {
+   "id": "joining",
+   "text": {
+    "en": "May a traveller join noon with afternoon, or sunset with night, in one time?",
+    "tr": "Yolcu öğleyle ikindiyi ya da akşamla yatsıyı bir vakitte birleştirebilir mi?",
+    "ar": "هل يجمع المسافر بين الصلاتين في وقت إحداهما؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 381,
+       "quote": "ولا جمع بين فرضين في وقت بعذر) سفر ومطر خلافا للشافعي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No two obligatory prayers are joined in one time for an excuse such as travel or rain — unlike al-Shāfiʿī.",
+      "tr": "Yolculuk ya da yağmur gibi bir özürle iki farz bir vakitte birleştirilmez — Şâfiî'nin aksine.",
+      "ar": "لا جمع بين فرضين في وقت بعذر سفر ومطر خلافًا للشافعي."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 44,
+       "quote": "ورخص له جمع الظهرين ببر وإن قصر ولم يجد بلا كره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed by concession for noon and afternoon on a land journey, even a short one, without dislike.",
+      "tr": "Kara yolculuğunda, kısa bile olsa, öğle ile ikindiyi birleştirmeye kerahetsiz ruhsat vardır.",
+      "ar": "رخص له جمع الظهرين ببر وإن قصر بلا كره."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 45,
+       "quote": "يجوز الجمع بين الظهر والعصر تقديما وتأخيرا والمغرب والعشاء كذلك في السفر الطويل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed, advanced or delayed, on a long journey.",
+      "tr": "Uzun yolculukta, takdim ya da te'hirle caizdir.",
+      "ar": "يجوز تقديمًا وتأخيرًا في السفر الطويل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 29,
+       "quote": "ويجوز الجمع للمسافر الذي له القصر ويجوز في المطر بين العشائين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a traveller entitled to shorten; and for rain between sunset and night.",
+      "tr": "Kısaltma hakkı olan yolcuya; yağmurda da akşamla yatsı arasında.",
+      "ar": "يجوز للمسافر الذي له القصر، وفي المطر بين العشائين."
+     }
+    }
+   }
+  }
+ ]
+}

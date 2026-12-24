@@ -1,0 +1,351 @@
+{
+ "id": "water",
+ "path": {
+  "en": [
+   "Purity",
+   "Water"
+  ],
+  "tr": [
+   "Taharet",
+   "Sular"
+  ],
+  "ar": [
+   "الطهارة",
+   "المياه"
+  ]
+ },
+ "title": {
+  "en": "Water: when an impurity makes it unusable, used water, and the dog's vessel",
+  "tr": "Sular: necasetin suyu ne zaman bozduğu, kullanılmış su ve köpeğin kabı",
+  "ar": "المياه: متى تنجسها النجاسة، والماء المستعمل، وولوغ الكلب"
+ },
+ "lead": {
+  "en": "All four purify with plain water. They part over a little water that an impurity touches without changing it, over water already used to lift a ritual impurity, and over how a vessel a dog has drunk from is washed.",
+  "tr": "Dördü de mutlak su ile temizlenir. Necasetin değdiği ama değiştirmediği az su, hadesi kaldırmakta kullanılmış su ve köpeğin içtiği kabın nasıl yıkanacağı konusunda ayrılırlar.",
+  "ar": "يتطهر الأربعة بالماء المطلق، ويختلفون في الماء القليل تلاقيه النجاسة فلا تغيره، وفي الماء المستعمل في رفع الحدث، وفي غسل الإناء من ولوغ الكلب."
+ },
+ "questions": [
+  {
+   "id": "little",
+   "text": {
+    "en": "Does a little water become impure when an impurity falls into it without changing its colour, taste or smell?",
+    "tr": "Az suya necaset düşer de rengini, tadını ya da kokusunu değiştirmezse su necis olur mu?",
+    "ar": "هل ينجس الماء القليل بوقوع النجاسة فيه وإن لم تغيره؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, it may not be used",
+      "tr": "evet, kullanılmaz",
+      "ar": "نعم، لا يتطهر به"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; purifying, though disliked",
+      "tr": "hayır; temizleyicidir, ama mekruhtur",
+      "ar": "لا، طهور مع الكراهة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:25:48"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 12,
+       "quote": "وكل ماء وقعت فيه نجاسة لم يجز اوضوء به قليلا أو كثيرا"
+      },
+      {
+       "work": "quduri",
+       "page": 13,
+       "quote": "وأما الماء الجاري إذا وقعت فيه نجاسة جاز الوضوء منه إذا لم ير لها أثر لا تستقر مع جريان الماء والغدير العظيم الذي لا يتحرك أحد طرفيه بتحريك الطرف الآخر إذا وقعت نجاسة في أحد جانبيه جاز الوضوء من الجانب الآخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any water an impurity falls into, little or much — except running water where no trace is seen, and a pool so large that moving one side does not move the other.",
+      "tr": "Necaset düşen her su, az olsun çok olsun — izi görülmeyen akar su ile bir yanı oynatılınca öbür yanı oynamayan büyük gölet hariç.",
+      "ar": "كل ماء وقعت فيه نجاسة قليلًا أو كثيرًا، إلا الجاري لا يرى لها فيه أثر والغدير العظيم."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": "makruh",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 15,
+       "quote": "أو كثيرا خلط بنجس لم يغيره … ويسير كآنية وضوء وغسل بنجس لم يغير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Much water mixed with an impurity that did not change it is purifying; a little, like a vessel for wuḍūʾ or ghusl, is disliked.",
+      "tr": "Necasetle karışıp değişmeyen çok su temizleyicidir; abdest ya da gusül kabı gibi az su ise mekruhtur.",
+      "ar": "الكثير يخالطه نجس لم يغيره طهور، واليسير كآنية الوضوء والغسل مكروه."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 9,
+       "quote": "ولا تنجس قلتا الماء بملاقاة نجس فإن غيره فنجس … ودونهما ينجس بالملاقاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two qullas do not become impure by touching an impurity unless it changes them; less than that does.",
+      "tr": "İki kulle su, necaset onu değiştirmedikçe değmekle necis olmaz; ondan azı olur.",
+      "ar": "لا تنجس القلتان بالملاقاة إلا بالتغير، وما دونهما ينجس بالملاقاة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "فإذا بلغ الماء قلتين أو كان جاريا لم ينجسه شيء إلا ما غير لونه أو طعمه أو ريحه وما عدا ذلك ينجس بمخالطة النجاسة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two qullas, or running water, become impure only when changed; anything else becomes impure by mixing with an impurity.",
+      "tr": "İki kulle ya da akar su ancak değişince necis olur; bunun dışındaki su necasetle karışınca necis olur.",
+      "ar": "القلتان والجاري لا ينجسان إلا بالتغير، وما عدا ذلك ينجس بالمخالطة."
+     }
+    }
+   }
+  },
+  {
+   "id": "used",
+   "text": {
+    "en": "Does water already used to lift a ritual impurity (mustaʿmal) still purify?",
+    "tr": "Hadesi kaldırmakta kullanılmış su (müstamel) yine temizler mi?",
+    "ar": "هل يطهر الماء المستعمل في رفع الحدث؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, though disliked",
+      "tr": "evet, ama mekruhtur",
+      "ar": "نعم مع الكراهة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 13,
+       "quote": "والماء المستعمل لا يجوز استعماله في طهارة الأحداث والمستعمل: كل ماء أزيل به حدث أو استعمل في البدن على وجه القربة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Used water is water that removed a ritual impurity or was used on the body as an act of devotion.",
+      "tr": "Müstamel su, hadesi gideren ya da bedende ibadet niyetiyle kullanılan sudur.",
+      "ar": "المستعمل ما أزيل به حدث أو استعمل في البدن على وجه القربة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": "makruh",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 15,
+       "quote": "وكره ماء مستعمل في حدث وفي غيره تردد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Disliked when used for a ritual impurity; for anything else the later scholars hesitate.",
+      "tr": "Hades için kullanılmışsa mekruhtur; başka şey için kullanılanda müteahhirler tereddüt etmiştir.",
+      "ar": "يكره المستعمل في حدث، وفي غيره تردد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 9,
+       "quote": "والمستعمل في فرض الطهارة قيل: ونفلها غير طهور في الجديد فإن جمع قلتين فطهور في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not purifying in the new school, if used for an obligatory purification; gathered to two qullas, it purifies again.",
+      "tr": "Farz temizlikte kullanılan su yeni mezhebe göre temizleyici değildir; iki kulleye tamamlanırsa yeniden temizler.",
+      "ar": "المستعمل في فرض الطهارة غير طهور في الجديد، فإن جمع قلتين فطهور في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "وإن طبخ في الماء ما ليس بطهور وكذلك ما خالطه فغلب على اسمه أو استعمل في رفع حدث سلب طهوريته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Water used to lift a ritual impurity loses its power to purify.",
+      "tr": "Hadesi kaldırmakta kullanılan su temizleyiciliğini kaybeder.",
+      "ar": "ما استعمل في رفع حدث سلب طهوريته."
+     }
+    }
+   }
+  },
+  {
+   "id": "dog",
+   "text": {
+    "en": "How is a vessel washed after a dog has drunk from it?",
+    "tr": "Köpeğin içtiği kap nasıl yıkanır?",
+    "ar": "كيف يغسل الإناء من ولوغ الكلب؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three times, as for other impurities",
+      "tr": "diğer necasetler gibi üç kez",
+      "ar": "ثلاثًا كسائر النجاسات"
+     }
+    },
+    {
+     "id": "seven_earth",
+     "label": {
+      "en": "seven times, one of them with earth",
+      "tr": "biri toprakla yedi kez",
+      "ar": "سبعًا إحداهن بالتراب"
+     }
+    },
+    {
+     "id": "seven_worship",
+     "label": {
+      "en": "seven times as worship, with no earth",
+      "tr": "toprak olmaksızın, taabbüden yedi kez",
+      "ar": "سبعًا تعبدًا بلا تتريب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 25,
+       "quote": "وسؤر الكلب نجس ويغسل الإناء من ولوغه ثلاثا لقوله عليه الصلاة والسلام يغسل الإناء من ولوغ الكلب ثلاثا ولسانه يلاقي الماء دون الإناء فلما تنجس الإناء فالماء أولى وهذا يفيد النجاسة والعدد في الغسل وهو حجة على الشافعي رحمه الله في اشتراط السبع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The dog's leftover is impure; the Hidāya washes the vessel three times and argues against requiring seven.",
+      "tr": "Köpeğin artığı necistir; Hidâye kabı üç kez yıkatır ve yedi şartına karşı delil getirir.",
+      "ar": "سؤر الكلب نجس ويغسل الإناء ثلاثًا، ورد اشتراط السبع."
+     }
+    },
+    "maliki": {
+     "answer": "seven_worship",
+     "term": "mandub",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 18,
+       "quote": "وندب غسل إناء ماء ويراق لا طعام وحوض تعبدا سبعا بولوغ كلب مطلقا لا غيره عند قصد الاستعمال بلا نية ولا تتريب ولا يتعدد بولوغ كلب أو كلاب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended, as worship rather than for impurity: a water vessel, its water poured away, seven times, without intention and without earth.",
+      "tr": "Necaset için değil taabbüden mendubdur: su kabı, suyu dökülerek, niyetsiz ve topraksız yedi kez yıkanır.",
+      "ar": "يندب غسل إناء الماء سبعًا تعبدًا بلا نية ولا تتريب."
+     }
+    },
+    "shafii": {
+     "answer": "seven_earth",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 15,
+       "quote": "وما نجس بملاقاة شيء من كلب غسل سبعا إحداها بتراب والأظهر تعين التراب وأن الخنزير ككلب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Seven times, one with earth; earth is required, and the pig is like the dog.",
+      "tr": "Biri toprakla yedi kez; toprak şarttır, domuz da köpek gibidir.",
+      "ar": "سبعًا إحداها بتراب، ويتعين التراب، والخنزير ككلب."
+     }
+    },
+    "hanbali": {
+     "answer": "seven_earth",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "وتغسل نجاسة الكلب والخنزير سبعا إحداهن بالتراب ويجزئ في سائر النجاسات ثلاث منقية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The impurity of dog and pig seven times, one with earth; three cleansing washes for other impurities.",
+      "tr": "Köpek ve domuz necaseti biri toprakla yedi kez; diğer necasetlere temizleyen üç yıkama yeter.",
+      "ar": "تغسل نجاسة الكلب والخنزير سبعًا إحداهن بالتراب، ويجزئ في سائرها ثلاث."
+     }
+    }
+   }
+  }
+ ]
+}

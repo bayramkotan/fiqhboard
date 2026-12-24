@@ -1,0 +1,349 @@
+{
+ "id": "food",
+ "path": {
+  "en": [
+   "Food",
+   "Lawful animals and slaughter"
+  ],
+  "tr": [
+   "Yiyecekler",
+   "Helâl hayvanlar ve kesim"
+  ],
+  "ar": [
+   "الأطعمة",
+   "ما يحل من الحيوان والذكاة"
+  ]
+ },
+ "title": {
+  "en": "What may be eaten: sea creatures, horses, and the name of Allah at slaughter",
+  "tr": "Ne yenir: deniz hayvanları, at ve kesimde Allah'ın adı",
+  "ar": "ما يحل أكله: حيوان البحر، والخيل، والتسمية عند الذبح"
+ },
+ "lead": {
+  "en": "All four allow fish and forbid the domestic donkey and every fanged beast. They differ over sea creatures other than fish, over horse meat, and over leaving out Allah's name at slaughter.",
+  "tr": "Dördü de balığı helâl, ehli eşeği ve azı dişli her yırtıcıyı haram sayar. Balık dışındaki deniz hayvanlarında, at etinde ve kesimde besmeleyi terk etmede ayrılırlar.",
+  "ar": "يحل الأربعة السمك ويحرمون الحمار الأهلي وكل ذي ناب من السباع، ويختلفون في حيوان البحر غير السمك، وفي الخيل، وفي ترك التسمية."
+ },
+ "questions": [
+  {
+   "id": "sea",
+   "text": {
+    "en": "May sea creatures other than fish be eaten?",
+    "tr": "Balık dışındaki deniz hayvanları yenir mi?",
+    "ar": "هل يحل من حيوان البحر غير السمك؟"
+   },
+   "answers": [
+    {
+     "id": "fish_only",
+     "label": {
+      "en": "no, only fish",
+      "tr": "hayır, yalnız balık",
+      "ar": "لا، إلا السمك"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:96"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "fish_only",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 207,
+       "quote": "ولا يؤكل من حيوان الماء إلا السمك ويكره أكل الطافي منه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only fish, and fish found floating dead is disliked.",
+      "tr": "Yalnız balık; ölüp su yüzüne çıkmışı mekruhtur.",
+      "ar": "لا يؤكل إلا السمك ويكره الطافي."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "المباح طعام طاهر والبحري وإن ميتا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Lawful: whatever lives in the sea, even dead.",
+      "tr": "Helâldir: denizde yaşayan her şey, ölü bile olsa.",
+      "ar": "المباح البحري وإن ميتًا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 322,
+       "quote": "كتاب الأطعمة حيوان البحر السمك منه حلال كيف مات وكذا غيره في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fish however it died, and the others too in the sounder view; creatures of both land and sea, such as frogs and crabs, are unlawful.",
+      "tr": "Balık nasıl ölürse ölsün, sahih görüşe göre diğerleri de; kurbağa ve yengeç gibi hem karada hem denizde yaşayanlar haramdır.",
+      "ar": "السمك حلال كيف مات وكذا غيره في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 115,
+       "quote": "والحيوان قسمان بحري وبري فأما البحري فكله حلال إلا الحية والضفدع والتمساح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "All of the sea is lawful except the snake, the frog and the crocodile.",
+      "tr": "Denizin hepsi helâldir; yılan, kurbağa ve timsah hariç.",
+      "ar": "البحري كله حلال إلا الحية والضفدع والتمساح."
+     }
+    }
+   }
+  },
+  {
+   "id": "horse",
+   "text": {
+    "en": "May horse meat be eaten?",
+    "tr": "At eti yenir mi?",
+    "ar": "هل يحل لحم الخيل؟"
+   },
+   "answers": [
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "no, it is forbidden",
+      "tr": "hayır, haramdır",
+      "ar": "محرم"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "disliked",
+      "tr": "mekruhtur",
+      "ar": "مكروه"
+     }
+    },
+    {
+     "id": "lawful",
+     "label": {
+      "en": "yes, lawful",
+      "tr": "evet, helâldir",
+      "ar": "حلال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:16:8"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": "makruh",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 206,
+       "quote": "ولا يجوز أكل لحم الحمر الأهلية والبغال ويكره لحم الفرس عند أبي حنيفة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Disliked for Abū Ḥanīfa; the domestic donkey and the mule are not lawful.",
+      "tr": "Ebû Hanîfe'ye göre mekruhtur; ehli eşek ve katır helâl değildir.",
+      "ar": "يكره لحم الفرس عند أبي حنيفة."
+     }
+    },
+    "maliki": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "والمحرم النجس وبغل وفرس وحمار ولو وحشيا دجن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forbidden: the impure, the mule, the horse and the donkey, even a wild one tamed.",
+      "tr": "Haramdır: necis olan, katır, at ve eşek — evcilleşmiş yabani olsa bile.",
+      "ar": "المحرم النجس والبغل والفرس والحمار."
+     }
+    },
+    "shafii": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 322,
+       "quote": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع وفنك وسمور ويحرم بغل وحمار أهلي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Lawful among land animals: livestock and horses; the mule and the domestic donkey are forbidden.",
+      "tr": "Kara hayvanlarından helâl: hayvanlar ve atlar; katır ve ehli eşek haramdır.",
+      "ar": "يحل الأنعام والخيل ويحرم البغل والحمار الأهلي."
+     }
+    },
+    "hanbali": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 115,
+       "quote": "ويباح أكل الخيل والضبع لأن النبي صلى الله عليه وسلم أذن في لحوم الخيل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Lawful, because the Prophet ﷺ permitted horse meat.",
+      "tr": "Helâldir; çünkü Peygamber ﷺ at etine izin vermiştir.",
+      "ar": "يباح لأن النبي ﷺ أذن في لحوم الخيل."
+     }
+    }
+   }
+  },
+  {
+   "id": "tasmiya",
+   "text": {
+    "en": "Is the slaughtered animal lawful if Allah's name was left out deliberately?",
+    "tr": "Besmele kasten terk edilerek kesilen hayvan helâl olur mu?",
+    "ar": "هل تحل الذبيحة إذا ترك التسمية عمدًا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; if forgotten, yes",
+      "tr": "hayır; unutulmuşsa evet",
+      "ar": "لا، وتحل إن تركها ناسيًا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; the name is a sunna",
+      "tr": "evet; besmele sünnettir",
+      "ar": "نعم، التسمية سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:6:121"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 206,
+       "quote": "وإن ترك الذابح التسمية عمدا فالذبيحة ميتة لا تؤكل وإن تركها ناسيا أكلت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Left deliberately, the animal is carrion; forgotten, it is eaten.",
+      "tr": "Kasten terk edilirse hayvan leştir; unutulmuşsa yenir.",
+      "ar": "إن تركها عمدًا فميتة، وناسيًا أكلت."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": "fard",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 78,
+       "quote": "ووجب نيتها وتسمية إن ذكر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Intention is required, and the name of Allah when one remembers.",
+      "tr": "Niyet ve hatırladığında besmele vaciptir.",
+      "ar": "تجب النية والتسمية إن ذكر."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 318,
+       "quote": "ويسن نحر إبل وذبح بقر وغنم ويجوز عكسه وأن يكون البعير قائما معقول ركبة والبقر والشاة مضجعة لجنبها الأيسر وتترك رجلها اليمنى ويشد باقي القوائم وإن يحد شفرته ويوجه للقبلة ذبيحته وأن يقول بسم الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Saying 'bismillāh' is among the sunnas of slaughter.",
+      "tr": "'Bismillâh' demek kesimin sünnetleri arasındadır.",
+      "ar": "من سنن الذبح أن يقول بسم الله."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 116,
+       "quote": "فإن ترك التسمية على الذبيحة عامدا لم تحل وإن تركها ساهيا حلت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Left deliberately it is not lawful; by oversight it is.",
+      "tr": "Kasten terk edilirse helâl değildir; yanılarak terk edilirse helâldir.",
+      "ar": "إن تركها عامدًا لم تحل وساهيًا حلت."
+     }
+    }
+   }
+  }
+ ]
+}

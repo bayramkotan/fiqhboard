@@ -1,0 +1,243 @@
+{
+ "id": "salat.times",
+ "path": {
+  "en": [
+   "Prayer",
+   "Times"
+  ],
+  "tr": [
+   "Namaz",
+   "Vakitler"
+  ],
+  "ar": [
+   "الصلاة",
+   "المواقيت"
+  ]
+ },
+ "title": {
+  "en": "The prayer times: the end of noon and the best time for dawn",
+  "tr": "Namaz vakitleri: öğlenin sonu ve sabahın en faziletli vakti",
+  "ar": "المواقيت: آخر وقت الظهر وأفضل وقت الفجر"
+ },
+ "lead": {
+  "en": "The four agree on the five prayers and on their beginnings at noon, sunset and true dawn. They differ on where noon ends and on whether dawn prayer is better early in the dark or in the spreading light.",
+  "tr": "Dördü de beş vakitte ve öğlenin, akşamın ve sabahın başlangıcında birleşir; öğlenin nerede bittiğinde ve sabah namazının karanlıkta erken mi yoksa ortalık ağarınca mı daha faziletli olduğunda ayrılırlar.",
+  "ar": "يتفق الأربعة على الصلوات الخمس وأوائل أوقاتها، ويختلفون في آخر وقت الظهر وفي التغليس والإسفار بالفجر."
+ },
+ "questions": [
+  {
+   "id": "noon_end",
+   "text": {
+    "en": "When does the time of the noon prayer (ẓuhr) end?",
+    "tr": "Öğle namazının vakti ne zaman biter?",
+    "ar": "متى ينتهي وقت الظهر؟"
+   },
+   "answers": [
+    {
+     "id": "two",
+     "label": {
+      "en": "when a thing's shadow is twice its length",
+      "tr": "bir şeyin gölgesi iki misli olunca",
+      "ar": "إذا صار ظل كل شيء مثليه"
+     }
+    },
+    {
+     "id": "one",
+     "label": {
+      "en": "when a thing's shadow equals its length",
+      "tr": "bir şeyin gölgesi bir misli olunca",
+      "ar": "إذا صار ظل كل شيء مثله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:17:78"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "two",
+     "term": "zahir_riwaya",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 23,
+       "quote": "وآخر وقتها عند أبي حنيفة إذا صار ظل كل شيء مثليه سوي فيء الزوال وقال أبو يوسف ومحمد: إذا صار ظل كل شيء مثله"
+      },
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 359,
+       "quote": "إلى بلوغ الظل مثليه) هذا ظاهر الرواية عن الإمام نهاية، وهو الصحيح بدائع ومحيط وينابيع، وهو المختار غياثية واختاره الإمام المحبوبي وعول عليه النسفي وصدر الشريعة تصحيح قاسم واختاره أصحاب المتون، وارتضاه الشارحون، فقول الطحاوي وبقولهما نأخذ لا يدل على أنه المذهب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two shadows, besides the shadow at noon: the manifest report from Abū Ḥanīfa, which Ibn ʿĀbidīn calls the sound view of the school; Abū Yūsuf and Muḥammad held one.",
+      "tr": "Zeval gölgesi hariç iki misil: Ebû Hanîfe'den zâhirü'r-rivâye, İbn Âbidîn mezhebin sahih görüşü sayar; Ebû Yûsuf ve Muhammed bir misil demiştir.",
+      "ar": "مثلين سوى فيء الزوال، ظاهر الرواية عن الإمام وهو الصحيح، وقال الصاحبان مثله."
+     }
+    },
+    "maliki": {
+     "answer": "one",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 27,
+       "quote": "الوقت المختار للظهر: من زوال الشمس لآخر القامة بغير ظل الزوال وهو أول وقت العصر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The chosen time runs to the end of one length, besides the noon shadow; that is the start of the afternoon.",
+      "tr": "Muhtar vakit zeval gölgesi hariç bir boy sonuna kadardır; ikindinin başı da odur.",
+      "ar": "المختار للظهر لآخر القامة بغير ظل الزوال، وهو أول وقت العصر."
+     }
+    },
+    "shafii": {
+     "answer": "one",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 21,
+       "quote": "الظهر وأول وقته زوال الشمس وآخره مصير ظل الشيء مثله سوى ظل استواء الشمس وهو أول وقت العصر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Until a thing's shadow equals it, besides the shadow at noon.",
+      "tr": "Bir şeyin gölgesi, zeval gölgesi hariç, kendisi kadar olana dek.",
+      "ar": "آخره مصير ظل الشيء مثله سوى ظل الاستواء."
+     }
+    },
+    "hanbali": {
+     "answer": "one",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 22,
+       "quote": "ووقت الظهر من زوال الشمس إلى أن يصير ظل كل شيء مثله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From the sun's decline until a thing's shadow equals it.",
+      "tr": "Güneşin zevalinden bir şeyin gölgesi kendisi kadar olana dek.",
+      "ar": "من الزوال إلى أن يصير ظل كل شيء مثله."
+     }
+    }
+   }
+  },
+  {
+   "id": "dawn_best",
+   "text": {
+    "en": "Is the dawn prayer better prayed early in the dark or when the light has spread?",
+    "tr": "Sabah namazı karanlıkta erken mi, ortalık ağarınca mı kılınması daha faziletlidir?",
+    "ar": "الأفضل في الفجر التغليس أم الإسفار؟"
+   },
+   "answers": [
+    {
+     "id": "light",
+     "label": {
+      "en": "when the light has spread (isfār)",
+      "tr": "ortalık ağarınca (isfâr)",
+      "ar": "الإسفار"
+     }
+    },
+    {
+     "id": "early",
+     "label": {
+      "en": "early, at the beginning of its time",
+      "tr": "erken, vaktinin başında",
+      "ar": "التغليس في أول الوقت"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:103"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "light",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 23,
+       "quote": "ويستحب الإسفار بالفجر والإبراد بالظهر في الصيف وتقديمها في الشتاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended: dawn in the spreading light, and noon delayed in summer.",
+      "tr": "Müstehap: sabahı ağarınca kılmak, öğleyi yazın serinliğe bırakmak.",
+      "ar": "يستحب الإسفار بالفجر والإبراد بالظهر في الصيف."
+     }
+    },
+    "maliki": {
+     "answer": "early",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 27,
+       "quote": "والأفضل لفذ تقديمها مطلقا وعلى جماعة آخره وللجماعة تقديم غير الظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For one praying alone it is better early, every prayer; a congregation too brings forward all but noon.",
+      "tr": "Yalnız kılana her namazı erken kılmak efdaldir; cemaat de öğle dışındakileri öne alır.",
+      "ar": "الأفضل للفذ تقديمها مطلقًا، وللجماعة تقديم غير الظهر."
+     }
+    },
+    "shafii": {
+     "answer": "early",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 21,
+       "quote": "ويسن تعجيل الصلاة لأول الوقت وفي قول تأخير العشاء أفضل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Hastening each prayer to the beginning of its time is sunna.",
+      "tr": "Her namazı vaktinin başına çekmek sünnettir.",
+      "ar": "يسن تعجيل الصلاة لأول الوقت."
+     }
+    },
+    "hanbali": {
+     "answer": "early",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 22,
+       "quote": "والصلاة في أول الوقت أفضل إلا في العشاء الآخرة وفي شدة الحر في الظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The beginning of the time is better, except the late evening prayer and noon in great heat.",
+      "tr": "Vaktin başı efdaldir; yatsı ve sıcakta öğle hariç.",
+      "ar": "الصلاة في أول الوقت أفضل إلا العشاء والظهر في شدة الحر."
+     }
+    }
+   }
+  }
+ ]
+}

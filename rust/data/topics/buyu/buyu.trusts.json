@@ -1,0 +1,355 @@
+{
+ "id": "buyu.trusts",
+ "path": {
+  "en": [
+   "Sales",
+   "Loans, pledges and leases"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Âriyet, rehin ve icâre"
+  ],
+  "ar": [
+   "البيوع",
+   "العارية والرهن والإجارة"
+  ]
+ },
+ "title": {
+  "en": "Who bears the loss: a borrowed thing, a pledge, and a lease when a party dies",
+  "tr": "Zararı kim üstlenir: ödünç eşya, rehin ve taraflardan biri ölünce kira",
+  "ar": "الضمان في العارية والرهن، وانفساخ الإجارة بالموت"
+ },
+ "lead": {
+  "en": "When a thing held by someone else perishes without fault, the schools differ on whether the holder must pay — for a borrowed thing and for a pledge — and on whether a lease ends when one party dies.",
+  "tr": "Başkasının elindeki bir şey kusursuz telef olunca, mezhepler elinde bulunduranın ödeyip ödemeyeceğinde — ödünç eşya ve rehin için — ve taraflardan biri ölünce kiranın sona erip ermediğinde ayrılır.",
+  "ar": "اختلفوا في ضمان العارية والرهن إذا تلفا بلا تعد، وفي انفساخ الإجارة بموت أحد المتعاقدين."
+ },
+ "questions": [
+  {
+   "id": "loan",
+   "text": {
+    "en": "If a borrowed thing perishes without the borrower's fault, must he pay for it?",
+    "tr": "Ödünç alınan şey, alanın kusuru olmadan telef olursa, onu ödemesi gerekir mi?",
+    "ar": "هل يضمن المستعير العارية إذا تلفت بلا تعد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is a trust",
+      "tr": "hayır; emanettir",
+      "ar": "لا، هي أمانة"
+     }
+    },
+    {
+     "id": "hidden",
+     "label": {
+      "en": "only for what can be hidden, unless proof clears him",
+      "tr": "yalnız gizlenebilen şeyde, delil onu aklamadıkça",
+      "ar": "يضمن ما يغاب عليه إلا ببينة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:58"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 133,
+       "quote": "والعارية أمانة: إن هلكت من غير تعد لم يضمن شيئا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A trust: if it perishes without wrongdoing he owes nothing.",
+      "tr": "Emanettir: haksızlık olmadan telef olursa bir şey ödemez.",
+      "ar": "العارية أمانة إن هلكت من غير تعد لم يضمن."
+     }
+    },
+    "maliki": {
+     "answer": "hidden",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 189,
+       "quote": "وضمن المعيب عليه إلا لبينة وهل وإن شرط نفيه؟ تردد لا غيره ولو بشرط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is liable for what can be hidden unless there is proof; not for anything else, even if it was stipulated.",
+      "tr": "Gizlenebilen şeyi delil olmadıkça öder; diğerlerini, şart koşulsa bile ödemez.",
+      "ar": "ضمن المغيب عليه إلا لبينة لا غيره."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 144,
+       "quote": "فإن تلفت لا باستعمال ضمنها وإن لم يفرط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it perishes otherwise than by use he is liable, even without negligence.",
+      "tr": "Kullanım dışında telef olursa, ihmali olmasa bile öder.",
+      "ar": "إن تلفت لا باستعمال ضمنها وإن لم يفرط."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 63,
+       "quote": "والعارية مضمونة وإن يتعد فيها المستعير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The borrowed thing is guaranteed even if the borrower did no wrong.",
+      "tr": "Ödünç eşya, alan haksızlık etmese bile tazmin edilir.",
+      "ar": "العارية مضمونة وإن لم يتعد."
+     }
+    }
+   }
+  },
+  {
+   "id": "pledge",
+   "text": {
+    "en": "If a pledge perishes in the creditor's hands without his fault, does the debt fall?",
+    "tr": "Rehin, alacaklının elinde kusuru olmadan telef olursa borç düşer mi?",
+    "ar": "إذا تلف الرهن عند المرتهن بلا تعد أيسقط الدين؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, up to the lesser of its value and the debt",
+      "tr": "evet, değeri ile borçtan azı kadar",
+      "ar": "نعم بالأقل من قيمته ومن الدين"
+     }
+    },
+    {
+     "id": "hidden",
+     "label": {
+      "en": "the creditor is liable for what can be hidden",
+      "tr": "gizlenebilen şeyde alacaklı sorumludur",
+      "ar": "يضمنه المرتهن فيما يغاب عليه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is a trust",
+      "tr": "hayır; emanettir",
+      "ar": "لا، هو أمانة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:283"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 92,
+       "quote": "وهو مضمون بالأقل من قيمته ومن الدين فإذ هلك في يد المرتهن وقيمته والدين سواء صار المرتهن مستوفيا لدينه حكما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Guaranteed by the lesser of its value and the debt; if they are equal, the creditor counts as paid.",
+      "tr": "Değeri ile borçtan azıyla tazmin edilir; eşitse alacaklı alacağını almış sayılır.",
+      "ar": "مضمون بالأقل من قيمته ومن الدين."
+     }
+    },
+    "maliki": {
+     "answer": "hidden",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 168,
+       "quote": "وضمنه مرتهن إن كان بيده مما يغاب عليه ولم تشهد بينة بكحرقه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The creditor is liable if it was in his hands, of a kind that can be hidden, and no proof shows it burned or the like.",
+      "tr": "Elindeyse, gizlenebilen türdense ve yandığına dair delil yoksa alacaklı sorumludur.",
+      "ar": "ضمنه المرتهن إن كان بيده مما يغاب عليه."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 117,
+       "quote": "وهو أمانة في يد المرتهن ولا يسقط بتلفه شيء من دينه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A trust in the creditor's hands; its loss takes nothing off the debt.",
+      "tr": "Alacaklının elinde emanettir; telefi borçtan bir şey düşürmez.",
+      "ar": "أمانة في يد المرتهن ولا يسقط بتلفه شيء من دينه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 58,
+       "quote": "والرهن أمانة عند المرتهن أو أمينه لا يضمنه إلا أن يتعدى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A trust with the creditor or his agent; not guaranteed unless he does wrong.",
+      "tr": "Alacaklı ya da emininin yanında emanettir; haksızlık etmedikçe tazmin edilmez.",
+      "ar": "الرهن أمانة لا يضمنه إلا أن يتعدى."
+     }
+    }
+   }
+  },
+  {
+   "id": "lease_death",
+   "text": {
+    "en": "Does a lease end when one of the two parties dies?",
+    "tr": "Taraflardan biri ölünce kira akdi sona erer mi?",
+    "ar": "هل تنفسخ الإجارة بموت أحد المتعاقدين؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 105,
+       "quote": "وإذا مات أحد المتعاقدين وقد عقد الإجارة لنفسه انفسخت الإجارة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If one of them dies and had contracted for himself, the lease ends.",
+      "tr": "Biri ölür ve akdi kendisi için yapmışsa kira sona erer.",
+      "ar": "إذا مات أحد المتعاقدين وقد عقدها لنفسه انفسخت."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 206,
+       "quote": "وفسخت بتلف ما يستوفى منه لا به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It ends when the thing that yields the benefit perishes, not the one who takes it.",
+      "tr": "Menfaatin alındığı şey telef olunca sona erer; menfaati alan telef olunca değil.",
+      "ar": "فسخت بتلف ما يستوفى منه لا به."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 163,
+       "quote": "ولا تنفسخ بموت العاقدين ومتولي الوقف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It does not end with the death of the contracting parties.",
+      "tr": "Akdi yapanların ölümüyle sona ermez.",
+      "ar": "لا تنفسخ بموت العاقدين."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 65,
+       "quote": "كتاب الإجارة وهي عقد على المنافع لازم من الطرفين لا يملك أحدهما فسخها ولا تنفسخ بموته ولا جنونه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A binding contract on benefits that does not end by a party's death or madness.",
+      "tr": "Taraflardan birinin ölümü ya da deliliğiyle sona ermeyen bağlayıcı bir menfaat akdidir.",
+      "ar": "لازم لا تنفسخ بموته ولا جنونه."
+     }
+    }
+   }
+  }
+ ]
+}

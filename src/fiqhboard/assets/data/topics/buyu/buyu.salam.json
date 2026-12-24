@@ -1,0 +1,235 @@
+{
+ "id": "buyu.salam",
+ "path": {
+  "en": [
+   "Sales",
+   "Forward sale and transfer of debt"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Selem ve havâle"
+  ],
+  "ar": [
+   "البيوع",
+   "السلم والحوالة"
+  ]
+ },
+ "title": {
+  "en": "Paying in advance (salam), and transferring a debt (ḥawāla)",
+  "tr": "Peşin ödemeli satış (selem) ve borcun havalesi",
+  "ar": "السلم والحوالة"
+ },
+ "lead": {
+  "en": "A forward sale pays now for goods described and delivered later; a transfer moves a debt to someone who owes the debtor. The schools differ on when the price of a forward sale must be paid, and on whether the creditor may refuse a transfer to a solvent payer.",
+  "tr": "Selem, vasfedilen ve sonra teslim edilecek mal için şimdi ödemektir; havâle borcu, borçluya borcu olan birine aktarmaktır. Mezhepler selem bedelinin ne zaman ödeneceğinde ve alacaklının ödeme gücü olan birine havaleyi reddedip edemeyeceğinde ayrılır.",
+  "ar": "اختلفوا في وقت قبض رأس مال السلم، وفي رضا المحتال إذا أحيل على مليء."
+ },
+ "questions": [
+  {
+   "id": "capital",
+   "text": {
+    "en": "Must the price of a forward sale be handed over before the parties part?",
+    "tr": "Selem bedeli taraflar ayrılmadan teslim edilmeli midir?",
+    "ar": "هل يشترط قبض رأس مال السلم قبل التفرق؟"
+   },
+   "answers": [
+    {
+     "id": "session",
+     "label": {
+      "en": "yes, before they part",
+      "tr": "evet, ayrılmadan önce",
+      "ar": "نعم في المجلس"
+     }
+    },
+    {
+     "id": "three_days",
+     "label": {
+      "en": "it may be put off up to three days",
+      "tr": "üç güne kadar ertelenebilir",
+      "ar": "يجوز تأخيره ثلاثًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "session",
+     "term": "shart",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 88,
+       "quote": "ولا يصح السلم حتى يقبض رأس المال قبل أن يفارقه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid until the price is taken before they part.",
+      "tr": "Ayrılmadan bedel teslim alınmadıkça geçerli değildir.",
+      "ar": "لا يصح حتى يقبض رأس المال قبل أن يفارقه."
+     }
+    },
+    "maliki": {
+     "answer": "three_days",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 162,
+       "quote": "شرط السلم: قبض رأس المال كله أو تأخيره ثلاثا ولو بشرط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Taking all the price, or delaying it three days, even by stipulation.",
+      "tr": "Bedelin tamamını almak ya da şartla bile olsa üç gün ertelemek.",
+      "ar": "قبض رأس المال كله أو تأخيره ثلاثًا ولو بشرط."
+     }
+    },
+    "shafii": {
+     "answer": "session",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 110,
+       "quote": "أحدها: تسليم رأس المال في المجلس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Handing over the price in the session.",
+      "tr": "Bedelin mecliste teslimi.",
+      "ar": "تسليم رأس المال في المجلس."
+     }
+    },
+    "hanbali": {
+     "answer": "session",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 56,
+       "quote": "وجعل له أجلا معلوما وأعطاه الثمن قبل تفرقهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With a known term, and the price given before they part.",
+      "tr": "Belli bir vadeyle ve bedel ayrılmadan verilerek.",
+      "ar": "أعطاه الثمن قبل تفرقهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "hawala",
+   "text": {
+    "en": "Must the creditor agree before his debt is transferred to a solvent payer?",
+    "tr": "Alacaklının, alacağı ödeme gücü olan birine havale edilmeden önce razı olması gerekir mi?",
+    "ar": "هل يشترط رضا المحتال إذا أحيل على مليء؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he must accept it",
+      "tr": "hayır; kabul etmek zorundadır",
+      "ar": "لا، يلزمه أن يحتال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:280"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 120,
+       "quote": "الحوالة: جائزة بالديون وتصح برضا المحيل والمحتال له والمحال عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Valid with the consent of the debtor, the creditor and the one transferred to.",
+      "tr": "Borçlunun, alacaklının ve havale edilenin rızasıyla geçerlidir.",
+      "ar": "تصح برضا المحيل والمحتال والمحال عليه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 175,
+       "quote": "باب في بيان شروط الحوالة ومتعلقاتها رضا المحيل والمحال فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The consent of the debtor and the creditor only.",
+      "tr": "Yalnız borçlunun ve alacaklının rızası.",
+      "ar": "رضا المحيل والمحال فقط."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 128,
+       "quote": "باب الحوالة يشترط لها رضا المحيل والمحتال لا المحال عليه في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The consent of the debtor and the creditor, not of the one transferred to.",
+      "tr": "Borçlunun ve alacaklının rızası; havale edileninki değil.",
+      "ar": "يشترط رضا المحيل والمحتال لا المحال عليه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 58,
+       "quote": "ومن أحيل على مليء لزمه أن يحتال لقول رسول الله صلى الله عليه وسلم: إذا أتبع أحدكم على مليء فليتبع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever is transferred to a solvent payer must accept, citing \"If one of you is referred to a solvent man, let him follow.\"",
+      "tr": "Ödeme gücü olan birine havale edilen kabul etmek zorundadır; \"Biriniz zengine havale edilirse kabul etsin\" hadisiyle.",
+      "ar": "من أحيل على مليء لزمه أن يحتال."
+     }
+    }
+   }
+  }
+ ]
+}

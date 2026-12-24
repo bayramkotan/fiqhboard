@@ -1,0 +1,340 @@
+{
+ "id": "zakat.crops",
+ "path": {
+  "en": [
+   "Zakat",
+   "Crops and mines"
+  ],
+  "tr": [
+   "Zekât",
+   "Ziraat ürünleri ve madenler"
+  ],
+  "ar": [
+   "الزكاة",
+   "الزروع والمعادن"
+  ]
+ },
+ "title": {
+  "en": "Zakat on what the earth brings forth: crops, fruit and mines",
+  "tr": "Yerden çıkanın zekâtı: ekinler, meyveler ve madenler",
+  "ar": "زكاة الخارج من الأرض: الزروع والثمار والمعادن"
+ },
+ "lead": {
+  "en": "All four take a tenth of what rain waters and half a tenth of what is watered with effort. They differ on whether there is a minimum, on which produce is liable, and on what is owed from a mine of gold or silver.",
+  "tr": "Dördü de yağmurla sulanandan onda bir, emekle sulanandan yirmide bir alır. Bir alt sınır olup olmadığında, hangi ürünün zekâta tabi olduğunda ve altın-gümüş madeninden ne alınacağında ayrılırlar.",
+  "ar": "يأخذ الأربعة العشر فيما سقت السماء ونصفه فيما سقي بكلفة، ويختلفون في النصاب، وفيما تجب فيه الزكاة من الخارج، وفي واجب المعدن."
+ },
+ "questions": [
+  {
+   "id": "nisab",
+   "text": {
+    "en": "Is a minimum of five wasqs required before crops owe zakat?",
+    "tr": "Ekinlerin zekâta tabi olması için beş vesklik bir alt sınır gerekir mi?",
+    "ar": "هل يشترط النصاب خمسة أوسق في زكاة الزروع والثمار؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a tenth of little and much",
+      "tr": "hayır; azından da çoğundan da onda bir",
+      "ar": "لا، في قليله وكثيره العشر"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, five wasqs",
+      "tr": "evet, beş vesk",
+      "ar": "نعم، خمسة أوسق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:6:141"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 58,
+       "quote": "قال أبو حنيفة رحمه الله تعالى: في قليل ما أخرجته الأرض وكثير العشر سواء سقي سيحا أو سقته السماء إلا الحطب والقصب الحشيش وقال أبو يوسف ومحمد: لا يجب العشر إلا فيما له ثمرة باقية إذا بلغ خمسة أوسق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa: a tenth of little and much; Abū Yūsuf and Muḥammad require five wasqs and produce that keeps.",
+      "tr": "Ebû Hanîfe: azından da çoğundan da onda bir; Ebû Yûsuf ve Muhammed beş vesk ve dayanıklı ürün şart koşar.",
+      "ar": "في قليله وكثيره العشر عند أبي حنيفة، وقالا: إذا بلغ خمسة أوسق."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 54,
+       "quote": "زكاة الحرث وفي خمسة أوسق فأكثر وإن بأرض خراجية ألف وستمائة رطل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Five wasqs or more, even on land paying the land tax: 1,600 raṭls.",
+      "tr": "Haraç arazisinde bile beş vesk ve fazlası: 1.600 rıtl.",
+      "ar": "في خمسة أوسق فأكثر وإن بأرض خراجية."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 66,
+       "quote": "ونصابه خمسة أوسق وهي ألف وستمائة رطل بغدادية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Five wasqs: 1,600 Baghdādī raṭls.",
+      "tr": "Beş vesk: 1.600 Bağdat rıtlı.",
+      "ar": "نصابه خمسة أوسق."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 37,
+       "quote": "إذا خرج من أرضه وبلغ خمسة أوسق لقول رسول الله صلى الله عليه وسلم: ليس في حب ولا ثمر صدقة حتى يبلغ خمسة أوسق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Five wasqs, citing \"No zakat in grain or fruit until it reaches five wasqs.\"",
+      "tr": "Beş vesk; \"Hububat ve meyvede beş veske ulaşmadıkça zekât yoktur\" hadisiyle.",
+      "ar": "إذا بلغ خمسة أوسق لحديث ليس في حب ولا ثمر صدقة حتى يبلغ خمسة أوسق."
+     }
+    }
+   }
+  },
+  {
+   "id": "produce",
+   "text": {
+    "en": "Do vegetables and other produce that does not keep owe zakat?",
+    "tr": "Sebzeler ve dayanmayan diğer ürünler zekâta tabi midir?",
+    "ar": "هل تجب الزكاة في الخضروات وما لا يدخر؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, all that the earth brings forth",
+      "tr": "evet, yerden çıkan her şey",
+      "ar": "نعم، في كل ما أخرجته الأرض"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; only certain grains and fruits",
+      "tr": "hayır; yalnız belli hububat ve meyveler",
+      "ar": "لا، إلا في حبوب وثمار مخصوصة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 58,
+       "quote": "قال أبو حنيفة رحمه الله تعالى: في قليل ما أخرجته الأرض وكثير العشر سواء سقي سيحا أو سقته السماء إلا الحطب والقصب الحشيش وقال أبو يوسف ومحمد: لا يجب العشر إلا فيما له ثمرة باقية إذا بلغ خمسة أوسق والوسق: ستون صاعا بصاع النبي صلى الله عليه وسلم وليس في الخضروات عندهما عشر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa: everything the earth brings forth except firewood, reeds and grass; his two companions exempt vegetables.",
+      "tr": "Ebû Hanîfe: odun, kamış ve ot dışında yerden çıkan her şey; iki talebesi sebzeleri muaf tutar.",
+      "ar": "عند أبي حنيفة في كل ما أخرجته الأرض إلا الحطب والقصب والحشيش، وليس في الخضروات عندهما."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 55,
+       "quote": "من مطلق الشعير من حب وتمر فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Grain and dates only.",
+      "tr": "Yalnız hububat ve hurma.",
+      "ar": "من حب وتمر فقط."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 66,
+       "quote": "باب زكاة النبات تختص بالقوت وهو من الثمار الرطب والعنب ومن الحب الحنطة والشعير والأرز والعدس وسائر المقتات اختيارا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only staples: fresh dates and grapes among fruit; wheat, barley, rice, lentils and whatever is eaten as a staple.",
+      "tr": "Yalnız temel gıdalar: meyvelerden hurma ve üzüm; buğday, arpa, pirinç, mercimek ve temel gıda olarak yenen her şey.",
+      "ar": "تختص بالقوت."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 37,
+       "quote": "فتجب الزكاة منه في كل حب وثمر ويكال ويدخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every grain and fruit that is measured and stored.",
+      "tr": "Ölçülen ve saklanan her hububat ve meyve.",
+      "ar": "في كل حب وثمر يكال ويدخر."
+     }
+    }
+   }
+  },
+  {
+   "id": "mine",
+   "text": {
+    "en": "What is owed from a mine of gold or silver?",
+    "tr": "Altın ya da gümüş madeninden ne verilir?",
+    "ar": "ما الواجب في معدن الذهب والفضة؟"
+   },
+   "answers": [
+    {
+     "id": "fifth",
+     "label": {
+      "en": "a fifth",
+      "tr": "beşte bir",
+      "ar": "الخمس"
+     }
+    },
+    {
+     "id": "zakat",
+     "label": {
+      "en": "zakat: a fortieth",
+      "tr": "zekât: kırkta bir",
+      "ar": "الزكاة: ربع العشر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:267"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "fifth",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 106,
+       "quote": "معدن ذهب أو فضة أو حديد أو رصاص أو صفر وجد في أرض خراج أو عشر ففيه الخمس عندنا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A fifth from a mine of gold, silver, iron, lead or brass, in land of the tithe or of the land tax.",
+      "tr": "Öşür ya da haraç arazisindeki altın, gümüş, demir, kurşun ya da pirinç madeninden beşte bir.",
+      "ar": "في معدن الذهب والفضة والحديد والرصاص والصفر الخمس."
+     }
+    },
+    "maliki": {
+     "answer": "zakat",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 58,
+       "quote": "زكاة المعادن وإنما يزكى معدن عين … وفي ندرته: الخمس: كالركاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only a mine of gold or silver owes zakat; a nugget found pure owes a fifth, like buried treasure.",
+      "tr": "Yalnız altın ve gümüş madeni zekâta tabidir; saf bulunan külçede rikâz gibi beşte bir vardır.",
+      "ar": "إنما يزكى معدن العين، وفي ندرته الخمس كالركاز."
+     }
+    },
+    "shafii": {
+     "answer": "zakat",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 68,
+       "quote": "من استخرج ذهبا أو فضة من معدن لزمه ربع عشرة وفي قول الخمس وفي قول إن حصل بتعب فربع عشرة وإلا فخمسه ويشترط النصاب لا الحول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A fortieth, with the minimum and without waiting a year; other views gave a fifth.",
+      "tr": "Kırkta bir; nisap şart, havliyet değil; beşte bir diyen görüşler de vardır.",
+      "ar": "ربع العشر، ويشترط النصاب لا الحول."
+     }
+    },
+    "hanbali": {
+     "answer": "zakat",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 37,
+       "quote": "النوع الثاني: المعدن فمن استخرج من معدن نصابا من الذهب أو الفضة أو ما قيمته نصابا من الجواهر أو الكحل والصفر والحديد أو غيره فعليه الزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat, once a minimum of gold or silver, or the worth of one in other minerals, is extracted.",
+      "tr": "Altın-gümüşten nisap ya da başka madenlerden nisap değeri çıkarılınca zekât.",
+      "ar": "من استخرج من معدن نصابًا فعليه الزكاة."
+     }
+    }
+   }
+  }
+ ]
+}

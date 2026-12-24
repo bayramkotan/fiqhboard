@@ -1,0 +1,131 @@
+{
+ "id": "buyu.shufa",
+ "path": {
+  "en": [
+   "Sales",
+   "Pre-emption"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Şuf'a"
+  ],
+  "ar": [
+   "البيوع",
+   "الشفعة"
+  ]
+ },
+ "title": {
+  "en": "Pre-emption (shufʿa): does the neighbour have it?",
+  "tr": "Şuf'a: komşunun şuf'a hakkı var mı?",
+  "ar": "الشفعة: هل تثبت للجار؟"
+ },
+ "lead": {
+  "en": "All four give the co-owner of undivided land the right to take a share sold to a stranger at its price. They differ on whether a neighbour has it too.",
+  "tr": "Dördü de bölünmemiş arazide ortağa, yabancıya satılan payı aynı bedelle alma hakkı verir. Komşunun da bu hakka sahip olup olmadığında ayrılırlar.",
+  "ar": "يتفق الأربعة على شفعة الشريك في العقار المشاع، ويختلفون في شفعة الجار."
+ },
+ "questions": [
+  {
+   "id": "neighbour",
+   "text": {
+    "en": "Does a neighbour have the right of pre-emption?",
+    "tr": "Komşunun şuf'a hakkı var mıdır?",
+    "ar": "هل تثبت الشفعة للجار؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, after the partner and the sharer in a right of way or water",
+      "tr": "evet, ortaktan ve yol ya da su hakkında ortak olandan sonra",
+      "ar": "نعم، بعد الخليط في المبيع وفي حقه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, only a partner",
+      "tr": "hayır, yalnız ortak",
+      "ar": "لا، إلا للشريك"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 106,
+       "quote": "الشفعة: واجبة للخيلط في نفس المبيع ثم للخليط في حق المبيع كالشرب والطريق ثم للجار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Owed to the partner in the property itself, then to the partner in its rights such as water and the way, then to the neighbour.",
+      "tr": "Önce mülkün kendisindeki ortağa, sonra su ve yol gibi haklarındaki ortağa, sonra komşuya.",
+      "ar": "للخليط في نفس المبيع ثم في حقه ثم للجار."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 193,
+       "quote": "الشفعة: أخذ شريك ولو ذميا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pre-emption is a partner's taking, even a dhimmī partner.",
+      "tr": "Şuf'a, zimmî bile olsa, ortağın almasıdır.",
+      "ar": "الشفعة أخذ شريك."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 151,
+       "quote": "ولا شفعة إلا لشريك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only a partner has pre-emption.",
+      "tr": "Şuf'a yalnız ortağındır.",
+      "ar": "لا شفعة إلا لشريك."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 66,
+       "quote": "الثالث: أن يكون شقصا مشاعا فأما المقسوم المحدود فلا شفعة فيه لقول جابر قضى رسول الله صلى الله عليه وسلم بالشفعة في كل ما لم يقسم فإذا وقعت الحدود وصرفت الطرق فلا شفعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An undivided share is a condition; once boundaries are set and ways separated there is no pre-emption.",
+      "tr": "Bölünmemiş pay şarttır; sınırlar konup yollar ayrılınca şuf'a yoktur.",
+      "ar": "يشترط أن يكون شقصًا مشاعًا، فإذا وقعت الحدود فلا شفعة."
+     }
+    }
+   }
+  }
+ ]
+}

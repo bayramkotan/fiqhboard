@@ -2,6 +2,17 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.9] — 2026-12-24
+
+- **Thirty-eight more topics, 71 more questions, from every section of the books**: each position quoted from the school's own text with volume and page (al-Qudūrī, al-Hidāya, Radd al-Muḥtār; Mukhtaṣar Khalīl; al-Minhāj, Tuḥfat al-Muḥtāj; al-ʿUmda, Kashshāf al-Qināʿ), notes saying only what the passage says.
+  - **Purity**: water (a little water and an impurity, used water, the dog's vessel), impurities (tanning, semen, the urine of edible animals, washing with other liquids), menstruation and childbirth bleeding (least, most, purity between, nifās).
+  - **Prayer**: times (end of noon, dawn early or in the light), the call (tarjīʿ, the iqāma, calling before dawn), pillars (last tashahhud, blessing the Prophet ﷺ, the salām, qunūt at dawn), the prostration of forgetfulness, witr and the Eids, congregation and the Friday number, Friday in a village, a boy leading, the traveller (distance, shortening, joining), the funeral prayer (the Fātiḥa, the absent dead), abandoning the prayer.
+  - **Zakat**: crops and mines. **Hajj**: intimacy after ʿArafa, the penalty for game. **Oaths**: the false oath about the past, expiating before breaking. **Food**: sea creatures, horses, the name of Allah at slaughter; **hunting**: a dog that ate from the catch.
+  - **Sales**: the option of the session, selling the unseen, pre-emption for a neighbour, partnership in labour, taking back a gift, liability for a loan and a pledge, a lease when a party dies, lost property, reviving dead land, paying ahead in a forward sale, transferring a debt.
+  - **Marriage**: the least dower, how much nursing forbids. **Divorce**: divorce under coercion, the oath of abstinence, the separation after liʿān. **Inheritance**: returning the surplus, the wider kin, the killer by mistake. **Crimes**: the blood-money of a dhimmī. **Fixed punishments**: theft, exile for fornication, the apostate woman. **Judgement**: one witness and an oath. **War and peace**: from whom the jizya is taken.
+- Forty-one more verses as evidence. 59 topics, 145 questions, 580 positions — 579 checked against the text; the start page counts sixteen sections.
+- **Release: a macOS build that GitHub cannot start no longer holds back PyPI, npm and the other downloads** (v0.0.8's run waited 15 minutes for a macOS runner that never came and published nothing).
+
 ## [0.0.8] — 2026-12-23
 
 - **Hajj**: five questions in a first topic — whether ʿumra is owed, whether a woman needs a husband or a mahram, which of ifrād, tamattuʿ and qirān is best, whether the visiting circuit counts without wuḍūʾ, and whether the walk between al-Ṣafā and al-Marwa is a pillar — every position quoted from the school's own text (al-Qudūrī and al-Hidāya; Mukhtaṣar Khalīl and al-Sharḥ al-Kabīr; al-Minhāj; al-ʿUmda and Kashshāf al-Qināʿ), with al-ʿUmda's other Hanbali view on saʿy. Four verses as evidence.

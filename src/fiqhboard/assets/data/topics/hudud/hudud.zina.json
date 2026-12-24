@@ -1,0 +1,142 @@
+{
+ "id": "hudud.zina",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "Fornication"
+  ],
+  "tr": [
+   "Hadler",
+   "Zina"
+  ],
+  "ar": [
+   "الحدود",
+   "حد الزنا"
+  ]
+ },
+ "title": {
+  "en": "The unmarried fornicator: a hundred lashes, and exile?",
+  "tr": "Evlenmemiş zâni: yüz değnek ve sürgün?",
+  "ar": "حد البكر: الجلد والتغريب"
+ },
+ "lead": {
+  "en": "All four flog the free unmarried fornicator a hundred lashes. They differ on adding a year's exile.",
+  "tr": "Dördü de hür, evlenmemiş zâniye yüz değnek vurur. Buna bir yıllık sürgünün eklenip eklenmeyeceğinde ayrılırlar.",
+  "ar": "يجلد البكر الحر مائة عند الأربعة، ويختلفون في تغريبه عامًا."
+ },
+ "questions": [
+  {
+   "id": "exile",
+   "text": {
+    "en": "Is the free unmarried fornicator also exiled for a year?",
+    "tr": "Hür, evlenmemiş zâni ayrıca bir yıl sürgün edilir mi?",
+    "ar": "هل يغرب البكر الزاني عامًا مع الجلد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, unless the ruler sees benefit in it",
+      "tr": "hayır, devlet başkanı fayda görmedikçe",
+      "ar": "لا إلا أن يراه الإمام مصلحة"
+     }
+    },
+    {
+     "id": "man",
+     "label": {
+      "en": "the man only",
+      "tr": "yalnız erkek",
+      "ar": "الرجل دون المرأة"
+     }
+    },
+    {
+     "id": "both",
+     "label": {
+      "en": "yes, man and woman",
+      "tr": "evet, erkek ve kadın",
+      "ar": "نعم الرجل والمرأة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:24:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 196,
+       "quote": "ولا يجمع في البكر بين الجلد والنفي إلا أن يرى الإمام ذلك مصلحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Lashing and exile are not combined, unless the ruler sees a benefit and exiles him as he judges best.",
+      "tr": "Değnek ile sürgün birleştirilmez; devlet başkanı fayda görür de uygun gördüğü kadar sürerse başka.",
+      "ar": "لا يجمع في البكر بين الجلد والنفي إلا أن يرى الإمام ذلك مصلحة."
+     }
+    },
+    "maliki": {
+     "answer": "man",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 241,
+       "quote": "وغرب الحر الذكر فقط عاما وأجره عليه وإن لم يكن له مال فمن بيت المال كفدك وخيبر من المدينة فيسجن سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The free man only is exiled for a year, at his own cost, and imprisoned there for the year.",
+      "tr": "Yalnız hür erkek bir yıl sürülür, masrafı kendisinden, ve orada bir yıl hapsedilir.",
+      "ar": "يغرب الحر الذكر فقط عامًا ويسجن سنة."
+     }
+    },
+    "shafii": {
+     "answer": "both",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 295,
+       "quote": "والبكر الحر مائة جلدة وتغريب عام إلى مسافة قصر فما فوقها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A hundred lashes and a year's exile, at least as far as the distance for shortening prayer.",
+      "tr": "Yüz değnek ve namaz kısaltma mesafesi ya da daha uzağa bir yıl sürgün.",
+      "ar": "مائة جلدة وتغريب عام إلى مسافة قصر."
+     }
+    },
+    "hanbali": {
+     "answer": "both",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 91,
+       "quote": "(وإذا زنى الحر غير المحصن من رجل أو امرأة جلد مائة) لقوله تعالى: {الزانية والزاني فاجلدوا كل واحد منهما مائة جلدة} [النور: 2] (وغرب عاما)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Man or woman: a hundred lashes and a year's exile.",
+      "tr": "Erkek ya da kadın: yüz değnek ve bir yıl sürgün.",
+      "ar": "رجلًا كان أو امرأة جلد مائة وغرب عامًا."
+     }
+    }
+   }
+  }
+ ]
+}

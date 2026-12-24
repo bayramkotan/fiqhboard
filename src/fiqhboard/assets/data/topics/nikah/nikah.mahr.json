@@ -1,0 +1,141 @@
+{
+ "id": "nikah.mahr",
+ "path": {
+  "en": [
+   "Marriage",
+   "The dower"
+  ],
+  "tr": [
+   "Nikâh",
+   "Mehir"
+  ],
+  "ar": [
+   "النكاح",
+   "الصداق"
+  ]
+ },
+ "title": {
+  "en": "The dower (mahr): is there a least amount?",
+  "tr": "Mehir: en az bir miktarı var mı?",
+  "ar": "الصداق: هل لأقله حد؟"
+ },
+ "lead": {
+  "en": "All four make the dower the wife's right and allow a marriage in which none was named. They differ on whether it has a lower limit.",
+  "tr": "Dördü de mehri kadının hakkı sayar ve mehir belirtilmeden kıyılan nikâhı geçerli görür. Alt sınırı olup olmadığında ayrılırlar.",
+  "ar": "الصداق حق للمرأة ويصح النكاح بلا تسميته عند الأربعة، واختلفوا في حد أقله."
+ },
+ "questions": [
+  {
+   "id": "least",
+   "text": {
+    "en": "What is the least dower?",
+    "tr": "Mehrin en azı nedir?",
+    "ar": "ما أقل الصداق؟"
+   },
+   "answers": [
+    {
+     "id": "ten",
+     "label": {
+      "en": "ten dirhams",
+      "tr": "on dirhem",
+      "ar": "عشرة دراهم"
+     }
+    },
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter dinar or three dirhams",
+      "tr": "çeyrek dinar ya da üç dirhem",
+      "ar": "ربع دينار أو ثلاثة دراهم"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "no least: whatever may be a price",
+      "tr": "en azı yok: bedel olabilen her şey",
+      "ar": "لا حد لأقله: ما صح ثمنًا صح صداقًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "ten",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 147,
+       "quote": "وأقل المهر عشرة دراهم فإن سمى أقل من عشرة فلها العشرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ten dirhams; if less is named she has ten.",
+      "tr": "On dirhem; daha azı belirtilirse kadına on dirhem verilir.",
+      "ar": "أقله عشرة دراهم، فإن سمى أقل فلها العشرة."
+     }
+    },
+    "maliki": {
+     "answer": "quarter",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 105,
+       "quote": "وفسد إن نقص عن ربع دينار أو ثلاثة دراهم خالصة أو مقوم بهما وأتمه إن دخل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The contract is unsound if the dower is below a quarter dinar or three pure dirhams; after consummation he completes it.",
+      "tr": "Mehir çeyrek dinar ya da üç saf dirhemden azsa akit fasittir; zifaftan sonra tamamlanır.",
+      "ar": "فسد إن نقص عن ربع دينار أو ثلاثة دراهم، وأتمه إن دخل."
+     }
+    },
+    "shafii": {
+     "answer": "none",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 218,
+       "quote": "كتاب الصداق يسن تسميته في العقد ويجوز إخلاؤه منه وما صح مبيعا صح صداقا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whatever is valid as a thing sold is valid as a dower.",
+      "tr": "Satılabilen her şey mehir olabilir.",
+      "ar": "ما صح مبيعًا صح صداقًا."
+     }
+    },
+    "hanbali": {
+     "answer": "none",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 97,
+       "quote": "كتاب الصداق وكل ما جاز أن يكون ثمنا جاز أن يكون صداقا قليلا كان أو كثيرا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whatever may be a price may be a dower, little or much.",
+      "tr": "Bedel olabilen her şey, az olsun çok olsun, mehir olabilir.",
+      "ar": "كل ما جاز ثمنًا جاز صداقًا قليلًا كان أو كثيرًا."
+     }
+    }
+   }
+  }
+ ]
+}

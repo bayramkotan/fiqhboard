@@ -1,0 +1,133 @@
+{
+ "id": "salat.jumua",
+ "path": {
+  "en": [
+   "Prayer",
+   "Where Friday is prayed"
+  ],
+  "tr": [
+   "Namaz",
+   "Cumanın kılındığı yer"
+  ],
+  "ar": [
+   "الصلاة",
+   "مكان الجمعة"
+  ]
+ },
+ "title": {
+  "en": "May the Friday prayer be held in a village?",
+  "tr": "Cuma namazı köyde kılınabilir mi?",
+  "ar": "هل تقام الجمعة في القرى؟"
+ },
+ "lead": {
+  "en": "All four require a settled community for the Friday prayer. They differ on whether a village is enough or a town with a congregational mosque is required.",
+  "tr": "Dördü de cuma için yerleşik bir topluluk şart koşar. Köyün yeterli olup olmadığında ya da cami bulunan bir şehrin gerekip gerekmediğinde ayrılırlar.",
+  "ar": "يشترط الأربعة للجمعة جماعة مستوطنة، ويختلفون في إقامتها في القرى."
+ },
+ "questions": [
+  {
+   "id": "village",
+   "text": {
+    "en": "May the Friday prayer be held in a village?",
+    "tr": "Cuma namazı köyde kılınabilir mi?",
+    "ar": "هل تصح الجمعة في القرية؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; only in a town with a congregational mosque",
+      "tr": "hayır; yalnız camisi olan şehirde",
+      "ar": "لا، إلا في مصر جامع"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:62:9"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": "shart",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 39,
+       "quote": "لا تصح الجمعة إلا بمصر جامع أو في مصلى المصر ولا تجوز في القرى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only in a town with a congregational mosque or its prayer ground; not in villages.",
+      "tr": "Yalnız camisi olan bir şehirde ya da onun namazgâhında; köylerde değil.",
+      "ar": "لا تصح إلا بمصر جامع ولا تجوز في القرى."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 45,
+       "quote": "وبجماعة تتقرى بهم قرية بلا حد أولا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With a community large enough to make a village.",
+      "tr": "Bir köy oluşturacak kadar büyük bir toplulukla.",
+      "ar": "بجماعة تتقرى بهم قرية."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 47,
+       "quote": "الثاني: أن تقام في خطة أبنية أوطان المجمعين ولو لازم أهل الخيام الصحراء أبدا فلا جمعة في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Within buildings where those praying live; tent-dwellers who stay in the desert have none.",
+      "tr": "Cumaya katılanların yurdu olan binalar içinde; çölde yaşayan çadır halkı için cuma yoktur.",
+      "ar": "أن تقام في خطة أبنية أوطان المجمعين."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "ومن شرط صحتها فعلها في وقتها في قرية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A condition is that it be held in its time in a village (or larger).",
+      "tr": "Şartı, vaktinde bir köyde (ya da daha büyük bir yerde) kılınmasıdır.",
+      "ar": "من شرط صحتها فعلها في وقتها في قرية."
+     }
+    }
+   }
+  }
+ ]
+}

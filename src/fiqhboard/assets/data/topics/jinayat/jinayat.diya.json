@@ -1,0 +1,141 @@
+{
+ "id": "jinayat.diya",
+ "path": {
+  "en": [
+   "Crimes",
+   "Blood-money"
+  ],
+  "tr": [
+   "Cinâyât",
+   "Diyet"
+  ],
+  "ar": [
+   "الجنايات",
+   "الديات"
+  ]
+ },
+ "title": {
+  "en": "Blood-money for a non-Muslim under protection",
+  "tr": "Zimmînin diyeti",
+  "ar": "دية الذمي"
+ },
+ "lead": {
+  "en": "All four set a free Muslim man's blood-money at a hundred camels and a woman's at half. They differ on a Jew's or Christian's under protection: equal, half, or a third.",
+  "tr": "Dördü de hür Müslüman erkeğin diyetini yüz deve, kadınınkini yarısı olarak belirler. Koruma altındaki Yahudi ya da Hristiyan'ın diyetinde ayrılırlar: eşit, yarı ya da üçte bir.",
+  "ar": "دية الحر المسلم مائة من الإبل والمرأة على النصف عند الأربعة، واختلفوا في دية الكتابي: مثلها أو نصفها أو ثلثها."
+ },
+ "questions": [
+  {
+   "id": "dhimmi",
+   "text": {
+    "en": "What is the blood-money of a Jew or Christian under protection?",
+    "tr": "Koruma altındaki bir Yahudi ya da Hristiyan'ın diyeti nedir?",
+    "ar": "ما دية الكتابي الذمي؟"
+   },
+   "answers": [
+    {
+     "id": "equal",
+     "label": {
+      "en": "the same as a Muslim's",
+      "tr": "Müslümanınki kadar",
+      "ar": "كدية المسلم"
+     }
+    },
+    {
+     "id": "half",
+     "label": {
+      "en": "half a Muslim's",
+      "tr": "Müslümanınkinin yarısı",
+      "ar": "نصف دية المسلم"
+     }
+    },
+    {
+     "id": "third",
+     "label": {
+      "en": "a third of a Muslim's",
+      "tr": "Müslümanınkinin üçte biri",
+      "ar": "ثلث دية المسلم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:92"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "equal",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 187,
+       "quote": "ودية المسلم والذمي سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim's and the dhimmī's blood-money are the same.",
+      "tr": "Müslümanın ve zimmînin diyeti aynıdır.",
+      "ar": "دية المسلم والذمي سواء."
+     }
+    },
+    "maliki": {
+     "answer": "half",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 232,
+       "quote": "والكتابي والمعاهد: نصف ديته والمجوسي والمرتد: ثلث خمس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The scripturist and the one under treaty: half; the Magian and the apostate: a third of a fifth.",
+      "tr": "Kitap ehli ve antlaşmalı: yarı; Mecûsî ve mürted: beşte birin üçte biri.",
+      "ar": "الكتابي والمعاهد نصف ديته."
+     }
+    },
+    "shafii": {
+     "answer": "third",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 279,
+       "quote": "ويهودي ونصراني ثلث مسلم ومجوسي ثلثا عشر مسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A Jew or Christian a third of a Muslim's; a Magian two-thirds of a tenth.",
+      "tr": "Yahudi ya da Hristiyan Müslümanınkinin üçte biri; Mecûsî onda birin üçte ikisi.",
+      "ar": "اليهودي والنصراني ثلث المسلم."
+     }
+    },
+    "hanbali": {
+     "answer": "half",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 131,
+       "quote": "ودية الكتابي نصف دية المسلم ونساؤهم على النصف من ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Half a Muslim's; their women half of that.",
+      "tr": "Müslümanınkinin yarısı; kadınlarınınki onun yarısı.",
+      "ar": "نصف دية المسلم ونساؤهم على النصف."
+     }
+    }
+   }
+  }
+ ]
+}

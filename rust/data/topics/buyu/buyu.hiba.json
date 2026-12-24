@@ -1,0 +1,133 @@
+{
+ "id": "buyu.hiba",
+ "path": {
+  "en": [
+   "Sales",
+   "Gifts"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Hibe"
+  ],
+  "ar": [
+   "البيوع",
+   "الهبة"
+  ]
+ },
+ "title": {
+  "en": "Gifts: may the giver take back what he gave?",
+  "tr": "Hibe: bağışlayan verdiğini geri alabilir mi?",
+  "ar": "الهبة: هل يرجع الواهب فيها؟"
+ },
+ "lead": {
+  "en": "A gift is made by offer and acceptance and completed by taking possession. The schools differ on whether the giver may take it back afterwards.",
+  "tr": "Hibe icap ve kabulle yapılır, teslimle tamamlanır. Mezhepler bağışlayanın sonradan geri alıp alamayacağında ayrılır.",
+  "ar": "تنعقد الهبة بالإيجاب والقبول وتتم بالقبض، ويختلفون في رجوع الواهب."
+ },
+ "questions": [
+  {
+   "id": "revoke",
+   "text": {
+    "en": "May one take back a gift made to someone who is not one's child?",
+    "tr": "Çocuğu olmayan birine yapılan hibe geri alınabilir mi?",
+    "ar": "هل يرجع الواهب في هبته لغير ولده؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, unless something bars it",
+      "tr": "evet, bir engel yoksa",
+      "ar": "نعم ما لم يوجد مانع"
+     }
+    },
+    {
+     "id": "father_only",
+     "label": {
+      "en": "no; only a father from his child",
+      "tr": "hayır; yalnız baba çocuğundan",
+      "ar": "لا، إلا الأب فيما يعطي ولده"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:1"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 124,
+       "quote": "وإذا وهب هبة لأجنبي فله الرجوع فيها إلا أن يعوضه عنها أو تزيد زيادة متصلة أو يموت أحد المتعاقدين أو تخرج الهبة من ملك الموهوب له وإن وهب هبة لذي رحم محرم منه فلا رجوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "From a stranger, yes — unless compensated, the gift has grown, one party has died or it has left the recipient's ownership; not from a close relative within the forbidden degrees.",
+      "tr": "Yabancıdan geri alabilir — karşılık verilmemişse, hibe bitişik artmamışsa, taraflardan biri ölmemişse ya da mal elden çıkmamışsa; mahrem akrabadan alamaz.",
+      "ar": "له الرجوع في هبة الأجنبي إلا بمانع، ولا رجوع في هبة ذي الرحم المحرم."
+     }
+    },
+    "maliki": {
+     "answer": "father_only",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 215,
+       "quote": "وللأب اعتصارها من ولده: كأم فقط وهبت ذا أب وإن مجنونا ولو تيتم على المختار إلا فيما أريد به الآخرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The father may take back from his child — and the mother in some cases — except what was meant for the hereafter.",
+      "tr": "Baba çocuğundan geri alabilir — anne de bazı hâllerde — ahiret için verilen hariç.",
+      "ar": "للأب اعتصارها من ولده كالأم إلا فيما أريد به الآخرة."
+     }
+    },
+    "shafii": {
+     "answer": "father_only",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 171,
+       "quote": "وللأب الرجوع في هبة ولده وكذا لسائر الأصول على المشهور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The father, and in the well-known view every ascendant, may take back a gift to the child.",
+      "tr": "Baba ve meşhur görüşe göre bütün usul, çocuğa yaptığı hibeyi geri alabilir.",
+      "ar": "للأب الرجوع في هبة ولده وكذا سائر الأصول."
+     }
+    },
+    "hanbali": {
+     "answer": "father_only",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 70,
+       "quote": "وتلزم بالقبض ولا يجوز الرجوع فيها إلا الأب لقول رسول الله صلى الله عليه وسلم: لا يحل لأحد أن يعطي عطية فيرجع فيها إلا الوالد فيما يعطي ولده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Binding on possession; no one takes it back but the father.",
+      "tr": "Teslimle bağlayıcıdır; babadan başkası geri alamaz.",
+      "ar": "تلزم بالقبض ولا يجوز الرجوع فيها إلا الأب."
+     }
+    }
+   }
+  }
+ ]
+}

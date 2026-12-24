@@ -1,0 +1,139 @@
+{
+ "id": "salat.sahw",
+ "path": {
+  "en": [
+   "Prayer",
+   "Prostration of forgetfulness"
+  ],
+  "tr": [
+   "Namaz",
+   "Sehiv secdesi"
+  ],
+  "ar": [
+   "الصلاة",
+   "سجود السهو"
+  ]
+ },
+ "title": {
+  "en": "Where the prostration of forgetfulness goes: before or after the salām",
+  "tr": "Sehiv secdesinin yeri: selâmdan önce mi sonra mı",
+  "ar": "محل سجود السهو: قبل السلام أم بعده"
+ },
+ "lead": {
+  "en": "All four make up a lapse with two prostrations. They differ on whether these come before the closing salām or after it.",
+  "tr": "Dördü de bir yanılmayı iki secdeyle telafi eder. Bu secdelerin son selâmdan önce mi sonra mı yapılacağında ayrılırlar.",
+  "ar": "يجبر السهو بسجدتين عند الأربعة، ويختلفون في محلهما قبل السلام أو بعده."
+ },
+ "questions": [
+  {
+   "id": "place",
+   "text": {
+    "en": "Are the two prostrations of forgetfulness made before or after the salām?",
+    "tr": "Sehiv secdeleri selâmdan önce mi sonra mı yapılır?",
+    "ar": "هل سجود السهو قبل السلام أم بعده؟"
+   },
+   "answers": [
+    {
+     "id": "after",
+     "label": {
+      "en": "after the salām",
+      "tr": "selâmdan sonra",
+      "ar": "بعد السلام"
+     }
+    },
+    {
+     "id": "split",
+     "label": {
+      "en": "before it for something left out, after it for something added",
+      "tr": "eksiklikte önce, fazlalıkta sonra",
+      "ar": "قبله للنقص وبعده للزيادة"
+     }
+    },
+    {
+     "id": "before",
+     "label": {
+      "en": "before the salām",
+      "tr": "selâmdan önce",
+      "ar": "قبل السلام"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "after",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 34,
+       "quote": "سجود السهو واجب في الزيادة والنقصان بعد السلام ثم يسجد سجدتين ثم يشهد ويسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Obligatory for addition and omission alike, after the salām, then tashahhud and salām again.",
+      "tr": "Fazlalık ve eksiklikte vaciptir; selâmdan sonra, ardından teşehhüd ve yeniden selâm.",
+      "ar": "واجب في الزيادة والنقصان بعد السلام."
+     }
+    },
+    "maliki": {
+     "answer": "split",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 35,
+       "quote": "سن لسهو وإن تكرر بنقص سنة مؤكدة أو مع زيادة سجدتان قبل سلامه وبالجامع في الجمعة وأعاد تشهده: كترك جهر وسورة بفرض وتشهدين وإلافبعده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sunna: before the salām for leaving out an emphatic sunna, even with an addition; otherwise after it.",
+      "tr": "Sünnettir: müekked bir sünnetin eksikliğinde, fazlalıkla birlikte olsa bile selâmdan önce; aksi hâlde sonra.",
+      "ar": "سجدتان قبل سلامه للنقص، وإلا فبعده."
+     }
+    },
+    "shafii": {
+     "answer": "before",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 34,
+       "quote": "والجديد أن محله بين تشهده وسلامه فإن سلم عمدا فات في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In the new school its place is between the tashahhud and the salām.",
+      "tr": "Yeni mezhebe göre yeri teşehhüd ile selâm arasıdır.",
+      "ar": "محله بين تشهده وسلامه."
+     }
+    },
+    "hanbali": {
+     "answer": "before",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "ولكل سهو سجدتان قبل السلام إلا من سلم عن نقص في صلاته والإمام إذا بنى على غالب ظنه والناسي للسجود قبل السلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Before the salām, except for one who gave salām with something missing, an imam who followed his likelier guess, and one who forgot to prostrate before it.",
+      "tr": "Selâmdan önce; eksik bırakıp selâm veren, kuvvetli zannına göre hareket eden imam ve selâmdan önce secdeyi unutan hariç.",
+      "ar": "لكل سهو سجدتان قبل السلام إلا في ثلاث."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "buyu.ihya",
+ "path": {
+  "en": [
+   "Sales",
+   "Reviving dead land"
+  ],
+  "tr": [
+   "Alışveriş",
+   "İhyâü'l-mevât"
+  ],
+  "ar": [
+   "البيوع",
+   "إحياء الموات"
+  ]
+ },
+ "title": {
+  "en": "Reviving dead land: is the ruler's permission needed?",
+  "tr": "Ölü araziyi ihya: devlet başkanının izni gerekir mi?",
+  "ar": "إحياء الموات: هل يشترط إذن الإمام؟"
+ },
+ "lead": {
+  "en": "All four let whoever revives unowned dead land own it. They differ on whether the ruler must permit it.",
+  "tr": "Dördü de sahipsiz ölü araziyi ihya edenin ona sahip olacağını kabul eder. Devlet başkanının izninin gerekip gerekmediğinde ayrılırlar.",
+  "ar": "من أحيا أرضًا ميتة ملكها عند الأربعة، ويختلفون في اشتراط إذن الإمام."
+ },
+ "questions": [
+  {
+   "id": "permission",
+   "text": {
+    "en": "Does one who revives dead land need the ruler's permission to own it?",
+    "tr": "Ölü araziyi ihya eden, ona sahip olmak için devlet başkanının iznine muhtaç mıdır?",
+    "ar": "هل يشترط إذن الإمام لملك الموات بالإحياء؟"
+   },
+   "answers": [
+    {
+     "id": "always",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "near",
+     "label": {
+      "en": "only if it is near a settlement",
+      "tr": "yalnız yerleşim yerine yakınsa",
+      "ar": "إن قرب من العمران"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; asking is only recommended",
+      "tr": "hayır; izin istemek yalnız müstehaptır",
+      "ar": "لا، ويسن الاستئذان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:7:10"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "always",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 140,
+       "quote": "من أحياه بإذن الإمام ملكه وإن أحياه بغير إذنه لم يملكه عند أبي حنيفة وقال أبو يوسف ومحمد: يملكه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa: without the ruler's permission he does not own it; Abū Yūsuf and Muḥammad: he does.",
+      "tr": "Ebû Hanîfe: devlet başkanının izni olmadan sahip olmaz; Ebû Yûsuf ve Muhammed: olur.",
+      "ar": "لا يملكه بغير إذن الإمام عند أبي حنيفة، وقالا: يملكه."
+     }
+    },
+    "maliki": {
+     "answer": "near",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 211,
+       "quote": "وافتقر لإذن وإن مسلما إن قرب وإلا فللإمام إمضاؤه أو جعله متعديا بخلاف البعيد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Land near a settlement needs permission, even for a Muslim; distant land does not.",
+      "tr": "Yerleşime yakın arazi Müslüman için bile izne muhtaçtır; uzak arazi değildir.",
+      "ar": "افتقر لإذن إن قرب بخلاف البعيد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 6,
+       "page": 202,
+       "quote": "ويسن استئذان الإمام وعبر بذلك المشعر بالقصد؛ لأنه الغالب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Asking the ruler's permission is recommended.",
+      "tr": "Devlet başkanından izin istemek sünnettir.",
+      "ar": "يسن استئذان الإمام."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 60,
+       "quote": "باب إحياء الموات وهي الأرض الداثرة التي لا يعرف لها مالك فمن أحياها ملكها لقول رسول الله صلى الله عليه وسلم: من أحيا أرضا ميتة فهي له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever revives it owns it, citing \"Whoever revives dead land, it is his\" — no permission is mentioned.",
+      "tr": "İhya eden ona sahip olur; \"Kim ölü bir araziyi diriltirse o onundur\" hadisiyle — izinden söz edilmez.",
+      "ar": "من أحياها ملكها لحديث من أحيا أرضًا ميتة فهي له."
+     }
+    }
+   }
+  }
+ ]
+}

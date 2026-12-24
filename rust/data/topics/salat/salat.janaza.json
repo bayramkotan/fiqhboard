@@ -1,0 +1,236 @@
+{
+ "id": "salat.janaza",
+ "path": {
+  "en": [
+   "Prayer",
+   "The funeral prayer"
+  ],
+  "tr": [
+   "Namaz",
+   "Cenaze namazı"
+  ],
+  "ar": [
+   "الصلاة",
+   "صلاة الجنازة"
+  ]
+ },
+ "title": {
+  "en": "The funeral prayer: the Fātiḥa in it, and praying over one who is absent",
+  "tr": "Cenaze namazı: içinde Fâtiha ve gâib cenaze",
+  "ar": "صلاة الجنازة: قراءة الفاتحة فيها، والصلاة على الغائب"
+ },
+ "lead": {
+  "en": "All four pray over the dead with four takbīrs. They differ on whether the Fātiḥa is part of it and on praying over someone who died in another town.",
+  "tr": "Dördü de ölünün namazını dört tekbirle kılar. Fâtiha'nın onun parçası olup olmadığında ve başka şehirde ölen kişiye namaz kılınmasında ayrılırlar.",
+  "ar": "يصلي الأربعة على الميت بأربع تكبيرات، ويختلفون في قراءة الفاتحة فيها، وفي الصلاة على الغائب."
+ },
+ "questions": [
+  {
+   "id": "fatiha",
+   "text": {
+    "en": "Is the Fātiḥa recited in the funeral prayer?",
+    "tr": "Cenaze namazında Fâtiha okunur mu?",
+    "ar": "هل تقرأ الفاتحة في صلاة الجنازة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; praise of Allah after the first takbīr",
+      "tr": "hayır; ilk tekbirden sonra hamd",
+      "ar": "لا، يحمد الله بعد الأولى"
+     }
+    },
+    {
+     "id": "pillar",
+     "label": {
+      "en": "yes, it is obligatory",
+      "tr": "evet, farzdır",
+      "ar": "نعم، واجبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:84"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 48,
+       "quote": "والصلاة: أن يكبر تكبيرة يحمد الله تعالى عقيبها ثم يكبر تكبيرة ويصلي على النبي صلى الله عليه وسلم ثم يكبر تكبيرة يدعو فيها لنفسه وللميت وللمسليمن ثم يكبر تكبيرة رابعة ويسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Praise after the first takbīr, blessing the Prophet ﷺ after the second, supplication after the third, then the fourth and the salām.",
+      "tr": "Birinci tekbirden sonra hamd, ikinciden sonra Peygamber'e ﷺ salavat, üçüncüden sonra dua, sonra dördüncü ve selâm.",
+      "ar": "يحمد الله بعد الأولى ويصلي على النبي ﷺ بعد الثانية ويدعو بعد الثالثة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 49,
+       "quote": "وركنها النية وأربع تكبيرات وإن زاد لم ينتظر والدعاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its pillars are the intention, four takbīrs and supplication — no recitation.",
+      "tr": "Rükünleri niyet, dört tekbir ve duadır — kıraat yoktur.",
+      "ar": "ركنها النية وأربع تكبيرات والدعاء."
+     }
+    },
+    "shafii": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 59,
+       "quote": "الرابع: قراءة الفاتحة بعد الأولى. قلت: تجزىء الفاتحة بعد غير الأولى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fourth pillar; al-Nawawī allows it after a takbīr other than the first.",
+      "tr": "Dördüncü rükündür; Nevevî ilk tekbirden başkasından sonra okunmasını da yeterli görür.",
+      "ar": "الركن الرابع، وتجزئ بعد غير الأولى."
+     }
+    },
+    "hanbali": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 34,
+       "quote": "والواجب من ذلك التكبيرات والقراءة والصلاة على النبي صلى الله عليه وسلم وأدنى دعاء الحي للميت والسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Obligatory: the takbīrs, the recitation, blessing the Prophet ﷺ, the least prayer for the dead, and the salām.",
+      "tr": "Vacip olanlar: tekbirler, kıraat, Peygamber'e ﷺ salavat, ölüye en az dua ve selâm.",
+      "ar": "الواجب التكبيرات والقراءة والصلاة على النبي ﷺ وأدنى الدعاء والسلام."
+     }
+    }
+   }
+  },
+  {
+   "id": "absent",
+   "text": {
+    "en": "May one pray over a dead person who is in another town?",
+    "tr": "Başka şehirde olan bir ölüye cenaze namazı kılınır mı?",
+    "ar": "هل يصلى على الغائب عن البلد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": "shart",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 208,
+       "quote": "(قوله حضوره) أي كله أو أكثره كالنصف مع الرأس كما مر (قوله ووضعه) أي على الأرض، أو على الأيدي قريبا منها (قوله: وكونه هو أو أكثره أمام المصلي) المناسب ذكر قوله هو أو أكثره بعد قوله حضوره لأنه احتراز عن كونه خلفه مع أنه يوهم اشتراط محاذاته للميت أو أكثره وليس كذلك، فقد ذكر القهستاني عن التحفة أن ركنها القيام ومحاذاته إلى جزء من أجزاء الميت اه لكن فيه نظر، بل الأقرب كون المحاذاة فلا تصح على غائب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The body's presence — all or most of it — is a condition, so it is not valid over one who is absent.",
+      "tr": "Cenazenin — tamamının ya da çoğunun — hazır bulunması şarttır; bu yüzden gâibe kılınmaz.",
+      "ar": "يشترط حضوره كله أو أكثره، فلا تصح على غائب."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 52,
+       "quote": "ولا يصلى على قبر إلا أن يدفن بغيرها ولا غائب ولا تكرر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not over a grave unless buried without it, not over one absent, and not repeated.",
+      "tr": "Namazsız gömülmedikçe kabre kılınmaz, gâibe kılınmaz, tekrarlanmaz.",
+      "ar": "لا يصلى على غائب ولا تكرر."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "ويصلى على الغائب عن البلد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One prays over one absent from the town.",
+      "tr": "Şehirde olmayana namaz kılınır.",
+      "ar": "يصلى على الغائب عن البلد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 34,
+       "quote": "وإن كان الميت غائبا عن البلد صلى عليه بالنية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the dead is away from the town, one prays over him by intention.",
+      "tr": "Ölü şehir dışında ise niyetle namazı kılınır.",
+      "ar": "إن كان غائبًا عن البلد صلى عليه بالنية."
+     }
+    }
+   }
+  }
+ ]
+}

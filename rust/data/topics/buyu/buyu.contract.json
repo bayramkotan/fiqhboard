@@ -1,0 +1,243 @@
+{
+ "id": "buyu.contract",
+ "path": {
+  "en": [
+   "Sales",
+   "The contract of sale"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Satış akdi"
+  ],
+  "ar": [
+   "البيوع",
+   "عقد البيع"
+  ]
+ },
+ "title": {
+  "en": "When a sale binds, and selling what the buyer has not seen",
+  "tr": "Satış ne zaman bağlar ve alıcının görmediği malın satışı",
+  "ar": "متى يلزم البيع، وبيع الغائب"
+ },
+ "lead": {
+  "en": "All four make a sale by offer and acceptance. They differ on whether the two may still withdraw while they have not parted, and on selling a thing the buyer has not seen.",
+  "tr": "Dördü de satışı icap ve kabulle kurar. Taraflar ayrılmadıkça hâlâ vazgeçebilir mi ve alıcının görmediği bir şey satılabilir mi konularında ayrılırlar.",
+  "ar": "يتفق الأربعة على انعقاد البيع بالإيجاب والقبول، ويختلفون في خيار المجلس، وفي بيع ما لم يره المشتري."
+ },
+ "questions": [
+  {
+   "id": "majlis",
+   "text": {
+    "en": "After offer and acceptance, may either party withdraw until they part (khiyār al-majlis)?",
+    "tr": "İcap ve kabulden sonra taraflar ayrılana dek vazgeçebilir mi (meclis muhayyerliği)?",
+    "ar": "هل يثبت خيار المجلس؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the sale binds at once",
+      "tr": "hayır; satış hemen bağlar",
+      "ar": "لا، يلزم البيع بالعقد"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:29"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 78,
+       "quote": "وإذا حصل الإيجاب والقبول لزم البيع ولا خيار لواحد منهما إلا من عيب أو عدم رؤية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Once offer and acceptance are made the sale binds; no option except for a defect or not having seen it.",
+      "tr": "İcap ve kabul olunca satış bağlar; kusur ya da görmeme dışında muhayyerlik yoktur.",
+      "ar": "إذا حصل الإيجاب والقبول لزم البيع ولا خيار إلا من عيب أو عدم رؤية."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 152,
+       "quote": "شرط الخيار إنما الخيار بشرط كشهر في دار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An option exists only by stipulation, such as a month for a house.",
+      "tr": "Muhayyerlik ancak şartla olur; ev için bir ay gibi.",
+      "ar": "إنما الخيار بشرط."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 99,
+       "quote": "باب الخيار يثبت خيار المجلس في أنواع البيع كالصرف والطعام بطعام والسلم والتولية والتشريك وصلح المعاوضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The option of the session holds in every kind of sale.",
+      "tr": "Meclis muhayyerliği her tür satışta sabittir.",
+      "ar": "يثبت خيار المجلس في أنواع البيع."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 55,
+       "quote": "باب الخيار البيعان بالخيار ما لم يتفرقا بأبدانهما فإن تفرقا ولم يترك أحدهما البيع فقد وجب البيع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The two have the option until they part bodily; when they part without either leaving the sale, it binds.",
+      "tr": "Taraflar bedenen ayrılana dek muhayyerdir; biri satışı bozmadan ayrılırlarsa satış bağlar.",
+      "ar": "البيعان بالخيار ما لم يتفرقا بأبدانهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "unseen",
+   "text": {
+    "en": "May one sell a thing the buyer has not seen?",
+    "tr": "Alıcının görmediği bir şey satılabilir mi?",
+    "ar": "هل يصح بيع الغائب الذي لم يره المشتري؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, with the option to cancel on seeing it",
+      "tr": "evet, görünce cayma hakkıyla",
+      "ar": "نعم، وله خيار الرؤية"
+     }
+    },
+    {
+     "id": "described",
+     "label": {
+      "en": "only if described or seen before",
+      "tr": "ancak vasfedilmiş ya da önceden görülmüşse",
+      "ar": "إن وصف أو تقدمت رؤيته"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 81,
+       "quote": "ومن اشتر شيئا لم يره فالبيع جائز وله الخيار إذا رآه: إن شاء أخذه وإن شاء دره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Valid, with the option when he sees it.",
+      "tr": "Geçerlidir; görünce muhayyerdir.",
+      "ar": "البيع جائز وله الخيار إذا رآه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 145,
+       "quote": "وغائب ولو بلا وصف على خياره بالرؤية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A thing absent, even undescribed, may be sold with the option on seeing it.",
+      "tr": "Vasfedilmemiş bile olsa gaip mal, görünce muhayyerlik şartıyla satılabilir.",
+      "ar": "الغائب ولو بلا وصف على خياره بالرؤية."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 95,
+       "quote": "والأظهر أنه لا يصح بيع الغائب والثاني يصح ويثبت الخيار عند الربية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid in the more evident view; the other view allows it with an option on seeing.",
+      "tr": "Daha zahir görüşe göre geçerli değildir; diğer görüş görünce muhayyerlikle caiz görür.",
+      "ar": "الأظهر أنه لا يصح بيع الغائب."
+     }
+    },
+    "hanbali": {
+     "answer": "described",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 53,
+       "quote": "أو مجهول كالحمل والغائب الذي لم يوصف ولم تتقدم رؤيته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not the absent thing that was neither described nor seen before.",
+      "tr": "Ne vasfedilmiş ne de önceden görülmüş gaip mal satılamaz.",
+      "ar": "لا يصح بيع الغائب الذي لم يوصف ولم تتقدم رؤيته."
+     }
+    }
+   }
+  }
+ ]
+}

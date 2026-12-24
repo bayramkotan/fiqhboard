@@ -1,0 +1,132 @@
+{
+ "id": "salat.imama",
+ "path": {
+  "en": [
+   "Prayer",
+   "Who may lead"
+  ],
+  "tr": [
+   "Namaz",
+   "İmamet"
+  ],
+  "ar": [
+   "الصلاة",
+   "الإمامة"
+  ]
+ },
+ "title": {
+  "en": "May a boy lead adults in an obligatory prayer?",
+  "tr": "Çocuk yetişkinlere farz namazda imam olabilir mi?",
+  "ar": "هل تصح إمامة الصبي للبالغين في الفرض؟"
+ },
+ "lead": {
+  "en": "All four let the one who knows most of the Qurʾān and the Sunna lead. They differ on a discerning boy leading adult men in an obligatory prayer.",
+  "tr": "Dördü de Kur'ân ve sünneti en iyi bileni imam yapar. Mümeyyiz bir çocuğun yetişkin erkeklere farz namazda imamlığında ayrılırlar.",
+  "ar": "يقدم الأربعة الأقرأ والأعلم بالسنة، ويختلفون في إمامة الصبي المميز للبالغين في الفرض."
+ },
+ "questions": [
+  {
+   "id": "boy",
+   "text": {
+    "en": "May a discerning boy lead adult men in an obligatory prayer?",
+    "tr": "Mümeyyiz bir çocuk yetişkin erkeklere farz namazda imamlık yapabilir mi?",
+    "ar": "هل تصح إمامة الصبي المميز للبالغ في الفرض؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "ولا يجوز للرجال أن يقتدوا بامرأة أو صبي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Men may not follow a woman or a boy.",
+      "tr": "Erkekler kadına ya da çocuğa uyamaz.",
+      "ar": "لا يجوز للرجال أن يقتدوا بامرأة أو صبي."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 40,
+       "quote": "وبطلت باقتداء بمن بان كافرا أو امرأة أو خنثى مشكلا أو مجنونا أو فاسقا بجارحة أو مأموما أو محدثا إن تعمد أو علم مؤتمه وبعاجز عن ركن أو علم إلا كالقاعد بمثله فجائز أو بأمي إن وجد قارىء أو قارىء بكقراءة ابن مسعود أو عبد في جمعة أو صبي في فرض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prayer is void behind a boy in an obligatory prayer.",
+      "tr": "Farz namazda çocuğa uyan kişinin namazı bâtıldır.",
+      "ar": "بطلت باقتداء بصبي في فرض."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 39,
+       "quote": "وللكامل بالصبي والعبد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Following a boy or a slave is valid for one who is complete.",
+      "tr": "Kâmil kişinin çocuğa ya da köleye uyması geçerlidir.",
+      "ar": "تصح قدوة الكامل بالصبي والعبد."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 479,
+       "quote": "(ولا) تصح (إمامة مميز لبالغ في فرض) نص عليه رواه الأثرم عن ابن مسعود وابن عباس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid in an obligatory prayer, as Aḥmad stated, reported from Ibn Masʿūd and Ibn ʿAbbās.",
+      "tr": "Farzda geçerli değildir; Ahmed'in nassı, İbn Mes'ûd ve İbn Abbâs'tan rivayet edilir.",
+      "ar": "لا تصح إمامة مميز لبالغ في فرض، نص عليه."
+     }
+    }
+   }
+  }
+ ]
+}

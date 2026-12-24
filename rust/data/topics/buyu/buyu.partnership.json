@@ -1,0 +1,133 @@
+{
+ "id": "buyu.partnership",
+ "path": {
+  "en": [
+   "Sales",
+   "Partnership"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Şirket (ortaklık)"
+  ],
+  "ar": [
+   "البيوع",
+   "الشركة"
+  ]
+ },
+ "title": {
+  "en": "Partnership in labour: two craftsmen sharing what they earn",
+  "tr": "Emek ortaklığı: iki zanaatkârın kazancı paylaşması",
+  "ar": "شركة الأبدان: اشتراك الصانعين فيما يكسبان"
+ },
+ "lead": {
+  "en": "All four allow partners to pool money and share the profit. They differ on a partnership with no capital, where two workers share whatever their labour earns.",
+  "tr": "Dördü de ortakların sermaye birleştirip kârı paylaşmasına izin verir. Sermayesiz, iki çalışanın emekleriyle kazandıklarını paylaştığı ortaklıkta ayrılırlar.",
+  "ar": "يجيز الأربعة الشركة بالمال، ويختلفون في شركة الأبدان التي لا مال فيها."
+ },
+ "questions": [
+  {
+   "id": "labour",
+   "text": {
+    "en": "Is a partnership in labour (sharikat al-abdān) valid?",
+    "tr": "Emek ortaklığı (şirket-i ebdân) geçerli midir?",
+    "ar": "هل تصح شركة الأبدان؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 111,
+       "quote": "وأما شركة الصنائع فالخياطان والصباغان يشتركان على أن يتقبلا الأعمال ويكون اكسب بينهما فيجوز ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two tailors or dyers who take on work together and share the earnings: allowed.",
+      "tr": "İş alıp kazancı paylaşan iki terzi ya da boyacı: caizdir.",
+      "ar": "الخياطان والصباغان يشتركان على أن يتقبلا الأعمال فيجوز."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 179,
+       "quote": "وجازت بالعمل إن اتحد أو تلازم وتساويا فيه أو تقاربا وحصل التعاون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed if the work is one craft or linked, they contribute about equally, and they help each other.",
+      "tr": "İş aynı ya da birbirine bağlıysa, katkıları eşit ya da yakınsa ve yardımlaşıyorlarsa caizdir.",
+      "ar": "جازت بالعمل إن اتحد أو تلازم وتساويا فيه أو تقاربا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 132,
+       "quote": "كتاب الشركة هي أنواع: شركة الأبدان كشركة الحمالين وسائر المحترفة ليكون بينهما كسبهما متساويا أو متفاوتا مع اتفاق الصنعة أو اختلافها وشركة المفاوضة ليكون بينهما كسبهما وعليهما ما يعرض من غرم وشركة الوجوه بأن يشترك الوجيهان ليبتاع كل واحد منهما بمؤجل لهما فإذا باعا كان الفاضل عن الأثمان بينهما وهذه الأنواع باطلة وشركة العنان صحيحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Void, like the unlimited and the credit partnerships; only the partnership of capital ('inān) is valid.",
+      "tr": "Mufâvaza ve vücûh şirketleri gibi bâtıldır; yalnız inân şirketi geçerlidir.",
+      "ar": "هذه الأنواع باطلة وشركة العنان صحيحة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 59,
+       "quote": "وشركة الأبدان: وهي أن يشتركا فيما يكسبان بأبدانهما من المباح إما بصناعة أو احتشاش أو اصطياد ونحوه لما روي عن عبد الله بن مسعود رضي الله عنه قال اشتركت أنا وسعد وعمار يوم بدر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One of the valid kinds, citing Ibn Masʿūd's partnership with Saʿd and ʿAmmār on the day of Badr.",
+      "tr": "Geçerli türlerdendir; İbn Mes'ûd'un Bedir günü Sa'd ve Ammâr ile ortaklığına dayanır.",
+      "ar": "شركة الأبدان صحيحة لحديث ابن مسعود يوم بدر."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "salat.abandon",
+ "path": {
+  "en": [
+   "Prayer",
+   "Abandoning the prayer"
+  ],
+  "tr": [
+   "Namaz",
+   "Namazı terk"
+  ],
+  "ar": [
+   "الصلاة",
+   "تارك الصلاة"
+  ]
+ },
+ "title": {
+  "en": "One who leaves the prayer out of laziness",
+  "tr": "Namazı tembellikle terk eden",
+  "ar": "تارك الصلاة كسلًا"
+ },
+ "lead": {
+  "en": "All four hold that whoever denies the prayer is obligatory has left Islam. For one who believes in it but leaves it from laziness, the Hanafis imprison him; the other three, after asking him to repent, put him to death.",
+  "tr": "Dördü de namazın farziyetini inkâr edenin İslâm'dan çıktığını kabul eder. Ona inanıp tembellikle terk edeni Hanefîler hapseder; diğer üçü tövbeye çağırdıktan sonra öldürür.",
+  "ar": "يتفق الأربعة على كفر جاحد وجوبها، ويختلفون في تاركها كسلًا: فيحبسه الحنفية، ويقتله الثلاثة بعد الاستتابة."
+ },
+ "questions": [
+  {
+   "id": "lazy",
+   "text": {
+    "en": "What is done with one who leaves the prayer out of laziness, not denial?",
+    "tr": "Namazı inkârdan değil tembellikten terk edene ne yapılır?",
+    "ar": "ما حكم تارك الصلاة كسلًا لا جحودًا؟"
+   },
+   "answers": [
+    {
+     "id": "prison",
+     "label": {
+      "en": "imprisoned until he prays",
+      "tr": "namaz kılana dek hapsedilir",
+      "ar": "يحبس حتى يصلي"
+     }
+    },
+    {
+     "id": "killed",
+     "label": {
+      "en": "asked to repent, and put to death if he refuses",
+      "tr": "tövbeye çağrılır, kabul etmezse öldürülür",
+      "ar": "يستتاب فإن تاب وإلا قتل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:5"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "prison",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 352,
+       "quote": "وتاركها عمدا مجانة) أي تكاسلا فاسق (يحبس حتى يصلي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sinner, imprisoned until he prays.",
+      "tr": "Fâsıktır; namaz kılana dek hapsedilir.",
+      "ar": "فاسق يحبس حتى يصلي."
+     }
+    },
+    "maliki": {
+     "answer": "killed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 28,
+       "quote": "ومن ترك فرضا أخر لبقاء ركعة بسجدتيها من الضروري وقتل بالسيف حدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Delayed until one unit of the necessary time remains, then killed by the sword as a fixed punishment.",
+      "tr": "Zarurî vaktin bir rekâtlık kısmı kalana dek beklenir, sonra had olarak kılıçla öldürülür.",
+      "ar": "يؤخر لبقاء ركعة من الضروري ثم يقتل بالسيف حدًا."
+     }
+    },
+    "shafii": {
+     "answer": "killed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 55,
+       "quote": "باب إن ترك الصلاة جاحدا وجوبها كفر أو كسلا قتل حدا والصحيح قتله بصلاة فقط بشرط إخراجها عن وقت الضرورة ويستتاب ثم يضرب عنقه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Killed as a fixed punishment, after being asked to repent, once one prayer has gone past its necessary time.",
+      "tr": "Bir namaz zarurî vaktinden çıkınca tövbeye çağrılır, sonra had olarak öldürülür.",
+      "ar": "يقتل حدًا بعد الاستتابة."
+     }
+    },
+    "hanbali": {
+     "answer": "killed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 21,
+       "quote": "فإن تركها تهاونا بها استتيب ثلاثا فإن تاب وإلا قتل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Asked three times to repent; if he does not, he is killed.",
+      "tr": "Üç kez tövbeye çağrılır; tövbe etmezse öldürülür.",
+      "ar": "يستتاب ثلاثًا فإن تاب وإلا قتل."
+     }
+    }
+   }
+  }
+ ]
+}

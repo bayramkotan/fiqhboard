@@ -1,0 +1,237 @@
+{
+ "id": "talaq.words",
+ "path": {
+  "en": [
+   "Divorce",
+   "Coercion and the oath of abstinence"
+  ],
+  "tr": [
+   "Talâk",
+   "İkrah ve îlâ"
+  ],
+  "ar": [
+   "الطلاق",
+   "طلاق المكره والإيلاء"
+  ]
+ },
+ "title": {
+  "en": "Divorce under coercion, and the oath to abstain from one's wife (īlāʾ)",
+  "tr": "Zorla boşama ve eşine yaklaşmama yemini (îlâ)",
+  "ar": "طلاق المكره، والإيلاء"
+ },
+ "lead": {
+  "en": "All four hold that a sane adult husband's divorce takes effect. They differ on a divorce forced out of him, and on what happens when four months pass after he swore off his wife.",
+  "tr": "Dördü de akıllı, ergin kocanın boşamasının geçerli olduğunu kabul eder. Zorla yaptırılan boşamada ve eşine yaklaşmama yemininden sonra dört ay geçince ne olacağında ayrılırlar.",
+  "ar": "يقع طلاق الزوج المكلف عند الأربعة، ويختلفون في طلاق المكره، وفيما يكون بمضي أربعة أشهر من الإيلاء."
+ },
+ "questions": [
+  {
+   "id": "coerced",
+   "text": {
+    "en": "Does a divorce made under coercion take effect?",
+    "tr": "Zorla yaptırılan boşama geçerli olur mu?",
+    "ar": "هل يقع طلاق المكره؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:16:106"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 156,
+       "quote": "وطلاق المكره والسكران واقع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The divorce of one coerced, and of one drunk, takes effect.",
+      "tr": "Zorlananın ve sarhoşun boşaması geçerlidir.",
+      "ar": "طلاق المكره والسكران واقع."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 114,
+       "quote": "ولزم ولو هزل لا إن سبق لسانه في الفتوى أو لقن بلا فهم أو هذى لمرض أو قال لمن اسمها طالق: يا طالق وقبل منه في طارق: التفات لسانه أو قال: يا حفصة فأجابته عمرة فطلقها فالمدعوة وطلقتا مع البينة أو أكره ولو بكتقويم جزء العبد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It binds even in jest, but not if the tongue slipped — or if he was coerced.",
+      "tr": "Şakayla bile bağlar; ama dil sürçmüşse — ya da zorlanmışsa — bağlamaz.",
+      "ar": "لزم ولو هزل لا إن سبق لسانه أو أكره."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 232,
+       "quote": "ولا يقع طلاق مكره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The divorce of one coerced does not take effect.",
+      "tr": "Zorlananın boşaması geçerli olmaz.",
+      "ar": "لا يقع طلاق مكره."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 103,
+       "quote": "ولا يصح الطلاق إلا من زوج مكلف مختار ولا يصح طلاق المكره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only from a husband who is adult, sane and acting by choice; not from one coerced.",
+      "tr": "Ancak ergin, akıllı ve kendi isteğiyle davranan kocadan geçerlidir; zorlanandan değil.",
+      "ar": "لا يصح إلا من زوج مكلف مختار، ولا يصح طلاق المكره."
+     }
+    }
+   }
+  },
+  {
+   "id": "ila",
+   "text": {
+    "en": "When four months pass after a husband swore off his wife, is she divorced by that alone?",
+    "tr": "Koca eşine yaklaşmamaya yemin ettikten sonra dört ay geçince kadın bununla kendiliğinden boş olur mu?",
+    "ar": "إذا مضت أربعة أشهر من الإيلاء أتبين بمضيها؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, by one irrevocable divorce",
+      "tr": "evet, bir bâin talâkla",
+      "ar": "نعم بتطليقة بائنة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he must return to her or divorce",
+      "tr": "hayır; ya döner ya boşar",
+      "ar": "لا، يوقف فإما أن يفيء وإما أن يطلق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:226"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 161,
+       "quote": "وإن لم يقربها حتى مضت أربعة أشهر بانت منه بتطليقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he does not approach her until four months pass, she is separated from him by one divorce.",
+      "tr": "Dört ay geçene dek ona yaklaşmazsa, bir talâkla ondan ayrılır.",
+      "ar": "إن لم يقربها حتى مضت أربعة أشهر بانت منه بتطليقة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 124,
+       "quote": "وصدق إن ادعاه وإلا أمر بالطلاق وإلا طلق عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he does not return to her, he is ordered to divorce, and failing that the divorce is pronounced against him.",
+      "tr": "Dönmezse boşaması emredilir; boşamazsa onun adına boşanma hükmedilir.",
+      "ar": "إلا أمر بالطلاق وإلا طلق عليه."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 244,
+       "quote": "فإن وطىء في المدة وإلا فلها مطالبة بأن يفيء أو يطلق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he has not had relations within the period, she may demand that he return to her or divorce.",
+      "tr": "Süre içinde ilişki kurmamışsa, kadın dönmesini ya da boşamasını isteyebilir.",
+      "ar": "لها مطالبته بأن يفيء أو يطلق."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 99,
+       "quote": "وإن أقر بذلك أمر بالفيئة عند طلبها وهي الجماع فإن فاء فإن الله غفور رحيم فإن لم يف أمر بالطلاق فإن طلق وإلا طلق الحاكم عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is ordered to return to her; if he will not, to divorce; if he will not, the judge divorces for him.",
+      "tr": "Dönmesi emredilir; dönmezse boşaması; boşamazsa hâkim onun adına boşar.",
+      "ar": "أمر بالفيئة فإن لم يف أمر بالطلاق وإلا طلق الحاكم عليه."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "qada",
+ "path": {
+  "en": [
+   "Judgement",
+   "Witnesses and oaths"
+  ],
+  "tr": [
+   "Kazâ",
+   "Şahitler ve yeminler"
+  ],
+  "ar": [
+   "القضاء",
+   "الشهادات والأيمان"
+  ]
+ },
+ "title": {
+  "en": "Judging with one witness and the claimant's oath",
+  "tr": "Bir şahit ve davacının yeminiyle hüküm",
+  "ar": "القضاء بالشاهد واليمين"
+ },
+ "lead": {
+  "en": "All four judge property claims by two men, or a man and two women. They differ on whether one witness with the claimant's oath is enough.",
+  "tr": "Dördü de mal davalarında iki erkek ya da bir erkek ve iki kadın şahitle hüküm verir. Bir şahit ve davacının yemininin yeterli olup olmadığında ayrılırlar.",
+  "ar": "يقضي الأربعة في الأموال برجلين أو رجل وامرأتين، ويختلفون في القضاء بشاهد ويمين."
+ },
+ "questions": [
+  {
+   "id": "witness_oath",
+   "text": {
+    "en": "May a judge decide a property claim on one witness and the claimant's oath?",
+    "tr": "Hâkim mal davasında bir şahit ve davacının yeminiyle hüküm verebilir mi?",
+    "ar": "هل يقضى في الأموال بشاهد ويمين؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:282"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 472,
+       "quote": "بخلاف ما إذا كان مخالفا للكتاب كحل متروك التسمية عمدا أو السنة المشهورة كالاكتفاء بشاهد ويمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ibn ʿĀbidīn counts being content with one witness and an oath among rulings that go against the well-known Sunna, so such a judgment is not carried out.",
+      "tr": "İbn Âbidîn bir şahit ve yeminle yetinmeyi meşhur sünnete aykırı hükümler arasında sayar; bu yüzden böyle bir hüküm uygulanmaz.",
+      "ar": "الاكتفاء بشاهد ويمين مخالف للسنة المشهورة فلا ينفذ."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 224,
+       "quote": "ولما ليس بمال ولا آيل له: كعتق ورجعة وكتابة: عدلان وإلا فعدل وامرأتان أو أحدهما بيمين: كأجل وخيار وشفعة وإجارة وجرح خطأ أو مال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For property and what leads to it: two just men, or one just man and two women, or either with an oath.",
+      "tr": "Mal ve mala varan şeylerde: iki adil erkek, ya da bir adil erkek ve iki kadın, ya da bunlardan biri yeminle.",
+      "ar": "لمال وآيل له عدل وامرأتان أو أحدهما بيمين."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 347,
+       "quote": "وما لا يثبت برجل وامرأتين لا يثبت برجل ويمين وما ثبت بهم ثبت برجل ويمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whatever a man and two women prove, a man and an oath prove.",
+      "tr": "Bir erkek ve iki kadının ispat ettiğini, bir erkek ve yemin de ispat eder.",
+      "ar": "ما ثبت برجل وامرأتين ثبت برجل ويمين."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 153,
+       "quote": "ويجوز القضاء في الأموال وأسبابها بشاهد ويمين لأن النبي صلى الله عليه وسلم قضى بشاهد ويمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed in property and its causes, because the Prophet ﷺ judged by a witness and an oath.",
+      "tr": "Mal ve sebeplerinde caizdir; çünkü Peygamber ﷺ bir şahit ve yeminle hüküm vermiştir.",
+      "ar": "يجوز في الأموال وأسبابها لأن النبي ﷺ قضى بشاهد ويمين."
+     }
+    }
+   }
+  }
+ ]
+}

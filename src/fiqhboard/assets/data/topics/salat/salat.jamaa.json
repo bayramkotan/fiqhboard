@@ -1,0 +1,254 @@
+{
+ "id": "salat.jamaa",
+ "path": {
+  "en": [
+   "Prayer",
+   "Congregation and Friday"
+  ],
+  "tr": [
+   "Namaz",
+   "Cemaat ve cuma"
+  ],
+  "ar": [
+   "الصلاة",
+   "الجماعة والجمعة"
+  ]
+ },
+ "title": {
+  "en": "Praying in congregation, and how many make the Friday prayer",
+  "tr": "Cemaatle namaz ve cumanın kaç kişiyle kılındığı",
+  "ar": "صلاة الجماعة، والعدد الذي تنعقد به الجمعة"
+ },
+ "lead": {
+  "en": "All four urge congregation and require it for Friday. They differ on how binding congregation is for the five prayers, and on how many must be present for the Friday prayer.",
+  "tr": "Dördü de cemaate teşvik eder ve cumada onu şart koşar. Beş vakitte cemaatin bağlayıcılığında ve cumanın kaç kişiyle kılınacağında ayrılırlar.",
+  "ar": "يحث الأربعة على الجماعة ويشترطونها للجمعة، ويختلفون في حكمها في الخمس، وفي العدد الذي تنعقد به الجمعة."
+ },
+ "questions": [
+  {
+   "id": "congregation",
+   "text": {
+    "en": "How binding is congregation for the five daily prayers?",
+    "tr": "Beş vakitte cemaatin hükmü nedir?",
+    "ar": "ما حكم الجماعة في الصلوات الخمس؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "an emphatic sunna",
+      "tr": "müekked sünnet",
+      "ar": "سنة مؤكدة"
+     }
+    },
+    {
+     "id": "kifaya",
+     "label": {
+      "en": "a communal obligation",
+      "tr": "farz-ı kifaye",
+      "ar": "فرض كفاية"
+     }
+    },
+    {
+     "id": "ayn",
+     "label": {
+      "en": "an individual obligation",
+      "tr": "farz-ı ayn",
+      "ar": "واجبة وجوب عين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:43"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "والجماعة: سنة مؤكدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An emphatic sunna.",
+      "tr": "Müekked sünnettir.",
+      "ar": "سنة مؤكدة."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 40,
+       "quote": "الجماعة بفرض غير جمعة سنة ولا تتفاضل وإنما يحصل فضلها بركعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sunna for obligatory prayers other than Friday; its merit is gained with one unit.",
+      "tr": "Cuma dışındaki farzlarda sünnettir; fazileti bir rekâtla kazanılır.",
+      "ar": "الجماعة بفرض غير جمعة سنة."
+     }
+    },
+    "shafii": {
+     "answer": "kifaya",
+     "term": "fard",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 38,
+       "quote": "كتاب صلاة الجماعة هي في الفرائض غير الجمعة سنة مؤكدة وقيل: فرض كفاية للرجال فتجب بحيث يظهر الشعار في القرية فإن امتنعوا كلهم قوتلوا ولا يتأكد الندب للنساء تأكده للرجال في الأصح. قلت: الأصح المنصوص أنها فرض كفاية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "al-Rāfiʿī's text calls it an emphatic sunna; al-Nawawī corrects it: the sound view, stated by al-Shāfiʿī, is a communal obligation.",
+      "tr": "Râfiî'nin metni müekked sünnet der; Nevevî düzeltir: Şâfiî'nin nassı olan sahih görüş farz-ı kifayedir.",
+      "ar": "الأصح المنصوص أنها فرض كفاية."
+     }
+    },
+    "hanbali": {
+     "answer": "ayn",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 454,
+       "quote": "(وهي) أي الجماعة (واجبة وجوب عين) لقوله تعالى {وإذا كنت فيهم فأقمت لهم الصلاة فلتقم طائفة منهم معك} [النساء: 102] فأمر بالجماعة حال الخوف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An individual obligation: the Kashshāf argues that it was commanded even in fear, so all the more in safety.",
+      "tr": "Farz-ı ayndır: Keşşâf, korku hâlinde bile emredildiğine, güvende evleviyetle emredildiğine dayanır.",
+      "ar": "واجبة وجوب عين، أمر بها حال الخوف ففي غيره أولى."
+     }
+    }
+   }
+  },
+  {
+   "id": "friday_number",
+   "text": {
+    "en": "How many must be present for the Friday prayer?",
+    "tr": "Cuma namazı en az kaç kişiyle kılınır?",
+    "ar": "بكم تنعقد الجمعة؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three besides the imam",
+      "tr": "imamdan başka üç",
+      "ar": "ثلاثة سوى الإمام"
+     }
+    },
+    {
+     "id": "twelve",
+     "label": {
+      "en": "twelve, besides the imam",
+      "tr": "imamdan başka on iki",
+      "ar": "اثنا عشر"
+     }
+    },
+    {
+     "id": "forty",
+     "label": {
+      "en": "forty",
+      "tr": "kırk",
+      "ar": "أربعون"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:62:9"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 39,
+       "quote": "ومن شرائطها: الجماعة وأقلهم عند أبي حنيفة ثلاثة سوى الإمام وقال أبو يوسف ومحمد: اثنان سوى الإمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three besides the imam for Abū Ḥanīfa; two for Abū Yūsuf and Muḥammad.",
+      "tr": "Ebû Hanîfe'ye göre imamdan başka üç; Ebû Yûsuf ve Muhammed'e göre iki.",
+      "ar": "ثلاثة سوى الإمام عند أبي حنيفة، واثنان عندهما."
+     }
+    },
+    "maliki": {
+     "answer": "twelve",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 45,
+       "quote": "وبجماعة تتقرى بهم قرية بلا حد أولا وإلا فتجوز باثنى عشر باقين لسلامها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A community that can make up a village, with no fixed number at first; otherwise twelve who stay until its salām.",
+      "tr": "Başta sayı sınırı olmaksızın köy oluşturabilecek bir topluluk; değilse selâma kadar kalan on iki kişi.",
+      "ar": "جماعة تتقرى بهم قرية، وإلا فاثنا عشر باقين لسلامها."
+     }
+    },
+    "shafii": {
+     "answer": "forty",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 47,
+       "quote": "وأن تقام بأربعين مكلفا حرا ذكرا مستوطنا لا يظعن شتاء ولا صيفا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forty free adult men who live there for good.",
+      "tr": "Orada daimi oturan kırk hür, mükellef erkek.",
+      "ar": "بأربعين مكلفًا حرًا ذكرًا مستوطنًا."
+     }
+    },
+    "hanbali": {
+     "answer": "forty",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "وأن يحضرها من المستوطنين بها أربعون من أهل وجوبها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forty of the residents on whom it is due.",
+      "tr": "Ona yükümlü yerleşiklerden kırk kişi.",
+      "ar": "أربعون من المستوطنين من أهل وجوبها."
+     }
+    }
+   }
+  }
+ ]
+}
