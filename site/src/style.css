@@ -12,9 +12,12 @@
   --measure: 66ch;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --vellum: #10151C; --page: #18202A; --rule: #2A3542; --ink: #E4E9EF; --muted: #8E9BAA;
+  :root:not([data-theme="light"]) { --vellum: #10151C; --page: #18202A; --rule: #2A3542; --ink: #E4E9EF; --muted: #8E9BAA;
           --lapis: #7FAEE0; --night: #0B1522; --gold: #D6B25E; --leaf: #E5C46A; --gilt: #4B3C17; }
 }
+/* the choice made on the start page (light or dark) holds here too */
+:root[data-theme="dark"] { --vellum: #10151C; --page: #18202A; --rule: #2A3542; --ink: #E4E9EF; --muted: #8E9BAA;
+          --lapis: #7FAEE0; --night: #0B1522; --gold: #D6B25E; --leaf: #E5C46A; --gilt: #4B3C17; color-scheme: dark; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -37,6 +40,7 @@ small { color: var(--muted); }
        font-family: var(--sans); }
 .brand { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none;
          font: 700 1.3rem var(--sans); letter-spacing: -0.01em; }
+.wm-ar { font-size: 1.15rem; color: var(--gold); padding-inline-start: .6rem; border-inline-start: 1px solid var(--rule); font-weight: 400; }
 .top nav { display: flex; gap: 1.4rem; margin-inline-start: auto; }
 .top nav a { color: var(--ink); text-decoration: none; font-size: 1rem; }
 .top nav a:hover { color: var(--lapis); text-decoration: underline; }

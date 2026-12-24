@@ -29,6 +29,8 @@ SHOTS = [   # file, theme, interface, content, state, compare pair
     ("matrix-light.png", "light", "en", "en", ("topic", "wudu.obligatory", "niyya"), None),
     ("matrix-dark.png", "dark", "en", "en", ("topic", "wudu.nullifiers", "touch_private"), None),
     ("matrix-prayer.png", "light", "en", "en", ("topic", "salat.recitation", "follower"), None),
+    ("figure-prayer.png", "light", "en", "en", ("topic", "salat.acts", "stillness"), None),
+    ("figure-times.png", "dark", "en", "en", ("topic", "salat.times", "noon_end"), None),
     ("matrix-compare.png", "light", "en", "en", ("topic", "khuff.wiping", "part"), ("maliki", "hanbali")),
     ("matrix-arabic.png", "light", "ar", "ar", ("topic", "wudu.obligatory", "muwalat"), None),
     ("matrix-turkish.png", "paper", "tr", "tr", ("topic", "ghusl.obligatory", "madmada"), None),

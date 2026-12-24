@@ -177,6 +177,9 @@ function applyLang(lang, onChange) {
   document.documentElement.classList.toggle("content-fallback", !DATA_LANGS.includes(lang));
   document.querySelectorAll("[data-i]").forEach((el) => { el.textContent = t(el.dataset.i); });
   document.querySelectorAll("[data-i-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.iPlaceholder); });
+  document.querySelectorAll("[data-i-title]").forEach((el) => { el.title = t(el.dataset.iTitle); el.setAttribute("aria-label", t(el.dataset.iTitle)); });
+  document.querySelectorAll(".lang-current").forEach((el) => { el.textContent = LANG_NAMES[lang]; el.lang = lang; });
+  document.querySelectorAll(".lang-switch button").forEach((b) => { b.setAttribute("aria-current", String(b.dataset.lang === lang)); });
   document.querySelectorAll("select.lang").forEach((s) => { s.value = lang; s.setAttribute("aria-label", t("lang_label")); });
   document.querySelectorAll(".content-note").forEach((n) => { n.hidden = DATA_LANGS.includes(lang); });
   if (onChange) onChange();
@@ -190,6 +193,15 @@ function wireLang(onChange) {
       return o;
     }));
     s.addEventListener("change", () => applyLang(s.value, onChange));
+  });
+  // the start page's menu: every language by its own name, as on isnady.net
+  document.querySelectorAll(".lang-switch").forEach((nav) => {
+    nav.replaceChildren(...LANGS.map((code) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.dataset.lang = code; b.lang = code; b.dir = RTL.includes(code) ? "rtl" : "ltr"; b.textContent = LANG_NAMES[code];
+      b.addEventListener("click", () => { applyLang(code, onChange); const d = nav.closest("details"); if (d) d.open = false; });
+      return b;
+    }));
   });
   applyLang(LANG, onChange);
 }
@@ -224,7 +236,11 @@ const ANSWER = { light: [["#1D6B4F", "#E1F1EA"], ["#9A3B2E", "#F6E3DF"], ["#8A65
 const SCALE = { light: [["#2F6299", "#E8EFF8"], ["#1D4777", "#D2DFEE"], ["#FFFFFF", "#1D4777"], ["#FFFFFF", "#0E2742"]],
                 dark: [["#A9CBEF", "#1B2939"], ["#D6E6F7", "#2A4566"], ["#0D1A29", "#7FAEE0"], ["#0D1A29", "#B8D4F2"]] };
 
-function isDark() { return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches; }
+function isDark() {
+  const chosen = document.documentElement.dataset.theme;
+  if (chosen) return chosen === "dark";
+  return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+}
 
 /** The colour of each answer: by how many schools give it (the largest group first), as the window does. */
 function answerColours(q) {

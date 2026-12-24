@@ -25,7 +25,7 @@ from fiqhboard.core import compare  # noqa: E402
 from fiqhboard.core.data import DATA_DIR, SCHOOL_IDS, cite, load  # noqa: E402
 
 SHOTS = ["matrix-light.png", "matrix-arabic.png", "matrix-dark.png", "diagram.png", "schools.png", "glossary.png",
-         "search.png", "usul-turkish.png"]
+         "search.png", "usul-turkish.png", "figure-prayer.png", "figure-times.png", "scholars.png", "sources.png"]
 
 
 def export(data) -> dict:
@@ -56,6 +56,7 @@ def export(data) -> dict:
         "glossary": list(data.glossary.values()),
         "own": data.school_terms,
         "usul": data.usul,
+        "figures": list(data.figures),
         "topics": [{
             "id": t.id, "path": t.path, "title": t.title, "lead": t.lead,
             "questions": [{

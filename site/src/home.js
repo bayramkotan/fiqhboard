@@ -61,10 +61,76 @@ function drawWorks() {
     column(t("comparative"), works.filter((w) => !w.school)));
 }
 
+/** The figures under the hero, counted from the data. */
+function drawFigures() {
+  let questions = 0, positions = 0, quoted = 0;
+  for (const tp of DATA.topics) for (const q of tp.questions) {
+    questions += 1;
+    for (const p of Object.values(q.positions)) { positions += 1; if (p.q && p.q.length) quoted += 1; }
+  }
+  const put = (cls, n) => document.querySelectorAll(cls).forEach((e) => { e.textContent = num(n); });
+  put(".n-topics", DATA.topics.length); put(".n-questions", questions); put(".n-positions", quoted || positions);
+  put(".n-langs", LANGS.length);
+}
+
+/** One question's four passages: each school's book, its volume and page, and its own words. */
+const PASSAGE = ["salat.acts", "stillness"];
+function drawPassages() {
+  const tp = DATA.topics.find((x) => x.id === PASSAGE[0]);
+  const q = tp && tp.questions.find((x) => x.id === PASSAGE[1]);
+  const box = document.querySelector(".passages");
+  if (!q || !box) return;
+  box.replaceChildren(el("p", { class: "q" }, pick(q.text)), ...SCHOOLS.map((s) => {
+    const p = q.positions[s];
+    if (!p) return null;
+    const words = (p.q && p.q[0]) || "";
+    return el("div", { class: "passage" },
+      el("span", { class: "who" }, schoolName(s)),
+      el("p", { class: "words", lang: "ar" }, words.length > 180 ? words.slice(0, 180).replace(/\s+\S*$/, "") + " …" : words),
+      el("span", { class: "cite" }, answerLabel(q, p.a), " · ", p.src || ""));
+  }));
+}
+
+/** The drawings: one plate, the others as small buttons beneath it. */
+let plate = 0;
+function drawPlate() {
+  const figs = DATA.figures || [];
+  const art = document.querySelector(".plate-art");
+  if (!figs.length || !art) { const f = document.querySelector(".plate"); if (f) f.closest(".feature").hidden = true; return; }
+  const f = figs[plate % figs.length];
+  art.innerHTML = f.svg;                       // the validator refuses scripts, handlers and outside links in figures
+  document.querySelector(".plate-cap").textContent = pick(f.caption);
+  document.querySelector(".plate-pick").replaceChildren(...figs.map((g, i) => {
+    const b = el("button", { type: "button", role: "tab", "aria-selected": String(i === plate % figs.length),
+      "aria-label": pick(g.caption).split(":")[0], onclick: () => { plate = i; drawPlate(); } });
+    b.innerHTML = g.svg;
+    return b;
+  }));
+}
+
 function draw() {
   if (!DATA) return;
-  drawDemo(); drawSchools(); drawWorks();
+  drawFigures(); drawDemo(); drawPassages(); drawPlate(); drawSchools(); drawWorks();
 }
+
+// light or dark, remembered; the colours of the answers follow
+document.querySelectorAll(".theme").forEach((b) => b.addEventListener("click", () => {
+  const dark = !isDark();
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  try { localStorage.setItem("fiqhboard.theme", dark ? "dark" : "light"); } catch (e) { /* private window */ }
+  draw();
+}));
+
+// pip · cargo · npm, a tab each
+document.querySelectorAll(".pkg-tabs button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".pkg-tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+  document.querySelectorAll(".pkg[data-pkg]").forEach((x) => { x.hidden = x.dataset.pkg !== b.dataset.pkg; });
+}));
+
+// a click outside the language menu closes it
+document.addEventListener("click", (e) => {
+  document.querySelectorAll(".lang-pick[open]").forEach((d) => { if (!d.contains(e.target)) d.open = false; });
+});
 
 document.querySelectorAll(".copy").forEach((b) => b.addEventListener("click", async () => {
   const code = b.parentElement.querySelector("code").textContent;
@@ -97,12 +163,13 @@ async function latestRelease() {
 async function fillDownloads() {
   const release = await latestRelease();
   if (!release) return;                       // the links keep pointing at the latest release page
-  document.getElementById("latest-version").textContent = release.tag.replace(/^v/, "");
+  document.querySelectorAll(".latest-version").forEach((e) => { e.textContent = release.tag.replace(/^v/, ""); });
   document.querySelectorAll("[data-asset]").forEach((a) => {
     const asset = release.assets.find((x) => x.name.endsWith(a.dataset.asset) && x.name !== "fiqhboard-" + a.dataset.asset)
       || release.assets.find((x) => x.name.endsWith(a.dataset.asset));
     if (!asset) { a.href = release.page; return; }
     a.href = asset.url;
+    if (a.classList.contains("os-btn")) return;   // the hero's buttons keep their words
     a.textContent = asset.name;
     a.append(el("span", { class: "size" }, `  ${num((asset.size / 1048576).toFixed(0))} MB`));
   });
