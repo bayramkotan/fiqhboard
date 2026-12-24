@@ -83,13 +83,11 @@ def main() -> None:
 |---|---|
 | Windows 10/11 (64-bit) | `fiqhboard-{version}-windows-portable.exe` — portable: nothing to install, run it from anywhere. Windows may say the publisher is unknown (the app is not signed): *More info → Run anyway* |
 | Linux (x86-64) | `fiqhboard-{version}-linux-x86_64.AppImage` — portable: `chmod +x` it and run; needs `libxcb-cursor0` on some systems |
-| macOS, Apple silicon | `fiqhboard-{version}-macos-arm64.zip` — unzip, run `fiqhboard.app` |
-| macOS, Intel | `fiqhboard-{version}-macos-x86_64.zip` |
 | Python | `pip install -U fiqhboard` (or `fqb update`) |
 
-All three applications are portable. Put a folder named `fiqhboard-portable` beside the file and fiqhboard keeps its
-settings and saved questions there — fiqhboard on a USB stick. The macOS app is not notarized: the first time, right-click it and choose
-*Open*. `SHA256SUMS.txt` lists the checksum of every file. The same version is on PyPI and npm.
+Both applications are portable. Put a folder named `fiqhboard-portable` beside the file and fiqhboard keeps its
+settings and saved questions there — fiqhboard on a USB stick. On macOS, use `pip install fiqhboard`.
+`SHA256SUMS.txt` lists the checksum of every file. The same version is on PyPI and npm.
 """
         out.write_text(m.group(1).strip() + "\n" + downloads, encoding="utf-8")
         print(f"release notes written to {out}")

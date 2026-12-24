@@ -61,9 +61,8 @@ jobs:
 
   desktop:
     needs: check
-    # GitHub sometimes has no macOS runner to give (v0.0.8 waited 15 minutes for one that never came): a macOS build
-    # that fails or never starts must not hold back PyPI, npm and the other downloads, so it may fail on its own
-    continue-on-error: ${{ startsWith(matrix.os, 'macos') }}
+    # Windows and Linux only: GitHub kept failing to give a macOS runner (v0.0.8 waited 15 minutes for one; v0.0.12's
+    # run ended in "job was not acquired" and an internal server error), so macOS builds are left out
     timeout-minutes: 45
     strategy:
       fail-fast: false
@@ -73,10 +72,6 @@ jobs:
             kind: windows
           - os: ubuntu-22.04          # an older glibc: the AppImage then runs on older and newer Linux alike
             kind: linux
-          - os: macos-15              # Apple silicon
-            kind: macos
-          - os: macos-15-intel        # Intel
-            kind: macos
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
@@ -120,11 +115,11 @@ jobs:
       - name: Gather the files and their checksums
         run: |
           mkdir release
-          find artifacts -type f \( -name '*.exe' -o -name '*.AppImage' -o -name '*-macos-*.zip' -o -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
+          find artifacts -type f \( -name '*.exe' -o -name '*.AppImage' -o -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
           # the same applications under names without the version, so .../releases/latest/download/NAME always
           # gives the newest one (the website and any other link can point there and never change)
           cd release
-          for kind in windows-portable.exe linux-x86_64.AppImage macos-arm64.zip macos-x86_64.zip; do
+          for kind in windows-portable.exe linux-x86_64.AppImage; do
             for f in fiqhboard-*-"$kind"; do [ -e "$f" ] && cp "$f" "fiqhboard-$kind"; done
           done
           sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
