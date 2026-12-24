@@ -127,6 +127,109 @@
      }
     }
    }
+  },
+  {
+   "id": "fard_behind_nafl",
+   "text": {
+    "en": "May someone praying an obligatory prayer follow an imam praying a voluntary one?",
+    "tr": "Farz kılan biri nafile kılan imama uyabilir mi?",
+    "ar": "هل يصح اقتداء المفترض بالمتنفل؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 30,
+       "quote": "ولا يصلي المفترض خلف المتنقل ولا من يصلي فرضا خلف من يصلي فرضا آخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One praying an obligation does not pray behind one praying a voluntary prayer, nor behind one praying a different obligation.",
+      "tr": "Farz kılan, nafile kılanın ardında da başka bir farzı kılanın ardında da namaz kılmaz.",
+      "ar": "لا يصلي المفترض خلف المتنفل ولا خلف من يصلي فرضًا آخر."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 41,
+       "quote": "ومساواة في الصلاة وإن بأداء وقضاء أو بظهرين من يومين إلا نفلا خلف فرض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The follower's prayer must match the imam's — even a current prayer against a make-up — except a voluntary prayer behind an obligatory one.",
+      "tr": "Uyanın namazı imamınkiyle aynı olmalıdır — edâ ile kazâ farkı bile engeldir — farzın ardında nafile hariç.",
+      "ar": "شرط الاقتداء المساواة في الصلاة إلا نفلًا خلف فرض."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 42,
+       "quote": "وتصح قدوة المؤدي بالقاضي والمفترض بالمتنفل وفي الظهر بالعصر وبالعكوس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Valid: one praying on time behind one making up, one praying an obligation behind one praying a voluntary prayer, and ẓuhr behind ʿaṣr and the reverse.",
+      "tr": "Geçerlidir: edâ kılanın kazâ kılana, farz kılanın nafile kılana, öğlenin ikindiye uyması ve tersi.",
+      "ar": "تصح قدوة المفترض بالمتنفل."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 484,
+       "quote": "(ولا) يصح أن يأتم (مفترض بمتنفل) لقوله - صلى الله عليه وسلم - «إنما جعل الإمام ليؤتم به، فلا تختلفوا عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid, citing \"the imam is there to be followed, so do not differ from him\".",
+      "tr": "Geçerli değildir; \"İmam uyulmak için vardır, ona muhalefet etmeyin\" hadisiyle.",
+      "ar": "لا يصح أن يأتم مفترض بمتنفل لحديث: إنما جعل الإمام ليؤتم به."
+     }
+    }
+   }
   }
  ]
 }

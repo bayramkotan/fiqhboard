@@ -1,0 +1,134 @@
+{
+ "id": "salat.makeup",
+ "path": {
+  "en": [
+   "Prayer",
+   "Making up missed prayers"
+  ],
+  "tr": [
+   "Namaz",
+   "Kaza namazı"
+  ],
+  "ar": [
+   "الصلاة",
+   "قضاء الفوائت"
+  ]
+ },
+ "title": {
+  "en": "Must missed prayers be made up in their order?",
+  "tr": "Kaza namazları sırasıyla mı kılınmalıdır?",
+  "ar": "هل يجب الترتيب في قضاء الفوائت؟"
+ },
+ "lead": {
+  "en": "All four oblige making up a missed obligatory prayer. They differ on whether the missed prayers, and the missed and the present prayer, must keep their order.",
+  "tr": "Dördü de kaçırılan farz namazın kazasını vacip görür. Kaza namazlarının ve kaza ile vakit namazının sırasının korunmasının gerekip gerekmediğinde ayrılırlar.",
+  "ar": "يوجب الأربعة قضاء الفائتة، ويختلفون في وجوب الترتيب بين الفوائت وبينها وبين الحاضرة."
+ },
+ "questions": [
+  {
+   "id": "order",
+   "text": {
+    "en": "Must missed prayers be made up in the order in which they fell due?",
+    "tr": "Kaza namazları vacip oldukları sırayla mı kılınmalıdır?",
+    "ar": "هل يجب ترتيب الفوائت في القضاء؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no; keeping the order is a sunna",
+      "tr": "hayır; sırayı korumak sünnettir",
+      "ar": "لا، يسن الترتيب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:20:14"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 31,
+       "quote": "فإن فاتته صلوات رتبها في القضاء كما وجبت في الأصل إلا أن تزيد الفوائت على ست صلوات فيسقط الترتيب فيها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He makes them up in their original order, unless the missed prayers exceed six, when the order falls.",
+      "tr": "Asıl vacip oldukları sırayla kaza eder; kazalar altıyı aşarsa sıra düşer.",
+      "ar": "رتبها في القضاء إلا أن تزيد على ست."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 34,
+       "quote": "وجب قضاء فائتة مطلقا ومع ذكر ترتيب حاضرتين شرطا والفوائت في أنفسها ويسيرها مع حاضرة وإن خرج وقتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Making up is obligatory; when remembered, the order of two present prayers is a condition, and the missed prayers among themselves and a few of them with a present prayer are kept in order.",
+      "tr": "Kaza vaciptir; hatırlanınca iki vakit namazının sırası şarttır, kazalar kendi aralarında ve az sayıdaki kazalar vakit namazıyla sırayla kılınır.",
+      "ar": "وجب ترتيب حاضرتين شرطًا والفوائت في أنفسها ويسيرها مع حاضرة."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 22,
+       "quote": "ويبادر بالفائت ويسن ترتيبه وتقديمه على الحاضرة التي لا يخاف فوتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He hastens to make it up; keeping the order, and putting it before a present prayer not about to be lost, is sunna.",
+      "tr": "Kazaya acele eder; sırayı korumak ve vakti çıkmak üzere olmayan vakit namazından önce kılmak sünnettir.",
+      "ar": "يبادر بالفائت ويسن ترتيبه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": "wajib",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 510,
+       "quote": "(ويجب ترتيبه بنية) كالمجموعتين والفوائت من الصلاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Kashshāf, ordering a delayed stoning, likens it to two prayers joined and to missed prayers, whose order is obligatory.",
+      "tr": "Keşşâf, ertelenen cemreyi sıralarken onu cem edilen iki namaza ve sırası vacip olan kaza namazlarına benzetir.",
+      "ar": "يجب ترتيبه كالمجموعتين والفوائت من الصلاة."
+     }
+    }
+   }
+  }
+ ]
+}

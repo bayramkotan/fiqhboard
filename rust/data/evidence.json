@@ -1314,5 +1314,187 @@
    "en": "If the debtor is in hardship, then a delay until ease.",
    "tr": "Eğer borçlu darlık içindeyse, ona genişlik zamanına kadar mühlet verin."
   }
+ },
+ {
+  "id": "quran:56:79",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Wāqiʿa 56:79",
+   "tr": "Kur'ân, Vâkıa 56:79",
+   "ar": "الواقعة ٥٦: ٧٩"
+  },
+  "ar": "لَا يَمَسُّهُ إِلَّا الْمُطَهَّرُونَ",
+  "text": {
+   "en": "None touch it but the purified.",
+   "tr": "Ona temizlenmiş olanlardan başkası dokunamaz."
+  }
+ },
+ {
+  "id": "quran:20:14",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, Ṭā Hā 20:14",
+   "tr": "Kur'ân, Tâhâ 20:14",
+   "ar": "طه ٢٠: ١٤"
+  },
+  "ar": "وَأَقِمِ الصَّلَاةَ لِذِكْرِي",
+  "text": {
+   "en": "And establish the prayer for My remembrance.",
+   "tr": "Beni anmak için namaz kıl."
+  }
+ },
+ {
+  "id": "quran:84:21",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Inshiqāq 84:21",
+   "tr": "Kur'ân, İnşikâk 84:21",
+   "ar": "الانشقاق ٨٤: ٢١"
+  },
+  "ar": "وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ",
+  "text": {
+   "en": "And when the Qurʾān is recited to them they do not prostrate.",
+   "tr": "Onlara Kur'ân okunduğunda secde etmezler."
+  }
+ },
+ {
+  "id": "quran:22:77",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ḥajj 22:77",
+   "tr": "Kur'ân, Hac 22:77",
+   "ar": "الحج ٢٢: ٧٧"
+  },
+  "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا ارْكَعُوا وَاسْجُدُوا وَاعْبُدُوا رَبَّكُمْ",
+  "text": {
+   "en": "O you who believe, bow, prostrate and worship your Lord.",
+   "tr": "Ey iman edenler! Rükû edin, secde edin ve Rabbinize kulluk edin."
+  }
+ },
+ {
+  "id": "quran:71:10",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, Nūḥ 71:10",
+   "tr": "Kur'ân, Nûh 71:10",
+   "ar": "نوح ٧١: ١٠"
+  },
+  "ar": "فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا يُرْسِلِ السَّمَاءَ عَلَيْكُمْ مِدْرَارًا",
+  "text": {
+   "en": "I said: ask forgiveness of your Lord, He is ever Forgiving; He will send the sky upon you in abundant rain.",
+   "tr": "Dedim ki: Rabbinizden bağışlanma dileyin, çünkü O çok bağışlayandır; size gökten bol bol yağmur indirsin."
+  }
+ },
+ {
+  "id": "quran:4:12",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:12",
+   "tr": "Kur'ân, Nisâ 4:12",
+   "ar": "النساء ٤: ١٢"
+  },
+  "ar": "فَإِنْ كَانُوا أَكْثَرَ مِنْ ذَلِكَ فَهُمْ شُرَكَاءُ فِي الثُّلُثِ",
+  "text": {
+   "en": "If they are more than that, they share in a third.",
+   "tr": "Eğer bundan fazla iseler üçte birde ortaktırlar."
+  }
+ },
+ {
+  "id": "quran:8:41",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Anfāl 8:41",
+   "tr": "Kur'ân, Enfâl 8:41",
+   "ar": "الأنفال ٨: ٤١"
+  },
+  "ar": "وَاعْلَمُوا أَنَّمَا غَنِمْتُمْ مِنْ شَيْءٍ فَأَنَّ لِلَّهِ خُمُسَهُ وَلِلرَّسُولِ",
+  "text": {
+   "en": "Know that of whatever you take as spoils, a fifth is for Allah and the Messenger.",
+   "tr": "Bilin ki ganimet olarak aldığınız şeyin beşte biri Allah'a ve Resûl'e aittir."
+  }
+ },
+ {
+  "id": "quran:7:157",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Aʿrāf 7:157",
+   "tr": "Kur'ân, A'râf 7:157",
+   "ar": "الأعراف ٧: ١٥٧"
+  },
+  "ar": "وَيُحِلُّ لَهُمُ الطَّيِّبَاتِ وَيُحَرِّمُ عَلَيْهِمُ الْخَبَائِثَ",
+  "text": {
+   "en": "He makes lawful for them the good things and forbids them the foul.",
+   "tr": "Onlara temiz şeyleri helâl, pis şeyleri haram kılar."
+  }
+ },
+ {
+  "id": "quran:2:231",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:231",
+   "tr": "Kur'ân, Bakara 2:231",
+   "ar": "البقرة ٢: ٢٣١"
+  },
+  "ar": "وَلَا تُمْسِكُوهُنَّ ضِرَارًا لِتَعْتَدُوا",
+  "text": {
+   "en": "Do not keep them to harm them, transgressing.",
+   "tr": "Haklarına tecavüz etmek için onları zarar vermek üzere tutmayın."
+  }
+ },
+ {
+  "id": "quran:2:234",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:234",
+   "tr": "Kur'ân, Bakara 2:234",
+   "ar": "البقرة ٢: ٢٣٤"
+  },
+  "ar": "وَالَّذِينَ يُتَوَفَّوْنَ مِنْكُمْ وَيَذَرُونَ أَزْوَاجًا يَتَرَبَّصْنَ بِأَنْفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا",
+  "text": {
+   "en": "Those of you who die leaving wives — they shall wait by themselves four months and ten days.",
+   "tr": "Sizden ölüp de geride eşler bırakanların eşleri dört ay on gün kendi kendilerine beklerler."
+  }
+ },
+ {
+  "id": "quran:2:233",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:233",
+   "tr": "Kur'ân, Bakara 2:233",
+   "ar": "البقرة ٢: ٢٣٣"
+  },
+  "ar": "لَا تُضَارَّ وَالِدَةٌ بِوَلَدِهَا وَلَا مَوْلُودٌ لَهُ بِوَلَدِهِ",
+  "text": {
+   "en": "No mother shall be harmed through her child, nor any father through his child.",
+   "tr": "Hiçbir anne çocuğu sebebiyle, hiçbir baba da çocuğu sebebiyle zarara uğratılmasın."
+  }
+ },
+ {
+  "id": "quran:2:229",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:229",
+   "tr": "Kur'ân, Bakara 2:229",
+   "ar": "البقرة ٢: ٢٢٩"
+  },
+  "ar": "فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ اللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا افْتَدَتْ بِهِ",
+  "text": {
+   "en": "If you fear they cannot keep the limits of Allah, there is no blame on either of them for what she gives to free herself.",
+   "tr": "Eğer onların Allah'ın sınırlarını koruyamayacaklarından korkarsanız, kadının kendini kurtarmak için verdiği fidyede ikisine de günah yoktur."
+  }
+ },
+ {
+  "id": "quran:4:128",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:128",
+   "tr": "Kur'ân, Nisâ 4:128",
+   "ar": "النساء ٤: ١٢٨"
+  },
+  "ar": "وَالصُّلْحُ خَيْرٌ",
+  "text": {
+   "en": "And settlement is best.",
+   "tr": "Barış daha hayırlıdır."
+  }
  }
 ]

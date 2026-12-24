@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Retaliation for deliberate killing: is a Muslim killed for a non-Muslim under the state's protection?",
-  "tr": "Kasten öldürmede kısas: Müslüman, zimmî bir gayrimüslimi öldürdüğü için kısasla öldürülür mü?",
-  "ar": "القصاص في القتل العمد: هل يقتل المسلم بالذمي؟"
+  "en": "Retaliation for deliberate killing: is a Muslim killed for a dhimmī, or a father for his child?",
+  "tr": "Kasten öldürmede kısas: zimmî için Müslüman, çocuk için baba öldürülür mü?",
+  "ar": "القصاص في القتل العمد: هل يقتل المسلم بالذمي والوالد بولده؟"
  },
  "lead": {
-  "en": "All four require retaliation for the deliberate killing of one whose blood is protected, and none takes a father's life for his child. They part over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
-  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür ve hiçbiri babayı çocuğu için öldürmez. Dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
-  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، ولا يقتل والد بولده؛ واختلفوا في التكافؤ في الدين: فأوجبه الحنفية بالذمي، ومنعه الثلاثة لحديث لا يقتل مؤمن بكافر."
+  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over a father who kills his child, and over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
+  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür. Çocuğunu öldüren babada ve dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
+  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، واختلفوا في الوالد يقتل ولده، وفي التكافؤ في الدين: فأوجبه الحنفية بالذمي، ومنعه الثلاثة لحديث لا يقتل مؤمن بكافر."
  },
  "questions": [
   {
@@ -125,6 +125,111 @@
       "en": "Citing the Prophet's ﷺ words, \"A believer is not killed for an unbeliever.\"",
       "tr": "Peygamber'in ﷺ \"Mümin kâfir için öldürülmez\" sözüyle.",
       "ar": "لقوله ﷺ: لا يقتل مؤمن بكافر."
+     }
+    }
+   }
+  },
+  {
+   "id": "father",
+   "text": {
+    "en": "Is a father put to death in retaliation for deliberately killing his child?",
+    "tr": "Çocuğunu kasten öldüren babaya kısas uygulanır mı?",
+    "ar": "هل يقتل الوالد بولده قصاصًا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "if_plain_intent",
+     "label": {
+      "en": "only if he plainly meant to take its life",
+      "tr": "yalnız açıkça canını almayı kastettiyse",
+      "ar": "إلا إن قصد إزهاق روحه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:178"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 184,
+       "quote": "ولا يقتل الرجل بابنه ولا بعبده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A man is not killed for his son, nor for his slave.",
+      "tr": "Kişi oğlu için de kölesi için de öldürülmez.",
+      "ar": "لا يقتل الرجل بابنه."
+     }
+    },
+    "maliki": {
+     "answer": "if_plain_intent",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 4,
+       "page": 267,
+       "quote": "وضابطه أن لا يقصد إزهاق روحه فإن قصده كأن يرمي عنقه بالسيف أو يضجعه فيذبحه ونحو ذلك فالقصاص"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The father escapes retaliation only when he did not mean to take its life; if he did — striking its neck with a sword, or laying it down and slaughtering it — retaliation applies.",
+      "tr": "Baba ancak canını almayı kastetmediyse kısastan kurtulur; kastettiyse — kılıçla boynunu vurmak ya da yatırıp boğazlamak gibi — kısas vardır.",
+      "ar": "ضابطه أن لا يقصد إزهاق روحه، فإن قصده كأن يضجعه فيذبحه فالقصاص."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 272,
+       "quote": "ولا بقتل ولد وإن سفل ولا له ويقتل بوالديه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No retaliation for killing a child or grandchild; but a child is killed for its parents.",
+      "tr": "Çocuk ya da torunu öldürmede kısas yoktur; çocuk ise anne babası için öldürülür.",
+      "ar": "لا قصاص بقتل ولد وإن سفل، ويقتل بوالديه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 128,
+       "quote": "الرابع: أن لا يكون أبا للمقتول فلا يقتل والد بولده وإن سفل والأبوان في هذا سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fourth condition: the killer is not the victim's parent — father and mother alike.",
+      "tr": "Dördüncü şart: katil maktulün ebeveyni olmamalı — anne baba bu konuda eşittir.",
+      "ar": "لا يقتل والد بولده وإن سفل، والأبوان في هذا سواء."
      }
     }
    }

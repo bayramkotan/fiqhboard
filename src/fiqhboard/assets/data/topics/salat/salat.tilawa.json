@@ -1,0 +1,237 @@
+{
+ "id": "salat.tilawa",
+ "path": {
+  "en": [
+   "Prayer",
+   "Prostration of recitation"
+  ],
+  "tr": [
+   "Namaz",
+   "Tilâvet secdesi"
+  ],
+  "ar": [
+   "الصلاة",
+   "سجود التلاوة"
+  ]
+ },
+ "title": {
+  "en": "The prostration of recitation: how binding, and the second verse of al-Ḥajj",
+  "tr": "Tilâvet secdesi: bağlayıcılığı ve Hac sûresindeki ikinci âyet",
+  "ar": "سجود التلاوة: حكمه، وسجدة الحج الثانية"
+ },
+ "lead": {
+  "en": "At certain verses the reciter and the listener prostrate. The schools differ on whether this is obligatory, and on which verses carry it — most visibly the second verse of al-Ḥajj.",
+  "tr": "Belli âyetlerde okuyan ve dinleyen secde eder. Mezhepler bunun vacip olup olmadığında ve hangi âyetlerde olduğunda — en belirgin olarak Hac sûresinin ikinci secde âyetinde — ayrılır.",
+  "ar": "يسجد التالي والمستمع عند آيات مخصوصة، واختلفوا في وجوبه، وفي مواضعه، وأظهرها سجدة الحج الثانية."
+ },
+ "questions": [
+  {
+   "id": "binding",
+   "text": {
+    "en": "Is the prostration of recitation obligatory?",
+    "tr": "Tilâvet secdesi vacip midir?",
+    "ar": "هل سجود التلاوة واجب؟"
+   },
+   "answers": [
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, on the reciter and the hearer",
+      "tr": "evet, okuyana ve duyana",
+      "ar": "واجب على التالي والسامع"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, a sunna",
+      "tr": "hayır, sünnet",
+      "ar": "سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:84:21"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "wajib",
+     "term": "wajib",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 37,
+       "quote": "والسجود واجب في هذه المواضع كلها على التالي والسامع سواء قصد سماع القرآن أولم يقصد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Obligatory at all these places on reciter and hearer, whether or not he meant to listen.",
+      "tr": "Bütün bu yerlerde okuyana ve duyana, dinlemeyi kastetsin kastetmesin, vaciptir.",
+      "ar": "واجب على التالي والسامع قصد السماع أو لم يقصد."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 38,
+       "quote": "فصل في سجود التلاوة سجد بشرط الصلاة بلا إحرام وسلام قارىء ومستمع فقط إن جلس ليتعلم ولو ترك القارىء إن صلح ليؤم ولم يجلس ليسمع في إحدى عشرة لا ثانية الحج والنجم والانشقاق والقلم وهل سنة أو فضيلة؟ خلاف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The reciter and one who sat to listen prostrate; whether it is a sunna or a merit is disputed — not obligatory either way.",
+      "tr": "Okuyan ve dinlemek için oturan secde eder; sünnet mi fazilet mi olduğu ihtilaflıdır — her iki hâlde de vacip değildir.",
+      "ar": "هل هو سنة أو فضيلة؟ خلاف."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 35,
+       "quote": "باب تسن سجدات التلاوة وهن في الجديد أربع عشرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prostrations of recitation are sunna.",
+      "tr": "Tilâvet secdeleri sünnettir.",
+      "ar": "تسن سجدات التلاوة."
+     }
+    },
+    "hanbali": {
+     "answer": "sunna",
+     "term": "sunna",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 28,
+       "quote": "الضرب الخامس: سجود التلاوة وهي أربع عشرة سجدة في الحج منها اثنتان ويسن السجود للتالي والمستمع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sunna for the reciter and the one listening.",
+      "tr": "Okuyana ve dinleyene sünnettir.",
+      "ar": "يسن السجود للتالي والمستمع."
+     }
+    }
+   }
+  },
+  {
+   "id": "hajj_second",
+   "text": {
+    "en": "Is there a prostration at the second verse of al-Ḥajj (22:77)?",
+    "tr": "Hac sûresinin ikinci secde âyetinde (22:77) secde var mıdır?",
+    "ar": "هل في سورة الحج سجدة ثانية؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:77"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 37,
+       "quote": "سجود التلاوة في القرآن أربعة عشر: في آخر الأعراف وفي الرعد والنحل وبني إسرائيل ومريم والأولى من الحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fourteen, counting only the first of al-Ḥajj — and Ṣād among them.",
+      "tr": "On dört; Hac sûresinden yalnız birincisi sayılır — Sâd da aralarındadır.",
+      "ar": "أربعة عشر منها الأولى من الحج."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 38,
+       "quote": "في إحدى عشرة لا ثانية الحج والنجم والانشقاق والقلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Eleven — not the second of al-Ḥajj, nor al-Najm, al-Inshiqāq or al-Qalam.",
+      "tr": "On bir — Hac'ın ikincisi, Necm, İnşikâk ve Kalem (Alak) değil.",
+      "ar": "في إحدى عشرة لا ثانية الحج والنجم والانشقاق والقلم."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 35,
+       "quote": "وهن في الجديد أربع عشرة منها سجدتا الحج لا ص بل هي سجدة شكر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fourteen in the new school, both of al-Ḥajj among them; Ṣād is a prostration of thanks.",
+      "tr": "Yeni mezhebe göre on dört; Hac'ın ikisi de aralarında; Sâd şükür secdesidir.",
+      "ar": "أربع عشرة منها سجدتا الحج لا ص."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 28,
+       "quote": "وهي أربع عشرة سجدة في الحج منها اثنتان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fourteen, two of them in al-Ḥajj.",
+      "tr": "On dört; ikisi Hac sûresinde.",
+      "ar": "أربع عشرة في الحج منها اثنتان."
+     }
+    }
+   }
+  }
+ ]
+}

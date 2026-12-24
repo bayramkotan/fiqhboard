@@ -1,0 +1,133 @@
+{
+ "id": "siyar.spoils",
+ "path": {
+  "en": [
+   "War and peace",
+   "Spoils"
+  ],
+  "tr": [
+   "Siyer",
+   "Ganimet"
+  ],
+  "ar": [
+   "السير",
+   "الغنيمة"
+  ]
+ },
+ "title": {
+  "en": "Dividing the spoils: the horseman's share",
+  "tr": "Ganimet taksimi: süvarinin payı",
+  "ar": "قسمة الغنيمة: سهم الفارس"
+ },
+ "lead": {
+  "en": "All four set aside a fifth and divide the rest among the fighters, a foot soldier taking one share. They differ on whether a horseman takes two shares or three.",
+  "tr": "Dördü de beşte biri ayırır, kalanını savaşanlar arasında böler; piyade bir pay alır. Süvarinin iki mi üç mü pay alacağında ayrılırlar.",
+  "ar": "يخمس الأربعة الغنيمة ويقسمون الباقي على الغانمين، للراجل سهم، ويختلفون في سهم الفارس: سهمان أم ثلاثة."
+ },
+ "questions": [
+  {
+   "id": "horseman",
+   "text": {
+    "en": "How many shares does a horseman take?",
+    "tr": "Süvari kaç pay alır?",
+    "ar": "كم سهمًا للفارس؟"
+   },
+   "answers": [
+    {
+     "id": "two",
+     "label": {
+      "en": "two",
+      "tr": "iki",
+      "ar": "سهمان"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "three: one for him, two for the horse",
+      "tr": "üç: biri kendisine, ikisi atına",
+      "ar": "ثلاثة: سهم له وسهمان لفرسه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:8:41"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "two",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 234,
+       "quote": "ويقسم أربعة أخماسها بين الغانمين: للفارس سهما وللراجل سهم عند أبي حنيفة وقالا: للفارس ثلاثة أسهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two for the horseman and one for the foot soldier for Abū Ḥanīfa; Abū Yūsuf and Muḥammad: three.",
+      "tr": "Ebû Hanîfe'ye göre süvariye iki, piyadeye bir; Ebû Yûsuf ve Muhammed: üç.",
+      "ar": "للفارس سهمان عند أبي حنيفة، وقالا: ثلاثة."
+     }
+    },
+    "maliki": {
+     "answer": "three",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 91,
+       "quote": "وللفرس مثلا فارسه وإن بسفينة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The horse takes twice its rider's share, even at sea.",
+      "tr": "At, binicisinin payının iki katını alır; denizde bile.",
+      "ar": "للفرس مثلا فارسه."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 200,
+       "quote": "وللراجل سهم وللفارس ثلاثة ولا يعطى إلا لفرس واحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One share for the foot soldier and three for the horseman, for one horse only.",
+      "tr": "Piyadeye bir, süvariye üç pay; yalnız bir at için.",
+      "ar": "للراجل سهم وللفارس ثلاثة."
+     }
+    },
+    "hanbali": {
+     "answer": "three",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 144,
+       "quote": "ثم يقسم ما بقي للراجل سهم وللفارس ثلاثة أسهم سهم له ولفرسه سهمان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three: one for him and two for his horse.",
+      "tr": "Üç: biri kendisine, ikisi atına.",
+      "ar": "للفارس ثلاثة: سهم له ولفرسه سهمان."
+     }
+    }
+   }
+  }
+ ]
+}

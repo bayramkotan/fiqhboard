@@ -130,6 +130,118 @@
    }
   },
   {
+   "id": "mosque",
+   "text": {
+    "en": "May the funeral prayer be held inside the mosque?",
+    "tr": "Cenaze namazı mescidin içinde kılınabilir mi?",
+    "ar": "هل يصلى على الجنازة في المسجد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is not done there",
+      "tr": "hayır; orada kılınmaz",
+      "ar": "لا يصلى عليها فيه"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "disliked",
+      "tr": "mekruhtur",
+      "ar": "يكره"
+     }
+    },
+    {
+     "id": "allowed",
+     "label": {
+      "en": "yes, it is allowed",
+      "tr": "evet, caizdir",
+      "ar": "يجوز"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 91,
+       "quote": "ولا يصلي على ميت في مسجد جماعة لقول النبي صلى الله عليه وسلم من صلى على جنازة في المسجد فلا أجر له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is not prayed in a congregational mosque, citing the hadith \"whoever prays over a funeral in the mosque has no reward\".",
+      "tr": "Cemaat mescidinde kılınmaz; \"Mescitte cenaze namazı kılana sevap yoktur\" hadisiyle.",
+      "ar": "لا يصلى على ميت في مسجد جماعة."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": "makruh",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 51,
+       "quote": "وإدخاله بمسجد والصلاة عليه فيه وتكرارها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the disliked acts: bringing the body into a mosque, praying over it there, and repeating the prayer.",
+      "tr": "Mekruhlar arasında: cenazeyi mescide sokmak, orada namazını kılmak ve namazı tekrarlamak.",
+      "ar": "يكره إدخاله بمسجد والصلاة عليه فيه."
+     }
+    },
+    "shafii": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 62,
+       "quote": "وتجوز الصلاة عليه في المسجد ويسن جعل صفوفهم ثلاثة فأكثر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Praying over the dead in the mosque is allowed; three rows or more are recommended.",
+      "tr": "Mescitte cenaze namazı caizdir; üç ya da daha fazla saf sünnettir.",
+      "ar": "تجوز الصلاة عليه في المسجد."
+     }
+    },
+    "hanbali": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 125,
+       "quote": "(وتباح الصلاة عليه) أي: الميت (في مسجد، إن أمن تلويثه) قال الآجري السنة أن يصلى عليه فيه، لقول عائشة «صلى النبي - صلى الله عليه وسلم - على سهل بن بيضاء في المسجد» رواه مسلم وصلى على أبي بكر وعمر، فيه رواه سعيد، ولأنها صلاة فلم تكره فيه كسائر الصلوات. (وإلا) أي: وإن لم يؤمن تلويث المسجد (حرم) أن يصلى على الميت فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Permitted in a mosque if soiling it is not feared — the Prophet ﷺ prayed over Suhayl ibn Bayḍāʾ in the mosque — otherwise forbidden.",
+      "tr": "Mescidi kirletmekten emin olunursa mubahtır — Peygamber ﷺ Süheyl b. Beyzâ'nın namazını mescitte kıldı — yoksa haramdır.",
+      "ar": "تباح في مسجد إن أمن تلويثه، وإلا حرم."
+     }
+    }
+   }
+  },
+  {
    "id": "absent",
    "text": {
     "en": "May one pray over a dead person who is in another town?",

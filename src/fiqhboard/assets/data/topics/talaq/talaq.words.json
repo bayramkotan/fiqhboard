@@ -130,6 +130,117 @@
    }
   },
   {
+   "id": "before_marriage",
+   "text": {
+    "en": "If a man says to a woman he has not married, \"If I marry you, you are divorced\", does the divorce fall when he marries her?",
+    "tr": "Bir erkek henüz evlenmediği bir kadına \"Seninle evlenirsem boşsun\" derse, evlenince talâk düşer mi?",
+    "ar": "إذا قال لأجنبية: إن تزوجتك فأنت طالق، هل تطلق إذا تزوجها؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, as soon as he marries her",
+      "tr": "evet, evlenir evlenmez",
+      "ar": "نعم، عقيب النكاح"
+     }
+    },
+    {
+     "id": "yes_specific",
+     "label": {
+      "en": "yes, if he named her or left many women open",
+      "tr": "evet, onu belirlediyse ya da pek çok kadını açık bıraktıysa",
+      "ar": "نعم إن عيّن ولم يعمّ النساء"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is void",
+      "tr": "hayır; lağvdır",
+      "ar": "لا، لغو"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 156,
+       "quote": "وإذا أضاف الطلاق إلى النكاح وقع عقيب النكاح مثل أن يقول: إن تزوجتك فأنت طالق أو كل امرأة أتزوجها فهي طالق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Tied to marriage, it falls right after the marriage — \"If I marry you\" or \"every woman I marry\".",
+      "tr": "Nikâha bağlanırsa nikâhın hemen ardından düşer — \"seninle evlenirsem\" ya da \"evlendiğim her kadın\".",
+      "ar": "إذا أضاف الطلاق إلى النكاح وقع عقيب النكاح."
+     }
+    },
+    "maliki": {
+     "answer": "yes_specific",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 115,
+       "quote": "ومحله ما ملك قبله وإن تعليقا: كقوله لأجنبية: هي طالق عند خطبتها أو إن دخلت ونوى بعد نكاحها وتطلق عقبه وعليه النصف إلا بعد ثلاث على الأصوب ولو دخل فالمسمى فقط كواطىء بعد حنثه ولم يعلم: كأن أبقى كثيرا بذكر جنس أو بلد أو زمان يبلغه عمره ظاهرا لا فيمن تحته إلا إذا تزوجها. وله نكاحها ونكاح الإماء في كل حرة ولزم في المصرية فيمن أبوها كذلك والطارئة إن تخلقت بخلقهن وفي مصر يلزم في عملها إن نوى وإلا فلمحل لزوم الجمعة وله المواعدة بها لا إن عم النساء أو أبقى قليلا: ككل امرأة أتزوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It falls on whoever he held before it, even by a condition — as saying of a woman not his, \"She is divorced\" on proposing, intending after marriage; she is divorced right after. Not if he covers all women, as \"every woman I marry\".",
+      "tr": "Daha önce sahip olduğu kimseye, şartla bile olsa düşer — evli olmadığı bir kadın için, nikâhtan sonrasını kastederek \"boştur\" demek gibi; nikâhın hemen ardından boş olur. \"Evlendiğim her kadın\" gibi bütün kadınları kapsarsa düşmez.",
+      "ar": "محله ما ملك قبله وإن تعليقا، وتطلق عقبه، لا إن عم النساء."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 232,
+       "quote": "فصل خطاب الأجنبية بطلاق وتعليقه بنكاح وغيره لغو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Addressing a woman one has not married with divorce, or tying it to marrying her, is void.",
+      "tr": "Evlenilmemiş kadına talâk hitabı da, onu nikâha bağlamak da lağvdır.",
+      "ar": "خطاب الأجنبية بطلاق وتعليقه بنكاح لغو."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 373,
+       "quote": "والفرق بينه وبين الطلاق أن الطلاق حل قيد النكاح ولا يمكن حله قبل عقده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Unlike ẓihār, divorce undoes the marriage bond, and a bond cannot be undone before it is tied.",
+      "tr": "Zıhârın aksine talâk nikâh bağını çözer; bağ kurulmadan çözülemez.",
+      "ar": "الطلاق حل قيد النكاح ولا يمكن حله قبل عقده."
+     }
+    }
+   }
+  },
+  {
    "id": "ila",
    "text": {
     "en": "When four months pass after a husband swore off his wife, is she divorced by that alone?",

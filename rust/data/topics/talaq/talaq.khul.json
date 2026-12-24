@@ -1,0 +1,134 @@
+{
+ "id": "talaq.khul",
+ "path": {
+  "en": [
+   "Divorce",
+   "Release for payment (khulʿ)"
+  ],
+  "tr": [
+   "Talâk",
+   "Hul'"
+  ],
+  "ar": [
+   "الطلاق",
+   "الخلع"
+  ]
+ },
+ "title": {
+  "en": "Release for payment (khulʿ): divorce or annulment?",
+  "tr": "Hul': talâk mı fesih mi?",
+  "ar": "الخلع: طلاق أم فسخ؟"
+ },
+ "lead": {
+  "en": "All four let a wife who fears she cannot keep Allah's limits give her husband something to release her, and she then leaves him irrevocably. They differ on whether the release counts as one of his three divorces.",
+  "tr": "Dördü de Allah'ın sınırlarını koruyamamaktan korkan kadının, kocasına bir bedel verip ondan ayrılmasına izin verir; kadın bâin olarak ayrılır. Hul'ün kocanın üç talâk hakkından sayılıp sayılmadığında ayrılırlar.",
+  "ar": "يجيز الأربعة أن تفتدي المرأة نفسها إذا خافت ألا تقيم حدود الله فتبين منه، واختلفوا: أيحسب الخلع من عدد الطلاق؟"
+ },
+ "questions": [
+  {
+   "id": "counts",
+   "text": {
+    "en": "Does a khulʿ count as one of the three divorces?",
+    "tr": "Hul' üç talâktan biri sayılır mı?",
+    "ar": "هل ينقص الخلع عدد الطلاق؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; it is an irrevocable divorce",
+      "tr": "evet; bâin talâktır",
+      "ar": "نعم، طلقة بائنة"
+     }
+    },
+    {
+     "id": "no_if_word",
+     "label": {
+      "en": "no, if made with the word khulʿ and no intention of divorce",
+      "tr": "hayır, hul' lafzıyla ve talâk niyeti olmadan yapıldıysa",
+      "ar": "لا إن وقع بلفظ الخلع ولم ينو طلاقًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:229"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 163,
+       "quote": "فإذ فعل ذلك وقع بالخلع تطليقة بائنة ولزمها المال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The khulʿ makes one irrevocable divorce, and she owes the payment.",
+      "tr": "Hul' ile bir bâin talâk düşer ve kadın bedeli borçlanır.",
+      "ar": "وقع بالخلع تطليقة بائنة ولزمها المال."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 112,
+       "quote": "جاز الخلع وهو: الطلاق بعوض وبلا حاكم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khulʿ is allowed, and it is divorce for a payment, without a judge.",
+      "tr": "Hul' caizdir; bedel karşılığı talâktır ve hâkim gerekmez.",
+      "ar": "جاز الخلع وهو الطلاق بعوض وبلا حاكم."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 227,
+       "quote": "فصل الفرقة بلفظ الخلع طلاق وفي قول فسخ لا ينقص عددا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Separation by the word khulʿ is divorce; one opinion makes it an annulment that does not reduce the count.",
+      "tr": "Hul' lafzıyla ayrılık talâktır; bir görüşe göre sayıyı eksiltmeyen fesihtir.",
+      "ar": "الفرقة بلفظ الخلع طلاق، وفي قول فسخ لا ينقص عددًا."
+     }
+    },
+    "hanbali": {
+     "answer": "no_if_word",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 216,
+       "quote": "إلا أن يقع بلفظ الخلع أو الفسخ أو المفاداة ولا ينوي به الطلاق فيكون فسخا لا ينقص به عدد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Made with the word khulʿ, annulment or ransom and without intending divorce, it is an annulment that does not reduce the number of divorces.",
+      "tr": "Hul', fesih ya da fidye lafzıyla ve talâk niyeti olmadan yapılırsa, talâk sayısını eksiltmeyen bir fesihtir.",
+      "ar": "إن وقع بلفظ الخلع ولم ينو به الطلاق فهو فسخ لا ينقص عدد الطلاق."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Menstruation and childbirth bleeding: their shortest and longest",
-  "tr": "Hayız ve nifas: en azı ve en çoğu",
-  "ar": "الحيض والنفاس: أقله وأكثره"
+  "en": "Menstruation and childbirth bleeding: their shortest and longest, and reciting the Qurʾān",
+  "tr": "Hayız ve nifas: en azı, en çoğu ve Kur'ân okumak",
+  "ar": "الحيض والنفاس: أقله وأكثره، وقراءة القرآن"
  },
  "lead": {
-  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ.",
-  "tr": "Bu sınırlar kadının namaz ve orucu ne zaman bırakıp ne zaman başlayacağını belirler. Her mezhep onları kadınların gördüğünden çıkarır ve sayılar farklıdır.",
-  "ar": "بهذه الحدود تعرف المرأة متى تترك الصلاة والصوم ومتى تعود إليهما، وقد اختلفت المذاهب في مقاديرها."
+  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ; they differ too on whether she may recite the Qurʾān.",
+  "tr": "Bu sınırlar kadının namaz ve orucu ne zaman bırakıp ne zaman başlayacağını belirler. Her mezhep onları kadınların gördüğünden çıkarır ve sayılar farklıdır; Kur'ân okuyup okuyamayacağında da ayrılırlar.",
+  "ar": "بهذه الحدود تعرف المرأة متى تترك الصلاة والصوم ومتى تعود إليهما، وقد اختلفت المذاهب في مقاديرها، وفي قراءتها القرآن."
  },
  "questions": [
   {
@@ -439,6 +439,115 @@
       "en": "Forty days at most, no least.",
       "tr": "En çoğu kırk gün; en azı yoktur.",
       "ar": "أكثره أربعون ولا حد لأقله."
+     }
+    }
+   }
+  },
+  {
+   "id": "quran",
+   "text": {
+    "en": "May a menstruating woman recite the Qurʾān?",
+    "tr": "Hayızlı kadın Kur'ân okuyabilir mi?",
+    "ar": "هل تقرأ الحائض القرآن؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, though she may not touch the muṣḥaf",
+      "tr": "evet, ama mushafa dokunamaz",
+      "ar": "نعم، ولا تمس المصحف"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:56:79"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 19,
+       "quote": "ولا يجوز لحائض ولا جنب قراءة القرآن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Neither a menstruating woman nor one in major impurity may recite the Qurʾān.",
+      "tr": "Ne hayızlı ne cünüp Kur'ân okuyabilir.",
+      "ar": "لا يجوز لحائض ولا جنب قراءة القرآن."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "ودخول مسجد فلا تعتكف ولا تطوف ومس مصحف لا قراءة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Menstruation bars entering a mosque and touching a muṣḥaf — not reciting.",
+      "tr": "Hayız mescide girmeye ve mushafa dokunmaya engeldir — okumaya değil.",
+      "ar": "يمنع دخول المسجد ومس المصحف لا القراءة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 19,
+       "quote": "ويحرم به ما حرم بالجنابة"
+      },
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "ويحرم بها ما حرم بالحدث والمكث بالمسجد لا عبوره والقرآن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Menstruation forbids what major impurity forbids — and that includes the Qurʾān.",
+      "tr": "Hayız cünüplüğün haram kıldığını haram kılar — Kur'ân da buna dahildir.",
+      "ar": "يحرم به ما حرم بالجنابة ومنه القرآن."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "باب الحيض ويمنع عشرة أشياء: فعل الصلاة وجوبها وفعل الصيام والطواف وقراءة القرآن ومس المصحف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One of the ten things menstruation bars.",
+      "tr": "Hayzın engel olduğu on şeyden biridir.",
+      "ar": "من العشرة التي يمنعها الحيض."
      }
     }
    }

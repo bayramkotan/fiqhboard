@@ -276,6 +276,20 @@ impl Question {
     }
 }
 
+/// A drawing shown at the head of a topic (figures.json): self-contained SVG and a caption in each language.
+#[derive(Debug, Clone, Deserialize)]
+pub struct Figure {
+    pub id: String,
+    pub topic: String,
+    pub svg: String,
+    pub caption: Text,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct Figures {
+    figures: Vec<Figure>,
+}
+
 #[derive(Debug, Clone, Deserialize)]
 pub struct Topic {
     pub id: String,
@@ -366,6 +380,8 @@ pub struct Data {
     pub scholars: Option<Scholars>,
     /// The decision diagrams (diagrams/*.json), one tree per school, as the data gives them.
     pub diagrams: Vec<Value>,
+    /// The drawings at the head of topics (figures.json; empty when the data has none).
+    pub figures: Vec<Figure>,
 }
 
 impl Data {
@@ -418,6 +434,11 @@ impl Data {
             .iter()
             .map(|rel| parse::<Value>(rel, get(rel)?))
             .collect::<Result<Vec<_>, _>>()?;
+        let figures = match get("figures.json") {
+            Ok(text) => parse::<Figures>("figures.json", text)?.figures,
+            Err(Error::Missing(_)) => Vec::new(),
+            Err(e) => return Err(e),
+        };
         let mut schools = catalog.schools;
         schools.sort_by_key(|s| SCHOOLS.iter().position(|x| *x == s.id).unwrap_or(usize::MAX));
         Ok(Data {
@@ -433,7 +454,13 @@ impl Data {
             usul,
             scholars,
             diagrams,
+            figures,
         })
+    }
+
+    /// The drawings shown at the head of a topic, in file order.
+    pub fn figures_for(&self, topic: &str) -> Vec<&Figure> {
+        self.figures.iter().filter(|f| f.topic == topic).collect()
     }
 
     pub fn topic(&self, id: &str) -> Option<&Topic> {

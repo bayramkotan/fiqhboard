@@ -1,0 +1,134 @@
+{
+ "id": "nikah.nafaqa",
+ "path": {
+  "en": [
+   "Marriage",
+   "Maintenance"
+  ],
+  "tr": [
+   "Nikâh",
+   "Nafaka"
+  ],
+  "ar": [
+   "النكاح",
+   "النفقة"
+  ]
+ },
+ "title": {
+  "en": "When a husband cannot maintain his wife: may the marriage be ended?",
+  "tr": "Koca karısının nafakasını karşılayamazsa evlilik sona erdirilebilir mi?",
+  "ar": "الإعسار بالنفقة: هل يفرق بين الزوجين؟"
+ },
+ "lead": {
+  "en": "All four make a wife's maintenance her husband's duty. They differ on whether his inability to pay gives her the right to end the marriage.",
+  "tr": "Dördü de kadının nafakasını kocanın borcu sayar. Kocanın ödeyememesinin kadına evliliği sona erdirme hakkı verip vermediğinde ayrılırlar.",
+  "ar": "النفقة على الزوج عند الأربعة، واختلفوا في ثبوت الفسخ للمرأة بإعساره."
+ },
+ "questions": [
+  {
+   "id": "insolvent",
+   "text": {
+    "en": "If the husband cannot pay his wife's maintenance, may she have the marriage ended?",
+    "tr": "Koca karısının nafakasını ödeyemezse, kadın evliliği sona erdirebilir mi?",
+    "ar": "هل للزوجة الفسخ إذا أعسر الزوج بنفقتها؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; she borrows against him",
+      "tr": "hayır; onun adına borçlanır",
+      "ar": "لا، وتستدين عليه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:231"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 173,
+       "quote": "ومن أعسر بنفقة امرأته لم يفرق بينهما ويقال لها: استديني عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They are not separated; she is told to borrow against him.",
+      "tr": "Ayrılmazlar; kadına onun adına borçlanması söylenir.",
+      "ar": "لم يفرق بينهما ويقال لها استديني عليه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 137,
+       "quote": "ولها الفسخ إن عجز عن نفقة حاضرة لا ماضية وإن عبدين لا إن علمت فقره أو أنه من السوال إلا أن يتركه أو يشتهر بالعطاء وينقطع فيأمره الحاكم إن لم يثبت عسره بالنفقة والكسوة أو الطلاق وإلا تلوم بالاجتهاد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "She may have it ended if he cannot pay present maintenance — not past — unless she knew he was poor; the judge orders him to pay or divorce after a delay.",
+      "tr": "Geçmişi değil, şimdiki nafakayı ödeyemezse sona erdirebilir — fakir olduğunu bilmiyorsa; hâkim mühlet verip ödemesini ya da boşamasını emreder.",
+      "ar": "لها الفسخ إن عجز عن نفقة حاضرة لا ماضية."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 265,
+       "quote": "فصل أعسر بها فإن صبرت صارت دينا عليه وإلا فلها الفسخ على الأظهر والأصح أن لا فسخ بمنع موسر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If she bears it, it becomes his debt; otherwise she may annul, in the more evident view — not when a husband who can pay withholds it.",
+      "tr": "Sabrederse onun borcu olur; aksi hâlde daha zahir görüşe göre fesih hakkı vardır — ödeyebilen koca nafakayı vermezse değil.",
+      "ar": "إن صبرت صارت دينًا وإلا فلها الفسخ على الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 476,
+       "quote": "(فصل وإن أعسر الزوج بنفقتها) الواجبة (أو) أعسر الزوج (ببعضها) أي بعض النفقة بأن أعسر (عن نفقة المعسر) فلها الفسخ و (لا) تفسخ إذا أعسر (بما زاد عنها) أي عن نفقة المعسر، لأن الزيادة تسقط بإعساره (أو) أعسر الزوج (بالكسوة أو ببعضها أو) أعسر (بالسكنى أو) أعسر (ب) المهر (بشرطه وتقدم) السابق في آخر الصداق (خيرت على التراخي بين الفسخ من غير انتظار) أي تأجيل ثلاثا خلافا لابن البناء (وبين المقام) معه على النكاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot pay her maintenance, or part of the poor man's maintenance, clothing or housing, she may choose — at any time — between annulment without waiting and staying in the marriage.",
+      "tr": "Nafakasını, ya da fakir nafakasının bir kısmını, giyimini veya meskenini karşılayamazsa, kadın — dilediği zaman — beklemeden fesih ile evlilikte kalmak arasında seçer.",
+      "ar": "إن أعسر الزوج بنفقتها خيرت على التراخي بين الفسخ وبين المقام."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -238,6 +238,109 @@
      }
     }
    }
+  },
+  {
+   "id": "unauthorised",
+   "text": {
+    "en": "Is a sale by someone who does not own the thing and has no permission valid if the owner later approves?",
+    "tr": "Malın sahibi olmayan ve izni bulunmayan birinin satışı, sahibi sonradan onaylarsa geçerli olur mu?",
+    "ar": "هل ينعقد بيع الفضولي موقوفًا على إجازة المالك؟"
+   },
+   "answers": [
+    {
+     "id": "suspended",
+     "label": {
+      "en": "yes; it waits on the owner's approval",
+      "tr": "evet; sahibin onayına bağlı kalır",
+      "ar": "نعم، موقوف على إجازته"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no; it is void even if approved",
+      "tr": "hayır; onaylansa da batıldır",
+      "ar": "لا، باطل ولو أجازه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "suspended",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 81,
+       "quote": "ومن باع ملك غيره أمره فالمالك بالخيار: إن شاء أجاز البيع وإن شاء فسخ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The owner chooses: he may approve the sale or cancel it.",
+      "tr": "Sahip seçer: satışı onaylayabilir ya da feshedebilir.",
+      "ar": "فالمالك بالخيار: إن شاء أجاز البيع وإن شاء فسخ."
+     }
+    },
+    "maliki": {
+     "answer": "suspended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 144,
+       "quote": "ووقف مرهون على رضا مرتهنه وملك غيره على رضاه. ولو علم المشتري"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling another's property waits on his consent, even if the buyer knew.",
+      "tr": "Başkasının malının satışı onun rızasına bağlı kalır, alıcı bilse bile.",
+      "ar": "وقف ملك غيره على رضاه ولو علم المشتري."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 95,
+       "quote": "فبيع الفضولي باطل وفي القديم موقوف إن أجاز مالكه نفذ وإلا فلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Void; in the old school it waits on the owner's approval.",
+      "tr": "Batıldır; eski mezhepte sahibin onayına bağlıdır.",
+      "ar": "بيع الفضولي باطل، وفي القديم موقوف."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 157,
+       "quote": "(فإن باع ملك غيره بغير إذنه ولو بحضرته وسكوته) لم يصح البيع ولو أجازه المالك بعد لفوات شرطه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not valid even in his presence and silence, and even if the owner approves afterwards, because a condition is missing.",
+      "tr": "Sahibin huzurunda ve sükûtunda bile, sonradan onaylasa bile geçerli değildir; çünkü bir şart eksiktir.",
+      "ar": "لم يصح ولو أجازه المالك بعد لفوات شرطه."
+     }
+    }
+   }
   }
  ]
 }

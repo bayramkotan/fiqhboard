@@ -1,0 +1,133 @@
+{
+ "id": "salat.conditions",
+ "path": {
+  "en": [
+   "Prayer",
+   "Conditions"
+  ],
+  "tr": [
+   "Namaz",
+   "Şartlar"
+  ],
+  "ar": [
+   "الصلاة",
+   "الشروط"
+  ]
+ },
+ "title": {
+  "en": "Is a body, garment and place free of impurity a condition of the prayer?",
+  "tr": "Bedenin, elbisenin ve namaz yerinin necasetten temiz olması namazın şartı mıdır?",
+  "ar": "هل طهارة البدن والثوب والمكان من النجاسة شرط للصلاة؟"
+ },
+ "lead": {
+  "en": "All four require the one who prays to remove impurity from body, clothing and place. Three make it a condition without which the prayer is void; the Mālikīs dispute whether it is obligatory or a sunna.",
+  "tr": "Dördü de namaz kılanın bedenden, elbiseden ve yerden necaseti gidermesini ister. Üçü bunu, olmadan namazın bâtıl olduğu bir şart sayar; Mâlikîler vacip mi sünnet mi olduğunda ihtilaf eder.",
+  "ar": "يطلب الأربعة إزالة النجاسة عن البدن والثوب والمكان، ويجعلها الثلاثة شرطًا، واختلف المالكية أهي واجبة أم سنة."
+ },
+ "questions": [
+  {
+   "id": "impurity",
+   "text": {
+    "en": "Is removing impurity from body, garment and place a condition of the prayer?",
+    "tr": "Necaseti bedenden, elbiseden ve yerden gidermek namazın şartı mıdır?",
+    "ar": "هل إزالة النجاسة شرط لصحة الصلاة؟"
+   },
+   "answers": [
+    {
+     "id": "condition",
+     "label": {
+      "en": "yes, a condition",
+      "tr": "evet, şarttır",
+      "ar": "نعم شرط"
+     }
+    },
+    {
+     "id": "disputed",
+     "label": {
+      "en": "obligatory or a sunna — disputed",
+      "tr": "vacip mi sünnet mi — ihtilaflı",
+      "ar": "واجبة أو سنة: خلاف"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:74:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "condition",
+     "term": "shart",
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 26,
+       "quote": "باب شروط الصلاة التي تتقدمها يجب على المصلي أن يقدم الطهارة من الأحداث والأنجاس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the conditions that come before the prayer: purity from ritual impurity and from impurities.",
+      "tr": "Namazdan önce gelen şartlar arasında: hadesten ve necasetlerden temizlik.",
+      "ar": "يجب على المصلي أن يقدم الطهارة من الأحداث والأنجاس."
+     }
+    },
+    "maliki": {
+     "answer": "disputed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 17,
+       "quote": "هل إزالة النجاسة عن ثوب مصل ولو طرف عمامته وبدنه ومكانه لا طرف حصيره سنة أو واجبة إن ذكر وقدر وإلا أعاد الظهرين للاصفرار؟ خلاف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whether removing it is a sunna, or obligatory when he remembers and is able — so that otherwise he repeats noon and afternoon until the sun yellows — is disputed.",
+      "tr": "Gidermenin sünnet mi, yoksa hatırlayıp gücü yettiğinde vacip mi olduğu — aksi hâlde öğle ve ikindiyi sararmaya kadar iade etmesi — ihtilaflıdır.",
+      "ar": "هل إزالتها سنة أو واجبة إن ذكر وقدر؟ خلاف."
+     }
+    },
+    "shafii": {
+     "answer": "condition",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 31,
+       "quote": "وطهارة النجس في الثوب والبدن والمكان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Purity from impurity in garment, body and place is among the conditions.",
+      "tr": "Elbisede, bedende ve yerde necasetten temizlik şartlar arasındadır.",
+      "ar": "من الشروط طهارة النجس في الثوب والبدن والمكان."
+     }
+    },
+    "hanbali": {
+     "answer": "condition",
+     "term": "shart",
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 23,
+       "quote": "الشرط الرابع: الطهارة من النجاسة في بدنه وثوبه وموضع صلاته إلا النجاسة المعفو عنها كيسير الدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fourth condition, except an impurity that is pardoned, such as a little blood.",
+      "tr": "Dördüncü şart; az kan gibi affedilen necaset hariç.",
+      "ar": "الشرط الرابع، إلا المعفو عنه كيسير الدم."
+     }
+    }
+   }
+  }
+ ]
+}

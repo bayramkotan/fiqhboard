@@ -342,6 +342,111 @@
    }
   },
   {
+   "id": "stillness",
+   "text": {
+    "en": "Is stillness (ṭumaʾnīna) in bowing and prostration a pillar of the prayer?",
+    "tr": "Rükû ve secdede tumaʾnîne (durgunluk) namazın rüknü müdür?",
+    "ar": "هل الطمأنينة في الركوع والسجود ركن؟"
+   },
+   "answers": [
+    {
+     "id": "pillar",
+     "label": {
+      "en": "yes, a pillar",
+      "tr": "evet, rükündür",
+      "ar": "نعم، ركن"
+     }
+    },
+    {
+     "id": "not_pillar",
+     "label": {
+      "en": "no; not a pillar",
+      "tr": "hayır; rükün değildir",
+      "ar": "لا، ليست بفرض"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:77"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "not_pillar",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 51,
+       "quote": "وأما الاستواء قائما فليس بفرض وكذا الجلسة بين السجدتين والطمأنينة في الركوع والسجود وهذا عند أبي حنيفة ومحمد رحمهما الله تعالى وقال أبو يوسف يفترض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Standing upright, sitting between the prostrations and stillness in bowing and prostration are not obligatory for Abū Ḥanīfa and Muḥammad; Abū Yūsuf makes them so.",
+      "tr": "Doğrulmak, iki secde arası oturmak ve rükû-secdede tumaʾnîne Ebû Hanîfe ve Muhammed'e göre farz değildir; Ebû Yûsuf farz sayar.",
+      "ar": "ليس الاستواء والطمأنينة بفرض عند أبي حنيفة ومحمد، وقال أبو يوسف يفترض."
+     }
+    },
+    "maliki": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "وطمأنينته وترتيب أداء واعتدال على الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the obligations: its stillness, and performing it in order.",
+      "tr": "Farzlar arasında: tumaʾnîne ve sırayla edâ.",
+      "ar": "من فرائضها الطمأنينة وترتيب الأداء."
+     }
+    },
+    "shafii": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 27,
+       "quote": "ويجب أن يطمئن وينال مسجده ثقل رأسه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In prostration he must be still and let the weight of his head rest on the ground.",
+      "tr": "Secdede tumaʾnîne ile durmalı ve başının ağırlığını yere vermelidir.",
+      "ar": "يجب أن يطمئن في السجود."
+     }
+    },
+    "hanbali": {
+     "answer": "pillar",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 26,
+       "quote": "أركانها اثنا عشر: القيام مع القدرة وتكبيرة الإحرام وقراءة الفاتحة والركوع والرفع منه والسجود على السبعة الأعضاء والجلوس عنه والطمأنينة في هذه الأركان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Stillness in these acts is one of the twelve pillars.",
+      "tr": "Bu fiillerde tumaʾnîne on iki rükünden biridir.",
+      "ar": "الطمأنينة في هذه الأركان من أركانها الاثني عشر."
+     }
+    }
+   }
+  },
+  {
    "id": "qunut",
    "text": {
     "en": "Is the supplication standing (qunūt) prescribed in the dawn prayer?",

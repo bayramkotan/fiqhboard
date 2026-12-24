@@ -1,0 +1,133 @@
+{
+ "id": "buyu.sulh",
+ "path": {
+  "en": [
+   "Sales",
+   "Settlement"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Sulh"
+  ],
+  "ar": [
+   "البيوع",
+   "الصلح"
+  ]
+ },
+ "title": {
+  "en": "Settling a claim the defendant denies",
+  "tr": "Davalının inkâr ettiği bir davada sulh",
+  "ar": "الصلح على الإنكار"
+ },
+ "lead": {
+  "en": "All four allow settling a claim the defendant admits. They differ when he denies it and pays only to end the dispute.",
+  "tr": "Dördü de davalının kabul ettiği bir davada sulhu caiz görür. Davalı inkâr edip yalnız davayı bitirmek için ödediğinde ayrılırlar.",
+  "ar": "يجيز الأربعة الصلح مع الإقرار، واختلفوا فيه مع الإنكار."
+ },
+ "questions": [
+  {
+   "id": "denial",
+   "text": {
+    "en": "Is a settlement valid when the defendant denies the claim?",
+    "tr": "Davalı davayı inkâr ederken yapılan sulh geçerli midir?",
+    "ar": "هل يصح الصلح على الإنكار؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no; it is void",
+      "tr": "hayır; batıldır",
+      "ar": "لا، باطل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:128"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 121,
+       "quote": "الصلح: على ثلاثة أضرب: صلح مع إقرار وصلح مع سكوت وهو أن لا يقر المدعى عليه ولا ينكره وصلح مع إنكار وكل ذلك جائز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Settlement is of three kinds — with admission, with silence, and with denial — and all are allowed.",
+      "tr": "Sulh üç türlüdür — ikrarla, sükûtla ve inkârla — hepsi caizdir.",
+      "ar": "الصلح على ثلاثة أضرب: مع إقرار وسكوت وإنكار، وكل ذلك جائز."
+     }
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 174,
+       "quote": "وعلى الافتداء من يمين أو السكوت أو الإنكار إن جاز على دعوى كل وعلى ظاهر الحكم ولا يحل للظالم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed to buy off an oath, with silence or with denial, if it would be allowed on each party's claim and on the outward ruling; it does not make it lawful for the one in the wrong.",
+      "tr": "Yeminden kurtulmak için, sükûtla ya da inkârla caizdir; her iki tarafın iddiasına ve zahirî hükme göre caiz olmak şartıyla; haksız olana helâl kılmaz.",
+      "ar": "جاز على الافتداء من يمين أو السكوت أو الإنكار ... ولا يحل للظالم."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 126,
+       "quote": "النوع الثاني: الصلح على الإنكار فيبطل إن جرى على نفس المدعى وكذا إن جرى على بعضه في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A settlement on denial is void if made on the claimed thing itself, and — in the soundest view — on part of it.",
+      "tr": "İnkâr üzerine sulh, dava edilen şeyin kendisi üzerine yapılırsa batıldır; en sahih görüşe göre bir kısmı üzerine de.",
+      "ar": "الصلح على الإنكار يبطل إن جرى على نفس المدعى وكذا على بعضه في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 59,
+       "quote": "ومن كان له دين على غيره لا يعلمه المدعى عليه فصالحه على شيء جاز وإن كان أحدهما يعلم كذب نفسه فالصلح في حقه باطل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the defendant does not acknowledge the debt and settles for something, it is allowed; but for a party who knows he is lying, the settlement is void as to him.",
+      "tr": "Davalı borcu bilmiyorsa ve bir şey üzerine sulh yaparsa caizdir; ama yalan söylediğini bilen taraf için sulh onun hakkında batıldır.",
+      "ar": "صالحه على شيء جاز، وإن كان أحدهما يعلم كذب نفسه فالصلح في حقه باطل."
+     }
+    }
+   }
+  }
+ ]
+}

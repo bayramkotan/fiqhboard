@@ -2,6 +2,18 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.10] — 2026-12-24
+
+- **Drawings at the head of a topic**: faceless pictograms in the app's lapis and gold, with a caption in English, Turkish and Arabic — the four washings of wuḍūʾ, the postures of the prayer, tayammum, the five times on the sun's path with the one-shadow and two-shadow question, the funeral prayer, the thresholds of zakat, and the days of the Hajj. They live in an optional `figures.json` beside catalog.json, so the data download carries them and older versions simply leave it unread; the validator refuses any SVG with scripts, event handlers or outside links. `Data.figures_for(topic)` in Python, `Data::figures_for` in the Rust crate.
+- **Twelve more topics, 23 more questions**, every position quoted from the school's own text with volume and page:
+  - **Prayer**: the conditions (purity from impurity), making up missed prayers in order, the eclipse prayer (how many bowings, the prayer for rain), the prostration of recitation (is it binding, the second prostration of al-Ḥajj), stillness in bowing and prostration, praying an obligation behind a voluntary prayer, holding the funeral prayer in a mosque.
+  - **Purity**: may a menstruating woman recite the Qurʾān.
+  - **Food**: fanged beasts of prey. **Sales**: selling a dog, a sale by one with no permission, settling a claim the defendant denies.
+  - **Marriage**: may a wife end the marriage when her husband cannot maintain her. **Divorce**: divorce before marriage ("if I marry you…"), release for payment (khulʿ) and the count of divorces, mourning of an irrevocably divorced wife, a boy's custody after separation.
+  - **Inheritance**: the shared case (al-mushtaraka). **Crimes**: a father who kills his child. **Judgement**: ruling against an absent defendant. **War and peace**: the horseman's share of the spoils.
+- Thirteen more verses as evidence. 71 topics, 168 questions, 672 positions.
+- **Mobile icon**: the word فقه is drawn as one joined word, with no dots or knots over it, so it no longer looks broken apart on a phone's home screen.
+
 ## [0.0.9] — 2026-12-24
 
 - **Thirty-eight more topics, 71 more questions, from every section of the books**: each position quoted from the school's own text with volume and page (al-Qudūrī, al-Hidāya, Radd al-Muḥtār; Mukhtaṣar Khalīl; al-Minhāj, Tuḥfat al-Muḥtāj; al-ʿUmda, Kashshāf al-Qināʿ), notes saying only what the passage says.

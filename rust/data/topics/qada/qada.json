@@ -129,6 +129,108 @@
      }
     }
    }
+  },
+  {
+   "id": "absent",
+   "text": {
+    "en": "May a judge rule against a defendant who is absent?",
+    "tr": "Hâkim, hazır olmayan davalı aleyhine hüküm verebilir mi?",
+    "ar": "هل يقضى على الغائب؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, unless someone stands in for him",
+      "tr": "hayır, yerine biri bulunmadıkça",
+      "ar": "لا، إلا أن يحضر من يقوم مقامه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, on evidence",
+      "tr": "evet, delille",
+      "ar": "نعم ببينة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 226,
+       "quote": "ولا يقضي القاضي على غائب إلا أن يحضر من يقوم مقامه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not unless someone who stands in his place is present.",
+      "tr": "Yerine geçen biri hazır olmadıkça hayır.",
+      "ar": "لا يقضي على غائب إلا أن يحضر من يقوم مقامه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 221,
+       "quote": "والقريب: كالحاضر والبعيد: كإفريقية يقضى عليه بيمين القضاء وسمى الشهود وإلا نقض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One nearby is treated as present; one far away is ruled against, with the claimant's oath of judgement, naming the witnesses.",
+      "tr": "Yakındaki hazır sayılır; uzaktaki aleyhine, davacının kazâ yemini ve şahitlerin adı verilerek hüküm verilir.",
+      "ar": "البعيد يقضى عليه بيمين القضاء وسمى الشهود."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 340,
+       "quote": "باب القضاء على الغائب هو جائز إن كان عليه بينة وادعى المدعي جحوده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed if there is evidence and the claimant says the absent party denies the claim.",
+      "tr": "Delil varsa ve davacı, gaibin inkâr ettiğini söylerse caizdir.",
+      "ar": "القضاء على الغائب جائز إن كان عليه بينة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 149,
+       "quote": "يجوز الحكم على الغائب إذا كانت للمدعي بينة ومتى حكم على الغائب ثم كتب بحكمه إلى قاضي بلد الغائب لزم قبوله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed when the claimant has evidence; another town's judge must accept the written ruling.",
+      "tr": "Davacının delili varsa caizdir; diğer şehrin hâkimi yazılı hükmü kabul etmek zorundadır.",
+      "ar": "يجوز الحكم على الغائب إذا كانت للمدعي بينة."
+     }
+    }
+   }
   }
  ]
 }

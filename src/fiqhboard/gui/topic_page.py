@@ -12,8 +12,9 @@ import html
 from itertools import combinations
 from urllib.parse import quote
 
-from PySide6.QtCore import Qt, QUrl, Signal
-from PySide6.QtGui import QDesktopServices, QGuiApplication
+from PySide6.QtCore import QByteArray, QRectF, QSize, Qt, QUrl, Signal
+from PySide6.QtGui import QDesktopServices, QGuiApplication, QPainter
+from PySide6.QtSvg import QSvgRenderer
 from PySide6.QtWidgets import (
     QMessageBox,
     QComboBox,
@@ -26,6 +27,7 @@ from PySide6.QtWidgets import (
     QMenu,
     QPushButton,
     QScrollArea,
+    QSizePolicy,
     QSplitter,
     QToolButton,
     QVBoxLayout,
@@ -605,6 +607,12 @@ class TopicPage(QWidget):
             lead = label(pick(tp.lead, lang), "Lead", wrap=True)
             lead.setStyleSheet(f"QLabel#Lead {{ {content_css(lang, 10.5)} }}")
             self.box.addWidget(lead)
+        for fig in self.data.figures_for(tp.id):
+            self.box.addSpacing(4)
+            self.box.addWidget(Figure(fig["svg"]))
+            cap = label(pick(fig["caption"], lang), "FigureCaption", wrap=True)
+            cap.setStyleSheet(f"QLabel#FigureCaption {{ {content_css(lang, 9.5)} color: {theme.current().muted}; }}")
+            self.box.addWidget(cap)
 
         if self.data.status == "draft":
             draft = QFrame()
@@ -687,3 +695,33 @@ class TopicPage(QWidget):
             self.box.addWidget(label(n_("{n} row shown", "{n} rows shown", len(shown)), "Hint"))
         self.box.addStretch(1)
         self.select(self.selected if self.selected in self.rows else None)
+
+
+class Figure(QWidget):
+    """A drawing from figures.json, scaled to the page width (at most its own size twice) and kept in proportion."""
+
+    def __init__(self, svg: str):
+        super().__init__()
+        self._r = QSvgRenderer(QByteArray(svg.encode("utf-8")), self)
+        vb = self._r.viewBoxF()
+        self._ratio = vb.height() / vb.width() if vb.width() else 0.4
+        self._max = vb.width()
+        sp = QSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
+        sp.setHeightForWidth(True)
+        self.setSizePolicy(sp)
+
+    def hasHeightForWidth(self) -> bool:
+        return True
+
+    def heightForWidth(self, w: int) -> int:
+        return int(min(w, self._max) * self._ratio)
+
+    def sizeHint(self) -> QSize:
+        return QSize(int(self._max), int(self._max * self._ratio))
+
+    def paintEvent(self, _event) -> None:
+        w = min(self.width(), self._max)
+        p = QPainter(self)
+        p.setRenderHint(QPainter.RenderHint.Antialiasing)
+        self._r.render(p, QRectF((self.width() - w) / 2, 0, w, w * self._ratio))
+        p.end()

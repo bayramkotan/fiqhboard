@@ -16,6 +16,7 @@ from pathlib import Path
 from fiqhboard.core.validate import SCHOOLS, validate
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "assets" / "data"
+FIGURES = "figures.json"   # optional, beside catalog.json: the drawings at the head of a topic
 SCHOOL_IDS = SCHOOLS
 LANGUAGES = ("en", "tr", "ar")
 
@@ -85,6 +86,11 @@ class Data:
     diagrams: tuple = ()      # core.diagram.Diagram, in catalog order
     usul: dict | None = None  # the sources-of-law matrix (usul.json), raw
     scholars: object = None   # core.scholars.Scholars (scholars.json), or None
+    figures: tuple = ()       # raw dicts from figures.json (id, topic, svg, caption), in file order
+
+    def figures_for(self, topic_id: str) -> list:
+        """The drawings shown at the head of a topic, in file order."""
+        return [f for f in self.figures if f.get("topic") == topic_id]
 
     def topic(self, topic_id: str) -> Topic | None:
         return next((t for t in self.topics if t.id == topic_id), None)
@@ -175,7 +181,8 @@ def _load(folder: str) -> Data:
                 school_terms=school_terms, topics=tuple(topics), folder=str(root),
                 diagrams=tuple(_diagram.parse(_read(root, rel)) for rel in cat.get("diagrams") or ()),
                 usul=_read(root, cat["usul"]) if cat.get("usul") else None,
-                scholars=_scholars.Scholars.from_raw(_read(root, cat["scholars"])) if cat.get("scholars") else None)
+                scholars=_scholars.Scholars.from_raw(_read(root, cat["scholars"])) if cat.get("scholars") else None,
+                figures=tuple(_read(root, FIGURES)["figures"]) if (root / FIGURES).is_file() else ())
 
 
 def cite(data: Data, sources) -> str:

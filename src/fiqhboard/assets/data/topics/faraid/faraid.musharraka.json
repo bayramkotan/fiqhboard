@@ -1,0 +1,133 @@
+{
+ "id": "faraid.musharraka",
+ "path": {
+  "en": [
+   "Inheritance",
+   "The shared case"
+  ],
+  "tr": [
+   "Ferâiz",
+   "Müşereke meselesi"
+  ],
+  "ar": [
+   "الفرائض",
+   "المسألة المشتركة"
+  ]
+ },
+ "title": {
+  "en": "The shared case (al-mushtaraka): husband, mother, uterine siblings and a full brother",
+  "tr": "Müşereke: koca, anne, ana bir kardeşler ve öz kardeş",
+  "ar": "المشتركة: زوج وأم وإخوة لأم وأخ شقيق"
+ },
+ "lead": {
+  "en": "The husband takes a half, the mother a sixth, the uterine siblings a third — nothing is left for the full brother, an agnate. Two schools let him share the uterine third, as one born of the same mother; two leave him out.",
+  "tr": "Koca yarıyı, anne altıda biri, ana bir kardeşler üçte biri alır — asabe olan öz kardeşe bir şey kalmaz. İki mezhep onu, aynı anneden doğmuş biri olarak, ana bir kardeşlerin üçte birine ortak eder; ikisi dışarıda bırakır.",
+  "ar": "للزوج النصف وللأم السدس ولولد الأم الثلث، فلا يبقى للشقيق العاصب شيء؛ فشركه اثنان مع ولد الأم في الثلث، وأسقطه اثنان."
+ },
+ "questions": [
+  {
+   "id": "share",
+   "text": {
+    "en": "Does the full brother share the uterine siblings' third?",
+    "tr": "Öz kardeş ana bir kardeşlerin üçte birine ortak olur mu?",
+    "ar": "هل يشارك الأخ الشقيق الإخوة لأم في الثلث؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he gets nothing",
+      "tr": "hayır; bir şey almaz",
+      "ar": "لا، يسقط"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, male and female equally",
+      "tr": "evet, erkek kadın eşit",
+      "ar": "نعم، الذكر كالأنثى"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:12"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 246,
+       "quote": "والمشركة: أن تترك المرأة زوجا وأما - أو جدة - وأختين من أم وأخا لأب وأم فللزوج النصف وللأم السدس ولولد الأم الثلث ولا شيء للأخوة من الأب والأم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The husband a half, the mother a sixth, the uterine siblings a third, and nothing for the full siblings.",
+      "tr": "Kocaya yarı, anneye altıda bir, ana bir kardeşlere üçte bir; öz kardeşlere bir şey yok.",
+      "ar": "لا شيء للإخوة من الأب والأم."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 261,
+       "quote": "والمشتركة زوج وأم أو جدة وأخوان لأم وشقيق وحده أو مع غيره: فيشاركون الإخوة للأم الذكر كالأنثى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They share with the uterine siblings, male counted as female.",
+      "tr": "Ana bir kardeşlerle ortak olurlar; erkek kadın gibi sayılır.",
+      "ar": "فيشاركون الإخوة للأم الذكر كالأنثى."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 183,
+       "quote": "إلا في المشركة وهي زوج وأم وولد أم وأخ لأبوين فيشارك الأخ ولدى الأم في الثلث ولو كان بدل الأخ أخ لأب سقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The full brother shares the uterine siblings' third; a paternal brother in his place is left out.",
+      "tr": "Öz kardeş ana bir kardeşlerin üçte birine ortak olur; onun yerinde baba bir kardeş olsa düşer.",
+      "ar": "يشارك الأخ لأبوين ولدي الأم في الثلث، ولو كان أخًا لأب سقط."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 80,
+       "quote": "فللزوج النصف وللأم السدس وللإخوة للأم الثلث ويسقط الإخوة للأبوين وتسمى المشتركة والحمارية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The full siblings are left out; the case is called al-mushtaraka and al-ḥimāriyya.",
+      "tr": "Öz kardeşler düşer; mesele müşereke ve himâriyye diye anılır.",
+      "ar": "يسقط الإخوة للأبوين، وتسمى المشتركة والحمارية."
+     }
+    }
+   }
+  }
+ ]
+}

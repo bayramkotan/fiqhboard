@@ -110,6 +110,7 @@ def data_files(root: Path) -> list[str]:
         elif isinstance(value, str) and value.endswith(".json"):
             rels.append(value)
     rels += ["works.json", "evidence.json"] + [f"terms/{p.name}" for p in sorted((root / "terms").glob("*.json"))]
+    rels.append("figures.json")    # optional: kept only when present (the check below)
     seen, out = set(), []
     for rel in rels:
         if rel not in seen and (root / rel).is_file():

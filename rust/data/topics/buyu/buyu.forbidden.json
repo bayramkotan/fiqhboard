@@ -1,0 +1,133 @@
+{
+ "id": "buyu.forbidden",
+ "path": {
+  "en": [
+   "Sales",
+   "What may not be sold"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Satılamayanlar"
+  ],
+  "ar": [
+   "البيوع",
+   "ما لا يجوز بيعه"
+  ]
+ },
+ "title": {
+  "en": "Selling a dog",
+  "tr": "Köpek satışı",
+  "ar": "بيع الكلب"
+ },
+ "lead": {
+  "en": "All four forbid selling wine and pigs. They differ on the dog, even one kept for hunting or herding.",
+  "tr": "Dördü de şarap ve domuz satışını yasaklar. Köpekte, av ya da çoban köpeği bile olsa, ayrılırlar.",
+  "ar": "يحرم الأربعة بيع الخمر والخنزير، ويختلفون في بيع الكلب ولو كان كلب صيد."
+ },
+ "questions": [
+  {
+   "id": "dog",
+   "text": {
+    "en": "May a dog be sold?",
+    "tr": "Köpek satılabilir mi?",
+    "ar": "هل يجوز بيع الكلب؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, not even a hunting dog",
+      "tr": "hayır, av köpeği bile",
+      "ar": "لا ولو كلب صيد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:7:157"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 89,
+       "quote": "ويجوز بيع الكلب والفهد والسباع ولا يجوز بيع الخمر والخنزير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Dogs, cheetahs and beasts of prey may be sold; wine and pigs may not.",
+      "tr": "Köpek, çita ve yırtıcılar satılabilir; şarap ve domuz satılamaz.",
+      "ar": "يجوز بيع الكلب والفهد والسباع."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 143,
+       "quote": "وعدم نهي لا: ككلب صيد وجاز: هر وسبع للجلد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The thing sold must not be one the Law forbade selling — not even a hunting dog; a cat, and a beast for its hide, are allowed.",
+      "tr": "Satılan şey, satışı yasaklanmış olmamalıdır — av köpeği bile; kedi ve derisi için yırtıcı caizdir.",
+      "ar": "عدم نهي لا ككلب صيد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 94,
+       "quote": "وللمبيع شروط طهارة عينه فلا يصح بيع الكلب والخمر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The thing sold must be pure in itself, so neither a dog nor wine may be sold.",
+      "tr": "Satılanın aynı temiz olmalıdır; bu yüzden ne köpek ne şarap satılır.",
+      "ar": "شرط المبيع طهارة عينه فلا يصح بيع الكلب."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 53,
+       "quote": "ويجوز بيع كل مملوك فيه نفع مباح إلا الكلب فإنه لا يجوز بيعه ولا غرم على متلفه لأن النبي صلى الله عليه وسلم نهى عن ثمن الكلب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Anything owned with a lawful use may be sold except the dog, which no one owes for destroying, for the Prophet ﷺ forbade its price.",
+      "tr": "Mubah faydası olan her mülk satılabilir, köpek hariç; onu telef eden tazmin etmez, çünkü Peygamber ﷺ bedelini yasaklamıştır.",
+      "ar": "إلا الكلب فإنه لا يجوز بيعه لنهيه ﷺ عن ثمن الكلب."
+     }
+    }
+   }
+  }
+ ]
+}

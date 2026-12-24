@@ -1,0 +1,141 @@
+{
+ "id": "talaq.hidana",
+ "path": {
+  "en": [
+   "Divorce",
+   "Custody"
+  ],
+  "tr": [
+   "Talâk",
+   "Hidâne (velayet)"
+  ],
+  "ar": [
+   "الطلاق",
+   "الحضانة"
+  ]
+ },
+ "title": {
+  "en": "Custody of a boy after separation",
+  "tr": "Ayrılıktan sonra erkek çocuğun hidânesi",
+  "ar": "حضانة الغلام بعد الفرقة"
+ },
+ "lead": {
+  "en": "All four give the young child to the mother first. They differ on what happens when a boy grows: whether he stays with her for a set time or chooses between his parents.",
+  "tr": "Dördü de küçük çocuğu önce anneye verir. Erkek çocuk büyüyünce belirli bir süre annede mi kalacağı, yoksa anne babası arasında mı seçeceğinde ayrılırlar.",
+  "ar": "يقدم الأربعة الأم في حضانة الصغير، واختلفوا إذا كبر الغلام: أيبقى عندها إلى حد أم يخير بين أبويه؟"
+ },
+ "questions": [
+  {
+   "id": "choice",
+   "text": {
+    "en": "When a boy grows, does he choose between his parents?",
+    "tr": "Erkek çocuk büyüyünce anne babası arasında seçim yapar mı?",
+    "ar": "هل يخير الغلام بين أبويه؟"
+   },
+   "answers": [
+    {
+     "id": "until_independent",
+     "label": {
+      "en": "no; the mother keeps him until he manages alone",
+      "tr": "hayır; kendi başına yetinene dek annededir",
+      "ar": "لا، الأم أحق به حتى يستغني"
+     }
+    },
+    {
+     "id": "until_puberty",
+     "label": {
+      "en": "no; the mother keeps him until puberty",
+      "tr": "hayır; ergenliğe dek annededir",
+      "ar": "لا، حضانته للبلوغ"
+     }
+    },
+    {
+     "id": "chooses",
+     "label": {
+      "en": "yes, once discerning he chooses",
+      "tr": "evet, temyiz çağında seçer",
+      "ar": "نعم، يخير المميز"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:233"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "until_independent",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 174,
+       "quote": "والأم والجدة أحق بالغلام حتى يأكل وحده ويلبس وحده ويستنجي وحده وبالجارية حتى تحيض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The mother and grandmother keep the boy until he eats, dresses and cleans himself alone, and the girl until she menstruates.",
+      "tr": "Anne ve nine erkek çocuğu kendi başına yiyip giyinip temizlenene, kızı ise âdet görene dek tutar.",
+      "ar": "الأم والجدة أحق بالغلام حتى يأكل وحده ويلبس وحده ويستنجي وحده."
+     }
+    },
+    "maliki": {
+     "answer": "until_puberty",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 139,
+       "quote": "وحضانة الذكر: للبلوغ والأنثى: كالنفقة للأم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Custody of a boy lasts until puberty, and of a girl as maintenance does — with the mother.",
+      "tr": "Erkek çocuğun hidânesi ergenliğe, kızınki nafaka gibi sürer — annededir.",
+      "ar": "حضانة الذكر للبلوغ والأنثى كالنفقة للأم."
+     }
+    },
+    "shafii": {
+     "answer": "chooses",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 267,
+       "quote": "هذا كله في غير مميز والمميزان افترق أبواه كان عند من اختار منهما فإن كان في أحدهما جنون أو كفر أو رق أو فسق أو نكحت فالحق للآخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A discerning child whose parents separate stays with the one he chooses, unless that parent is disqualified.",
+      "tr": "Anne babası ayrılan mümeyyiz çocuk seçtiğinin yanında kalır; o ebeveyn ehil değilse diğerinin hakkıdır.",
+      "ar": "المميز يكون عند من اختار منهما."
+     }
+    },
+    "hanbali": {
+     "answer": "chooses",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 112,
+       "quote": "وإذا بلغ الغلام سبع سنين خير بين أبويه فكان عند من اختار منهما وإذا بلغت الجارية سبعا فأبوها أحق بها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "At seven a boy chooses between his parents; a girl of seven goes to her father.",
+      "tr": "Yedi yaşında erkek çocuk anne babası arasında seçer; yedi yaşındaki kız babasına verilir.",
+      "ar": "إذا بلغ الغلام سبع سنين خير بين أبويه."
+     }
+    }
+   }
+  }
+ ]
+}

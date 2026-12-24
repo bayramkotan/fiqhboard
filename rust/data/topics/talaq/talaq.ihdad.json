@@ -1,0 +1,150 @@
+{
+ "id": "talaq.ihdad",
+ "path": {
+  "en": [
+   "Divorce",
+   "Mourning"
+  ],
+  "tr": [
+   "Talâk",
+   "Yas (ihdâd)"
+  ],
+  "ar": [
+   "الطلاق",
+   "الإحداد"
+  ]
+ },
+ "title": {
+  "en": "Mourning: who must give up adornment during the waiting period?",
+  "tr": "İhdâd: bekleme süresinde kim süslenmeyi bırakmalıdır?",
+  "ar": "الإحداد: من يلزمها ترك الزينة في العدة؟"
+ },
+ "lead": {
+  "en": "All four require a widow to give up perfume, adornment and kohl for her waiting period. They differ over a wife divorced irrevocably.",
+  "tr": "Dördü de dul kadının bekleme süresi boyunca koku, süs ve sürmeyi bırakmasını şart koşar. Bâin talâkla boşanmış kadında ayrılırlar.",
+  "ar": "يوجب الأربعة الإحداد على المتوفى عنها زوجها، واختلفوا في المبانة."
+ },
+ "questions": [
+  {
+   "id": "bain",
+   "text": {
+    "en": "Must a wife divorced irrevocably mourn during her waiting period?",
+    "tr": "Bâin talâkla boşanmış kadın bekleme süresinde yas tutmak zorunda mı?",
+    "ar": "هل يجب الإحداد على المطلقة البائن؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, as a widow does",
+      "tr": "evet, dul gibi",
+      "ar": "نعم كالمتوفى عنها"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, only the widow",
+      "tr": "hayır, yalnız dul",
+      "ar": "لا، المتوفى عنها فقط"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "not required, but recommended",
+      "tr": "gerekmez ama müstehaptır",
+      "ar": "لا يجب ويستحب"
+     }
+    },
+    {
+     "id": "permitted",
+     "label": {
+      "en": "not required; permitted",
+      "tr": "gerekmez; mubahtır",
+      "ar": "لا يجب ويباح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:234"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 170,
+       "quote": "وعلى المبتوتة والمتوفى عنها زوجها - إذا كانت بالغة مسلمة - الإحداد وهو: ترك الطيب والزينة والدهن والكحل إلا من عذر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The irrevocably divorced and the widow, if adult and Muslim, must mourn: no perfume, adornment, oil or kohl except for need.",
+      "tr": "Bâin boşanan ve dul, ergen ve Müslüman ise yas tutar: ihtiyaç dışında koku, süs, yağ ve sürme yok.",
+      "ar": "على المبتوتة والمتوفى عنها الإحداد."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 131,
+       "quote": "وتركت المتوفى عنها فقط وإن صغرت ولو كتابية ومفقودا زوجها التزين بالمصبوغ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only the widow — even young, even a Christian or Jewish wife — gives up dyed adornment.",
+      "tr": "Yalnız dul — küçük, hatta Ehl-i kitap olsa bile — boyalı süsü bırakır.",
+      "ar": "تركت المتوفى عنها فقط التزين."
+     }
+    },
+    "shafii": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 256,
+       "quote": "ويجب الإحداد على معتد وفاة لا رجعية ويستحب لبائن وفي قول يجب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Required for the widow, not for a revocably divorced wife, and recommended for the irrevocably divorced; one opinion makes it required.",
+      "tr": "Dul için vacip, ric'î boşanan için değil; bâin boşanan için müstehap; bir görüşe göre vaciptir.",
+      "ar": "يجب على معتد وفاة لا رجعية ويستحب لبائن."
+     }
+    },
+    "hanbali": {
+     "answer": "permitted",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 428,
+       "quote": "(ويباح) الإحداد (لبائن) كالمطلقة ثلاثا والمختلعة بالإجماع ذكره في المبدع لكن لا يسن، قاله في الرعاية ولا يجب لظاهر الأحاديث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Permitted for the irrevocably divorced, but not recommended (al-Riʿāya) and not required.",
+      "tr": "Bâin boşanan için mubahtır ama sünnet değildir (er-Riâye) ve vacip değildir.",
+      "ar": "يباح الإحداد لبائن لكن لا يسن ولا يجب."
+     }
+    }
+   }
+  }
+ ]
+}

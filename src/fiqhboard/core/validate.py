@@ -652,6 +652,43 @@ def _scholars(report, rel) -> None:
     report.counts["scholars"] = len(people)
 
 
+FIGURE_KEYS = {"id", "topic", "svg", "caption"}
+UNSAFE_SVG = re.compile(r"<script|<foreignObject|\bon[a-z]+\s*=|javascript:|href\s*=\s*[\"'](?!#)", re.IGNORECASE)
+
+
+def _figures(report, topic_ids) -> None:
+    """figures.json (optional): drawings at the head of a topic — plain, self-contained SVG with a caption."""
+    rel = "figures.json"
+    raw = _read(report, rel)
+    if raw is None:
+        return
+    if not isinstance(raw, dict) or set(raw) - {"format", "figures"} or not isinstance(raw.get("figures"), list):
+        report.error(rel, "", "expected {\"format\": 1, \"figures\": [...]}")
+        return
+    seen = set()
+    for i, f in enumerate(raw["figures"]):
+        where = f"figures[{i}]"
+        if not isinstance(f, dict):
+            report.error(rel, where, "expected an object")
+            continue
+        for k in sorted(set(f) - FIGURE_KEYS):
+            report.error(rel, where, f"unknown key {k!r} (allowed: {', '.join(sorted(FIGURE_KEYS))})")
+        for k in sorted(FIGURE_KEYS - set(f)):
+            report.error(rel, where, f"missing {k!r}")
+        if f.get("id") in seen:
+            report.error(rel, where, f"duplicate id {f.get('id')!r}")
+        seen.add(f.get("id"))
+        if f.get("topic") not in topic_ids:
+            report.error(rel, where, f"unknown topic {f.get('topic')!r}")
+        svg = f.get("svg")
+        if not isinstance(svg, str) or not svg.lstrip().startswith("<svg") or not svg.rstrip().endswith("</svg>"):
+            report.error(rel, where, "svg must be one <svg …>…</svg> element")
+        elif UNSAFE_SVG.search(svg):
+            report.error(rel, where, "svg must not carry scripts, event handlers, foreign objects or outside links")
+        _text(report, rel, f"{where}/caption", f.get("caption"))
+    report.counts["figures"] = len(seen)
+
+
 def validate(folder: str | Path) -> Report:
     report = Report(Path(folder))
     if not report.root.is_dir():
@@ -685,6 +722,8 @@ def validate(folder: str | Path) -> Report:
             report.error("catalog.json", "scholars", f"{cat['scholars']!r} is not a .json path")
         else:
             _guard(report, cat["scholars"], _scholars, cat["scholars"])
+    if (report.root / "figures.json").is_file():
+        _guard(report, "figures.json", _figures, topic_ids)
     listed = {r for r in (cat.get("topics") if isinstance(cat.get("topics"), list) else []) if isinstance(r, str)}
     for path in sorted((report.root / "topics").rglob("*.json")) if (report.root / "topics").is_dir() else ():
         rel = path.relative_to(report.root).as_posix()

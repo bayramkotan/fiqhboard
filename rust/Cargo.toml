@@ -1,6 +1,6 @@
 [package]
 name = "fiqhboard"
-version = "0.0.9"
+version = "0.0.10"
 edition = "2021"
 rust-version = "1.70"
 description = "Comparative fiqh of the four Sunni schools: one question per row, each school in its own terms, every position with its source and evidence (the fiqhboard data, and the fiqhboard-rs command)"

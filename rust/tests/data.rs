@@ -82,3 +82,14 @@ fn diagrams_are_read() {
     assert!(!d.diagrams.is_empty());
     assert!(d.diagrams[0]["trees"]["hanafi"]["root"].is_object());
 }
+
+#[test]
+fn figures_are_read() {
+    let data = fiqhboard::Data::bundled().unwrap();
+    assert!(!data.figures.is_empty());
+    for f in &data.figures {
+        assert!(data.topic(&f.topic).is_some(), "figure {} names an unknown topic", f.id);
+        assert!(f.svg.starts_with("<svg"));
+    }
+    assert_eq!(data.figures_for("salat.times").len(), 1);
+}

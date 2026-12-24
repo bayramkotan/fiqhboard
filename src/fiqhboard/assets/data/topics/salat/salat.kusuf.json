@@ -1,0 +1,237 @@
+{
+ "id": "salat.kusuf",
+ "path": {
+  "en": [
+   "Prayer",
+   "Eclipse and rain prayers"
+  ],
+  "tr": [
+   "Namaz",
+   "Küsuf ve yağmur namazı"
+  ],
+  "ar": [
+   "الصلاة",
+   "الكسوف والاستسقاء"
+  ]
+ },
+ "title": {
+  "en": "The eclipse prayer and the prayer for rain",
+  "tr": "Küsuf namazı ve yağmur duası namazı",
+  "ar": "صلاة الكسوف والاستسقاء"
+ },
+ "lead": {
+  "en": "All four turn to prayer at an eclipse and to asking forgiveness in drought. They differ on how many bowings each unit of the eclipse prayer has, and on whether the prayer for rain is a congregational prayer at all.",
+  "tr": "Dördü de güneş tutulmasında namaza, kuraklıkta istiğfara yönelir. Küsuf namazının her rekâtında kaç rükû olduğunda ve yağmur duasının cemaatle kılınan bir namaz olup olmadığında ayrılırlar.",
+  "ar": "يفزع الأربعة إلى الصلاة في الكسوف وإلى الاستغفار في الجدب، ويختلفون في عدد الركوع في ركعة الكسوف، وفي مشروعية صلاة الاستسقاء جماعة."
+ },
+ "questions": [
+  {
+   "id": "bowings",
+   "text": {
+    "en": "How many bowings does each unit of the eclipse prayer have?",
+    "tr": "Küsuf namazının her rekâtında kaç rükû vardır?",
+    "ar": "كم ركوعًا في كل ركعة من صلاة الكسوف؟"
+   },
+   "answers": [
+    {
+     "id": "one",
+     "label": {
+      "en": "one, like any voluntary prayer",
+      "tr": "bir, her nafile gibi",
+      "ar": "ركوع واحد كهيئة النافلة"
+     }
+    },
+    {
+     "id": "two",
+     "label": {
+      "en": "two, with two standings",
+      "tr": "iki, iki kıyamla",
+      "ar": "ركوعان بقيامين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:77"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "one",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 43,
+       "quote": "إذا انكسفت الشمس صلى الإمام بالناس ركعتين كهيئة النافلة في كل ركعة ركوع واحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two units like a voluntary prayer, one bowing in each.",
+      "tr": "Nafile gibi iki rekât, her birinde bir rükû.",
+      "ar": "ركعتين كهيئة النافلة في كل ركعة ركوع واحد."
+     }
+    },
+    "maliki": {
+     "answer": "two",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 48,
+       "quote": "لكسوف الشمس ركعتان سرا بزيادة قيامين وركوعين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a solar eclipse two silent units with an added standing and bowing in each; a lunar eclipse is prayed like other voluntary prayers.",
+      "tr": "Güneş tutulmasında her rekâtta fazladan bir kıyam ve rükûyla gizli iki rekât; ay tutulmasında diğer nafileler gibi.",
+      "ar": "لكسوف الشمس ركعتان سرًا بزيادة قيامين وركوعين."
+     }
+    },
+    "shafii": {
+     "answer": "two",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 53,
+       "quote": "فيحرم بنية صلاة الكسوف ويقرأ الفاتحة ويركع ثم يرفع ثم يقرأ الفاتحة ثم يركع ثم يرفع ثم يعتدل ثم يسجد فهذه ركعة ثم يصلي ثانية كذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He recites, bows, rises, recites and bows again in each unit.",
+      "tr": "Her rekâtta okur, rükû eder, doğrulur, yeniden okur ve yeniden rükû eder.",
+      "ar": "يقرأ ويركع ثم يرفع ثم يقرأ ثم يركع في كل ركعة."
+     }
+    },
+    "hanbali": {
+     "answer": "two",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "فيكبر ويقرأ الفاتحة وسورة طويلة ويركع ركوعا طويلا ثم يرفع فيقرأ الفاتحة وسورة طويلة دون التي قبلها ثم يركع فيطيل دون الذي قبله ثم يرفع ثم يسجد سجدتين طويلتين ثم يقوم فيفعل مثل ذلك فتكون أربع ركعات وأربع سجدات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two bowings in each unit: four bowings and four prostrations.",
+      "tr": "Her rekâtta iki rükû: dört rükû ve dört secde.",
+      "ar": "أربع ركعات وأربع سجدات."
+     }
+    }
+   }
+  },
+  {
+   "id": "rain",
+   "text": {
+    "en": "Is the prayer for rain prayed as a congregational prayer?",
+    "tr": "Yağmur duası cemaatle kılınan bir namaz mıdır?",
+    "ar": "هل يصلى للاستسقاء جماعة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is supplication and asking forgiveness",
+      "tr": "hayır; dua ve istiğfardır",
+      "ar": "لا، إنما هو دعاء واستغفار"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, two units",
+      "tr": "evet, iki rekât",
+      "ar": "نعم ركعتان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:71:10"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 44,
+       "quote": "قال أبو حنيفة رحمه الله عليه: ليس في الاستسقاء صلاة مسنونة في جماعة فإن صلى الناس وحدانا جاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa: no prayer in congregation is sunna for it; if people pray singly it is allowed.",
+      "tr": "Ebû Hanîfe: onun için cemaatle sünnet bir namaz yoktur; insanlar tek tek kılarsa caizdir.",
+      "ar": "ليس في الاستسقاء صلاة مسنونة في جماعة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": "sunna",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 48,
+       "quote": "فصل في صلاة الاستسقاء سن الاستسقاء لزرع أو شرب بنهر أو غيره وإن بسفينة ركعتان جهرا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sunna for crops or drinking water, even on a ship: two units aloud.",
+      "tr": "Ekin ya da içme suyu için, gemide bile sünnettir: sesli iki rekât.",
+      "ar": "سن الاستسقاء ركعتان جهرًا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": "sunna",
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 54,
+       "quote": "باب صلاة الإستسقاء هي سنة عند الحاجة وتعاد ثانيا وثالثا إن لم يسقوا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sunna prayer at need, repeated a second and third time if no rain comes.",
+      "tr": "İhtiyaç anında sünnet bir namazdır; yağmur yağmazsa ikinci ve üçüncü kez kılınır.",
+      "ar": "صلاة الاستسقاء سنة عند الحاجة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 28,
+       "quote": "الثالث: صلاة الاستسقاء إذا أجدبت الأرض واحتبس القطر خرج الناس مع الإمام متخشعين متبذلين متذللين متضرعين فيصلي بهم ركعتين كصلاة العيد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ruler goes out with the people humbly and prays two units with them like the Eid prayer.",
+      "tr": "Devlet başkanı halkla birlikte huşu içinde çıkar ve onlara bayram namazı gibi iki rekât kıldırır.",
+      "ar": "يصلي بهم ركعتين كصلاة العيد."
+     }
+    }
+   }
+  }
+ ]
+}
