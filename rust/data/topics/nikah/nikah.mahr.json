@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The dower (mahr): is there a least amount?",
-  "tr": "Mehir: en az bir miktarı var mı?",
-  "ar": "الصداق: هل لأقله حد؟"
+  "en": "The dower (mahr): its least amount, and the parting gift (mutʿa)",
+  "tr": "Mehir: en az miktarı ve müt'a",
+  "ar": "الصداق: أقله، والمتعة"
  },
  "lead": {
-  "en": "All four make the dower the wife's right and allow a marriage in which none was named. They differ on whether it has a lower limit.",
-  "tr": "Dördü de mehri kadının hakkı sayar ve mehir belirtilmeden kıyılan nikâhı geçerli görür. Alt sınırı olup olmadığında ayrılırlar.",
-  "ar": "الصداق حق للمرأة ويصح النكاح بلا تسميته عند الأربعة، واختلفوا في حد أقله."
+  "en": "All four make the dower the wife's right, allow a marriage in which none was named, and owe a parting gift to a woman divorced before consummation with no dower named. They differ on whether the dower has a lower limit, and on whether the gift is owed to a wife whose marriage was consummated.",
+  "tr": "Dördü de mehri kadının hakkı sayar, mehir belirtilmeden kıyılan nikâhı geçerli görür ve mehri belirlenmeden zifaftan önce boşanan kadına müt'a gerektirir. Mehrin alt sınırında ve zifafı olmuş kadına müt'anın vacip olup olmadığında ayrılırlar.",
+  "ar": "الصداق حق للمرأة ويصح النكاح بلا تسميته، وتجب المتعة للمفوضة المطلقة قبل الدخول؛ واختلفوا في حد أقل الصداق، وفي المتعة للمدخول بها."
  },
  "questions": [
   {
@@ -133,6 +133,111 @@
       "en": "Whatever may be a price may be a dower, little or much.",
       "tr": "Bedel olabilen her şey, az olsun çok olsun, mehir olabilir.",
       "ar": "كل ما جاز ثمنًا جاز صداقًا قليلًا كان أو كثيرًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "muta",
+   "text": {
+    "en": "Is the parting gift (mutʿa) owed to a divorced wife whose marriage was consummated?",
+    "tr": "Zifafı olmuş boşanmış kadına müt'a (ayrılık hediyesi) vacip midir?",
+    "ar": "هل تجب المتعة للمطلقة المدخول بها؟"
+   },
+   "answers": [
+    {
+     "id": "recommended",
+     "label": {
+      "en": "no, it is recommended",
+      "tr": "hayır, müstehaptır",
+      "ar": "لا، تستحب"
+     }
+    },
+    {
+     "id": "owed",
+     "label": {
+      "en": "yes, it is owed",
+      "tr": "evet, vaciptir",
+      "ar": "نعم تجب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:241"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 147,
+       "quote": "وتستحب المتعة لكل مطلقة إلا لمطلقة واحدة وهي: التي طلقها قبل الدخول ولم يسم لها مهرا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The gift is recommended for every divorced woman but one: the one divorced before consummation with no dower named.",
+      "tr": "Müt'a, biri hariç her boşanmış kadın için müstehaptır: zifaftan önce, mehir belirlenmeden boşanan.",
+      "ar": "تستحب المتعة لكل مطلقة إلا التي طلقها قبل الدخول ولم يسم لها مهرا."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 122,
+       "quote": "وندب الإشهاد وأصابت من منعت له وشهادة السيد كالعدم والمتعة على قدر حاله بعد العدة للرجعية أو ورثتها: ككل مطلقة في نكاح لازم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended: witnessing the taking back, … and the gift, according to his means, after the waiting period — for the revocably divorced woman or her heirs, as for every woman divorced from a binding marriage.",
+      "tr": "Mendup: ric'ata şahit tutmak, … ve iddetten sonra, kocanın gücüne göre müt'a — ric'î boşanana ya da mirasçılarına, bağlayıcı bir nikâhtan boşanan her kadın gibi.",
+      "ar": "وندب ... والمتعة على قدر حاله ككل مطلقة في نكاح لازم."
+     }
+    },
+    "shafii": {
+     "answer": "owed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 222,
+       "quote": "فصل لمطلقة قبل وطء متعة إن لم يجب شطر مهر وكذا الموطوءة في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman divorced before intercourse has a gift if half the dower is not owed to her; and so too — in the more evident view — the one whose marriage was consummated.",
+      "tr": "Birleşmeden önce boşanan kadının, mehrin yarısı ona vacip değilse müt'a hakkı vardır; daha açık görüşe göre birleşilmiş kadının da.",
+      "ar": "لمطلقة قبل وطء متعة إن لم يجب شطر مهر وكذا الموطوءة في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 158,
+       "quote": "(وتستحب) المتعة (لكل مطلقة غيرها) أي غير المفوضة التي لم يفرض لها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The gift is recommended for every divorced woman other than her — the one whose dower was left unfixed and is still unfixed.",
+      "tr": "Müt'a, o kadın — mehri belirlenmemiş ve hâlâ belirlenmemiş olan — dışındaki her boşanmış kadın için müstehaptır.",
+      "ar": "وتستحب المتعة لكل مطلقة غير المفوضة التي لم يفرض لها."
      }
     }
    }

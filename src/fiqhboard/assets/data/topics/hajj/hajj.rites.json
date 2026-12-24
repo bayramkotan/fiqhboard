@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "ʿArafa, the farewell circuit, marrying in consecration, and the shaving",
-  "tr": "Arafat, veda tavafı, ihramda nikâh ve tıraş",
-  "ar": "عرفة، وطواف الوداع، ونكاح المحرم، والحلق"
+  "en": "ʿArafa, the farewell circuit, marrying in consecration, the shaving, and perfume after the first release",
+  "tr": "Arafat, veda tavafı, ihramda nikâh, tıraş ve ilk tahallülden sonra koku",
+  "ar": "عرفة، وطواف الوداع، ونكاح المحرم، والحلق، والطيب بعد التحلل الأول"
  },
  "lead": {
-  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin, whether the farewell circuit is owed, whether a marriage contracted in consecration holds, and how much of the head the shaving must take.",
-  "tr": "Dördü de kurban günü fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin ne zaman başlayabileceğinde, veda tavafının borç olup olmadığında, ihramda kıyılan nikâhın geçerliliğinde ve tıraşın başın ne kadarını kapsaması gerektiğinde ayrılırlar.",
-  "ar": "اتفقوا على أن من فاته الوقوف بعرفة قبل فجر النحر فاته الحج، واختلفوا في أول وقت الوقوف، وفي وجوب طواف الوداع، وفي نكاح المحرم، وفي القدر المجزئ من الحلق."
+  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin, whether the farewell circuit is owed, whether a marriage contracted in consecration holds, how much of the head the shaving must take, and whether perfume is lawful after the first release.",
+  "tr": "Dördü de kurban günü fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin başlangıcında, veda tavafının borç olup olmadığında, ihramda kıyılan nikâhta, tıraşın miktarında ve ilk tahallülden sonra kokunun helâl olup olmadığında ayrılırlar.",
+  "ar": "اتفقوا على أن من فاته الوقوف بعرفة قبل فجر النحر فاته الحج، واختلفوا في أول وقت الوقوف، وطواف الوداع، ونكاح المحرم، وقدر الحلق، والطيب بعد التحلل الأول."
  },
  "questions": [
   {
@@ -469,6 +469,112 @@
       "en": "Shortening is from all the hair of the head, as Aḥmad stated: the Prophet ﷺ shaved his whole head, which explains the command, so it must be followed.",
       "tr": "Kısaltma başın bütün saçındandır, Ahmed'in nassı böyle: Peygamber ﷺ bütün başını tıraş etti; bu emri açıklar, ona uyulmalıdır.",
       "ar": "إن قصر فمن جميع شعر رأسه، وقد حلق ﷺ جميع رأسه فيجب الرجوع إليه."
+     }
+    }
+   }
+  },
+  {
+   "id": "perfume_release",
+   "text": {
+    "en": "After the first release — stoning and shaving — may the pilgrim use perfume?",
+    "tr": "İlk tahallülden — taşlama ve tıraştan — sonra hacı güzel koku kullanabilir mi?",
+    "ar": "هل يحل الطيب بعد التحلل الأول؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; everything but women is lawful",
+      "tr": "evet; kadınlar dışında her şey helâldir",
+      "ar": "نعم، حل له كل شيء إلا النساء"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is disliked",
+      "tr": "mekruhtur",
+      "ar": "يكره"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:196"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 145,
+       "quote": "وقد حل له كل شيء إلا النساء وقال مالك رحمه الله وإلا الطيب أيضا لأنه من دواعي الجماع ولنا قوله عليه الصلاة والسلام فيه حل له كل شيء إلا النساء وهو مقدم على القياس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Everything is now lawful to him but women; Mālik said: and perfume too, because it leads on to intercourse. Ours is the hadith \"everything is lawful to him but women\", which comes before analogy.",
+      "tr": "Artık kadınlar dışında her şey ona helâldir; Mâlik: koku da hariç, çünkü cinsel birleşmeye götürür, dedi. Bizim delilimiz \"kadınlar dışında her şey ona helâldir\" hadisidir; o kıyastan önce gelir.",
+      "ar": "قد حل له كل شيء إلا النساء."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 69,
+       "quote": "ولا دم حلا إلا من نساء وصيد وكره الطيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is released from all but women and game, and perfume is disliked.",
+      "tr": "Kadınlar ve av dışında her şeyden çıkar; koku mekruhtur.",
+      "ar": "حل إلا من نساء وصيد وكره الطيب."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 124,
+       "quote": "(وحل به اللبس) ونحوه (والحلق والقلم) والطيب بل يسن التطيب واللبس للاتباع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By it clothing, shaving, cutting the nails and perfume become lawful — indeed perfume and clothing are sunna, following the Prophet ﷺ.",
+      "tr": "Onunla elbise, tıraş, tırnak kesmek ve koku helâl olur — hatta koku sürünmek ve giyinmek, Peygamber'e ﷺ uyarak sünnettir.",
+      "ar": "وحل به اللبس والحلق والقلم والطيب بل يسن التطيب."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 49,
+       "quote": "ثم يحلق رأسه أو يقصره ثم قد حل له كل شيء إلا النساء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he shaves or shortens, and now everything is lawful to him but women.",
+      "tr": "Sonra başını tıraş eder ya da kısaltır; artık kadınlar dışında her şey ona helâldir.",
+      "ar": "ثم قد حل له كل شيء إلا النساء."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "After a revocable divorce: how the husband takes his wife back, and what the three periods of her waiting are",
-  "tr": "Ric'î talâktan sonra: koca karısına nasıl döner, iddetin üç kur'u nedir",
-  "ar": "بعد الطلاق الرجعي: بم تحصل الرجعة، وما الأقراء الثلاثة"
+  "en": "After a divorce: taking the wife back, the three periods, and a woman whose periods have stopped",
+  "tr": "Talâktan sonra: ric'at, üç kur' ve hayzı kesilen kadın",
+  "ar": "بعد الطلاق: الرجعة، والأقراء، ومن ارتفع حيضها"
  },
  "lead": {
-  "en": "All four agree that a husband may take back his wife within her waiting period after a first or second divorce without her consent, and that a divorced woman who menstruates waits three qurūʾ. They part over whether intercourse alone takes her back and whether a qurʾ is a menstruation or the purity between two.",
-  "tr": "Dördü, birinci ya da ikinci talâktan sonra kocanın iddet içinde karısının rızası olmadan dönebileceğinde ve hayız gören boşanmış kadının üç kur' bekleyeceğinde birleşir. Yalnız birleşmenin ric'at olup olmadığında ve kur'un hayız mı yoksa iki hayız arasındaki temizlik mi olduğunda ayrılırlar.",
-  "ar": "اتفقوا على أن للزوج مراجعة زوجته في العدة بعد الطلقة الأولى والثانية دون رضاها، وأن المطلقة ذات الحيض تعتد ثلاثة قروء؛ واختلفوا في حصول الرجعة بالوطء، وفي القرء: أهو الحيض أم الطهر."
+  "en": "All four let a husband take back his wife within her waiting period after a first or second divorce without her consent, and have a divorced woman who menstruates wait three qurūʾ. They part over whether intercourse alone takes her back, whether a qurʾ is a menstruation or a purity, and how a woman whose periods stopped for no known reason counts her waiting.",
+  "tr": "Dördü de birinci ya da ikinci talâktan sonra kocanın iddet içinde rızası olmadan karısına dönebileceğini ve hayız gören boşanmış kadının üç kur' bekleyeceğini kabul eder. Yalnız birleşmenin ric'at olup olmadığında, kur'un hayız mı temizlik mi olduğunda ve hayzı bilinmeyen bir sebeple kesilen kadının iddetini nasıl sayacağında ayrılırlar.",
+  "ar": "اتفقوا على الرجعة في العدة بعد الطلقة الأولى والثانية دون رضاها، وعلى أن ذات الحيض تعتد بثلاثة قروء؛ واختلفوا في الرجعة بالوطء، وفي القرء، وفي عدة من ارتفع حيضها لا تدري ما رفعه."
  },
  "questions": [
   {
@@ -241,6 +241,112 @@
       "en": "The slave woman's qurʾ is two menstruations; the word can also mean the purity, but in the school it is the menstruation.",
       "tr": "Câriyenin kur'u iki hayızdır; kelime temizlik anlamına da gelir, ama mezhepte hayızdır.",
       "ar": "وقرء الأمة حيضتان، والقرء الحيض ويطلق على الطهر."
+     }
+    }
+   }
+  },
+  {
+   "id": "stopped",
+   "text": {
+    "en": "How does a divorced woman count her waiting period if her periods stop for no known reason?",
+    "tr": "Boşanan kadının hayzı bilinen bir sebep olmadan kesilirse iddetini nasıl sayar?",
+    "ar": "كيف تعتد من ارتفع حيضها لا تدري ما رفعه؟"
+   },
+   "answers": [
+    {
+     "id": "wait",
+     "label": {
+      "en": "she waits for her periods, or for menopause and then three months",
+      "tr": "hayzını, ya da menopozu ve ardından üç ayı bekler",
+      "ar": "تتربص حتى تحيض أو تيأس"
+     }
+    },
+    {
+     "id": "year",
+     "label": {
+      "en": "a year: nine months, then three",
+      "tr": "bir yıl: dokuz ay, sonra üç ay",
+      "ar": "سنة: تسعة أشهر ثم ثلاثة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "wait",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 3,
+       "page": 508,
+       "quote": "الشابة الممتدة بالطهر بأن حاضت ثم امتد طهرها، فتعتد بالحيض إلى أن تبلغ سن الإياس جوهرة وغيرها، وما في شرح الوهبانية من انقضائها بتسعة أشهر غريب مخالف لجميع الروايات فلا يفتى به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The young woman whose purity has stretched on after she has menstruated counts by periods until she reaches the age of menopause; ending it at nine months is a strange view against all the reports, and no fatwa is given by it.",
+      "tr": "Hayız gördükten sonra temizliği uzayan genç kadın, menopoz yaşına ulaşıncaya kadar hayızla sayar; dokuz ayda bitirmek bütün rivayetlere aykırı garip bir görüştür, onunla fetva verilmez.",
+      "ar": "الشابة الممتدة بالطهر تعتد بالحيض إلى أن تبلغ سن الإياس."
+     }
+    },
+    "maliki": {
+     "answer": "year",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 130,
+       "quote": "وإن لم تميز أو تأخر بلا سبب أو مرضت تربصت تسعة أشهر ثم اعتدت بثلاثة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it is delayed for no cause, or she falls ill, she waits nine months and then counts three.",
+      "tr": "Sebepsiz gecikirse ya da hastalanırsa dokuz ay bekler, sonra üç ay iddet bekler.",
+      "ar": "إن تأخر بلا سبب تربصت تسعة أشهر ثم اعتدت بثلاثة."
+     }
+    },
+    "shafii": {
+     "answer": "wait",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 253,
+       "quote": "ومن انقطع دمها لعلة كرضاع ومرض تصبر حتى تحيض أو تيأس فبالأشهر أولا لعلة فكذا في الجديد وفي القديم تتربص تسعة أشهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One whose blood stops for a cause such as nursing or illness waits until she menstruates or reaches menopause, then counts by months; and so too without a cause in the new school — the old one had her wait nine months.",
+      "tr": "Emzirme ya da hastalık gibi bir sebeple kanı kesilen, hayız görünceye ya da menopoza girinceye kadar bekler, sonra aylarla sayar; yeni mezhepte sebepsiz kesilen de böyledir — eski mezhepte dokuz ay beklerdi.",
+      "ar": "من انقطع دمها تصبر حتى تحيض أو تيأس فبالأشهر، ولا لعلة فكذا في الجديد."
+     }
+    },
+    "hanbali": {
+     "answer": "year",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 419,
+       "quote": "(فصل الخامسة من المعتدات من ارتفع حيضها ولو بعد حيضة أو حيضتين لا تدري ما رفعه) أي سببه (اعتدت سنة) منذ انقطع بعد الطلاق، فإن كان انقطاعه قبل الطلاق فمنه (تسعة أشهر للحمل) لأنها غالب مدته لتعلم براءتها من الحمل (وثلاثة للعدة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifth among those in a waiting period: one whose periods have stopped, even after one or two, not knowing why — she counts a year: nine months for pregnancy and three for the waiting period.",
+      "tr": "İddet bekleyenlerin beşincisi: bir ya da iki hayızdan sonra bile, sebebini bilmeden hayzı kesilen — bir yıl sayar: gebelik için dokuz ay, iddet için üç ay.",
+      "ar": "من ارتفع حيضها لا تدري ما رفعه اعتدت سنة تسعة أشهر للحمل وثلاثة للعدة."
      }
     }
    }

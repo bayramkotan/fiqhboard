@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Standing and recitation in the prayer",
-  "tr": "Namazda kıyam ve kıraat",
-  "ar": "القيام والقراءة في الصلاة"
+  "en": "Standing and recitation in the prayer: the takbīr, the hands, al-Fātiḥa",
+  "tr": "Namazda kıyam ve kıraat: tekbir, eller, Fâtiha",
+  "ar": "القيام والقراءة في الصلاة: التكبير، واليدان، والفاتحة"
  },
  "lead": {
-  "en": "From the opening takbīr to the end of al-Fātiḥa. The four agree that the prayer opens with the takbīr and that the Qur'an is recited standing; they part over whether al-Fātiḥa is a pillar, whether the follower recites it, how the basmala and āmīn are said, and where the hands go.",
-  "tr": "İftitah tekbirinden Fâtiha'nın sonuna kadar. Dördü namazın tekbirle başladığında ve Kur'an'ın ayakta okunduğunda birleşir; Fâtiha'nın rükün olup olmadığında, cemaatin onu okuyup okumadığında, besmele ve âmînin nasıl söylendiğinde ve ellerin nereye konduğunda ayrılırlar.",
-  "ar": "من تكبيرة الإحرام إلى آخر الفاتحة. اتفق الأربعة على افتتاح الصلاة بالتكبير وعلى القراءة في القيام، واختلفوا في ركنية الفاتحة، وقراءة المأموم، والبسملة والتأمين، وموضع اليدين."
+  "en": "From the opening takbīr to the end of al-Fātiḥa. The four agree that the prayer opens with a takbīr and that the Qurʾān is recited standing; they part over the words of the takbīr, whether al-Fātiḥa is a pillar, whether the follower recites it, how the basmala and āmīn are said, raising the hands, and where the hands are placed.",
+  "tr": "İftitah tekbirinden Fâtiha'nın sonuna kadar. Dördü namazın tekbirle başladığında ve Kur'an'ın ayakta okunduğunda birleşir; tekbirin lafzında, Fâtiha'nın rükün olup olmadığında, cemaatin onu okuyup okumadığında, besmele ve âmînin nasıl söylendiğinde, elleri kaldırmada ve ellerin nereye konduğunda ayrılırlar.",
+  "ar": "من تكبيرة الإحرام إلى آخر الفاتحة. اتفق الأربعة على افتتاح الصلاة بالتكبير وعلى القراءة في القيام، واختلفوا في لفظ التكبير، وركنية الفاتحة، وقراءة المأموم، والبسملة والتأمين، ورفع اليدين، وموضعهما."
  },
  "questions": [
   {
@@ -703,6 +703,119 @@
       "en": "Imam and followers aloud.",
       "tr": "İmam ve cemaat açıktan.",
       "ar": "الإمام والمأموم جهرًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "takbir_words",
+   "text": {
+    "en": "Must the opening takbīr be said in the words \"Allāhu akbar\"?",
+    "tr": "İftitah tekbiri \"Allâhu ekber\" sözleriyle mi söylenmelidir?",
+    "ar": "هل يتعين لفظ «الله أكبر» في تكبيرة الإحرام؟"
+   },
+   "answers": [
+    {
+     "id": "any",
+     "label": {
+      "en": "no, any words magnifying Allah suffice",
+      "tr": "hayır, Allah'ı yücelten her söz yeter",
+      "ar": "لا، يجزئ كل لفظ فيه تعظيم"
+     }
+    },
+    {
+     "id": "only",
+     "label": {
+      "en": "yes, only \"Allāhu akbar\"",
+      "tr": "evet, yalnız \"Allâhu ekber\"",
+      "ar": "نعم، لا يجزئ إلا الله أكبر"
+     }
+    },
+    {
+     "id": "addition",
+     "label": {
+      "en": "yes, though an addition that keeps the phrase (\"Allāhu al-akbar\") does no harm",
+      "tr": "evet, ama ifadeyi bozmayan bir ek (\"Allâhu'l-ekber\") zarar vermez",
+      "ar": "نعم، ولا تضر زيادة لا تمنع الاسم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:74:3"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "any",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 27,
+       "quote": "فإن قال بدلا من التكبير: الله أجل أو أعظم أو الرحمن أكبر أجزأه عند أبي حنيفة ومحمد وقال أبو يوسف: لا يجزئه إلا بلفظ التكبير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If instead of the takbīr he says \"Allāhu ajall\", \"aʿẓam\" or \"al-Raḥmānu akbar\", it suffices according to Abū Ḥanīfa and Muḥammad; Abū Yūsuf: only the word of the takbīr.",
+      "tr": "Tekbir yerine \"Allâhu ecel\", \"a'zam\" ya da \"er-Rahmânu ekber\" derse Ebû Hanîfe ve Muhammed'e göre yeter; Ebû Yûsuf: yalnız tekbir lafzı.",
+      "ar": "إن قال بدلا من التكبير الله أجل أو أعظم أو الرحمن أكبر أجزأه عند أبي حنيفة ومحمد."
+     }
+    },
+    "maliki": {
+     "answer": "only",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 31,
+       "quote": "تكبيرة الإحرام وقيام لها إلا لمسبوق فتأويلان وإنما يجزىء الله أكبر فإن عجز سقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the obligations: the opening takbīr and standing for it; only \"Allāhu akbar\" suffices, and if he cannot say it, it falls away.",
+      "tr": "Farzlar arasında: iftitah tekbiri ve onun için kıyam; yalnız \"Allâhu ekber\" yeter, söyleyemezse düşer.",
+      "ar": "إنما يجزئ الله أكبر فإن عجز سقط."
+     }
+    },
+    "shafii": {
+     "answer": "addition",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 25,
+       "quote": "الثاني: تكبيرة الإحرام ويتعين على القادر الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر وكذا الله الجليل أكبر في الأصح لا أكبر الله على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For one who can, \"Allāhu akbar\" is required; an addition that does not break the phrase, like \"Allāhu al-akbar\", does no harm, nor — in the soundest view — \"Allāhu al-jalīlu akbar\"; but not \"akbaru Allāh\".",
+      "tr": "Gücü yeten için \"Allâhu ekber\" belirlidir; ifadeyi bozmayan bir ek, \"Allâhu'l-ekber\" gibi, zarar vermez; en sahih görüşe göre \"Allâhu'l-celîlu ekber\" de; ama \"ekberu'llâh\" olmaz.",
+      "ar": "يتعين على القادر الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر."
+     }
+    },
+    "hanbali": {
+     "answer": "only",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 330,
+       "quote": "في الفرض: الله أكبر مرتبا) متواليا وجوبا (لا يجزئه غيرها)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In an obligatory prayer: \"Allāhu akbar\", in order and without a pause, as a duty; nothing else suffices.",
+      "tr": "Farzda: \"Allâhu ekber\", sıralı ve ara vermeden, vacip olarak; başkası yetmez.",
+      "ar": "الله أكبر مرتبا متواليا لا يجزئه غيرها."
      }
     }
    }

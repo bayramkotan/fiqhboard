@@ -1,0 +1,241 @@
+{
+ "id": "buyu.iflas",
+ "path": {
+  "en": [
+   "Sales",
+   "Bankruptcy"
+  ],
+  "tr": [
+   "Alışveriş",
+   "İflas"
+  ],
+  "ar": [
+   "البيوع",
+   "التفليس"
+  ]
+ },
+ "title": {
+  "en": "Bankruptcy: may the seller take back his goods?",
+  "tr": "İflas: satıcı malını geri alabilir mi?",
+  "ar": "التفليس: هل يرجع البائع في عين ماله؟"
+ },
+ "lead": {
+  "en": "All four let the creditors of a man whose debts exceed his wealth be paid from it in shares. They differ on whether a seller who finds the very thing he sold, still unpaid, in the bankrupt's hands may take it back — in his life, and after his death.",
+  "tr": "Dördü de borcu malını aşan kimsenin alacaklılarına onun malından paylarına göre ödeme yapılmasını kabul eder. Bedeli ödenmemiş sattığı şeyi müflisin elinde aynen bulan satıcının onu geri alıp alamayacağında — hayatında ve ölümünden sonra — ayrılırlar.",
+  "ar": "يقسم الأربعة مال المفلس بين غرمائه بالحصص، واختلفوا في رجوع البائع في عين متاعه عند المفلس، في حياته وبعد موته."
+ },
+ "questions": [
+  {
+   "id": "reclaim",
+   "text": {
+    "en": "If the buyer is declared bankrupt and the seller finds the very goods, unpaid for, may he take them back?",
+    "tr": "Alıcı müflis olur da satıcı bedeli ödenmemiş malı aynen bulursa onu geri alabilir mi?",
+    "ar": "إذا أفلس المشتري ووجد البائع متاعه بعينه ولم يقبض ثمنه، فهل يرجع فيه؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, he may take them back",
+      "tr": "evet, geri alabilir",
+      "ar": "نعم، هو أحق به"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, he shares with the other creditors",
+      "tr": "hayır, diğer alacaklılarla paylaşır",
+      "ar": "لا، هو أسوة الغرماء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:280"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 284,
+       "quote": "ومن أفلس وعنده متاع لرجل بعينه ابتاعه منه فصاحب المتاع أسوة للغرماء فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever goes bankrupt holding goods he bought from a man, the owner of the goods shares in them equally with the creditors.",
+      "tr": "İflas eden kimsenin elinde bir adamdan satın aldığı mal aynen bulunursa, malın sahibi onda alacaklılarla eşittir.",
+      "ar": "صاحب المتاع أسوة للغرماء فيه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 170,
+       "quote": "وللغريم أخذ عين ماله المحاز عنه في الفلس لا الموت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The creditor may take his own property, held by the debtor, in bankruptcy — not at death.",
+      "tr": "Alacaklı, borçlunun elindeki kendi malını iflasta geri alabilir — ölümde değil.",
+      "ar": "للغريم أخذ عين ماله المحاز عنه في الفلس لا الموت."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 122,
+       "quote": "فصل من باع ولم يقبض الثمن حتى حجر على المشتري بالفلس فله فسخ البيع واسترداد المبلغ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever sold and was not paid until the buyer was interdicted for bankruptcy may annul the sale and take back what he sold.",
+      "tr": "Satıp bedelini almadan alıcı iflasla kısıtlanan kimse satışı feshedip sattığını geri alabilir.",
+      "ar": "من باع ولم يقبض الثمن حتى حجر على المشتري بالفلس فله فسخ البيع."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 57,
+       "quote": "ثم من وجد متاعه الذي باعه بعينه ولم يزد زيادة متصلة ولم يأخذ من ثمنه شيئا فله أخذه لقول رسول الله صلى الله عليه وسلم: من أدرك متاعه بعينه عند إنسان قد أفلس فهو أحق به من غيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever finds the very goods he sold, not grown in a way that joins them and with nothing of the price taken, may take them, by the hadith: whoever finds his goods with a man who has gone bankrupt has more right to them.",
+      "tr": "Sattığı malı aynen, bitişik bir artış olmadan ve bedelinden bir şey almamış olarak bulan onu alır; hadis: Kim malını iflas etmiş birinin yanında aynen bulursa ona başkasından daha çok hak sahibidir.",
+      "ar": "من وجد متاعه بعينه ولم يأخذ من ثمنه شيئا فله أخذه."
+     }
+    }
+   }
+  },
+  {
+   "id": "death",
+   "text": {
+    "en": "If the buyer dies bankrupt before paying, may the seller take back the very goods?",
+    "tr": "Alıcı bedeli ödemeden müflis olarak ölürse satıcı malı aynen geri alabilir mi?",
+    "ar": "إذا مات المشتري مفلسًا قبل نقد الثمن، فهل يرجع البائع في عين متاعه؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, he shares with the creditors",
+      "tr": "hayır, alacaklılarla paylaşır",
+      "ar": "لا، هو أسوة الغرماء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:280"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 4,
+       "page": 564,
+       "quote": "اشترى شيئا وقبضه ومات مفلسا قبل نقد الثمن فالبائع أسوة للغرماء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever bought a thing, took it and died bankrupt before paying: the seller shares equally with the creditors.",
+      "tr": "Bir şey satın alıp teslim alan ve bedelini ödemeden müflis olarak ölen kimsede satıcı alacaklılarla eşittir.",
+      "ar": "مات مفلسا قبل نقد الثمن فالبائع أسوة للغرماء."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 170,
+       "quote": "وللغريم أخذ عين ماله المحاز عنه في الفلس لا الموت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The creditor takes back his own property in bankruptcy, not at death.",
+      "tr": "Alacaklı kendi malını iflasta geri alır, ölümde değil.",
+      "ar": "في الفلس لا الموت."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 5,
+       "page": 147,
+       "quote": "ولو مات المشتري مفلسا وقال الورثة لا تفسخ ونقدمك من التركة أجيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the buyer dies bankrupt and the heirs say: do not annul, we will pay you first from the estate — he is answered; so the annulment stands open to him after the death.",
+      "tr": "Alıcı müflis olarak ölür ve mirasçılar \"feshetme, sana terekeden önce öderiz\" derse kabul edilir; yani ölümden sonra da fesih ona açıktır.",
+      "ar": "لو مات المشتري مفلسا وقال الورثة لا تفسخ ونقدمك من التركة أجيب."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 426,
+       "quote": "بشرط أن يكون المفلس حيا إلى حين أخذه) أي المبيع ونحوه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Taking back is conditional on the bankrupt being alive until the seller takes it.",
+      "tr": "Geri almak, satıcı alana kadar müflisin hayatta olmasına bağlıdır.",
+      "ar": "بشرط أن يكون المفلس حيا إلى حين أخذه."
+     }
+    }
+   }
+  }
+ ]
+}

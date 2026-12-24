@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who contracts a marriage, the bride's consent, and annulling for defects",
-  "tr": "Nikâhı kim kıyar, gelinin rızası ve kusur sebebiyle fesih",
-  "ar": "عقد النكاح: الولي والشهود ورضا البكر، والفسخ بالعيوب"
+  "en": "Contracting a marriage: the guardian, the witnesses, the words, the bride's consent, defects, and the marriage that makes lawful",
+  "tr": "Nikâh akdi: veli, şahitler, lafız, gelinin rızası, kusurlar ve hülle nikâhı",
+  "ar": "عقد النكاح: الولي، والشهود، والصيغة، ورضا البكر، والعيوب، ونكاح المحلل"
  },
  "lead": {
-  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation rather than at the contract; only the Hanafis forbid a father to marry off his adult virgin daughter against her will; and the Hanafis alone give neither spouse the right to annul for madness, leprosy or vitiligo.",
-  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Ergin kadının kendi nikâhını kıymasına yalnız Ebû Hanîfe izin verir; şahitliği akit yerine zifaftan önceye yalnız Mâlik bırakır; babanın ergin bakire kızını zorla evlendirmesini yalnız Hanefîler yasaklar; delilik, cüzzam ya da alaca sebebiyle eşlere fesih hakkını yalnız Hanefîler vermez.",
-  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول، وأن الثيب لا تزوج إلا برضاها؛ وانفرد أبو حنيفة بتجويز عقد البالغة نكاحها، ومالك بالإشهاد قبل الدخول، والحنفية بمنع إجبار البكر البالغة، وبعدم الفسخ بالجنون والجذام والبرص."
+  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation; only the Hanafis forbid a father to marry off his adult virgin daughter against her will, deny annulment for madness, leprosy or vitiligo, contract marriage with words of gift, and hold valid a marriage made to return a thrice-divorced woman to her first husband.",
+  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Ergin kadının kendi nikâhını kıymasına yalnız Ebû Hanîfe izin verir; şahitliği zifaftan önceye yalnız Mâlik bırakır; babanın ergin bakire kızını zorla evlendirmesini yasaklayan, delilik, cüzzam ya da alaca için feshi kabul etmeyen, nikâhı hibe lafzıyla kuran ve üç talâkla boşanmış kadını ilk kocasına döndürmek için kıyılan nikâhı geçerli sayan yalnız Hanefîlerdir.",
+  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول، وأن الثيب لا تزوج إلا برضاها؛ وانفرد أبو حنيفة بتجويز عقد البالغة نكاحها، ومالك بالإشهاد قبل الدخول، والحنفية بمنع إجبار البكر البالغة، وعدم الفسخ بالعيوب، والانعقاد بلفظ الهبة، وتصحيح نكاح المحلل."
  },
  "questions": [
   {
@@ -433,6 +433,221 @@
       "en": "If either finds the other a slave, mad, with vitiligo or leprosy — or he finds her closed, or she finds him castrated — he may annul, if he did not know before the contract; only by a judge's ruling.",
       "tr": "Biri diğerini köle, deli, alacalı ya da cüzzamlı bulursa — ya da erkek kadını kapalı, kadın erkeği hadım bulursa — akitten önce bilmiyorsa feshedebilir; yalnız hâkim hükmüyle.",
       "ar": "متى وجد أحد الزوجين الآخر مجنونًا أو أبرص أو مجذومًا فله الفسخ."
+     }
+    }
+   }
+  },
+  {
+   "id": "tahlil",
+   "text": {
+    "en": "If a man marries a thrice-divorced woman on the understanding that he will divorce her once he has made her lawful for her first husband, is the marriage valid?",
+    "tr": "Bir adam üç talâkla boşanmış bir kadınla, onu ilk kocasına helâl kıldıktan sonra boşamak üzere evlenirse nikâh geçerli midir?",
+    "ar": "هل يصح نكاح المحلل؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid but disliked; she becomes lawful for the first husband",
+      "tr": "geçerli ama mekruhtur; ilk kocasına helâl olur",
+      "ar": "يصح مع الكراهة وتحل للأول"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "void; it does not make her lawful",
+      "tr": "bâtıldır; onu helâl kılmaz",
+      "ar": "باطل ولا تحل به"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:230"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 160,
+       "quote": "وإذا تزوجها بشرط التحليل فالنكاح مكروه فإن طلقها بعد وطئها حلت للأول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he marries her on condition of making her lawful, the marriage is disliked; if he divorces her after intercourse she becomes lawful for the first.",
+      "tr": "Onu helâl kılmak şartıyla evlenirse nikâh mekruhtur; birleşmeden sonra boşarsa ilk kocasına helâl olur.",
+      "ar": "إذا تزوجها بشرط التحليل فالنكاح مكروه فإن طلقها بعد وطئها حلت للأول."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 100,
+       "quote": "لا بفاسد إن لم يثبت بعده بوطء ثان وفي الأول: تردد كمحلل وإن مع نية إمساكها مع الإعجاب ونية المطلق ونيتها لغو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not by an invalid marriage — like that of the one who marries to make her lawful, even if he intends to keep her should he like her; the intention of the divorcer and of the woman counts for nothing.",
+      "tr": "Fasit bir nikâhla olmaz — onu helâl kılmak için evlenenin nikâhı gibi, hoşlanırsa onu tutmaya niyet etse de; boşayanın ve kadının niyeti hükümsüzdür.",
+      "ar": "لا بفاسد كمحلل وإن مع نية إمساكها مع الإعجاب."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 211,
+       "quote": "ولو نكح بشرط إذا وطىء طلق أو بانت أو فلا نكاح بطل وفي التطليق قول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he marries on condition that once he has had intercourse he divorces, or she is separated, or there is no marriage — it is void; on the divorce condition there is another view.",
+      "tr": "Birleşince boşaması, kadının ayrılması ya da nikâhın kalmaması şartıyla evlenirse nikâh bâtıldır; boşama şartında başka bir görüş vardır.",
+      "ar": "لو نكح بشرط إذا وطئ طلق أو بانت أو فلا نكاح بطل."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 94,
+       "quote": "(الثاني: نكاح المحلل) سمي محللا لقصده الحل في موضع لا يحصل فيه الحل (بأن يتزوجها) أي المطلقة ثلاثا (بشرط أنه متى أحلها للأول طلقها أو) يتزوجها بشرط أنه متى أحلها للأول ف (لا نكاح بينهما أو اتفقا عليه) أي على أنه متى أحلها للأول طلقها أو لا نكاح بينهما قبله أي قبل العقد ولم يرجع عن نيته عند العقد. (أو نوى) المحلل (ذلك) أي أنه متى أحلها للأول طلقها (ولم يرجع عن نيته عند العقد وهو) أي النكاح في الصور المذكورة (حرام غير صحيح)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second is the marriage of the one who makes lawful: marrying her on condition, or by agreement beforehand, or by intention not withdrawn at the contract, that once he has made her lawful he divorces her — it is forbidden and invalid.",
+      "tr": "İkincisi helâl kılanın nikâhıdır: helâl kılınca boşamak üzere şart koşarak, önceden anlaşarak ya da akitte vazgeçilmeyen bir niyetle evlenmek — haramdır ve geçersizdir.",
+      "ar": "نكاح المحلل حرام غير صحيح."
+     }
+    }
+   }
+  },
+  {
+   "id": "wording",
+   "text": {
+    "en": "Is a marriage contracted with words like \"I give her to you\" (hiba) rather than \"I marry her to you\"?",
+    "tr": "Nikâh \"onu sana evlendirdim\" yerine \"onu sana bağışladım\" (hibe) gibi sözlerle kurulur mu?",
+    "ar": "هل ينعقد النكاح بلفظ الهبة ونحوه؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — gift, transfer of ownership, alms",
+      "tr": "evet — hibe, temlik, sadaka",
+      "ar": "نعم بلفظ الهبة والتمليك والصدقة"
+     }
+    },
+    {
+     "id": "with_dower",
+     "label": {
+      "en": "\"I give\" counts if a dower is named",
+      "tr": "mehir anılırsa \"bağışladım\" geçerlidir",
+      "ar": "بلفظ وهبت مع ذكر الصداق"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no — only \"I marry\" (zawwajtu) or \"I wed\" (ankaḥtu)",
+      "tr": "hayır — yalnız \"evlendirdim\" (zevvectü) ya da \"nikâhladım\" (enkahtü)",
+      "ar": "لا إلا بلفظ التزويج أو الإنكاح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "وينعقد النكاح بلفظ النكاح والتزويج والتمليك والهبة والصدقة ولا ينعقد بلفظ الإجارة والإباحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Marriage is contracted with the words of marriage, wedding, transfer of ownership, gift and alms, not with the words of hire or permission.",
+      "tr": "Nikâh; nikâh, tezvîc, temlik, hibe ve sadaka lafızlarıyla kurulur; icâre ve ibâha lafızlarıyla kurulmaz.",
+      "ar": "ينعقد النكاح بلفظ النكاح والتزويج والتمليك والهبة والصدقة ولا ينعقد بلفظ الإجارة والإباحة."
+     }
+    },
+    "maliki": {
+     "answer": "with_dower",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وركنه ولي وصداق ومحل وصيغة بأنكحت وزوجت وبصداق وهبت وهل كل لفظ يقتضي البقاء مدة الحياة كبعت كذلك تردد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its pillars are the guardian, the dower, the bride and the form: \"I married\", \"I wedded\", and \"I gave\" with a dower; whether every word implying lifelong permanence, like \"I sold\", counts likewise is uncertain.",
+      "tr": "Rükünleri veli, mehir, mahal ve sîgadır: \"enkahtü\", \"zevvectü\" ve mehirle birlikte \"vehebtü\"; \"sattım\" gibi ömür boyu sürekliliği gerektiren her sözün de böyle olup olmadığında tereddüt vardır.",
+      "ar": "وصيغة بأنكحت وزوجت وبصداق وهبت."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 205,
+       "quote": "ولا يصح إلا بلفظ التزويج أو الإنكاح ويصح بالعجمية في الأصح لا بكناية قطعا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid only with the word of marrying or wedding — in another language too, in the soundest view — and never by an allusive word.",
+      "tr": "Yalnız tezvîc ya da inkâh lafzıyla geçerlidir — en sahih görüşe göre başka dilde de — kinâyeyle asla olmaz.",
+      "ar": "لا يصح إلا بلفظ التزويج أو الإنكاح."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 89,
+       "quote": "ولا ينعقد النكاح إلا بإيجاب من الولي أو نائبه فيقول أنكحتك أو زوجتك وقبول من الزوج أو نائبه فيقول قبلت أو تزوجت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Marriage is contracted only by an offer from the guardian or his deputy — \"I have wed you\" or \"I have married you\" — and an acceptance from the husband or his deputy — \"I accept\" or \"I have married\".",
+      "tr": "Nikâh ancak veliden ya da vekilinden icapla — \"enkahtüke\" ya da \"zevvectüke\" — ve kocadan ya da vekilinden kabulle — \"kabul ettim\" ya da \"evlendim\" — kurulur.",
+      "ar": "لا ينعقد النكاح إلا بإيجاب فيقول أنكحتك أو زوجتك وقبول."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Retaliation for deliberate killing: a dhimmī, a father, and a heavy blow",
-  "tr": "Kasten öldürmede kısas: zimmî, baba ve ağır darbe",
-  "ar": "القصاص: بالذمي، والوالد، والقتل بالمثقل"
+  "en": "Retaliation for deliberate killing: a dhimmī, a father, a heavy blow, and the expiation",
+  "tr": "Kasten öldürmede kısas: zimmî, baba, ağır darbe ve kefaret",
+  "ar": "القتل العمد: القصاص بالذمي، والوالد، والمثقل، والكفارة"
  },
  "lead": {
-  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over a father who kills his child, over killing with a heavy blunt object, and over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
-  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür. Çocuğunu öldüren babada, ağır ve kesici olmayan bir şeyle öldürmede ve dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
-  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، واختلفوا في الوالد يقتل ولده، وفي القتل بالمثقل، وفي التكافؤ في الدين: فأوجبه الحنفية بالذمي، ومنعه الثلاثة لحديث لا يقتل مؤمن بكافر."
+  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over a father who kills his child, over killing with a heavy blunt object, over whether a deliberate killing also brings the expiation, and over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
+  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür. Çocuğunu öldüren babada, ağır ve kesici olmayan bir şeyle öldürmede, kasten öldürmenin kefaret de gerektirip gerektirmediğinde ve dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
+  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، واختلفوا في الوالد يقتل ولده، وفي القتل بالمثقل، وفي الكفارة في العمد، وفي التكافؤ في الدين."
  },
  "questions": [
   {
@@ -334,6 +334,120 @@
       "en": "Deliberate killing is by a wound or an act likely to kill, such as a blow with a large heavy object.",
       "tr": "Kasten öldürme, yarayla ya da öldürmesi muhtemel bir fiille olur; büyük ağır bir şeyle vurmak gibi.",
       "ar": "العمد أن يقتله بفعل يغلب على الظن أنه يقتله كضربة بمثقل كبير."
+     }
+    }
+   }
+  },
+  {
+   "id": "expiation",
+   "text": {
+    "en": "Does a deliberate killing bring the expiation (freeing a slave, or two months' fast) as a mistaken one does?",
+    "tr": "Kasten öldürme, hataen öldürme gibi kefaret (köle azadı ya da iki ay oruç) gerektirir mi?",
+    "ar": "هل تجب الكفارة في القتل العمد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "it is recommended",
+      "tr": "menduptur",
+      "ar": "تندب"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:92"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 442,
+       "quote": "ولا كفارة فيه عندنا: وعند الشافعي رحمه الله تجب؛ لأن الحاجة إلى التكفير في العمد أمس منها إليه في الخطأ فكان أدعى إلى إيجابها ولنا أنه كبيرة محضة، وفي الكفارة معنى العبادة فلا تناط بمثلها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no expiation in it with us — al-Shāfiʿī makes it owed; ours: it is a grave sin pure and simple, and expiation carries the sense of worship, so it is not tied to such a thing.",
+      "tr": "Bize göre onda kefaret yoktur — Şâfiî vacip görür; bizim delilimiz: o katıksız bir büyük günahtır; kefarette ibadet anlamı vardır, böyle bir şeye bağlanmaz.",
+      "ar": "لا كفارة فيه عندنا لأنه كبيرة محضة."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 234,
+       "quote": "وعلى القاتل الحر المسلم وإن صبيا أو مجنونا أو شريكا إذا قتل مثله معصوما خطأ: عتق رقبة ولعجزها شهران: كالظهار لا: صائلا وقاتل نفسه: كديته وندبت في جنين ورقيق وعمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On the free Muslim who kills one like him, protected, by mistake — even a boy or a madman — is the freeing of a slave, and failing that two months, as in ẓihār; it is recommended for a fetus, a slave and a deliberate killing.",
+      "tr": "Kendisi gibi korunan birini hataen öldüren hür Müslümana — çocuk ya da deli de olsa — köle azadı, bulamazsa zıhârdaki gibi iki ay vardır; cenin, köle ve kasten öldürmede menduptur.",
+      "ar": "وعلى القاتل خطأ عتق رقبة وندبت في جنين ورقيق وعمد."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 287,
+       "quote": "فصل يجب بالقتل كفارة وإن كان القاتل صبيا ومجنونا وعبدا وذميا وعامدا ومخطئا ومتسببا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Killing brings an expiation, even if the killer is a boy, a madman, a slave or a dhimmī, deliberate, mistaken or causing it indirectly.",
+      "tr": "Öldürme kefaret gerektirir; öldüren çocuk, deli, köle ya da zimmî de olsa; kasten, hataen ya da sebep olarak.",
+      "ar": "يجب بالقتل كفارة وإن كان القاتل عامدا."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 65,
+       "quote": "و (لا) كفارة (في قتل عمد محض) لمفهوم قوله تعالى {ومن قتل مؤمنا خطأ} [النساء: 92] وسواء كان موجبا للقصاص أو غيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No expiation in a purely deliberate killing — by the sense of \"whoever kills a believer by mistake\" — whether it brings retaliation or not.",
+      "tr": "Katıksız kasten öldürmede kefaret yoktur — \"kim bir mümini hataen öldürürse\" ayetinin mefhumuyla — kısas gerektirsin ya da gerektirmesin.",
+      "ar": "لا كفارة في قتل عمد محض."
      }
     }
    }

@@ -209,7 +209,7 @@ def test_schools_and_sources_of_law(data, tmp_path):
 
 def test_prayer_topic(data):
     topic = data.topic("salat.recitation")
-    assert topic and len(topic.questions) == 6
+    assert topic and len(topic.questions) == 7
     fatiha = next(q for q in topic.questions if q.id == "fatiha")
     assert fatiha.positions["hanafi"].answer == "required" and fatiha.positions["hanafi"].term == "wajib"
     assert {fatiha.positions[s].answer for s in ("maliki", "shafii", "hanbali")} == {"pillar"}

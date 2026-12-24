@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Whose wealth owes zakat, and which",
-  "tr": "Zekât kimin malına ve hangi mala düşer",
-  "ar": "من تجب عليه الزكاة وفيم تجب"
+  "en": "Whose wealth owes zakat, and which: children, jewellery, debts, gains in the year, and mixed herds",
+  "tr": "Zekât kimin malına ve hangi mala düşer: çocuk, ziynet, borç, yıl içi kazanç ve karışık sürüler",
+  "ar": "من تجب عليه الزكاة وفيم تجب: الصبي، والحلي، والدين، والمستفاد، والخلطة"
  },
  "lead": {
-  "en": "The four agree that zakat is owed by a free Muslim on a full nisab held a whole year, a fortieth of gold and silver. They part over the wealth of a child or an insane person, over women's jewellery that is worn, over whether gold and silver are added together to reach the nisab, over whether a debt cancels the zakat of money, and over animals kept for work.",
-  "tr": "Dördü zekâtın, tam bir nisaba bir yıl sahip olan hür Müslümana düştüğünde ve altın-gümüşte kırkta bir olduğunda birleşir. Çocuğun ve akıl hastasının malında, kullanılan kadın ziynetinde, nisabı tamamlamak için altınla gümüşün birleştirilip birleştirilmeyeceğinde, borcun paranın zekâtını düşürüp düşürmediğinde ve iş hayvanlarında ayrılırlar.",
-  "ar": "اتفق الأربعة على وجوب الزكاة على المسلم الحر المالك نصابًا حال عليه الحول، وأنها ربع العشر في الذهب والفضة؛ واختلفوا في مال الصبي والمجنون، وفي الحلي المباح، وفي ضم الذهب إلى الفضة، وفي منع الدين زكاة النقد، وفي الإبل والبقر العوامل."
+  "en": "The four agree that zakat is owed by a free Muslim on a full nisab held a whole year, a fortieth of gold and silver. They part over the wealth of a child or an insane person, worn jewellery, adding gold to silver, a debt, animals kept for work, wealth gained during the year, and whether animals of several owners kept together pay as one herd.",
+  "tr": "Dördü zekâtın, tam bir nisaba bir yıl sahip olan hür Müslümana düştüğünde ve altın-gümüşte kırkta bir olduğunda birleşir. Çocuğun ve akıl hastasının malında, kullanılan ziynette, altınla gümüşün birleştirilmesinde, borçta, iş hayvanlarında, yıl içinde kazanılan malda ve birkaç sahibin birlikte tutulan hayvanlarının tek sürü gibi zekât verip vermediğinde ayrılırlar.",
+  "ar": "اتفق الأربعة على وجوب الزكاة على المسلم الحر المالك نصابًا حال عليه الحول، وأنها ربع العشر في الذهب والفضة؛ واختلفوا في مال الصبي والمجنون، والحلي المباح، وضم الذهب إلى الفضة، والدين، والعوامل، والمال المستفاد، والخلطة."
  },
  "questions": [
   {
@@ -543,6 +543,329 @@
       "en": "If they work most of the year, even when they graze — Aḥmad stated it.",
       "tr": "Yılın çoğunda çalışıyorlarsa, otlasalar bile — Ahmed nassen söyler.",
       "ar": "إذا عملت أكثر السنة ولو كانت سائمة، نصًّا."
+     }
+    }
+   }
+  },
+  {
+   "id": "acquired",
+   "text": {
+    "en": "Is wealth gained during the year, of the same kind as a nisab one already owns (a gift, say), joined to its year?",
+    "tr": "Yıl içinde kazanılan ve zaten sahip olunan nisapla aynı cinsten olan mal (bir hediye gibi) onun yılına katılır mı?",
+    "ar": "هل يضم المال المستفاد في أثناء الحول من جنس النصاب إلى حوله؟"
+   },
+   "answers": [
+    {
+     "id": "joined",
+     "label": {
+      "en": "yes, it is paid with the first at its year's end",
+      "tr": "evet, ilkiyle birlikte onun yılı sonunda ödenir",
+      "ar": "نعم، يزكى معه بحوله"
+     }
+    },
+    {
+     "id": "own_year",
+     "label": {
+      "en": "no, it has a year of its own",
+      "tr": "hayır, kendi yılı vardır",
+      "ar": "لا، له حول نفسه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:60"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "joined",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 55,
+       "quote": "ومن كان له نصاب فاستفاد في أثناء الحول من جنسه ضمه إلى ماله وزكاه به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever has a nisab and gains more of its kind during the year joins it to his wealth and pays on it with it.",
+      "tr": "Nisaba sahip olup yıl içinde aynı cinsten mal kazanan, onu malına katar ve onunla birlikte zekâtını verir.",
+      "ar": "من كان له نصاب فاستفاد في أثناء الحول من جنسه ضمه إلى ماله وزكاه به."
+     }
+    },
+    "maliki": {
+     "answer": "own_year",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 56,
+       "quote": "واستقبل بفائدة تجددت لا عن مال: كعطية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A gain that came not from wealth — a gift, for instance — starts a year of its own.",
+      "tr": "Bir maldan doğmayan kazanç — örneğin bir bağış — kendi yılını başlatır.",
+      "ar": "استقبل بفائدة تجددت لا عن مال كعطية."
+     }
+    },
+    "shafii": {
+     "answer": "own_year",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 66,
+       "quote": "لكن ما نتج من نصاب يزكي بحوله ولا يضم المملوك بشراء وغيره في الحول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is born of a nisab is paid with its year, but what is owned by purchase or otherwise is not joined to it in the year.",
+      "tr": "Nisaptan doğan onun yılıyla zekâtlanır; satın alma ya da başka yolla sahip olunan ise yılda ona katılmaz.",
+      "ar": "ما نتج من نصاب يزكى بحوله ولا يضم المملوك بشراء وغيره في الحول."
+     }
+    },
+    "hanbali": {
+     "answer": "own_year",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 177,
+       "quote": "(ويضم المستفاد إلى نصاب بيده من جنسه) كما لو ملك عشرين مثقالا ذهبا في المحرم، ثم ملك عشرة مثاقيل في صفر، فتضم إلى العشرين الأولى (أو في حكمه) أي: حكم ما هو من جنسه، كمائة درهم فضة ملكها بعد عشرين مثقالا ذهبا (ويزكى كل مال إذا تم حوله)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The gain is joined to a nisab of its kind in his hand, and each wealth is paid when its own year is complete.",
+      "tr": "Kazanç elindeki aynı cinsten nisaba katılır ve her mal kendi yılı tamamlanınca zekâtlanır.",
+      "ar": "يضم المستفاد إلى نصاب بيده من جنسه ويزكى كل مال إذا تم حوله."
+     }
+    }
+   }
+  },
+  {
+   "id": "mixed",
+   "text": {
+    "en": "Do the animals of two owners, kept together and each below a nisab, pay zakat as one herd?",
+    "tr": "İki sahibin birlikte tutulan ve her biri nisabın altında olan hayvanları tek sürü gibi zekât verir mi?",
+    "ar": "هل يزكى نصاب الماشية المختلطة بين اثنين لا يملك كل منهما نصابا كمال الواحد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if they share pasture, water, fold and the like",
+      "tr": "evet, mera, su, ağıl vb. ortaksa",
+      "ar": "نعم إذا اتحد المرعى والمشرب والمراح ونحوها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:60"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 304,
+       "quote": "(ولا تجب) الزكاة عندنا (في نصاب) مشترك (من سائمة) ومال تجارة (وإن صحت الخلطة فيه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With us zakat is not owed on a nisab of grazing animals, or of trade goods, that is shared, even if the mixing is proper.",
+      "tr": "Bize göre ortak olan otlak hayvanı ya da ticaret malı nisabında, karışım sahih olsa da zekât vacip değildir.",
+      "ar": "لا تجب الزكاة عندنا في نصاب مشترك من سائمة وإن صحت الخلطة فيه."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 54,
+       "quote": "وخلطاء الماشية: كمالك فيما وجب من قدر وسن وصنف إن نويت وكل حر مسلم ملك نصابا بحول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Partners in livestock count as one owner in the amount, age and kind owed, if intended and each is a free Muslim who has owned a nisab for a year.",
+      "tr": "Hayvanda ortaklar, niyet edilmişse ve her biri bir yıl nisaba sahip hür Müslümansa, borçlu olunan miktar, yaş ve türde tek sahip gibidir.",
+      "ar": "خلطاء الماشية كمالك إن نويت وكل حر مسلم ملك نصابا بحول."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 65,
+       "quote": "ولو اشترك أهل الزكاة في ماشية زكيا كرجل وكذا لو خلطا مجاورة بشر أن لا تتميز في المشرب والمسرح والمراح وموضع الحلب وكذا الراعي والفحل في الأصح لا نية الخلطة في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If those liable to zakat share livestock, they pay as one man; so too if they mix them side by side, provided they are not kept apart in water, pasture, fold and milking place.",
+      "tr": "Zekâtla yükümlüler hayvanda ortak olursa tek kişi gibi öderler; yan yana karıştırırlarsa da, suda, merada, ağılda ve sağım yerinde ayrılmamak şartıyla.",
+      "ar": "لو اشترك أهل الزكاة في ماشية زكيا كرجل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 36,
+       "quote": "وإن اختلط جماعة في نصاب من السائمة حولا كاملا وكان مرعاهم وفحلهم ومبيتهم ومحلبهم ومشربهم واحدا فحكم زكاتهم حكم زكاة الواحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a group are mixed in a nisab of grazing animals for a full year, with one pasture, stud, night-fold, milking place and water, their zakat is that of one owner.",
+      "tr": "Bir topluluk otlak hayvanlarından bir nisapta tam bir yıl karışık olursa ve merası, aygırı, ağılı, sağım yeri ve suyu bir ise zekâtları tek kişinin zekâtı gibidir.",
+      "ar": "إن اختلط جماعة في نصاب من السائمة حولا كاملا فحكم زكاتهم حكم زكاة الواحد."
+     }
+    }
+   }
+  },
+  {
+   "id": "mixed_other",
+   "text": {
+    "en": "Does mixing count for anything but grazing animals — crops, cash, trade goods?",
+    "tr": "Karışım, otlak hayvanları dışında — ekin, nakit, ticaret malı — bir şey ifade eder mi?",
+    "ar": "هل تؤثر الخلطة في غير الماشية؟"
+   },
+   "answers": [
+    {
+     "id": "never",
+     "label": {
+      "en": "mixing counts for nothing",
+      "tr": "karışım hiçbir şeyde sayılmaz",
+      "ar": "لا أثر للخلطة أصلا"
+     }
+    },
+    {
+     "id": "livestock",
+     "label": {
+      "en": "only in livestock",
+      "tr": "yalnız hayvanlarda",
+      "ar": "في الماشية فقط"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, in crops, cash and trade goods too",
+      "tr": "evet, ekin, nakit ve ticaret malında da",
+      "ar": "نعم في الزرع والنقد وعرض التجارة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:6:141"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "never",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 304,
+       "quote": "(ولا تجب) الزكاة عندنا (في نصاب) مشترك (من سائمة) ومال تجارة (وإن صحت الخلطة فيه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With us zakat is not owed on a shared nisab of grazing animals or trade goods, even if the mixing is proper.",
+      "tr": "Bize göre otlak hayvanı ya da ticaret malının ortak nisabında, karışım sahih olsa da zekât vacip değildir.",
+      "ar": "لا تجب الزكاة في نصاب مشترك من سائمة ومال تجارة وإن صحت الخلطة."
+     }
+    },
+    "maliki": {
+     "answer": "livestock",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 54,
+       "quote": "وخلطاء الماشية: كمالك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Partners in livestock count as one owner — the text names livestock.",
+      "tr": "Hayvanda ortaklar tek sahip gibidir — metin hayvanı anar.",
+      "ar": "خلطاء الماشية كمالك."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 66,
+       "quote": "والأظهر تأثير خلطة الثمر وللزرع والنقد وعرض التجارة بشرط أن لا يتميز الناطور والجرين والد كان والحارس ومكان الحفظ ونحوها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The more evident view: mixing counts for fruit, crops, cash and trade goods, provided the watchman, threshing floor, shop, guard and storage are not kept apart.",
+      "tr": "En açık görüş: karışım meyvede, ekinde, nakitte ve ticaret malında da sayılır; bekçi, harman, dükkân, muhafız ve saklama yeri ayrılmamak şartıyla.",
+      "ar": "الأظهر تأثير خلطة الثمر والزرع والنقد وعرض التجارة."
+     }
+    },
+    "hanbali": {
+     "answer": "livestock",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 36,
+       "quote": "ولا تؤثر الخلطة إلا في السائمة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Mixing counts only in grazing animals.",
+      "tr": "Karışım yalnız otlak hayvanlarında sayılır.",
+      "ar": "لا تؤثر الخلطة إلا في السائمة."
      }
     }
    }

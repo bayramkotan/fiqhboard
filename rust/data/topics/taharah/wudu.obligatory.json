@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The obligatory acts of wudu",
-  "tr": "Abdestin farzları",
-  "ar": "فرائض الوضوء"
+  "en": "The obligatory acts of wuḍūʾ, the basmala, and washing the hands on waking",
+  "tr": "Abdestin farzları, besmele ve uyanınca elleri yıkamak",
+  "ar": "فرائض الوضوء، والتسمية، وغسل اليدين من نوم الليل"
  },
  "lead": {
-  "en": "Which acts, left out, leave the wudu invalid? The verse names four limbs; the schools differ on what else belongs to wudu and in what words.",
-  "tr": "Hangi fiiller terk edilirse abdest geçersiz olur? Ayet dört uzvu sayar; mezhepler başka nelerin abdeste ait olduğunda ve bunu hangi terimle söylediklerinde ayrılır.",
-  "ar": "ما الذي لا يصح الوضوء بتركه؟ ذكرت الآية أربعة أعضاء، واختلفت المذاهب فيما سواها وفي اصطلاحها."
+  "en": "Which acts, left out, leave the wuḍūʾ invalid? The verse names four limbs; the schools differ on what else belongs to wuḍūʾ and in what words — and the Hanbalis alone make the basmala, and washing the hands on waking from a night's sleep, obligatory.",
+  "tr": "Hangi fiiller terk edilirse abdest geçersiz olur? Ayet dört uzvu sayar; mezhepler başka nelerin abdeste ait olduğunda ve bunu hangi terimle söylediklerinde ayrılır — besmeleyi ve gece uykusundan uyanınca elleri yıkamayı vacip sayan yalnız Hanbelîlerdir.",
+  "ar": "ما الذي لا يصح الوضوء بتركه؟ ذكرت الآية أربعة أعضاء، واختلفت المذاهب فيما سواها وفي اصطلاحها، وانفرد الحنابلة بإيجاب التسمية وغسل اليدين من نوم الليل."
  },
  "questions": [
   {
@@ -735,6 +735,224 @@
        "quote": "(والفم والأنف من الوجه) لدخولهما في حده (فتجب المضمضة والاستنشاق في الطهارتين الكبرى والصغرى)"
       }
      ]
+    }
+   }
+  },
+  {
+   "id": "basmala",
+   "text": {
+    "en": "Is saying \"bismillāh\" at the start of wuḍūʾ obligatory?",
+    "tr": "Abdestin başında \"bismillâh\" demek farz mıdır?",
+    "ar": "هل تجب التسمية في الوضوء؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, it is a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، هي سنة"
+     }
+    },
+    {
+     "id": "merit",
+     "label": {
+      "en": "no, it is a merit (faḍīla)",
+      "tr": "hayır, fazilettir",
+      "ar": "لا، هي فضيلة"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, it is obligatory",
+      "tr": "evet, vaciptir",
+      "ar": "نعم، واجبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "وسنن الطهارة: وغسل اليدين قبل إدخالها إذا استيقظ المتوضئ من نومه وتسمية الله تعالى في ابتداء الوضوء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of purification: washing the hands before putting them in the vessel on waking, and naming Allah at the start of wuḍūʾ.",
+      "tr": "Taharetin sünnetlerinden: uyanınca elleri kaba sokmadan önce yıkamak ve abdestin başında Allah'ın adını anmak.",
+      "ar": "من سنن الطهارة تسمية الله تعالى في ابتداء الوضوء."
+     }
+    },
+    "maliki": {
+     "answer": "merit",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 20,
+       "quote": "فضائله: موضع وقلة الماء بلا حد كالغسل وتيمن أعضاء وإناء إن فتح وبدء بمقدم رأسه وشفع غسله وتثليثه وهل الرجلان كذلك؟ أو المطلوب الإنقاء وهل تكره الرابعة أو تمنع خلاف وترتيب سننه أو مع فرائضه وسواك وإن بإصبع كصلاة بعدت منه وتسمية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the merits of wuḍūʾ: a clean place, using little water, starting on the right, … the toothstick, and the basmala.",
+      "tr": "Abdestin faziletlerinden: temiz yer, az su, sağdan başlamak, … misvak ve besmele.",
+      "ar": "من فضائل الوضوء التسمية."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك عرضا بكل خشن لا أصبعه في الأصح ويسن للصلاة وتغير الفم ولا يكره إلا للصائم بعد الزوال والتسمية أوله فإن ترك ففي أثنائه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among its sunnas: the toothstick, and the basmala at its start — if left out, during it.",
+      "tr": "Sünnetlerinden: misvak ve başında besmele — terk edilirse ortasında.",
+      "ar": "من سننه التسمية أوله فإن ترك ففي أثنائه."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 91,
+       "quote": "(ثم يقول: بسم الله لا يقوم غيرها مقامها) فلو قال بسم الرحمن أو القدوس أو نحوه لم يجزئه له لما يأتي (وهي) أي التسمية (واجبة في وضوء)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he says \"bismillāh\" — nothing else takes its place — and it is obligatory in wuḍūʾ, by the hadith: no wuḍūʾ for one who did not mention the name of Allah over it.",
+      "tr": "Sonra \"bismillâh\" der — başka bir söz onun yerini tutmaz — ve abdestte vaciptir; hadis: Allah'ın adını anmayanın abdesti yoktur.",
+      "ar": "ثم يقول بسم الله لا يقوم غيرها مقامها وهي واجبة في وضوء."
+     }
+    }
+   }
+  },
+  {
+   "id": "wake_hands",
+   "text": {
+    "en": "Is washing the hands three times on waking from a night's sleep, before putting them in the vessel, obligatory?",
+    "tr": "Gece uykusundan uyanınca elleri kaba sokmadan önce üç kez yıkamak farz mıdır?",
+    "ar": "هل يجب غسل اليدين ثلاثا للقائم من نوم الليل؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, it is a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، سنة"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, after a night's sleep that breaks wuḍūʾ",
+      "tr": "evet, abdesti bozan gece uykusundan sonra",
+      "ar": "نعم من نوم الليل الناقض"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 11,
+       "quote": "وسنن الطهارة: وغسل اليدين قبل إدخالها إذا استيقظ المتوضئ من نومه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of purification: washing the hands before putting them into the vessel when one wakes from sleep.",
+      "tr": "Taharetin sünnetlerinden: uykudan uyanınca elleri kaba sokmadan önce yıkamak.",
+      "ar": "من سنن الطهارة غسل اليدين قبل إدخالها الإناء إذا استيقظ من نومه."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "سنن الوضوء وسننه: غسل يديه أولا ثلاثا تعبدا بمطلق ونية ولو نظيفتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of wuḍūʾ: washing the hands first, three times, as worship, with pure water and with intention, even if they are clean.",
+      "tr": "Abdestin sünnetlerinden: önce elleri üç kez, ibadet olarak, mutlak su ve niyetle yıkamak, temiz olsalar da.",
+      "ar": "من سنن الوضوء غسل يديه أولا ثلاثا تعبدا ولو نظيفتين."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas: washing the hands; if he is not sure they are clean, it is disliked to dip them into the vessel before washing them.",
+      "tr": "Sünnetlerden: elleri yıkamak; temizliğinden emin değilse yıkamadan kaba daldırmak mekruhtur.",
+      "ar": "وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 92,
+       "quote": "(وهو سنة) لأنه لم يذكر في الآية (لغير قائم من نوم ليل ناقض لوضوء) أي الذي من شأنه ذلك بأن لم يكن نائما أو كان نائما بالنهار أو بالليل نوما لا ينقض الوضوء كاليسير من جالس وقائم (فإن كان) قائما (منه) أي من نوم الليل الناقض للوضوء كاليسير (ف) غسلهما ثلاثا (واجب تعبدا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is a sunna for one who did not rise from a night's sleep that breaks wuḍūʾ; for one who did, washing them three times is owed as worship.",
+      "tr": "Abdesti bozan gece uykusundan kalkmayan için sünnettir; kalkan için onları üç kez yıkamak ibadet olarak vaciptir.",
+      "ar": "هو سنة لغير قائم من نوم ليل ناقض، فإن كان قائما منه فغسلهما ثلاثا واجب تعبدا."
+     }
     }
    }
   }

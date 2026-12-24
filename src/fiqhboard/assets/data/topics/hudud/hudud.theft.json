@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The least amount for which a thief's hand is cut",
-  "tr": "Hırsızın elinin kesilmesi için en az miktar",
-  "ar": "نصاب السرقة"
+  "en": "Theft: the least amount, and paying for what was stolen",
+  "tr": "Hırsızlık: en az miktar ve çalınanın tazmini",
+  "ar": "السرقة: النصاب، وضمان المسروق"
  },
  "lead": {
-  "en": "All four cut the thief's hand only for a stolen amount reaching a minimum, taken from a place of safekeeping. They differ on that minimum.",
-  "tr": "Dördü de hırsızın elini ancak korunan yerden alınan ve belli bir alt sınıra ulaşan mal için keser. Bu alt sınırda ayrılırlar.",
-  "ar": "لا تقطع اليد عند الأربعة إلا في نصاب من حرز، واختلفوا في قدر النصاب."
+  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, and have him return the goods if they are still there. They differ on that minimum, and on whether he must also pay for goods that are gone.",
+  "tr": "Dördü de hırsızın elini ancak korunan yerden alınan ve belli bir alt sınıra ulaşan mal için keser ve mal duruyorsa geri verdirir. Bu alt sınırda ve telef olan malı ayrıca tazmin edip etmeyeceğinde ayrılırlar.",
+  "ar": "لا تقطع اليد إلا في نصاب من حرز، ويرد السارق العين إن كانت قائمة؛ واختلفوا في قدر النصاب، وفي ضمان التالف مع القطع."
  },
  "questions": [
   {
@@ -133,6 +133,119 @@
       "en": "A quarter dinar of gold, or three dirhams of silver, or goods worth either.",
       "tr": "Altından çeyrek dinar, ya da gümüşten üç dirhem, ya da bunlardan birine denk mal.",
       "ar": "ربع دينار أو ثلاثة دراهم أو ما يساوي أحدهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "liability",
+   "text": {
+    "en": "After the thief's hand is cut, must he pay for stolen goods that are gone?",
+    "tr": "Hırsızın eli kesildikten sonra, telef olmuş çalıntı malın bedelini öder mi?",
+    "ar": "هل يجتمع القطع والضمان إذا تلفت العين المسروقة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "if_solvent",
+     "label": {
+      "en": "only if he stayed solvent from the theft until the cutting",
+      "tr": "yalnız hırsızlıktan kesilmeye kadar varlıklı kaldıysa",
+      "ar": "إن أيسر من الأخذ إلى القطع"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:38"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 202,
+       "quote": "وإذا قطع السارق والعين قائمة في يده ردها وإن كانت هالكة لم يضمن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the thief is cut and the goods are still in his hands, he returns them; if they have perished, he does not pay for them.",
+      "tr": "Hırsızın eli kesildiğinde mal hâlâ elindeyse geri verir; telef olmuşsa tazmin etmez.",
+      "ar": "إذا قطع السارق والعين قائمة ردها وإن كانت هالكة لم يضمن."
+     }
+    },
+    "maliki": {
+     "answer": "if_solvent",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 244,
+       "quote": "ووجب رد المال إن لم يقطع مطلقا أو قطع إن أيسر إليه من الأخذ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Returning the property is owed in every case if he was not cut; if he was cut, only if he was solvent from the taking until then.",
+      "tr": "Eli kesilmediyse malı geri vermek her durumda vaciptir; kesildiyse, ancak almadan o zamana kadar varlıklıysa.",
+      "ar": "وجب رد المال إن لم يقطع مطلقا أو قطع إن أيسر إليه من الأخذ."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 301,
+       "quote": "وعلى السارق رد ما سرق فإن تلف ضمنه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The thief must return what he stole; if it has perished, he pays for it.",
+      "tr": "Hırsız çaldığını geri vermelidir; telef olmuşsa tazmin eder.",
+      "ar": "على السارق رد ما سرق فإن تلف ضمنه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 149,
+       "quote": "(ويجتمع القطع والضمان) على السارق لأنهما حقان يجبان لمستحقين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The cutting and the liability come together on the thief, for they are two rights owed to two different claimants.",
+      "tr": "Kesme ve tazmin hırsızda birleşir; çünkü ikisi iki ayrı hak sahibine vacip olan iki haktır.",
+      "ar": "يجتمع القطع والضمان لأنهما حقان يجبان لمستحقين."
      }
     }
    }

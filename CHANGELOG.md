@@ -2,6 +2,17 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.12] — 2026-12-24
+
+- **Eight more topics, 38 more questions**, every position quoted from the school's own text with volume and page:
+  - **New topics**: bankruptcy (may the seller take back his goods — in life and after death), equality in marriage (lineage, wealth), the ʿaqīqa (its ruling, how many for a boy), trade goods (the trader who holds his stock), guarantee (may the guarantor be asked first), sharecropping and tending orchards, the wife's sister in the waiting period, and false accusation (pardon, the heirs).
+  - **Purity**: the basmala of wuḍūʾ, washing the hands on waking, a pregnant woman's blood. **Prayer**: the words of the opening takbīr, the first tashahhud, how the witr is prayed, raising the hands in the Eid takbīrs, a woman leading women, the martyr's funeral prayer.
+  - **Zakat**: wealth gained during the year, mixed herds, mixing outside livestock. **Fasting**: the traveller, the one insane all month. **Hajj**: tamattuʿ and qirān for the people of Mecca, perfume after the first release.
+  - **Marriage**: the words that make a marriage, the marriage that makes lawful (taḥlīl), the parting gift (mutʿa), housing and maintenance of the irrevocably divorced wife. **Divorce**: the waiting period of a woman whose periods stopped. **Crimes**: the expiation for deliberate killing. **Fixed punishments**: paying for stolen goods after the cutting. **Judgement**: the judge's own knowledge.
+- The titles and leads of thirty-four topics now name every difference they hold, in English, Turkish and Arabic.
+- Six more verses as evidence. 87 topics in seventeen sections, 239 questions, 956 positions — 955 checked against the text.
+- **One icon everywhere**: the desktop window, the Windows, macOS and Linux applications, the desktop shortcut, the README and fiqhboard.com now use the phone app's icon — فقه in gold inside a twelve-point rosette on night lapis — drawn by the same code at every size.
+
 ## [0.0.11] — 2026-12-24
 
 - **Eight more topics, 33 more questions**, every position quoted from the school's own text with volume and page, the notes saying only what the passage says:

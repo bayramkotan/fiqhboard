@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Making up a fast, and redeeming it",
-  "tr": "Orucun kazası ve fidyesi",
-  "ar": "قضاء الصوم وفديته"
+  "en": "Making up a fast, redeeming it, the traveller and the insane",
+  "tr": "Orucun kazası, fidyesi, yolcu ve deli",
+  "ar": "قضاء الصوم وفديته، والمسافر، والمجنون"
  },
  "lead": {
-  "en": "A day of Ramadan missed for a reason is made up. The four part over whether a voluntary fast once broken must be made up, over the one who lets the make-up run into the next Ramadan, and over the nursing mother who breaks her fast for fear for her child.",
-  "tr": "Özürle tutulamayan Ramazan günü kaza edilir. Dördü, bozulan nafile orucun kaza edilip edilmeyeceğinde, kazayı bir sonraki Ramazana bırakanda ve çocuğu için endişelenip orucunu açan emzikli annede ayrılırlar.",
-  "ar": "ما فات من رمضان بعذر يُقضى؛ واختلف الأربعة في قضاء التطوع إذا أُفسد، وفيمن أخر القضاء حتى دخل رمضان آخر، وفي المرضع تفطر خوفًا على ولدها."
+  "en": "A day of Ramadan missed for a reason is made up. The four part over a broken voluntary fast, over the one who lets the make-up run into the next Ramadan, over the nursing mother, over whether fasting or breaking is better for a traveller, and over one who was insane for the whole month.",
+  "tr": "Özürle tutulamayan Ramazan günü kaza edilir. Dördü bozulan nafile oruçta, kazayı sonraki Ramazana bırakanda, emzikli annede, yolcu için oruç tutmanın mı yemenin mi efdal olduğunda ve bütün ay deli olanda ayrılırlar.",
+  "ar": "ما فات من رمضان بعذر يُقضى؛ واختلف الأربعة في قضاء التطوع، وفيمن أخر القضاء، وفي المرضع، وفي الأفضل للمسافر، وفيمن جن الشهر كله."
  },
  "questions": [
   {
@@ -346,6 +346,216 @@
       "en": "The feeding falls on whoever provides for the child.",
       "tr": "Doyurma, çocuğun nafakasını üstlenene düşer.",
       "ar": "والإطعام على من يمون الولد."
+     }
+    }
+   }
+  },
+  {
+   "id": "insanity",
+   "text": {
+    "en": "Must one who was insane for the whole of Ramadan make it up?",
+    "tr": "Ramazan'ın tamamında deli olan kimse onu kaza eder mi?",
+    "ar": "هل يقضي من جن رمضان كله؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, even after many years",
+      "tr": "evet, yıllar geçse de",
+      "ar": "نعم ولو سنين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:184"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 125,
+       "quote": "ومن جن في رمضان كله لم يقضه خلافا لمالك رحمه الله هو يعتبره بالإغماء. ولنا أن المسقط هو الحرج والإغماء لا يستوعب الشهر عادة فلا حرج والجنون يستوعبه فيتحقق الحرج وإن أفاق المجنون في بعضه مضى ما قضى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever was insane for all of Ramadan does not make it up; for what drops the duty is hardship, and insanity can last the month while fainting usually does not. If he recovers in part of it, he makes up what has passed.",
+      "tr": "Ramazan'ın tamamında deli olan onu kaza etmez; çünkü düşüren meşakkattir, delilik ayı kaplayabilir, baygınlık genellikle kaplamaz. Bir kısmında ayılırsa geçeni kaza eder.",
+      "ar": "من جن في رمضان كله لم يقضه، وإن أفاق في بعضه قضى ما مضى."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وبعقل وإن جن ولو سنين كثيرة أو أغمي يوما أو جله أو أقله ولم يسلم أوله فالقضاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fast is valid only with sanity; if he was insane, even for many years, or fainted for a day or most of it, he makes it up.",
+      "tr": "Oruç ancak akılla sahihtir; yıllarca da olsa delirmişse ya da bir gün veya çoğunu baygın geçirmişse kaza eder.",
+      "ar": "وبعقل وإن جن ولو سنين كثيرة فالقضاء."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 77,
+       "quote": "ويجب قضاء ما فات بالإغماء والردة دون الكفر الأصلي والصبا والجنون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is missed through fainting or apostasy must be made up, but not what is missed through original unbelief, childhood or insanity.",
+      "tr": "Baygınlık ya da irtidatla kaçırılan kaza edilir; asli küfür, çocukluk ya da delilikle kaçırılan edilmez.",
+      "ar": "يجب قضاء ما فات بالإغماء والردة دون الكفر الأصلي والصبا والجنون."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 314,
+       "quote": "(ولا يلزم المجنون قضاء زمن جنونه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The insane person does not owe the making up of the time of his insanity.",
+      "tr": "Deli, delilik süresini kaza etmekle yükümlü değildir.",
+      "ar": "لا يلزم المجنون قضاء زمن جنونه."
+     }
+    }
+   }
+  },
+  {
+   "id": "travel",
+   "text": {
+    "en": "For a traveller who can fast without harm, is fasting in Ramadan better than breaking it?",
+    "tr": "Zarar görmeden oruç tutabilen yolcu için Ramazan'da oruç tutmak mı efdal, yemek mi?",
+    "ar": "هل الصوم أفضل للمسافر الذي لا يتضرر به أم الفطر؟"
+   },
+   "answers": [
+    {
+     "id": "fast",
+     "label": {
+      "en": "fasting is better",
+      "tr": "oruç efdaldir",
+      "ar": "الصوم أفضل"
+     }
+    },
+    {
+     "id": "break",
+     "label": {
+      "en": "breaking it is better",
+      "tr": "yemek efdaldir",
+      "ar": "الفطر أفضل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:184"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "fast",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 63,
+       "quote": "وإن كان مسافرا لا يستضر بالصوم فصومه أفضل وإن أفطر وقضى جاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A traveller whom fasting does not harm: his fasting is better, and if he breaks it and makes it up, that is allowed.",
+      "tr": "Oruç zarar vermeyen yolcunun orucu efdaldir; yer ve kaza ederse caizdir.",
+      "ar": "إن كان مسافرا لا يستضر بالصوم فصومه أفضل."
+     }
+    },
+    "maliki": {
+     "answer": "fast",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وتعجيل فطر وتأخير سحور وصوم بسفر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the recommended acts: hastening the breaking of the fast, delaying the pre-dawn meal, and fasting on a journey.",
+      "tr": "Mendup olanlar arasında: iftarı acele etmek, sahuru geciktirmek ve yolculukta oruç tutmak.",
+      "ar": "وندب صوم بسفر."
+     }
+    },
+    "shafii": {
+     "answer": "fast",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 45,
+       "quote": "والصوم أفضل من الفطر إن لم يتضرر به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fasting is better than breaking it, if it does him no harm.",
+      "tr": "Zarar vermiyorsa oruç tutmak yemekten efdaldir.",
+      "ar": "الصوم أفضل من الفطر إن لم يتضرر به."
+     }
+    },
+    "hanbali": {
+     "answer": "break",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 41,
+       "quote": "أحدها: المريض الذي يتضرر به والمسافر الذي له القصر فالفطر لهما أفضل وعليهما القضاء وإن صاما أجزأهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sick man whom fasting harms and the traveller who may shorten: breaking the fast is better for them, they make it up, and if they fast it counts.",
+      "tr": "Oruçtan zarar gören hasta ve namazı kısaltabilen yolcu: onlar için yemek efdaldir, kaza ederler; tutarlarsa geçerlidir.",
+      "ar": "المسافر الذي له القصر فالفطر له أفضل وإن صام أجزأه."
      }
     }
    }

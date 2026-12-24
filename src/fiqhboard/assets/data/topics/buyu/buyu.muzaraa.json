@@ -1,0 +1,243 @@
+{
+ "id": "buyu.muzaraa",
+ "path": {
+  "en": [
+   "Sales",
+   "Sharecropping"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Müzâraa (ortakçılık)"
+  ],
+  "ar": [
+   "البيوع",
+   "المزارعة"
+  ]
+ },
+ "title": {
+  "en": "Sharecropping and tending orchards (musāqāt)",
+  "tr": "Müzâraa ve müsâkât",
+  "ar": "المزارعة والمساقاة"
+ },
+ "lead": {
+  "en": "All four know the contracts in which one man's land or trees are worked by another for a share of the yield. They differ on whether sharecropping land is valid, and on which trees a musāqāt may cover.",
+  "tr": "Dördü de bir adamın toprağının ya da ağaçlarının ürünün bir payı karşılığı başkası tarafından işlendiği akitleri bilir. Toprakta müzâraanın geçerliliğinde ve müsâkâtın hangi ağaçları kapsayabileceğinde ayrılırlar.",
+  "ar": "يعرف الأربعة المزارعة والمساقاة، ويختلفون في صحة المزارعة، وفي محل المساقاة."
+ },
+ "questions": [
+  {
+   "id": "valid",
+   "text": {
+    "en": "Is it valid to give land to someone to work for a share — a third, a quarter — of what it yields?",
+    "tr": "Bir toprağı, ürününün bir payı — üçte bir, dörtte bir — karşılığında işlemesi için birine vermek geçerli midir?",
+    "ar": "هل تصح المزارعة بجزء مشاع مما يخرج من الأرض؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "partnership",
+     "label": {
+      "en": "only as a partnership in which the land is not paid for with what is forbidden and is matched by an equal share",
+      "tr": "yalnız toprağın yasak bir şeyle kiralanmadığı ve eşit bir payla karşılandığı bir ortaklık olarak",
+      "ar": "إن سلما من كراء الأرض بممنوع وقابلها مساو"
+     }
+    },
+    {
+     "id": "with_musaqat",
+     "label": {
+      "en": "no — except on open ground among palms, alongside a musāqāt",
+      "tr": "hayır — ancak hurmalar arasındaki boş toprakta, müsâkât ile birlikte",
+      "ar": "لا، إلا تبعا للمساقاة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 337,
+       "quote": "إلا أن الفتوى على قولهما لحاجة الناس إليها ولظهور تعامل الأمة بها. والقياس يترك بالتعامل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Abū Ḥanīfa held it invalid, but the fatwa is on the view of his two companions, because people need it and the community has dealt by it openly; analogy is set aside for established practice.",
+      "tr": "Ebû Hanîfe onu geçersiz saydı; ama fetva iki talebesinin görüşüne göredir, çünkü insanlar ona muhtaçtır ve ümmet onunla açıkça muamele etmiştir; kıyas yerleşik uygulama karşısında bırakılır.",
+      "ar": "الفتوى على قولهما لحاجة الناس إليها ولظهور تعامل الأمة بها."
+     }
+    },
+    "maliki": {
+     "answer": "partnership",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 180,
+       "quote": "لكل فسخ المزارعة إن لم يبذر وصحت إن سلما من كراء الأرض بممنوع وقابلها مساو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Either may cancel the sharecropping before sowing; it is valid if both are free of renting the land for what is forbidden, and the land is matched by an equal contribution.",
+      "tr": "Ekim yapılmadıkça her biri müzâraayı feshedebilir; ikisi de toprağı yasak bir şeyle kiralamaktan uzak durursa ve toprak eşit bir katkıyla karşılanırsa geçerlidir.",
+      "ar": "صحت إن سلما من كراء الأرض بممنوع وقابلها مساو."
+     }
+    },
+    "shafii": {
+     "answer": "with_musaqat",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 157,
+       "quote": "ولا تصح المخابرة وهي عمل الأرض ببعض ما يخرج منها والبذر من العامل ولا المزارعة وهي هذه المعاملة والبذر من المالك فلو كان بين النخل بياض صحت المزارعة عليه مع المساقاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Neither mukhābara — working land for part of its yield with the seed from the worker — nor muzāraʿa, the same with the seed from the owner, is valid; but on open ground among palms, sharecropping is valid alongside the musāqāt.",
+      "tr": "Ne muhâbere — tohum işçiden olmak üzere toprağı ürününün bir kısmı karşılığı işlemek — ne de müzâraa — aynısı, tohum sahipten — geçerlidir; ama hurmalar arasındaki boş toprakta müzâraa müsâkât ile birlikte geçerlidir.",
+      "ar": "لا تصح المخابرة ولا المزارعة فلو كان بين النخل بياض صحت المزارعة عليه مع المساقاة."
+     }
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 60,
+       "quote": "والمزارعة في الأرض بجزء من زرعها سواء كان البذر منهما أو من أحدهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Sharecropping of land for a share of its crop is allowed, whether the seed comes from both or from one of them — by the report that the Prophet ﷺ dealt with the people of Khaybar for half of what it produced.",
+      "tr": "Toprağın ürününden bir pay karşılığı müzâraa caizdir; tohum ister ikisinden ister birinden olsun — Peygamber'in ﷺ Hayber ahalisiyle ürünün yarısı üzerine anlaşması haberiyle.",
+      "ar": "تجوز المزارعة في الأرض بجزء من زرعها سواء كان البذر منهما أو من أحدهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "musaqat_trees",
+   "text": {
+    "en": "On which trees is the musāqāt — tending trees for a share of their fruit — valid?",
+    "tr": "Müsâkât — ağaçlara meyvelerinden pay karşılığı bakmak — hangi ağaçlarda geçerlidir?",
+    "ar": "في أي شجر تصح المساقاة؟"
+   },
+   "answers": [
+    {
+     "id": "fruit_trees",
+     "label": {
+      "en": "on any fruit-bearing tree",
+      "tr": "her meyve veren ağaçta",
+      "ar": "في كل شجر له ثمر"
+     }
+    },
+    {
+     "id": "palm_vine",
+     "label": {
+      "en": "only on date palms and grapevines",
+      "tr": "yalnız hurma ve asmada",
+      "ar": "في النخل والعنب فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "fruit_trees",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 344,
+       "quote": "قال: وتجوز المساقاة في النخل والشجر والكرم والرطاب وأصول الباذنجان وقال الشافعي في الجديد: لا تجوز إلا في الكرم والنخل، لأن جوازها بالأثر وقد خصهما وهو حديث خيبر. ولنا أن الجواز للحاجة وقد عمت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The musāqāt is allowed on palms, trees, vines, green crops and aubergine roots; al-Shāfiʿī in the new school allowed it only on vines and palms. Ours: it is allowed for need, and the need is general.",
+      "tr": "Müsâkât hurmada, ağaçta, asmada, yeşilliklerde ve patlıcan köklerinde caizdir; Şâfiî yeni mezhebinde yalnız asma ve hurmada caiz gördü. Bizim delilimiz: ihtiyaç için caizdir ve ihtiyaç geneldir.",
+      "ar": "تجوز المساقاة في النخل والشجر والكرم والرطاب وأصول الباذنجان."
+     }
+    },
+    "maliki": {
+     "answer": "fruit_trees",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 201,
+       "quote": "إنما تصح مساقاة شجر وإن بعلا ذي ثمر لم يحل بيعه ولم يخلف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The musāqāt is valid only on trees — even those watered by rain — that bear fruit not yet lawful to sell and do not grow back.",
+      "tr": "Müsâkât yalnız ağaçlarda — yağmurla sulananlar da — satışı henüz helâl olmamış meyve veren ve yeniden sürmeyen ağaçlarda geçerlidir.",
+      "ar": "إنما تصح مساقاة شجر ذي ثمر لم يحل بيعه ولم يخلف."
+     }
+    },
+    "shafii": {
+     "answer": "palm_vine",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 157,
+       "quote": "وموردها النخل والعنب وجوزها القديم في سائر الأشجار المثمرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its subject is date palms and grapevines; the old school allowed it on all fruit-bearing trees.",
+      "tr": "Konusu hurma ve asmadır; eski mezhep bütün meyve veren ağaçlarda caiz gördü.",
+      "ar": "موردها النخل والعنب وجوزها القديم في سائر الأشجار المثمرة."
+     }
+    },
+    "hanbali": {
+     "answer": "fruit_trees",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 60,
+       "quote": "تجوز المساقاة في كل شجر له ثمر بجزء من ثمره مشاع معلوم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The musāqāt is allowed on every tree that bears fruit, for a known undivided share of its fruit.",
+      "tr": "Müsâkât, meyve veren her ağaçta, meyvesinden belli ve bölünmemiş bir pay karşılığı caizdir.",
+      "ar": "تجوز المساقاة في كل شجر له ثمر بجزء من ثمره مشاع معلوم."
+     }
+    }
+   }
+  }
+ ]
+}

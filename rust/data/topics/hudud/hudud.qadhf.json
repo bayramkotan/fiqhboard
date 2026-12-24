@@ -1,0 +1,257 @@
+{
+ "id": "hudud.qadhf",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "False accusation of fornication"
+  ],
+  "tr": [
+   "Hadler",
+   "Kazf (zina iftirası)"
+  ],
+  "ar": [
+   "الحدود",
+   "حد القذف"
+  ]
+ },
+ "title": {
+  "en": "False accusation (qadhf): pardon, and the heirs",
+  "tr": "Kazf: af ve mirasçılar",
+  "ar": "حد القذف: العفو، والإرث"
+ },
+ "lead": {
+  "en": "All four give eighty lashes to one who accuses a chaste Muslim of fornication without four witnesses. They differ on whether the punishment is the accused's right — so that he can pardon it, and his heirs can claim it after him.",
+  "tr": "Dördü de dört şahit olmadan namuslu bir Müslümana zina isnat edene seksen değnek vurur. Cezanın iftiraya uğrayanın hakkı olup olmadığında — dolayısıyla onu affedebilmesinde ve ondan sonra mirasçılarının isteyebilmesinde — ayrılırlar.",
+  "ar": "يحد الأربعة القاذف ثمانين، ويختلفون في كونه حقا للمقذوف: هل يسقط بعفوه، وهل يورث."
+ },
+ "questions": [
+  {
+   "id": "pardon",
+   "text": {
+    "en": "Does the punishment for false accusation fall away if the accused pardons it?",
+    "tr": "İftiraya uğrayan affederse kazf haddi düşer mi?",
+    "ar": "هل يسقط حد القذف بعفو المقذوف؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "before_imam",
+     "label": {
+      "en": "yes before it reaches the ruler, and after only to keep a matter covered",
+      "tr": "evet, devlet başkanına ulaşmadan önce; sonra ise yalnız bir şeyi örtmek için",
+      "ar": "قبل الإمام أو بعده إن أراد سترا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:24:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 357,
+       "quote": "ومنها العفو فإنه لا يصح عفو المقذوف عندنا ويصح عنده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the consequences: pardon — the pardon of the accused is not valid with us, and is valid with al-Shāfiʿī.",
+      "tr": "Sonuçlarından biri af: bize göre iftiraya uğrayanın affı geçerli değildir, Şâfiî'ye göre geçerlidir.",
+      "ar": "لا يصح عفو المقذوف عندنا."
+     }
+    },
+    "maliki": {
+     "answer": "before_imam",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 242,
+       "quote": "والعفو قبل الإمام أو بعده إن أراد سترا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He may pardon before the matter reaches the ruler, or after it if he wishes to keep something covered.",
+      "tr": "İş devlet başkanına ulaşmadan önce, ya da sonra bir şeyi örtmek istiyorsa affedebilir.",
+      "ar": "والعفو قبل الإمام أو بعده إن أراد سترا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 249,
+       "quote": "وحد القذف يورث ويسقط بعفو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The punishment for false accusation is inherited, and falls away by pardon.",
+      "tr": "Kazf haddi miras kalır ve afla düşer.",
+      "ar": "حد القذف يورث ويسقط بعفو."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 105,
+       "quote": "(وهو) أي حد القذف (حق لآدمي) يسقط بعفوه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The punishment for false accusation is a human right; it falls away when he pardons it.",
+      "tr": "Kazf haddi kul hakkıdır; affedince düşer.",
+      "ar": "حد القذف حق لآدمي يسقط بعفوه."
+     }
+    }
+   }
+  },
+  {
+   "id": "heirs",
+   "text": {
+    "en": "If the accused dies before the punishment is carried out, may his heirs demand it?",
+    "tr": "İftiraya uğrayan, had uygulanmadan ölürse mirasçıları onu isteyebilir mi?",
+    "ar": "هل يورث حد القذف؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is not inherited",
+      "tr": "hayır; miras kalmaz",
+      "ar": "لا يورث"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "if_claimed",
+     "label": {
+      "en": "only if he demanded it before he died",
+      "tr": "yalnız ölmeden önce talep ettiyse",
+      "ar": "إن طالب به قبل موته"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:24:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 357,
+       "quote": "منها الإرث إذ الإرث يجري في حقوق العباد لا في حقوق الشرع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the consequences of its being mainly a right of the Law: inheritance — inheritance runs in the rights of people, not in the rights of the Law.",
+      "tr": "Ağırlıklı olarak Şâri'in hakkı olmasının sonuçlarından biri miras: miras kul haklarında cereyan eder, Şâri'in haklarında değil.",
+      "ar": "منها الإرث إذ الإرث يجري في حقوق العباد لا في حقوق الشرع."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 242,
+       "quote": "والقيام به: وإن علمه من نفسه: كوارثه وإن بعد موته من ولد وولده وأب وأبيه ولكل القيام وإن حصل من هو أقرب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He may pursue it even if he knows it of himself, and so may his heir even after his death — child, grandchild, father and grandfather — each may pursue it even if a nearer one exists.",
+      "tr": "Kendi hakkında bilse de onu takip edebilir; ölümünden sonra mirasçısı da — çocuk, torun, baba ve dede — daha yakını bulunsa da her biri takip edebilir.",
+      "ar": "والقيام به كوارثه وإن بعد موته."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 249,
+       "quote": "وحد القذف يورث ويسقط بعفو والأصح أنه يرثه كل الورثة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The punishment for false accusation is inherited and falls away by pardon; the soundest view is that all the heirs inherit it.",
+      "tr": "Kazf haddi miras kalır ve afla düşer; en sahih görüşe göre bütün mirasçılar ona vâris olur.",
+      "ar": "حد القذف يورث والأصح أنه يرثه كل الورثة."
+     }
+    },
+    "hanbali": {
+     "answer": "if_claimed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 211,
+       "quote": "قال أحمد الموت يبطل به ثلاثة أشياء الشفعة والحد إذا مات المقذوف والخيار إذا مات الذي اشترط الخيار لم تكن للورثة هذه الثلاثة الأشياء إنما هي بالطلب فإذا لم يطلب فليس يجب إلا أن يشهد: أني على حق من كذا وكذا وأني قد طلبته فإن مات بعده كان لوارثه الطلب به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Aḥmad said: death voids three things — pre-emption, the punishment when the accused dies, and the option — for the heirs, unless they were demanded; if he demanded it and then died, his heir may demand it.",
+      "tr": "Ahmed dedi: ölüm üç şeyi geçersiz kılar — şüf'a, iftiraya uğrayan ölünce had ve muhayyerlik — mirasçılar için, talep edilmemişse; talep edip sonra öldüyse mirasçısı isteyebilir.",
+      "ar": "الموت يبطل الحد إذا مات المقذوف إلا أن يكون طلبه فيكون لوارثه الطلب به."
+     }
+    }
+   }
+  }
+ ]
+}

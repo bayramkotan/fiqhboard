@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "When a husband cannot maintain his wife: may the marriage be ended?",
-  "tr": "Koca karısının nafakasını karşılayamazsa evlilik sona erdirilebilir mi?",
-  "ar": "الإعسار بالنفقة: هل يفرق بين الزوجين؟"
+  "en": "Maintenance: the insolvent husband, and the irrevocably divorced wife",
+  "tr": "Nafaka: âciz koca ve bâin talâkla boşanan kadın",
+  "ar": "النفقة: إعسار الزوج، والمبتوتة"
  },
  "lead": {
-  "en": "All four make a wife's maintenance her husband's duty. They differ on whether his inability to pay gives her the right to end the marriage.",
-  "tr": "Dördü de kadının nafakasını kocanın borcu sayar. Kocanın ödeyememesinin kadına evliliği sona erdirme hakkı verip vermediğinde ayrılırlar.",
-  "ar": "النفقة على الزوج عند الأربعة، واختلفوا في ثبوت الفسخ للمرأة بإعساره."
+  "en": "All four make a wife's maintenance her husband's duty and give a pregnant divorcee maintenance until she gives birth. They differ on whether his inability to pay lets her end the marriage, and on whether a wife divorced irrevocably, and not pregnant, has housing and maintenance in her waiting period.",
+  "tr": "Dördü de kadının nafakasını kocanın borcu sayar ve gebe boşanmış kadına doğuma kadar nafaka verir. Kocanın ödeyememesinin kadına evliliği bitirme hakkı verip vermediğinde ve bâin talâkla boşanan gebe olmayan kadının iddet boyunca mesken ve nafaka hakkı olup olmadığında ayrılırlar.",
+  "ar": "النفقة على الزوج، وللحامل المبانة النفقة حتى تضع؛ واختلفوا في الفسخ بإعسار الزوج، وفي سكنى المبتوتة غير الحامل ونفقتها."
  },
  "questions": [
   {
@@ -126,6 +126,216 @@
       "en": "If he cannot pay her maintenance, or part of the poor man's maintenance, clothing or housing, she may choose — at any time — between annulment without waiting and staying in the marriage.",
       "tr": "Nafakasını, ya da fakir nafakasının bir kısmını, giyimini veya meskenini karşılayamazsa, kadın — dilediği zaman — beklemeden fesih ile evlilikte kalmak arasında seçer.",
       "ar": "إن أعسر الزوج بنفقتها خيرت على التراخي بين الفسخ وبين المقام."
+     }
+    }
+   }
+  },
+  {
+   "id": "bain_housing",
+   "text": {
+    "en": "Does a wife divorced irrevocably, and not pregnant, have housing from the husband during her waiting period?",
+    "tr": "Bâin talâkla boşanan ve gebe olmayan kadının iddeti boyunca kocadan mesken hakkı var mı?",
+    "ar": "هل للمبتوتة غير الحامل السكنى في عدتها؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, neither housing nor maintenance",
+      "tr": "hayır, ne mesken ne nafaka",
+      "ar": "لا نفقة ولا سكنى"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 172,
+       "quote": "وإذا طلق الرجل امرأته فلها النفقة والسكنى في عدتها رجعيا كان أو بائنا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When a man divorces his wife she has maintenance and housing in her waiting period, whether the divorce is revocable or final.",
+      "tr": "Bir adam karısını boşadığında, talâk ister ric'î ister bâin olsun, kadının iddeti boyunca nafaka ve mesken hakkı vardır.",
+      "ar": "إذا طلق الرجل امرأته فلها النفقة والسكنى في عدتها رجعيا كان أو بائنا."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 132,
+       "quote": "وللمعتدة المطلقة أو المحبوسة بسببه في حياته: السكنى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The divorced woman in her waiting period, or one held because of him in his lifetime, has housing.",
+      "tr": "İddet bekleyen boşanmış kadının ya da kocanın hayatında onun sebebiyle bekletilen kadının mesken hakkı vardır.",
+      "ar": "للمعتدة المطلقة السكنى."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 256,
+       "quote": "فصل تجب سكنى لمعتدة طلاق ولو بائنا إلا ناشزة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Housing is owed to a woman in the waiting period of a divorce, even a final one, unless she is disobedient.",
+      "tr": "Talâk iddeti bekleyen kadına, bâin de olsa, mesken vaciptir; serkeş olan hariç.",
+      "ar": "تجب سكنى لمعتدة طلاق ولو بائنا إلا ناشزة."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 465,
+       "quote": "(وإن لم تكن) البائن (حاملا فلا شيء لها) «لقوله - صلى الله عليه وسلم - لفاطمة بنت قيس ليس لك نفقة» رواه البخاري ومسلم وزاد ولا سكنى. وفي لفظ قال النبي - صلى الله عليه وسلم -: «انظري يا ابنة قيس إنما النفقة للمرأة على زوجها فكانت له عليها الرجعة فإنه لم يكن له عليها الرجعة فلا نفقة ولا سكنى»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the irrevocably divorced woman is not pregnant she has nothing — by the hadith of Fāṭima bint Qays: you have no maintenance and no housing.",
+      "tr": "Bâin talâkla boşanan gebe değilse hiçbir şeyi yoktur — Fâtıma bint Kays hadisiyle: Senin için ne nafaka ne mesken var.",
+      "ar": "إن لم تكن البائن حاملا فلا شيء لها لحديث فاطمة بنت قيس."
+     }
+    }
+   }
+  },
+  {
+   "id": "bain_maintenance",
+   "text": {
+    "en": "Does a wife divorced irrevocably, and not pregnant, have maintenance during her waiting period?",
+    "tr": "Bâin talâkla boşanan ve gebe olmayan kadının iddeti boyunca nafaka hakkı var mı?",
+    "ar": "هل للمبتوتة غير الحامل النفقة في عدتها؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 172,
+       "quote": "وإذا طلق الرجل امرأته فلها النفقة والسكنى في عدتها رجعيا كان أو بائنا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "She has maintenance and housing in her waiting period, whether the divorce is revocable or final.",
+      "tr": "Talâk ister ric'î ister bâin olsun, iddeti boyunca nafaka ve mesken hakkı vardır.",
+      "ar": "فلها النفقة والسكنى في عدتها رجعيا كان أو بائنا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 136,
+       "quote": "وسقطت إن أكلت معه ولها الامتناع أو منعت الوطء أو الاستمتاع أو خرجت بلا إذن ولم يقدر عليها إن لم تحمل أو بانت ولها نفقة الحمل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Maintenance falls away if she eats with him, refuses intimacy, or goes out without leave and cannot be brought back — if she is not pregnant — or if she becomes irrevocably divorced; she has the maintenance of the pregnancy.",
+      "tr": "Nafaka düşer: onunla yerse, birlikteliği reddederse ya da izinsiz çıkıp geri getirilemezse — gebe değilse — ya da bâin olursa; gebeliğin nafakası ise onundur.",
+      "ar": "وسقطت إن لم تحمل أو بانت ولها نفقة الحمل."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 264,
+       "quote": "والحائل البائن بخلع أو ثلاث لا نفقة لها ولا كسوة وتجبان لحامل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The non-pregnant woman divorced finally, by khulʿ or three, has no maintenance and no clothing; both are owed to a pregnant one.",
+      "tr": "Hul' ya da üç talâkla bâin olan gebe olmayan kadının ne nafakası ne giyimi vardır; ikisi de gebeye vaciptir.",
+      "ar": "الحائل البائن لا نفقة لها ولا كسوة وتجبان لحامل."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 465,
+       "quote": "(وإن لم تكن) البائن (حاملا فلا شيء لها) «لقوله - صلى الله عليه وسلم - لفاطمة بنت قيس ليس لك نفقة»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the irrevocably divorced woman is not pregnant she has nothing — \"you have no maintenance\".",
+      "tr": "Bâin talâkla boşanan gebe değilse hiçbir şeyi yoktur — \"senin için nafaka yok\".",
+      "ar": "إن لم تكن البائن حاملا فلا شيء لها."
      }
     }
    }

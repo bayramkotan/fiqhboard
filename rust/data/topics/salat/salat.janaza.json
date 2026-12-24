@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The funeral prayer: the Fātiḥa, the mosque, and one who is absent",
-  "tr": "Cenaze namazı: Fâtiha, mescit ve gâib",
-  "ar": "صلاة الجنازة: الفاتحة، والمسجد، والصلاة على الغائب"
+  "en": "The funeral prayer: the Fātiḥa, the mosque, one who is absent, and the martyr",
+  "tr": "Cenaze namazı: Fâtiha, mescit, gâib ve şehit",
+  "ar": "صلاة الجنازة: الفاتحة، والمسجد، والغائب، والشهيد"
  },
  "lead": {
-  "en": "All four pray over the dead with four takbīrs. They differ on whether the Fātiḥa is part of it, on holding it inside a mosque, and on praying over someone who died in another town.",
-  "tr": "Dördü de ölüye dört tekbirle namaz kılar. Fâtiha'nın onun parçası olup olmadığında, mescit içinde kılınmasında ve başka şehirde ölen için namazda ayrılırlar.",
-  "ar": "يصلي الأربعة على الميت بأربع تكبيرات، ويختلفون في قراءة الفاتحة فيها، وفي فعلها في المسجد، وفي الصلاة على الغائب."
+  "en": "All four pray over the dead with four takbīrs and leave the martyr of the battlefield unwashed. They differ on whether the Fātiḥa is part of the prayer, on holding it inside a mosque, on praying over someone who died in another town, and on praying over the martyr.",
+  "tr": "Dördü de ölüye dört tekbirle namaz kılar ve savaş şehidini yıkamaz. Fâtiha'nın namazın parçası olup olmadığında, mescit içinde kılınmasında, başka şehirde ölen için namazda ve şehidin namazında ayrılırlar.",
+  "ar": "يصلي الأربعة على الميت بأربع تكبيرات ولا يغسلون شهيد المعركة، ويختلفون في قراءة الفاتحة، وفي الصلاة في المسجد، وعلى الغائب، وعلى الشهيد."
  },
  "questions": [
   {
@@ -340,6 +340,111 @@
       "en": "If the dead is away from the town, one prays over him by intention.",
       "tr": "Ölü şehir dışında ise niyetle namazı kılınır.",
       "ar": "إن كان غائبًا عن البلد صلى عليه بالنية."
+     }
+    }
+   }
+  },
+  {
+   "id": "martyr",
+   "text": {
+    "en": "Is the funeral prayer said over a martyr killed in battle?",
+    "tr": "Savaşta öldürülen şehidin cenaze namazı kılınır mı?",
+    "ar": "هل يصلى على شهيد المعركة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; he is not washed, but he is prayed over",
+      "tr": "evet; yıkanmaz ama namazı kılınır",
+      "ar": "نعم، لا يغسل ويصلى عليه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he is neither washed nor prayed over",
+      "tr": "hayır; ne yıkanır ne namazı kılınır",
+      "ar": "لا يغسل ولا يصلى عليه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:3:169"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 49,
+       "quote": "الشهيد: من قتله المشركون أو وجد في المعركة وبه أثر الجراحة أو قتله المسلمون ظلما ولم تجب بقتله دية فيكفن ويصلي عيه ولا يغتسل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr — killed by the idolaters, or found on the battlefield with a wound, or killed unjustly by Muslims with no blood-money owed — is shrouded and prayed over, and is not washed.",
+      "tr": "Şehit — müşriklerin öldürdüğü, savaş alanında yaralı bulunan ya da Müslümanların haksız yere öldürüp diyet gerekmeyen — kefenlenir, namazı kılınır ve yıkanmaz.",
+      "ar": "الشهيد يكفن ويصلى عليه ولا يغسل."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 425,
+       "quote": "وبنفي أحد المتلازمين وهو الغسل عن نفي الآخر وهو الصلاة وأطلق النفي من غير بيان لعين الحكم فقال ( ولا يغسل شهيد معترك )"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Washing and the prayer go together: by denying one of the pair, the washing, the text denies the other, the prayer — \"the martyr of the battlefield is not washed\".",
+      "tr": "Yıkama ile namaz birbirine bağlıdır: metin ikisinden birini, yıkamayı, nefyederek diğerini, namazı da nefyeder — \"savaş şehidi yıkanmaz\".",
+      "ar": "نفي الغسل عن الشهيد يغني عن نفي الصلاة لأنهما متلازمان."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "ولا يغسل الشهيد ولا يصلى عليه وهو من مات في قتال الكفار بسببه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr is not washed and not prayed over: he is the one who dies in fighting the unbelievers, because of it.",
+      "tr": "Şehit yıkanmaz ve namazı kılınmaz: o, kâfirlerle savaşta, onun sebebiyle ölendir.",
+      "ar": "لا يغسل الشهيد ولا يصلى عليه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 34,
+       "quote": "والشهيد إذا مات في المعركة لم يغسل ولم يصل عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr who dies on the battlefield is not washed and not prayed over.",
+      "tr": "Savaş alanında ölen şehit yıkanmaz ve namazı kılınmaz.",
+      "ar": "الشهيد إذا مات في المعركة لم يغسل ولم يصل عليه."
      }
     }
    }

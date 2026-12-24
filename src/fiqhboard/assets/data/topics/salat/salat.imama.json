@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who may lead: a boy, and an imam praying a voluntary prayer",
-  "tr": "Kim imam olabilir: çocuk ve nafile kılan imam",
-  "ar": "الإمامة: إمامة الصبي، واقتداء المفترض بالمتنفل"
+  "en": "Who may lead: a boy, a woman leading women, and an imam praying a voluntary prayer",
+  "tr": "Kim imam olabilir: çocuk, kadınlara imamlık eden kadın ve nafile kılan imam",
+  "ar": "الإمامة: الصبي، وإمامة المرأة للنساء، واقتداء المفترض بالمتنفل"
  },
  "lead": {
-  "en": "All four let the one who knows most of the Qurʾān and the Sunna lead. They differ on a discerning boy leading adult men in an obligatory prayer, and on following an imam whose prayer is voluntary.",
-  "tr": "Dördü de Kur'an'ı ve Sünnet'i en iyi bileni imam yapar. Mümeyyiz bir çocuğun farzda yetişkin erkeklere imamlığında ve nafile kılan imama uymakta ayrılırlar.",
-  "ar": "يقدم الأربعة الأقرأ والأعلم بالسنة، ويختلفون في إمامة الصبي المميز البالغين في الفرض، وفي اقتداء المفترض بالمتنفل."
+  "en": "All four let the one who knows most of the Qurʾān and the Sunna lead, and none lets a woman lead men. They differ on a discerning boy leading adult men in an obligatory prayer, on a woman leading other women, and on following an imam whose prayer is voluntary.",
+  "tr": "Dördü de Kur'an'ı ve Sünnet'i en iyi bileni imam yapar ve hiçbiri kadının erkeklere imamlığını kabul etmez. Mümeyyiz çocuğun farzda yetişkin erkeklere imamlığında, kadının kadınlara imamlığında ve nafile kılan imama uymakta ayrılırlar.",
+  "ar": "يقدم الأربعة الأقرأ والأعلم بالسنة، ولا يجيزون إمامة المرأة للرجال، واختلفوا في إمامة الصبي المميز في الفرض، وإمامة المرأة للنساء، واقتداء المفترض بالمتنفل."
  },
  "questions": [
   {
@@ -227,6 +227,116 @@
       "en": "Not valid, citing \"the imam is there to be followed, so do not differ from him\".",
       "tr": "Geçerli değildir; \"İmam uyulmak için vardır, ona muhalefet etmeyin\" hadisiyle.",
       "ar": "لا يصح أن يأتم مفترض بمتنفل لحديث: إنما جعل الإمام ليؤتم به."
+     }
+    }
+   }
+  },
+  {
+   "id": "woman_women",
+   "text": {
+    "en": "May a woman lead other women in prayer?",
+    "tr": "Bir kadın diğer kadınlara imamlık yapabilir mi?",
+    "ar": "هل تؤم المرأة النساء؟"
+   },
+   "answers": [
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is disliked, but valid; she stands in their middle",
+      "tr": "mekruhtur ama geçerlidir; ortalarında durur",
+      "ar": "يكره، فإن فعلن وقفت وسطهن"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no; the prayer behind a woman is void",
+      "tr": "hayır; kadına uyan namaz bâtıldır",
+      "ar": "لا، وتبطل صلاة من اقتدى بها"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; she stands in their middle",
+      "tr": "evet; ortalarında durur",
+      "ar": "نعم، وتقف وسطهن"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "ويكره للنساء أن يصلين وحدهن جماعة فإن فعلن وقفت الإمام وسطهن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is disliked for women to pray in a congregation of their own; if they do, the one leading stands in their middle.",
+      "tr": "Kadınların kendi başlarına cemaatle namaz kılmaları mekruhtur; kılarlarsa imam ortalarında durur.",
+      "ar": "يكره للنساء أن يصلين وحدهن جماعة فإن فعلن وقفت الإمام وسطهن."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 40,
+       "quote": "وبطلت باقتداء بمن بان كافرا أو امرأة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prayer is void when following one who turns out to be an unbeliever or a woman.",
+      "tr": "Kâfir ya da kadın olduğu anlaşılan birine uymakla namaz bâtıl olur.",
+      "ar": "بطلت باقتداء بمن بان كافرا أو امرأة."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 40,
+       "quote": "ويقف خلفه الرجال ثم الصبيان ثم النساء وتقف إمامتهن وسطهن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The men stand behind him, then the boys, then the women; and the woman who leads women stands in their middle.",
+      "tr": "Arkasında erkekler, sonra çocuklar, sonra kadınlar durur; kadınlara imamlık eden kadın ortalarında durur.",
+      "ar": "وتقف إمامتهن وسطهن."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 29,
+       "quote": "ولا تصح إمامة المرأة بالرجال ومن به سلس البول والأمي الذي لا يحسن الفاتحة أو يخل بحرف منها إلا بمثلهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman does not validly lead men — nor one with incontinence, nor one who cannot recite the Fātiḥa — except their like.",
+      "tr": "Kadının erkeklere imamlığı geçerli değildir — idrar kaçıranın ve Fâtiha'yı düzgün okuyamayanın da — ancak kendileri gibilere geçerlidir.",
+      "ar": "لا تصح إمامة المرأة بالرجال إلا بمثلهم."
      }
     }
    }

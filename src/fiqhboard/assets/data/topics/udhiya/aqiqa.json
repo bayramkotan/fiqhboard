@@ -1,0 +1,247 @@
+{
+ "id": "aqiqa",
+ "path": {
+  "en": [
+   "Sacrifice",
+   "The sacrifice for a newborn"
+  ],
+  "tr": [
+   "Kurban",
+   "Akîka"
+  ],
+  "ar": [
+   "الأضحية",
+   "العقيقة"
+  ]
+ },
+ "title": {
+  "en": "The sacrifice for a newborn (ʿaqīqa): its ruling, and how many for a boy",
+  "tr": "Akîka: hükmü ve erkek çocuk için kaç hayvan",
+  "ar": "العقيقة: حكمها، وكم عن الغلام"
+ },
+ "lead": {
+  "en": "All four know the sacrifice slaughtered on the seventh day after a birth, with the shaving of the child's head and alms of its weight in silver. They differ on how strongly it is asked for, and on whether a boy has one sheep or two.",
+  "tr": "Dördü de doğumdan sonraki yedinci gün kesilen kurbanı, çocuğun başının tıraşını ve saçının ağırlığınca gümüş sadakayı bilir. Ne kadar istendiğinde ve erkek çocuğa bir mi iki mi koyun kesileceğinde ayrılırlar.",
+  "ar": "يعرف الأربعة العقيقة يوم السابع مع حلق رأس المولود والتصدق بزنة شعره، ويختلفون في حكمها، وفي عدد ما يذبح عن الغلام."
+ },
+ "questions": [
+  {
+   "id": "ruling",
+   "text": {
+    "en": "How strongly is the ʿaqīqa asked for?",
+    "tr": "Akîka ne derece istenir?",
+    "ar": "ما حكم العقيقة؟"
+   },
+   "answers": [
+    {
+     "id": "permitted",
+     "label": {
+      "en": "permitted, or voluntary",
+      "tr": "mubah ya da nafile",
+      "ar": "مباحة أو تطوع"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "recommended (mandūb)",
+      "tr": "mendup",
+      "ar": "مندوبة"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "sunna",
+      "tr": "sünnet",
+      "ar": "سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:28"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "permitted",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 336,
+       "quote": "ثم يعق عند الحلق عقيقة إباحة على ما في الجامع المحبوبي، أو تطوعا على ما في شرح الطحاوي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he slaughters the ʿaqīqa at the shaving, as something permitted according to al-Jāmiʿ al-Maḥbūbī, or as a voluntary act according to the commentary of al-Ṭaḥāwī.",
+      "tr": "Sonra tıraş sırasında akîka keser; el-Câmiu'l-Mahbûbî'ye göre mubah, et-Tahâvî şerhine göre nafile olarak.",
+      "ar": "يعق عند الحلق عقيقة إباحة أو تطوعا."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 81,
+       "quote": "وندب ذبح واحدة تجزىء ضحية في سابع الولادة نهارا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is recommended to slaughter one animal fit for the sacrifice, on the seventh day after the birth, by day.",
+      "tr": "Doğumun yedinci günü, gündüz, kurbanlığa elverişli bir hayvan kesmek menduptur.",
+      "ar": "ندب ذبح واحدة تجزئ ضحية في سابع الولادة نهارا."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 321,
+       "quote": "فصل يسن أن يعق عن غلام بشاتين وجارية بشاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is sunna to make the ʿaqīqa for a boy with two sheep and for a girl with one.",
+      "tr": "Erkek çocuk için iki, kız için bir koyunla akîka sünnettir.",
+      "ar": "يسن أن يعق عن غلام بشاتين وجارية بشاة."
+     }
+    },
+    "hanbali": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 52,
+       "quote": "باب العقيقة وهي سنة عن الغلام شاتان متكافئتان وعن الجارية شاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ʿaqīqa is sunna: for a boy two matching sheep, for a girl one.",
+      "tr": "Akîka sünnettir: erkek için birbirine denk iki koyun, kız için bir.",
+      "ar": "العقيقة سنة عن الغلام شاتان متكافئتان وعن الجارية شاة."
+     }
+    }
+   }
+  },
+  {
+   "id": "boy",
+   "text": {
+    "en": "How many sheep are slaughtered for a boy?",
+    "tr": "Erkek çocuk için kaç koyun kesilir?",
+    "ar": "كم يذبح عن الغلام؟"
+   },
+   "answers": [
+    {
+     "id": "one",
+     "label": {
+      "en": "one, as for a girl",
+      "tr": "bir, kız gibi",
+      "ar": "واحدة كالجارية"
+     }
+    },
+    {
+     "id": "two",
+     "label": {
+      "en": "two",
+      "tr": "iki",
+      "ar": "شاتان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:28"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "one",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 336,
+       "quote": "وهي شاة تصلح للأضحية تذبح للذكر والأنثى سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is one sheep fit for the sacrifice, slaughtered alike for a boy and a girl.",
+      "tr": "Kurbanlığa elverişli bir koyundur; erkek ve kız için aynı şekilde kesilir.",
+      "ar": "هي شاة تصلح للأضحية تذبح للذكر والأنثى سواء."
+     }
+    },
+    "maliki": {
+     "answer": "one",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 81,
+       "quote": "وندب ذبح واحدة تجزىء ضحية في سابع الولادة نهارا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One animal fit for the sacrifice.",
+      "tr": "Kurbanlığa elverişli bir hayvan.",
+      "ar": "ذبح واحدة تجزئ ضحية."
+     }
+    },
+    "shafii": {
+     "answer": "two",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 321,
+       "quote": "فصل يسن أن يعق عن غلام بشاتين وجارية بشاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two sheep for a boy, one for a girl.",
+      "tr": "Erkek için iki, kız için bir koyun.",
+      "ar": "عن غلام بشاتين وجارية بشاة."
+     }
+    },
+    "hanbali": {
+     "answer": "two",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 52,
+       "quote": "باب العقيقة وهي سنة عن الغلام شاتان متكافئتان وعن الجارية شاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a boy two matching sheep, for a girl one.",
+      "tr": "Erkek için birbirine denk iki koyun, kız için bir.",
+      "ar": "عن الغلام شاتان متكافئتان وعن الجارية شاة."
+     }
+    }
+   }
+  }
+ ]
+}

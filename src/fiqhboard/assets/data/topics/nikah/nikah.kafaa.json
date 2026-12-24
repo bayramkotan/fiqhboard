@@ -1,0 +1,235 @@
+{
+ "id": "nikah.kafaa",
+ "path": {
+  "en": [
+   "Marriage",
+   "Equality of the husband"
+  ],
+  "tr": [
+   "Nikâh",
+   "Denklik (kefâet)"
+  ],
+  "ar": [
+   "النكاح",
+   "الكفاءة"
+  ]
+ },
+ "title": {
+  "en": "Equality in marriage: lineage and wealth",
+  "tr": "Nikâhta denklik: soy ve servet",
+  "ar": "الكفاءة في النكاح: النسب والمال"
+ },
+ "lead": {
+  "en": "All four let the woman and her guardians object to a husband who is not her equal, and all count religion. They differ on whether lineage and wealth count too.",
+  "tr": "Dördü de kadına ve velilerine denk olmayan kocaya itiraz hakkı tanır ve hepsi dini sayar. Soyun ve servetin de sayılıp sayılmadığında ayrılırlar.",
+  "ar": "يعتبر الأربعة الكفاءة في الدين، ويختلفون في اعتبار النسب والمال."
+ },
+ "questions": [
+  {
+   "id": "lineage",
+   "text": {
+    "en": "Does lineage count in the husband's equality?",
+    "tr": "Kocanın denkliğinde soy sayılır mı?",
+    "ar": "هل يعتبر النسب في الكفاءة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "والكفاءة تعتبر في النسب والدين والمال وهو: أن يكون مالكا للمهر والنفقة وتعتبر في الصنائع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality counts in lineage, religion and wealth — owning the dower and the maintenance — and in trades.",
+      "tr": "Denklik soyda, dinde ve malda — mehre ve nafakaya mâlik olmak — ve sanatlarda sayılır.",
+      "ar": "الكفاءة تعتبر في النسب والدين والمال وتعتبر في الصنائع."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 99,
+       "quote": "والكفاءة الدين والحال ولها وللولي تركها وليس لولي رضي فطلق امتناع بلا حادث وللأم التكلم فهي تزويج الأب الموسرة المرغوب فيها من فقير ورويت بالنفي ابن القاسم إلا لضرر بين وهل وفاق؟ تأويلان: والمولى وغير الشريف والأقل جاها كفء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality is religion and condition; the freed man, the one of no noble lineage and the one of lesser standing are equals.",
+      "tr": "Denklik din ve hâldir; azatlı, şerefli soydan olmayan ve itibarı az olan denktir.",
+      "ar": "الكفاءة الدين والحال، والمولى وغير الشريف والأقل جاها كفء."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 209,
+       "quote": "وخصال الكفاءة سلامة من العيوب المثبتة للخيار وحرية فالرقيق ليس كفؤ الحرة والعتيق ليس كفؤ الحرة أصلية ونسب فالعجمي ليس كفء عربية ولا غير قرشية ولا غير هاشمي ومطلبي لهما والأصح اعتبار النسب في العجم كالعرب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the traits of equality is lineage: a non-Arab is not the equal of an Arab woman, nor a non-Qurashī of a Qurashī.",
+      "tr": "Denklik özellikleri arasında soy vardır: Arap olmayan Arap kadına, Kureyşli olmayan Kureyşliye denk değildir.",
+      "ar": "من خصال الكفاءة النسب، فالعجمي ليس كفء عربية."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 67,
+       "quote": "وهي هنا (مفسرة في خمسة أشياء الدين فلا يكون الفاجر والفاسق كفئا لعفيفة عدل) لأنه مردود الشهادة والرواية وذلك نقص في إنسانيته فلا يكون كفئا لعدل يؤيده قوله تعالى {أفمن كان مؤمنا كمن كان فاسقا لا يستوون} [السجدة: 18] . الثاني: المنصب وهو النسب فلا يكون العجمي وهو من ليس من العرب كفئا لعربية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality is in five things; the second is standing, which is lineage: a non-Arab is not the equal of an Arab woman.",
+      "tr": "Denklik beş şeydedir; ikincisi mevki, yani soydur: Arap olmayan Arap kadına denk değildir.",
+      "ar": "الثاني المنصب وهو النسب، فلا يكون العجمي كفئا لعربية."
+     }
+    }
+   }
+  },
+  {
+   "id": "wealth",
+   "text": {
+    "en": "Does wealth count in the husband's equality?",
+    "tr": "Kocanın denkliğinde servet sayılır mı?",
+    "ar": "هل يعتبر اليسار في الكفاءة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, enough for the dower and the maintenance",
+      "tr": "evet, mehir ve nafakaya yetecek kadar",
+      "ar": "نعم، بقدر المهر والنفقة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 146,
+       "quote": "والكفاءة تعتبر في النسب والدين والمال وهو: أن يكون مالكا للمهر والنفقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality counts in wealth: that he owns the dower and the maintenance.",
+      "tr": "Denklik malda sayılır: mehre ve nafakaya mâlik olması.",
+      "ar": "والمال وهو أن يكون مالكا للمهر والنفقة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 99,
+       "quote": "والكفاءة الدين والحال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality is religion and condition.",
+      "tr": "Denklik din ve hâldir.",
+      "ar": "الكفاءة الدين والحال."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 209,
+       "quote": "والأصح إن اليسار لا يعتبر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The soundest view: wealth does not count.",
+      "tr": "En sahih görüş: servet sayılmaz.",
+      "ar": "الأصح أن اليسار لا يعتبر."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 68,
+       "quote": "(الخامس اليسار بمال بحسب ما يجب لها من المهر والنفقة) و (قال ابن عقيل بحيث لا تتغير عليها عادتها عند أبيها في بيته فلا يكون المعسر كفئا لموسرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fifth is wealth, enough for the dower and maintenance owed to her: a poor man is not the equal of a well-off woman.",
+      "tr": "Beşincisi servettir, ona borçlu olunan mehir ve nafakaya göre: fakir, varlıklı kadına denk değildir.",
+      "ar": "الخامس اليسار، فلا يكون المعسر كفئا لموسرة."
+     }
+    }
+   }
+  }
+ ]
+}

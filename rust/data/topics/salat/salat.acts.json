@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "What the prayer stands on: the last tashahhud, blessing the Prophet ﷺ, the salām, stillness, and the qunūt at dawn",
-  "tr": "Namazın dayandığı şeyler: son teşehhüd, Peygamber'e ﷺ salavat, selâm, tumaʾnîne ve sabah kunutu",
-  "ar": "أركان الصلاة: التشهد الأخير، والصلاة على النبي ﷺ، والسلام، والطمأنينة، والقنوت في الصبح"
+  "en": "What the prayer stands on: the two tashahhuds, blessing the Prophet ﷺ, the salām, stillness, and the qunūt at dawn",
+  "tr": "Namazın dayandığı şeyler: iki teşehhüd, Peygamber'e ﷺ salavat, selâm, tumaʾnîne ve sabah kunutu",
+  "ar": "أركان الصلاة وواجباتها: التشهدان، والصلاة على النبي ﷺ، والسلام، والطمأنينة، والقنوت في الصبح"
  },
  "lead": {
-  "en": "A pillar left out undoes the prayer; a sunna does not. The schools draw the line differently for the last part of the prayer and for stillness in bowing and prostration, and differ on the supplication standing (qunūt) in the dawn prayer.",
-  "tr": "Terk edilen rükün namazı bozar; sünnet bozmaz. Mezhepler namazın son kısmında ve rükû-secdedeki tumaʾnînede sınırı farklı çizer, sabah namazındaki kunutta da ayrılırlar.",
-  "ar": "ترك الركن يبطل الصلاة دون السنة، وتختلف المذاهب في آخر الصلاة وفي الطمأنينة، وفي القنوت في الصبح."
+  "en": "A pillar left out undoes the prayer; a sunna does not; and for the Hanafis and Hanbalis an owed act (wājib) left out by forgetting is made good by prostration. The schools draw these lines differently for the first and last tashahhud, the end of the prayer and stillness, and differ on the qunūt in the dawn prayer.",
+  "tr": "Terk edilen rükün namazı bozar, sünnet bozmaz; Hanefî ve Hanbelîlere göre unutularak terk edilen vacip secdeyle telafi edilir. Mezhepler bu sınırları ilk ve son teşehhüdde, namazın sonunda ve tumaʾnînede farklı çizer; sabah namazındaki kunutta da ayrılırlar.",
+  "ar": "ترك الركن يبطل الصلاة دون السنة، والواجب عند الحنفية والحنابلة يجبر بالسجود إن ترك سهوا، وتختلف المذاهب في التشهد الأول والأخير وآخر الصلاة والطمأنينة، وفي القنوت في الصبح."
  },
  "questions": [
   {
@@ -545,6 +545,111 @@
       "en": "Disliked outside the witr; the Kashshāf reports this from Ibn Masʿūd, Ibn ʿAbbās, Ibn ʿUmar and Abū al-Dardāʾ.",
       "tr": "Vitir dışında mekruhtur; Keşşâf bunu İbn Mes'ûd, İbn Abbâs, İbn Ömer ve Ebü'd-Derdâ'dan nakleder.",
       "ar": "يكره في غير الوتر، روي عن ابن مسعود وابن عباس وابن عمر وأبي الدرداء."
+     }
+    }
+   }
+  },
+  {
+   "id": "first_tashahhud",
+   "text": {
+    "en": "How binding is the first tashahhud, and the sitting for it?",
+    "tr": "İlk teşehhüd ve onun için oturuş ne derece bağlayıcıdır?",
+    "ar": "ما حكم التشهد الأول والجلوس له؟"
+   },
+   "answers": [
+    {
+     "id": "wajib",
+     "label": {
+      "en": "owed (wājib): left out by forgetting, it is made good by the prostration of forgetfulness",
+      "tr": "vaciptir: unutularak terk edilirse sehiv secdesiyle telafi edilir",
+      "ar": "واجب يجبر بسجود السهو"
+     }
+    },
+    {
+     "id": "sunna",
+     "label": {
+      "en": "a sunna",
+      "tr": "sünnettir",
+      "ar": "سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:43"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 47,
+       "quote": "أطلق اسم السنة وفيها واجبات كقراءة الفاتحة وضم السورة إليها ومراعاة الترتيب فيما شرع مكررا من الأفعال والقعدة الأولى وقراءة التشهد في القعدة الأخيرة والقنوت في الوتر وتكبيرات العيدين والجهر فيما يجهر فيه والمخافتة فيما يخافت فيه ولهذا تجب عليه سجدتا السهو بتركها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the owed acts of the prayer: the Fātiḥa, adding a sūra, keeping the order of repeated acts, the first sitting, the tashahhud in the last sitting, the qunūt of witr, the Eid takbīrs, reciting aloud and silently in their place — so leaving them out brings the two prostrations of forgetfulness.",
+      "tr": "Namazın vaciplerinden: Fâtiha, sûre eklemek, tekrarlanan fiillerde sıra, ilk oturuş, son oturuşta teşehhüd, vitirde kunut, bayram tekbirleri, yerinde açıktan ve gizli okumak — bu yüzden terkleri iki sehiv secdesini gerektirir.",
+      "ar": "وفيها واجبات منها القعدة الأولى، ولهذا تجب سجدتا السهو بتركها."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "سنن الصلاة وسننها: سورة بعد الفاتحة في الأولى والثانية وقيام لها وجهر أقله أن يسمع نفسه ومن يليه وسر بمحلهما وكل تكبيرة إلا الإحرام وسمع الله لمن حمده لإمام وفذ وكل تشهد والجلوس الأول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of the prayer: a sūra after the Fātiḥa in the first two rakʿas, every takbīr but the opening, \"samiʿa Allāhu li-man ḥamidah\", every tashahhud and the first sitting.",
+      "tr": "Namazın sünnetlerinden: ilk iki rekâtta Fâtiha'dan sonra sûre, iftitah dışındaki her tekbir, \"semiallâhu limen hamideh\", her teşehhüd ve ilk oturuş.",
+      "ar": "من سنن الصلاة كل تشهد والجلوس الأول."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 28,
+       "quote": "فالتشهد وقعوده إن عقبهما سلام ركنان وإلا فسنتان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The tashahhud and its sitting are two pillars if the salām follows them; otherwise they are two sunnas.",
+      "tr": "Teşehhüd ve oturuşu, ardından selâm gelirse iki rükündür; değilse iki sünnettir.",
+      "ar": "التشهد وقعوده إن عقبهما سلام ركنان وإلا فسنتان."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 26,
+       "quote": "وواجباتها سبعة التكبير غير تكبيرة الإحرام والتسبيح في الركوع والسجود مرة مرة والتسبيح والتحميد في الرفع من الركوع وقول ربي اغفر لي بين السجدتين والتشهد الأول والجلوس له والصلاة على النبي صلى الله عليه وسلم في التشهد الأخير فهذه إن تركها عمدا بطلت صلاته وإن تركها سهوا سجد لها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its owed acts are seven — among them the first tashahhud and its sitting: left out deliberately the prayer is void, left out by forgetting he prostrates for them.",
+      "tr": "Vacipleri yedidir — aralarında ilk teşehhüd ve oturuşu: kasten terk edilirse namaz bâtıl olur, unutularak terk edilirse onlar için secde eder.",
+      "ar": "وواجباتها سبعة منها التشهد الأول والجلوس له، فإن تركها عمدا بطلت وسهوا سجد لها."
      }
     }
    }

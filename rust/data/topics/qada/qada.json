@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Judgement: one witness and an oath, the absent defendant, the judge, and the witness",
-  "tr": "Kazâ: bir şahit ve yemin, gâib davalı, hâkim ve şahit",
-  "ar": "القضاء: الشاهد واليمين، والقضاء على الغائب، والقاضي، والشاهد"
+  "en": "Judgement: one witness and an oath, the absent defendant, the judge, his own knowledge, and the witness",
+  "tr": "Kazâ: bir şahit ve yemin, gâib davalı, hâkim, kendi bilgisi ve şahit",
+  "ar": "القضاء: الشاهد واليمين، والغائب، والقاضي، وعلمه، والشاهد"
  },
  "lead": {
-  "en": "All four judge property claims by two men, or a man and two women. They differ on whether one witness with the claimant's oath is enough, on ruling against an absent defendant, on whether a woman may judge, and on a slave's testimony.",
-  "tr": "Dördü de mal davalarında iki erkek ya da bir erkek ve iki kadın şahitle hüküm verir. Bir şahit ve davacının yemininin yeterli olup olmadığında, gâib davalı aleyhine hükümde, kadının hâkim olup olamayacağında ve kölenin şahitliğinde ayrılırlar.",
-  "ar": "يقضي الأربعة في الأموال برجلين أو رجل وامرأتين، ويختلفون في القضاء بشاهد ويمين، وعلى الغائب، وفي قضاء المرأة، وفي شهادة العبد."
+  "en": "All four judge property claims by two men, or a man and two women. They differ on whether one witness with the claimant's oath is enough, on ruling against an absent defendant, on whether a woman may judge, on whether a judge may rule on what he himself knows, and on a slave's testimony.",
+  "tr": "Dördü de mal davalarında iki erkek ya da bir erkek ve iki kadın şahitle hüküm verir. Bir şahit ve davacının yemininin yeterliliğinde, gâib davalı aleyhine hükümde, kadının hâkimliğinde, hâkimin kendi bildiğiyle hüküm verip veremeyeceğinde ve kölenin şahitliğinde ayrılırlar.",
+  "ar": "يقضي الأربعة في الأموال برجلين أو رجل وامرأتين، ويختلفون في الشاهد واليمين، والقضاء على الغائب، وقضاء المرأة، وقضاء القاضي بعلمه، وشهادة العبد."
  },
  "questions": [
   {
@@ -435,6 +435,112 @@
       "en": "The slave's testimony is accepted in everything except fixed punishments and retaliation.",
       "tr": "Kölenin şahitliği had ve kısas dışında her şeyde kabul edilir.",
       "ar": "تقبل شهادة العبد في كل شيء إلا الحدود والقصاص."
+     }
+    }
+   }
+  },
+  {
+   "id": "own_knowledge",
+   "text": {
+    "en": "May a judge rule on what he himself knows, without evidence?",
+    "tr": "Hâkim delil olmadan kendi bildiğiyle hüküm verebilir mi?",
+    "ar": "هل يقضي القاضي بعلمه؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no (beyond judging the witnesses)",
+      "tr": "hayır (şahitleri değerlendirmek dışında)",
+      "ar": "لا، إلا في الجرح والتعديل"
+     }
+    },
+    {
+     "id": "yes_not_hudud",
+     "label": {
+      "en": "yes, except in the fixed punishments of Allah",
+      "tr": "evet, Allah'ın hadleri dışında",
+      "ar": "نعم إلا في حدود الله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:58"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 4,
+       "page": 76,
+       "quote": "وأما ما ذهب إليه المتأخرون وهو المفتى به من أنه لا يقضي بعلمه في زماننا فيجب حمله على ما كان من حقوق العباد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What the later scholars held, and the fatwa is on it — that in our time he does not rule by his own knowledge — is to be taken as applying to the rights of people.",
+      "tr": "Sonraki âlimlerin görüşü — ve fetva ona göredir — zamanımızda hâkimin kendi bilgisiyle hüküm vermeyeceğidir; bu, kul haklarına hamledilir.",
+      "ar": "المفتى به أنه لا يقضي بعلمه في زماننا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 221,
+       "quote": "ولا يستند لعلمه إلا في التعديل والجرح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not rely on his own knowledge, except in declaring witnesses upright or impugning them.",
+      "tr": "Şahitleri adil saymak ya da cerhetmek dışında kendi bilgisine dayanmaz.",
+      "ar": "لا يستند لعلمه إلا في التعديل والجرح."
+     }
+    },
+    "shafii": {
+     "answer": "yes_not_hudud",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 339,
+       "quote": "والأظهر أنه يقضي بعلمه إلا في حدود الله تعالى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The more evident view: he rules by his own knowledge, except in the fixed punishments of Allah.",
+      "tr": "Daha açık görüş: Allah'ın hadleri dışında kendi bilgisiyle hüküm verir.",
+      "ar": "الأظهر أنه يقضي بعلمه إلا في حدود الله تعالى."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 335,
+       "quote": "(فأما حكمه بعلمه في غير ذلك مما رآه أو سمعه قبل الولاية أو بعدها فلا يجوز)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As for ruling on his own knowledge otherwise — on what he saw or heard before or after taking office — it is not allowed.",
+      "tr": "Bunun dışında kendi bilgisiyle — göreve gelmeden önce ya da sonra gördüğü veya duyduğuyla — hüküm vermesi caiz değildir.",
+      "ar": "فأما حكمه بعلمه مما رآه أو سمعه قبل الولاية أو بعدها فلا يجوز."
      }
     }
    }

@@ -1,5 +1,5 @@
 """The application icon in every size the three systems ask for, drawn by the window's own icon code
-(gui/icon.py: a lapis tile, فقه in gold Amiri). Writes packaging/fiqhboard.ico (Windows), fiqhboard.icns (macOS)
+(gui/icon.py: the phone app's icon — فقه in gold inside a twelve-point rosette on night lapis). Writes packaging/fiqhboard.ico (Windows), fiqhboard.icns (macOS)
 and fiqhboard.png (256, the Linux AppImage). Run: python packaging/make_icons.py   (needs PySide6 and Pillow)"""
 
 import os
@@ -29,7 +29,10 @@ if __name__ == "__main__":
     images = [Image.open(tmp / f"fiqhboard-{s}.png") for s in sizes]
     images[-1].save(out / "fiqhboard.ico", sizes=[(s, s) for s in (16, 24, 32, 48, 64, 128, 256)])
     Image.open(tmp / "fiqhboard-1024.png").save(out / "fiqhboard.icns")
+    import shutil
+    for n in ("fiqhboard.png", "fiqhboard.ico", "fiqhboard.icns"):
+        shutil.copyfile(out / n, ROOT / "src" / "fiqhboard" / "assets" / "icons" / n)
     for f in tmp.iterdir():
         f.unlink()
     tmp.rmdir()
-    print("icons written: packaging/fiqhboard.ico, fiqhboard.icns, fiqhboard.png")
+    print("icons written: packaging/fiqhboard.ico, fiqhboard.icns, fiqhboard.png and their copies in assets/icons")

@@ -1594,5 +1594,89 @@
    "en": "If they nurse for you, give them their wages.",
    "tr": "Eğer sizin için emzirirlerse ücretlerini verin."
   }
+ },
+ {
+  "id": "quran:74:3",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Muddaththir 74:3",
+   "tr": "Kur'ân, Müddessir 74:3",
+   "ar": "المدثر ٧٤: ٣"
+  },
+  "ar": "وَرَبَّكَ فَكَبِّرْ",
+  "text": {
+   "en": "And your Lord — magnify.",
+   "tr": "Ve Rabbini yücelt."
+  }
+ },
+ {
+  "id": "quran:3:169",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, Āl ʿImrān 3:169",
+   "tr": "Kur'ân, Âl-i İmrân 3:169",
+   "ar": "آل عمران ٣: ١٦٩"
+  },
+  "ar": "وَلَا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللَّهِ أَمْوَاتًا بَلْ أَحْيَاءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ",
+  "text": {
+   "en": "Do not think of those killed in the way of Allah as dead; they are alive with their Lord, provided for.",
+   "tr": "Allah yolunda öldürülenleri sakın ölü sanma; bilakis onlar diridirler, Rableri katında rızıklandırılırlar."
+  }
+ },
+ {
+  "id": "quran:2:230",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:230",
+   "tr": "Kur'ân, Bakara 2:230",
+   "ar": "البقرة ٢: ٢٣٠"
+  },
+  "ar": "فَإِنْ طَلَّقَهَا فَلَا تَحِلُّ لَهُ مِنْ بَعْدُ حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ",
+  "text": {
+   "en": "If he divorces her, she is not lawful for him afterwards until she marries a husband other than him.",
+   "tr": "Eğer onu boşarsa, bundan sonra kadın başka bir kocayla evlenmedikçe ona helâl olmaz."
+  }
+ },
+ {
+  "id": "quran:65:4",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ṭalāq 65:4",
+   "tr": "Kur'ân, Talâk 65:4",
+   "ar": "الطلاق ٦٥: ٤"
+  },
+  "ar": "وَاللَّائِي يَئِسْنَ مِنَ الْمَحِيضِ مِنْ نِسَائِكُمْ إِنِ ارْتَبْتُمْ فَعِدَّتُهُنَّ ثَلَاثَةُ أَشْهُرٍ",
+  "text": {
+   "en": "Those of your women who have despaired of menstruation — if you are in doubt, their waiting period is three months.",
+   "tr": "Kadınlarınızdan hayızdan kesilmiş olanlar — eğer şüphe ederseniz — onların iddeti üç aydır."
+  }
+ },
+ {
+  "id": "quran:2:241",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:241",
+   "tr": "Kur'ân, Bakara 2:241",
+   "ar": "البقرة ٢: ٢٤١"
+  },
+  "ar": "وَلِلْمُطَلَّقَاتِ مَتَاعٌ بِالْمَعْرُوفِ حَقًّا عَلَى الْمُتَّقِينَ",
+  "text": {
+   "en": "And divorced women shall have a provision according to what is fitting — a duty on the God-fearing.",
+   "tr": "Boşanmış kadınların örfe uygun bir faydalanma hakkı vardır; bu, takvâ sahiplerine bir borçtur."
+  }
+ },
+ {
+  "id": "quran:24:4",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nūr 24:4",
+   "tr": "Kur'ân, Nûr 24:4",
+   "ar": "النور ٢٤: ٤"
+  },
+  "ar": "وَالَّذِينَ يَرْمُونَ الْمُحْصَنَاتِ ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً",
+  "text": {
+   "en": "Those who accuse chaste women and then do not bring four witnesses — flog them eighty lashes.",
+   "tr": "Namuslu kadınlara zina isnat edip sonra dört şahit getiremeyenlere seksen değnek vurun."
+  }
  }
 ]

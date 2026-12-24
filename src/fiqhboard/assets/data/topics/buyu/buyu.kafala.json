@@ -1,0 +1,133 @@
+{
+ "id": "buyu.kafala",
+ "path": {
+  "en": [
+   "Sales",
+   "Guarantee"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Kefalet"
+  ],
+  "ar": [
+   "البيوع",
+   "الضمان والكفالة"
+  ]
+ },
+ "title": {
+  "en": "Guarantee: may the creditor go to the guarantor first?",
+  "tr": "Kefalet: alacaklı önce kefile gidebilir mi?",
+  "ar": "الضمان: هل يطالب الضامن مع حضور المدين؟"
+ },
+ "lead": {
+  "en": "All four allow a guarantee of a debt, and let the guarantor who paid by the debtor's leave claim it back from him. The Mālikīs alone keep the creditor from demanding the guarantor while the debtor is present and able to pay.",
+  "tr": "Dördü de borca kefaleti caiz görür ve borçlunun izniyle ödeyen kefilin ondan geri istemesine izin verir. Borçlu hazır ve ödeyebilecek durumdayken alacaklının kefilden istemesini yalnız Mâlikîler engeller.",
+  "ar": "يجيز الأربعة ضمان الدين، وانفرد المالكية بأن الضامن لا يطالب إن حضر الغريم موسرا."
+ },
+ "questions": [
+  {
+   "id": "demand",
+   "text": {
+    "en": "May the creditor demand payment from the guarantor while the debtor is present and able to pay?",
+    "tr": "Borçlu hazır ve ödeyebilecek durumdayken alacaklı kefilden ödeme isteyebilir mi?",
+    "ar": "هل يطالب صاحب الدين الضامن والمدين حاضر موسر؟"
+   },
+   "answers": [
+    {
+     "id": "either",
+     "label": {
+      "en": "yes, he may demand whichever he chooses",
+      "tr": "evet, dilediğinden ister",
+      "ar": "نعم، يطالب من شاء منهما"
+     }
+    },
+    {
+     "id": "debtor_first",
+     "label": {
+      "en": "no, not while the debtor is present and solvent",
+      "tr": "hayır, borçlu hazır ve varlıklıyken değil",
+      "ar": "لا يطالب إن حضر الغريم موسرا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:282"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "either",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 118,
+       "quote": "والمكفول به بالخيار: إن شاء طالب الذي عليه الأصل وإن شاء طالب كفيله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one guaranteed has the choice: he may demand the principal debtor, or he may demand the guarantor.",
+      "tr": "Kendisine kefil olunan muhayyerdir: dilerse asıl borçludan, dilerse kefilinden ister.",
+      "ar": "المكفول له بالخيار إن شاء طالب الذي عليه الأصل وإن شاء طالب كفيله."
+     }
+    },
+    "maliki": {
+     "answer": "debtor_first",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 176,
+       "quote": "ولا يطالب إن حضر الغريم موسرا أو لم يبعد إثباته عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The guarantor is not demanded if the debtor is present and solvent, or his liability is not hard to prove against him.",
+      "tr": "Borçlu hazır ve varlıklıysa ya da borcun ona karşı ispatı uzak değilse kefilden istenmez.",
+      "ar": "لا يطالب إن حضر الغريم موسرا."
+     }
+    },
+    "shafii": {
+     "answer": "either",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 130,
+       "quote": "وللمستحق مطالبة الضامن والأصيل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one owed may demand both the guarantor and the principal.",
+      "tr": "Alacaklı hem kefilden hem asıldan isteyebilir.",
+      "ar": "للمستحق مطالبة الضامن والأصيل."
+     }
+    },
+    "hanbali": {
+     "answer": "either",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 58,
+       "quote": "وإن ضمنه عنه ضامن لم يبرأ وصار الدين عليهما ولصاحبه مطالبة من شاء منهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If someone guarantees it for him he is not released: the debt is on both, and its owner may demand whichever of them he wishes.",
+      "tr": "Biri ona kefil olursa borçlu kurtulmaz: borç ikisinin üzerindedir ve sahibi dilediğinden ister.",
+      "ar": "صار الدين عليهما ولصاحبه مطالبة من شاء منهما."
+     }
+    }
+   }
+  }
+ ]
+}

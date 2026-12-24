@@ -1,0 +1,133 @@
+{
+ "id": "nikah.muharramat",
+ "path": {
+  "en": [
+   "Marriage",
+   "Women one may not marry"
+  ],
+  "tr": [
+   "Nikâh",
+   "Evlenilmesi haram olanlar"
+  ],
+  "ar": [
+   "النكاح",
+   "المحرمات"
+  ]
+ },
+ "title": {
+  "en": "Women one may not marry together: the wife's sister during the waiting period",
+  "tr": "Birlikte nikâhlanamayanlar: iddet içinde karının kız kardeşi",
+  "ar": "الجمع: نكاح أخت المطلقة في عدتها"
+ },
+ "lead": {
+  "en": "All four forbid having two sisters as wives together, and forbid marrying the sister of a wife still in a revocable waiting period. They differ once the divorce is final but the waiting period is not over.",
+  "tr": "Dördü de iki kız kardeşi birlikte eş olarak tutmayı ve ric'î iddetteki karının kız kardeşiyle evlenmeyi haram sayar. Talâk bâin olup iddet henüz bitmediğinde ayrılırlar.",
+  "ar": "يحرم الأربعة الجمع بين الأختين ونكاح أخت الرجعية في عدتها، ويختلفون في أخت البائن في العدة."
+ },
+ "questions": [
+  {
+   "id": "sister_idda",
+   "text": {
+    "en": "After divorcing his wife irrevocably, may a man marry her sister before her waiting period ends?",
+    "tr": "Karısını bâin talâkla boşayan adam, iddeti bitmeden onun kız kardeşiyle evlenebilir mi?",
+    "ar": "هل يتزوج أخت المبانة في عدتها؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:23"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 145,
+       "quote": "وإذا طلق الجل امرأته طلاقا بائنا لم يجز له أن يتزوج بأختها حتى تنقضي عدتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When a man divorces his wife irrevocably he may not marry her sister until her waiting period ends.",
+      "tr": "Bir adam karısını bâin talâkla boşarsa, iddeti bitinceye kadar onun kız kardeşiyle evlenemez.",
+      "ar": "إذا طلق الرجل امرأته طلاقا بائنا لم يجز له أن يتزوج بأختها حتى تنقضي عدتها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 100,
+       "quote": "وحلت الأخت: ببينونة السابقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sister becomes lawful by the irrevocable separation of the first.",
+      "tr": "Kız kardeş, öncekinin bâin olarak ayrılmasıyla helâl olur.",
+      "ar": "حلت الأخت ببينونة السابقة."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 211,
+       "quote": "وتحل الأخت والخامسة في عدة بائن لا رجعية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sister and a fifth wife become lawful during the waiting period of an irrevocably divorced wife, not of a revocably divorced one.",
+      "tr": "Kız kardeş ve beşinci eş, bâin boşananın iddeti içinde helâl olur; ric'î boşananınkinde değil.",
+      "ar": "تحل الأخت والخامسة في عدة بائن لا رجعية."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 92,
+       "quote": "ومن طلق امرأة ونكح أختها أو خالتها أو خامسة في عدتها لم يصح سواء كان الطلاق رجعيا أو بائنا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever divorces a woman and marries her sister, her aunt or a fifth wife during her waiting period — the marriage is not valid, whether the divorce was revocable or final.",
+      "tr": "Bir kadını boşayıp iddeti içinde kız kardeşiyle, teyzesiyle ya da beşinci bir kadınla evlenenin nikâhı geçerli değildir; talâk ister ric'î ister bâin olsun.",
+      "ar": "من طلق امرأة ونكح أختها في عدتها لم يصح سواء كان الطلاق رجعيا أو بائنا."
+     }
+    }
+   }
+  }
+ ]
+}

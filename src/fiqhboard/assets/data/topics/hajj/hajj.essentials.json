@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Hajj and ʿumra: who owes them, which form is best, and what the pilgrimage stands on",
-  "tr": "Hac ve umre: kime düşer, hangi şekil efdaldir, hac neyin üzerine kurulur",
-  "ar": "الحج والعمرة: على من يجبان، وأي الأنساك أفضل، وما أركان الحج"
+  "en": "Hajj and ʿumra: who owes them, which form is best, the people of Mecca, and the pillars",
+  "tr": "Hac ve umre: kime düşer, hangi şekil efdaldir, Mekke halkı ve rükünler",
+  "ar": "الحج والعمرة: على من يجبان، وأفضل الأنساك، وأهل مكة، والأركان"
  },
  "lead": {
-  "en": "The four agree that hajj is owed once in a lifetime by the free, adult, sane Muslim who is able, and that standing at ʿArafa and the visiting circuit are its pillars. They part over whether ʿumra is owed as well, whether a woman needs a mahram, which of the three forms is best, whether a circuit done without wuḍūʾ counts, and whether the walk between al-Ṣafā and al-Marwa is a pillar.",
-  "tr": "Dördü haccın, gücü yeten hür, ergen, akıllı Müslümana ömürde bir kez farz olduğunda, Arafat vakfesi ile ziyaret tavafının rükün olduğunda birleşir. Umrenin de borç olup olmadığında, kadının mahrem gerektirip gerektirmediğinde, üç şeklin hangisinin efdal olduğunda, abdestsiz tavafın geçerli olup olmadığında ve Safâ ile Merve arasındaki sa'yin rükün olup olmadığında ayrılırlar.",
-  "ar": "اتفق الأربعة على أن الحج يجب مرة في العمر على المسلم الحر البالغ العاقل المستطيع، وأن الوقوف بعرفة وطواف الزيارة ركنان؛ واختلفوا في وجوب العمرة، وفي اشتراط المحرم للمرأة، وفي أفضل الأنساك، وفي صحة الطواف بلا طهارة، وفي ركنية السعي بين الصفا والمروة."
+  "en": "The four agree that hajj is owed once in a lifetime by the free, adult, sane Muslim who is able, and that standing at ʿArafa and the visiting circuit are its pillars. They part over whether ʿumra is owed too, whether a woman needs a mahram, which form is best, whether the people of Mecca may combine ʿumra with hajj, whether a circuit without wuḍūʾ counts, and whether the walk between al-Ṣafā and al-Marwa is a pillar.",
+  "tr": "Dördü haccın gücü yeten hür, ergen, akıllı Müslümana ömürde bir kez farz olduğunda, Arafat vakfesi ile ziyaret tavafının rükün olduğunda birleşir. Umrenin de borç olup olmadığında, kadının mahrem gerektirip gerektirmediğinde, hangi şeklin efdal olduğunda, Mekke halkının umreyi hacla birleştirip birleştiremeyeceğinde, abdestsiz tavafta ve sa'yin rükünlüğünde ayrılırlar.",
+  "ar": "اتفق الأربعة على أن الحج يجب مرة في العمر على المستطيع، وأن الوقوف بعرفة وطواف الزيارة ركنان؛ واختلفوا في وجوب العمرة، والمحرم للمرأة، وأفضل الأنساك، وتمتع أهل مكة وقرانهم، والطواف بلا طهارة، وركنية السعي."
  },
  "questions": [
   {
@@ -584,6 +584,111 @@
        }
       }
      ]
+    }
+   }
+  },
+  {
+   "id": "meccan",
+   "text": {
+    "en": "May the people of Mecca perform tamattuʿ or qirān?",
+    "tr": "Mekke halkı temettü ya da kıran yapabilir mi?",
+    "ar": "هل لأهل مكة تمتع أو قران؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; ifrād only",
+      "tr": "hayır; yalnız ifrâd",
+      "ar": "لا، لهم الإفراد خاصة"
+     }
+    },
+    {
+     "id": "yes_no_dam",
+     "label": {
+      "en": "yes, and they owe no sacrifice for it",
+      "tr": "evet, bunun için kurban borçlanmazlar",
+      "ar": "نعم ولا دم عليهم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:196"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 71,
+       "quote": "وليس لأهل مكة تمتع ولا قران وإنما لهم الإفراد خاصة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The people of Mecca have neither tamattuʿ nor qirān: they have ifrād alone.",
+      "tr": "Mekke halkı için ne temettü ne kıran vardır: onlar için yalnız ifrâd vardır.",
+      "ar": "ليس لأهل مكة تمتع ولا قران وإنما لهم الإفراد خاصة."
+     }
+    },
+    "maliki": {
+     "answer": "yes_no_dam",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 68,
+       "quote": "وشرط دمهما: عدم إقامة بمكة أو ذي طوى وقت فعلهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition of the sacrifice owed for both (qirān and tamattuʿ) is not residing in Mecca or Dhū Ṭuwā at the time they are done.",
+      "tr": "İkisi (kıran ve temettü) için gereken kurbanın şartı, yapıldıkları sırada Mekke'de ya da Zû Tuvâ'da ikamet etmemektir.",
+      "ar": "شرط دمهما عدم إقامة بمكة أو ذي طوى وقت فعلهما."
+     }
+    },
+    "shafii": {
+     "answer": "yes_no_dam",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 91,
+       "quote": "وعلى المتمتع دم بشرط أن لا يكون من حاضري المسجد الحرام وحاضروه من دون مرحلتين من مكة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one doing tamattuʿ owes a sacrifice on condition that he is not of those present at the Sacred Mosque — those within two stages of Mecca.",
+      "tr": "Temettü yapan, Mescid-i Haram'da hazır bulunanlardan — Mekke'ye iki merhaleden yakın olanlardan — olmamak şartıyla kurban borçlanır.",
+      "ar": "على المتمتع دم بشرط أن لا يكون من حاضري المسجد الحرام."
+     }
+    },
+    "hanbali": {
+     "answer": "yes_no_dam",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 412,
+       "quote": "(بسبعة شروط) متعلق بيجب (أحدها أن لا يكون) المتمتع (من حاضري المسجد الحرام) لقوله تعالى: {ذلك لمن لم يكن أهله حاضري المسجد الحرام} [البقرة: 196] (وهم) أي: حاضرو المسجد الحرام (أهل مكة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sacrifice is owed by the one doing tamattuʿ on seven conditions, the first that he is not of those present at the Sacred Mosque — the people of Mecca and the sanctuary.",
+      "tr": "Kurban, temettü yapana yedi şartla vaciptir; birincisi Mescid-i Haram'da hazır bulunanlardan — Mekke ve Harem halkından — olmamasıdır.",
+      "ar": "يجب على المتمتع دم بشروط أحدها أن لا يكون من حاضري المسجد الحرام."
+     }
     }
    }
   }

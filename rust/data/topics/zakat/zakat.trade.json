@@ -1,0 +1,134 @@
+{
+ "id": "zakat.trade",
+ "path": {
+  "en": [
+   "Zakat",
+   "Trade goods"
+  ],
+  "tr": [
+   "Zekât",
+   "Ticaret malı"
+  ],
+  "ar": [
+   "الزكاة",
+   "زكاة العروض"
+  ]
+ },
+ "title": {
+  "en": "Trade goods: the trader who holds his stock for a better price",
+  "tr": "Ticaret malı: malını daha iyi fiyat için bekleten tüccar",
+  "ar": "زكاة العروض: المحتكر"
+ },
+ "lead": {
+  "en": "All four owe zakat on goods held for trade, valued in gold or silver at a quarter of a tenth. The Mālikīs alone set apart the trader who holds his stock waiting for the market: he pays on the price once he sells.",
+  "tr": "Dördü de ticaret için tutulan maldan, altın ya da gümüşle değerlenerek kırkta bir zekât gerektirir. Malını piyasayı bekleyerek tutan tüccarı yalnız Mâlikîler ayırır: o, sattığında bedel üzerinden öder.",
+  "ar": "يوجب الأربعة الزكاة في عروض التجارة بقيمتها ربع العشر، وانفرد المالكية بالمحتكر فلا يزكي حتى يبيع."
+ },
+ "questions": [
+  {
+   "id": "holder",
+   "text": {
+    "en": "Does a trader who holds his goods waiting for a better price pay zakat on their value each year?",
+    "tr": "Malını daha iyi fiyat için bekleten tüccar her yıl değeri üzerinden zekât öder mi?",
+    "ar": "هل يزكي المحتكر قيمة عروضه كل حول؟"
+   },
+   "answers": [
+    {
+     "id": "yearly",
+     "label": {
+      "en": "yes, valued at the end of each year",
+      "tr": "evet, her yılın sonunda değerlenerek",
+      "ar": "نعم، يقومها كل حول"
+     }
+    },
+    {
+     "id": "on_sale",
+     "label": {
+      "en": "no, he pays on the price when he sells",
+      "tr": "hayır, sattığında bedel üzerinden öder",
+      "ar": "لا، يزكي ثمنها إذا باع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:267"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yearly",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 57,
+       "quote": "الزكاة واجبة في عروض التجارة كائنة ما كانت إذا بلغت قميتها نصابا من الذهب أو الورق يقومها بما هو أنفع للفقراء والمساكين منهما وإذا كان النصاب كاملا في طرفي الحول فنقصانه فيما بين ذلك لا يسقط الزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat is owed on trade goods of every kind when their value reaches a nisab, valued in whichever of gold and silver is better for the poor; a nisab complete at both ends of the year is not undone by a fall in between.",
+      "tr": "Ticaret mallarının her türünde, değeri nisaba ulaşınca zekât vaciptir; fakirlere daha yararlı olan altın ya da gümüşle değerlenir; yılın iki ucunda tam olan nisap aradaki eksilmeyle düşmez.",
+      "ar": "الزكاة واجبة في عروض التجارة إذا بلغت قيمتها نصابا، وإذا كان النصاب كاملا في طرفي الحول فنقصانه فيما بين ذلك لا يسقط الزكاة."
+     }
+    },
+    "maliki": {
+     "answer": "on_sale",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 473,
+       "quote": "لكن المحتكر لا بد أن يبيع بنصاب ولو في مرات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one who holds his stock (al-muḥtakir) must sell for a nisab, even in several sales, before he pays.",
+      "tr": "Malını bekleten (muhtekir) zekât ödemeden önce, birkaç seferde de olsa nisap miktarı satmalıdır.",
+      "ar": "المحتكر لا بد أن يبيع بنصاب ولو في مرات."
+     }
+    },
+    "shafii": {
+     "answer": "yearly",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 69,
+       "quote": "فصل شرط زكاة التجارة الحول والنصاب معتبرا بآخر الحول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition of trade zakat is the year and the nisab, the nisab taken at the end of the year.",
+      "tr": "Ticaret zekâtının şartı yıl ve nisaptır; nisap yılın sonunda esas alınır.",
+      "ar": "شرط زكاة التجارة الحول والنصاب معتبرا بآخر الحول."
+     }
+    },
+    "hanbali": {
+     "answer": "yearly",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 38,
+       "quote": "باب زكاة العروض ولا زكاة فيها حتى ينوي بها تجارة وهي نصاب حولا ثم يقومها فإذا بلغت أقل نصاب من الذهب والفضة أخرج الزكاة من قيمتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No zakat on goods until he intends trade with them and they are a nisab for a year; then he values them, and if they reach the lesser nisab of gold or silver he pays from their value.",
+      "tr": "Ticaret niyet edilip bir yıl nisap olarak kalmadıkça zekât yoktur; sonra değerlenir ve altın ya da gümüşün küçük nisabına ulaşırsa değerinden ödenir.",
+      "ar": "لا زكاة فيها حتى ينوي بها تجارة وهي نصاب حولا ثم يقومها."
+     }
+    }
+   }
+  }
+ ]
+}

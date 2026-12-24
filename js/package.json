@@ -1,6 +1,6 @@
 {
   "name": "fiqhboard",
-  "version": "0.0.11",
+  "version": "0.0.12",
   "description": "Comparative fiqh of the four Sunni schools: side-by-side matrices, every ruling with its source and evidence",
   "type": "module",
   "main": "./index.js",

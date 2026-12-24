@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Menstruation and childbirth bleeding: their limits, reciting the Qurʾān, and intimacy before the bath",
-  "tr": "Hayız ve nifas: sınırları, Kur'an okuma ve yıkanmadan önce birliktelik",
-  "ar": "الحيض والنفاس: حدودهما، وقراءة القرآن، والوطء قبل الغسل"
+  "en": "Menstruation and childbirth bleeding: their limits, the pregnant woman, reciting the Qurʾān, and intimacy before the bath",
+  "tr": "Hayız ve nifas: sınırları, gebe kadın, Kur'an okuma ve yıkanmadan önce birliktelik",
+  "ar": "الحيض والنفاس: حدودهما، ودم الحامل، وقراءة القرآن، والوطء قبل الغسل"
  },
  "lead": {
-  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ; they differ too on whether she may recite the Qurʾān, and on intimacy after the bleeding stops but before she bathes.",
-  "tr": "Sınırlar, kadının namazı ve orucu ne zaman bırakıp yeniden başlayacağını belirler. Her mezhep onları kadınlarda görülenden çıkarır ve sayılar farklıdır; Kur'an okuyabilmesinde ve kan kesildikten sonra yıkanmadan önce birliktelikte de ayrılırlar.",
-  "ar": "تحدد المذاهب أقل الحيض والنفاس وأكثرهما بالاستقراء فتختلف الأعداد، واختلفوا في قراءة الحائض القرآن، وفي الوطء بعد الانقطاع وقبل الغسل."
+  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ; they differ too on whether a pregnant woman's blood can be menstruation, on whether she may recite the Qurʾān, and on intimacy after the bleeding stops but before she bathes.",
+  "tr": "Sınırlar, kadının namazı ve orucu ne zaman bırakıp yeniden başlayacağını belirler. Her mezhep onları kadınlarda görülenden çıkarır ve sayılar farklıdır; gebe kadının kanının hayız olup olamayacağında, Kur'an okuyabilmesinde ve kan kesildikten sonra yıkanmadan önce birliktelikte de ayrılırlar.",
+  "ar": "تحدد المذاهب أقل الحيض والنفاس وأكثرهما بالاستقراء فتختلف الأعداد، واختلفوا في دم الحامل، وفي قراءة الحائض القرآن، وفي الوطء بعد الانقطاع وقبل الغسل."
  },
  "questions": [
   {
@@ -652,6 +652,110 @@
       "en": "When the blood stops, fasting and divorce become allowed; the rest not until she bathes.",
       "tr": "Kan kesilince oruç ve talâk mubah olur; geri kalanı yıkanana kadar olmaz.",
       "ar": "إذا انقطع الدم أبيح الصوم والطلاق ولم يبح سائرها حتى تغتسل."
+     }
+    }
+   }
+  },
+  {
+   "id": "pregnant",
+   "text": {
+    "en": "Is blood that a pregnant woman sees menstruation?",
+    "tr": "Gebe kadının gördüğü kan hayız mıdır?",
+    "ar": "هل الدم الذي تراه الحامل حيض؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, it is irregular bleeding (istiḥāḍa)",
+      "tr": "hayır, istihâzadır",
+      "ar": "لا، هو استحاضة"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, it can be menstruation",
+      "tr": "evet, hayız olabilir",
+      "ar": "نعم، يكون حيضًا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:222"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 20,
+       "quote": "والدم الذي تراه الحامل وما تره المرأة في حال ولادتها قبل خروج الولد استحاضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The blood a pregnant woman sees, and what a woman sees in labour before the child comes out, is irregular bleeding.",
+      "tr": "Gebe kadının gördüğü kan ve doğum sırasında çocuk çıkmadan görülen kan istihâzadır.",
+      "ar": "الدم الذي تراه الحامل استحاضة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "ولحامل بعد ثلاثة أشهر النصف ونحوه وفي ستة فأكثر عشرون يوما ونحوها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a pregnant woman, after three months the longest is about half a month, and from six months on about twenty days.",
+      "tr": "Gebe kadın için üç aydan sonra en çok yarım ay kadar, altı aydan itibaren yirmi gün kadardır.",
+      "ar": "ولحامل بعد ثلاثة أشهر النصف ونحوه وفي ستة فأكثر عشرون يوما ونحوها."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 20,
+       "quote": "والأظهر أن دم الحامل والنقاء بين أقل الحيض حيض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The more evident view: the blood of a pregnant woman is menstruation, and so is the clean interval between the least periods of blood.",
+      "tr": "En açık görüş: gebe kadının kanı hayızdır; asgari hayız kanları arasındaki temizlik de.",
+      "ar": "الأظهر أن دم الحامل حيض."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "والحامل لا تحيض إلا أن ترى الدم قبل ولادتها بيوم أو يومين فيكون دم نفاس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A pregnant woman does not menstruate, unless she sees blood a day or two before giving birth: that is childbirth bleeding.",
+      "tr": "Gebe kadın hayız görmez; ancak doğumdan bir iki gün önce kan görürse o nifas kanıdır.",
+      "ar": "الحامل لا تحيض إلا أن ترى الدم قبل ولادتها بيوم أو يومين فيكون دم نفاس."
      }
     }
    }
