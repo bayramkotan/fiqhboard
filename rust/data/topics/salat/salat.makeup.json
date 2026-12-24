@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Must missed prayers be made up in their order?",
-  "tr": "Kaza namazları sırasıyla mı kılınmalıdır?",
-  "ar": "هل يجب الترتيب في قضاء الفوائت؟"
+  "en": "Making up missed prayers: their order, and the forbidden times",
+  "tr": "Kaza namazları: sıra ve yasak vakitler",
+  "ar": "قضاء الفوائت: الترتيب، وأوقات النهي"
  },
  "lead": {
-  "en": "All four oblige making up a missed obligatory prayer. They differ on whether the missed prayers, and the missed and the present prayer, must keep their order.",
-  "tr": "Dördü de kaçırılan farz namazın kazasını vacip görür. Kaza namazlarının ve kaza ile vakit namazının sırasının korunmasının gerekip gerekmediğinde ayrılırlar.",
-  "ar": "يوجب الأربعة قضاء الفائتة، ويختلفون في وجوب الترتيب بين الفوائت وبينها وبين الحاضرة."
+  "en": "All four oblige making up a missed obligatory prayer. They differ on whether the missed prayers, and the missed and the present prayer, must keep their order, and on whether it may be made up at sunrise, the zenith or sunset.",
+  "tr": "Dördü de kaçırılan farzın kazasını gerekli görür. Kaza namazlarının ve kaza ile vakit namazının sıraya uyması gerekip gerekmediğinde ve güneş doğarken, tepedeyken ya da batarken kaza edilip edilemeyeceğinde ayrılırlar.",
+  "ar": "يوجب الأربعة قضاء الفائتة، ويختلفون في ترتيب الفوائت وبينها وبين الحاضرة، وفي قضائها في أوقات النهي."
  },
  "questions": [
   {
@@ -126,6 +126,110 @@
       "en": "The Kashshāf, ordering a delayed stoning, likens it to two prayers joined and to missed prayers, whose order is obligatory.",
       "tr": "Keşşâf, ertelenen cemreyi sıralarken onu cem edilen iki namaza ve sırası vacip olan kaza namazlarına benzetir.",
       "ar": "يجب ترتيبه كالمجموعتين والفوائت من الصلاة."
+     }
+    }
+   }
+  },
+  {
+   "id": "forbidden_times",
+   "text": {
+    "en": "May a missed obligatory prayer be made up at sunrise, the zenith or sunset?",
+    "tr": "Kaçırılmış bir farz namaz güneş doğarken, tam tepedeyken ya da batarken kaza edilebilir mi?",
+    "ar": "هل تقضى الفائتة عند الطلوع والاستواء والغروب؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 42,
+       "quote": "لا تجوز الصلاة عند طلوع الشمس ولا عند قيامها في الظهيرة ولا عند غروبها لحديث عقبة بن عامر رضي الله عنه قال ثلاثة أوقات نهانا رسول الله عليه الصلاة والسلام أن نصلي فيها وأن نقبر فيها موتانا عند طلوع الشمس حتى ترتفع وعند زوالها حتى تزول وحين تضيف للغروب حتى تغرب والمراد بقوله وأن نقبر صلاة الجنازة لأن الدفن غير مكروه والحديث بإطلاقه حجة على الشافعي رحمه الله تعالى في تخصيص الفرائض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No prayer is valid at sunrise, at the zenith or at sunset, citing the hadith of ʿUqba ibn ʿĀmir; taken without restriction, it answers al-Shāfiʿī, who exempts obligatory prayers.",
+      "tr": "Güneş doğarken, tepedeyken ve batarken hiçbir namaz caiz değildir; Ukbe b. Âmir hadisiyle. Hadis mutlak alınınca farzları istisna eden Şâfiî'ye cevaptır.",
+      "ar": "لا تجوز الصلاة عند الطلوع والاستواء والغروب، والحديث بإطلاقه حجة على الشافعي في تخصيص الفرائض."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 27,
+       "quote": "ومنع نفل وقت طلوع شمس وغروبها وخطبة جمعة وكره بعد فجر وفرض عصر إلى أن ترتفع قيد رمح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is barred at sunrise, at sunset and during the Friday sermon is a voluntary prayer.",
+      "tr": "Güneş doğarken, batarken ve cuma hutbesinde yasaklanan nafile namazdır.",
+      "ar": "منع نفل وقت طلوع شمس وغروبها."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 22,
+       "quote": "وتكره الصلاة عند الاستواء إلا يوم الجمعة وبعد الصبح حتى ترتفع الشمس كرمح والعصر حتى تغرب إلا لسبب كفائته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Prayer is disliked at the zenith, after dawn prayer and after the afternoon prayer — except a prayer with a cause, such as one that was missed.",
+      "tr": "Tam tepede, sabahtan ve ikindiden sonra namaz mekruhtur — kaçırılmış namaz gibi sebebi olan namaz hariç.",
+      "ar": "تكره الصلاة في هذه الأوقات إلا لسبب كفائتة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 451,
+       "quote": "(ويجوز قضاء الفرائض) في كل وقت منها لعموم قوله - صلى الله عليه وسلم - «من نام عن صلاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Obligatory prayers may be made up in every one of these times, citing \"whoever sleeps through a prayer or forgets it…\".",
+      "tr": "Farzlar bu vakitlerin her birinde kaza edilebilir; \"Kim bir namazı uyuyarak ya da unutarak kaçırırsa…\" hadisiyle.",
+      "ar": "يجوز قضاء الفرائض في كل وقت منها."
      }
     }
    }

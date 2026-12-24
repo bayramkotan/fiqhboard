@@ -16,13 +16,13 @@
  },
  "title": {
   "en": "When Ramadan begins, and the intention",
-  "tr": "Ramazanın başlaması ve niyet",
-  "ar": "ثبوت الشهر والنية"
+  "tr": "Ramazan ne zaman başlar ve niyet",
+  "ar": "دخول رمضان، والنية"
  },
  "lead": {
-  "en": "The four agree that Ramadan begins with the sighting of the new moon or with thirty days of Shaʿbān, and that the fast needs an intention. They part over when the intention must be made, whether a sighting in one land binds every land, and what is done when clouds hide the moon on the twenty-ninth night.",
-  "tr": "Dördü Ramazanın hilâlin görülmesiyle ya da Şâban'ın otuz güne tamamlanmasıyla başladığında ve orucun niyet gerektirdiğinde birleşir. Niyetin ne zaman yapılacağında, bir beldedeki rü'yetin her beldeyi bağlayıp bağlamadığında ve yirmi dokuzuncu gece hilâli bulut örttüğünde ne yapılacağında ayrılırlar.",
-  "ar": "اتفق الأربعة على ثبوت رمضان برؤية الهلال أو بإكمال شعبان ثلاثين، وعلى أن الصوم يفتقر إلى نية؛ واختلفوا في وقت النية، وفي لزوم رؤية بلد لسائر البلاد، وفي حكم ليلة الثلاثين إذا حال دون الهلال غيم."
+  "en": "The four agree that Ramadan begins with the sighting of the new moon or with thirty days of Shaʿbān, and that the fast needs an intention. They part over when the intention must be made — for Ramadan and for a voluntary fast — whether a sighting in one land binds every land, and what is done when clouds hide the moon on the twenty-ninth night.",
+  "tr": "Dördü de Ramazan'ın hilâlin görülmesiyle ya da Şâban'ın otuz gün tamamlanmasıyla başladığında ve orucun niyet gerektirdiğinde birleşir. Niyetin ne zaman yapılması gerektiğinde — Ramazan ve nafile oruç için —, bir ülkedeki rüyetin her ülkeyi bağlayıp bağlamadığında ve yirmi dokuzuncu gece bulut hilâli örtünce ne yapılacağında ayrılırlar.",
+  "ar": "اتفقوا على دخول رمضان برؤية الهلال أو بإكمال شعبان، وعلى اشتراط النية، واختلفوا في وقتها لرمضان وللنفل، وفي اختلاف المطالع، وفي يوم الغيم."
  },
  "questions": [
   {
@@ -356,6 +356,119 @@
       "en": "Fasted with the intention of Ramadan, as a precaution resting on likelihood, not certainty.",
       "tr": "Kesinlik değil zan üzerine, ihtiyaten Ramazan niyetiyle tutulur.",
       "ar": "يُصام بنية رمضان احتياطًا بحكم ظني لا يقيني."
+     }
+    }
+   }
+  },
+  {
+   "id": "voluntary_intention",
+   "text": {
+    "en": "Until when may one form the intention for a voluntary fast?",
+    "tr": "Nafile oruca ne zamana kadar niyet edilebilir?",
+    "ar": "إلى متى تصح نية صوم النفل؟"
+   },
+   "answers": [
+    {
+     "id": "noon",
+     "label": {
+      "en": "by day, before the sun passes its height",
+      "tr": "gündüz, güneş tepe noktasını geçmeden",
+      "ar": "من النهار قبل الزوال"
+     }
+    },
+    {
+     "id": "night",
+     "label": {
+      "en": "only from the night, or with the dawn",
+      "tr": "yalnız geceden ya da fecirle",
+      "ar": "مبيتة أو مع الفجر"
+     }
+    },
+    {
+     "id": "any",
+     "label": {
+      "en": "by day, before or after noon",
+      "tr": "gündüz, öğleden önce ya da sonra",
+      "ar": "من النهار قبل الزوال وبعده"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:187"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "noon",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 62,
+       "quote": "والنفل كله يجوز بنية قبل الزوال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every voluntary fast is valid with an intention made before noon.",
+      "tr": "Her nafile oruç öğleden önce yapılan niyetle caizdir.",
+      "ar": "النفل كله يجوز بنية قبل الزوال."
+     }
+    },
+    "maliki": {
+     "answer": "night",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وصحته مطلقا بنية مبيتة أو مع الفجر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its validity, for every fast, needs an intention made in the night or with the dawn.",
+      "tr": "Her oruçta geçerliliği, gece ya da fecirle yapılan niyete bağlıdır.",
+      "ar": "صحته مطلقًا بنية مبيتة أو مع الفجر."
+     }
+    },
+    "shafii": {
+     "answer": "noon",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 74,
+       "quote": "ويصح النفل بنية قبل الزوال وكذا بعده في قول والصحيح اشتراط حصول شرط الصوم من أول النهار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A voluntary fast is valid with an intention before noon — after it too in one opinion — provided nothing breaking the fast happened from the start of the day.",
+      "tr": "Nafile oruç öğleden önceki niyetle geçerlidir — bir görüşe göre sonra da — günün başından beri orucu bozan bir şey olmamışsa.",
+      "ar": "يصح النفل بنية قبل الزوال."
+     }
+    },
+    "hanbali": {
+     "answer": "any",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 317,
+       "quote": "(ويصح صوم نفل بنية من النهار قبل الزوال وبعده) نص عليه لحديث عائشة قالت: «دخل علي النبي - صلى الله عليه وسلم - ذات يوم فقال: هل عندكم شيء؟ فقلنا: لا، قال: فإني إذن صائم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Valid with an intention by day, before or after noon, as Aḥmad stated, citing ʿĀʾisha: the Prophet ﷺ asked if there was food, and said “Then I am fasting.”",
+      "tr": "Ahmed'in nassına göre gündüz, öğleden önce ya da sonra niyetle geçerlidir; Hz. Âişe'nin rivayetiyle: Peygamber ﷺ yiyecek olup olmadığını sordu, \"O hâlde ben oruçluyum\" dedi.",
+      "ar": "يصح صوم نفل بنية من النهار قبل الزوال وبعده."
      }
     }
    }

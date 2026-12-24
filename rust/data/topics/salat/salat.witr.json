@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The witr and the two Eid prayers: how binding they are, and the Eid takbīrs",
-  "tr": "Vitir ve iki bayram namazı: bağlayıcılıkları ve bayram tekbirleri",
-  "ar": "الوتر وصلاة العيدين: حكمهما وتكبيرات العيد"
+  "en": "The witr and the Eid prayers: how binding they are, the qunūt, and the takbīrs",
+  "tr": "Vitir ve bayram namazları: hükümleri, kunut ve tekbirler",
+  "ar": "الوتر والعيدان: حكمهما، والقنوت، والتكبيرات"
  },
  "lead": {
-  "en": "Between the five obligatory prayers and the ordinary voluntary ones stand the witr and the Eid prayers. Abū Ḥanīfa made the witr obligatory (wājib) while the others hold it sunna; for the Eid the schools range from sunna to a communal obligation, and they count the extra takbīrs differently.",
-  "tr": "Beş farz namaz ile sıradan nafileler arasında vitir ve bayram namazları durur. Ebû Hanîfe vitri vacip sayar, diğerleri sünnet; bayram namazında mezhepler sünnetten farz-ı kifayeye kadar uzanır ve zâit tekbirleri farklı sayar.",
-  "ar": "الوتر وصلاة العيدين بين الفرائض الخمس والنوافل: أوجب أبو حنيفة الوتر وجعله غيره سنة، واختلفوا في العيد بين السنة وفرض الكفاية، وفي عدد التكبيرات الزوائد."
+  "en": "Between the five obligatory prayers and the ordinary voluntary ones stand the witr and the Eid prayers. Abū Ḥanīfa made the witr obligatory (wājib) while the others hold it sunna; they differ on when its qunūt is said; for the Eid the schools range from sunna to a communal obligation, and they count the extra takbīrs differently.",
+  "tr": "Beş vakit farz ile sıradan nafileler arasında vitir ve bayram namazları durur. Ebû Hanîfe vitri vacip saydı, diğerleri sünnet sayar; kunutunun ne zaman okunacağında ayrılırlar; bayram için mezhepler sünnetten farz-ı kifayeye uzanır ve fazladan tekbirleri farklı sayarlar.",
+  "ar": "بين الفرائض والنوافل المطلقة يقع الوتر والعيدان: أوجب أبو حنيفة الوتر وسنّه الآخرون، واختلفوا في وقت القنوت فيه، وفي العيدين بين السنة وفرض الكفاية، وفي عدد التكبيرات."
  },
  "questions": [
   {
@@ -347,6 +347,116 @@
       "en": "Seven in the first with the opening takbīr, five in the second besides the one for rising.",
       "tr": "Birincide iftitah dahil yedi, ikincide kalkış hariç beş.",
       "ar": "سبعًا بتكبيرة الإحرام وخمسًا سوى تكبيرة القيام."
+     }
+    }
+   }
+  },
+  {
+   "id": "qunut",
+   "text": {
+    "en": "When is the qunūt said in the witr?",
+    "tr": "Vitirde kunut ne zaman okunur?",
+    "ar": "متى يقنت في الوتر؟"
+   },
+   "answers": [
+    {
+     "id": "all_year",
+     "label": {
+      "en": "all year",
+      "tr": "bütün yıl",
+      "ar": "في جميع السنة"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "never; qunūt is only at dawn",
+      "tr": "hiç; kunut yalnız sabahtadır",
+      "ar": "لا يقنت فيه، القنوت في الصبح فقط"
+     }
+    },
+    {
+     "id": "ramadan_half",
+     "label": {
+      "en": "in the second half of Ramadan",
+      "tr": "Ramazan'ın ikinci yarısında",
+      "ar": "في النصف الثاني من رمضان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "all_year",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "والوتر: ثلاث ركعات لا يفصل بينها بسلام ويقنت في الثالثه قبل الركوع في جميع السنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three rakʿas with no salām between them; the qunūt in the third, before bowing, all year.",
+      "tr": "Aralarında selâm olmayan üç rekât; kunut üçüncüsünde, rükûdan önce, bütün yıl.",
+      "ar": "يقنت في الثالثة قبل الركوع في جميع السنة."
+     }
+    },
+    "maliki": {
+     "answer": "none",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "وقنوت سرا بصبح فقط وقبل الركوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the recommended acts: qunūt, silently, at dawn only, before bowing.",
+      "tr": "Mendup olanlar arasında: kunut, gizlice, yalnız sabahta, rükûdan önce.",
+      "ar": "وقنوت سرًّا بصبح فقط."
+     }
+    },
+    "shafii": {
+     "answer": "ramadan_half",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 36,
+       "quote": "ويندب القنوت آخر وتره في النصف الثاني من رمضان وقال كل سنة وهو كقنوت الصبح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Qunūt at the end of his witr is recommended in the second half of Ramadan; one view: all year. It is like the qunūt of dawn.",
+      "tr": "Vitrin sonunda kunut Ramazan'ın ikinci yarısında menduptur; bir görüşe göre bütün yıl. Sabah kunutu gibidir.",
+      "ar": "يندب القنوت آخر وتره في النصف الثاني من رمضان."
+     }
+    },
+    "hanbali": {
+     "answer": "all_year",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "وأدنى الكمال ثلاث بتسليمتين ويقنت في الثالثة بعد الركوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The least complete witr is three rakʿas with two salāms; he makes qunūt in the third, after bowing.",
+      "tr": "Vitrin en az kemâli iki selâmla üç rekâttır; üçüncüsünde rükûdan sonra kunut okur.",
+      "ar": "يقنت في الثالثة بعد الركوع."
      }
     }
    }

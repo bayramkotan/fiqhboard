@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Divorce under coercion, and the oath to abstain from one's wife (īlāʾ)",
-  "tr": "Zorla boşama ve eşine yaklaşmama yemini (îlâ)",
-  "ar": "طلاق المكره، والإيلاء"
+  "en": "Who can divorce, and when: coercion, before marriage, a boy, and the oath of abstinence (īlāʾ)",
+  "tr": "Kim ve ne zaman boşayabilir: zorlama, nikâhtan önce, çocuk ve îlâ",
+  "ar": "من يقع طلاقه: المكره، وقبل النكاح، والصبي، والإيلاء"
  },
  "lead": {
-  "en": "All four hold that a sane adult husband's divorce takes effect. They differ on a divorce forced out of him, and on what happens when four months pass after he swore off his wife.",
-  "tr": "Dördü de akıllı, ergin kocanın boşamasının geçerli olduğunu kabul eder. Zorla yaptırılan boşamada ve eşine yaklaşmama yemininden sonra dört ay geçince ne olacağında ayrılırlar.",
-  "ar": "يقع طلاق الزوج المكلف عند الأربعة، ويختلفون في طلاق المكره، وفيما يكون بمضي أربعة أشهر من الإيلاء."
+  "en": "All four hold that a sane adult husband's divorce takes effect. They differ on a divorce forced out of him, on one tied to a marriage not yet made, on a boy who understands divorce, and on what happens when four months pass after he swore off his wife.",
+  "tr": "Dördü de akıllı ve ergen kocanın talâkının geçerli olduğunda birleşir. Zorla aldırılan talâkta, henüz kıyılmamış bir nikâha bağlanan talâkta, talâkı anlayan çocukta ve karısına yaklaşmamaya yemin ettikten sonra dört ay geçince ne olacağında ayrılırlar.",
+  "ar": "يقع طلاق الزوج العاقل البالغ عند الأربعة، واختلفوا في طلاق المكره، والطلاق المعلق على النكاح، وطلاق الصبي المميز، وفي مضي أربعة أشهر في الإيلاء."
  },
  "questions": [
   {
@@ -236,6 +236,111 @@
       "en": "Unlike ẓihār, divorce undoes the marriage bond, and a bond cannot be undone before it is tied.",
       "tr": "Zıhârın aksine talâk nikâh bağını çözer; bağ kurulmadan çözülemez.",
       "ar": "الطلاق حل قيد النكاح ولا يمكن حله قبل عقده."
+     }
+    }
+   }
+  },
+  {
+   "id": "minor",
+   "text": {
+    "en": "Does the divorce of a boy who understands it take effect?",
+    "tr": "Talâkı anlayan bir çocuğun boşaması geçerli olur mu?",
+    "ar": "هل يقع طلاق الصبي المميز الذي يعقله؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the husband must be adult",
+      "tr": "hayır; koca ergen olmalıdır",
+      "ar": "لا، يشترط التكليف"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if he understands it",
+      "tr": "evet, anlıyorsa",
+      "ar": "نعم إن عقله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:229"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 155,
+       "quote": "ويقع طلاق كل زوج إذا كان عاقلا بالغا ولا يقع طلاق الصبي والمجنون والنائم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every husband's divorce takes effect if he is sane and adult; not that of a boy, a madman or one asleep.",
+      "tr": "Akıllı ve ergen her kocanın talâkı geçerlidir; çocuğun, delinin ve uyuyanın değil.",
+      "ar": "لا يقع طلاق الصبي والمجنون والنائم."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 114,
+       "quote": "وإنما يصح طلاق المسلم المكلف ولو سكر حراما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only the divorce of a Muslim of full legal capacity is valid — even one drunk on something forbidden.",
+      "tr": "Yalnız mükellef Müslümanın talâkı geçerlidir — haramla sarhoş olsa bile.",
+      "ar": "إنما يصح طلاق المسلم المكلف ولو سكر حرامًا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 230,
+       "quote": "كتاب الطلاق يشترط لنفوذه التكليف إلا السكران"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For divorce to take effect, legal capacity is required — except for the drunk.",
+      "tr": "Talâkın geçerli olması için mükelleflik şarttır — sarhoş hariç.",
+      "ar": "يشترط لنفوذه التكليف إلا السكران."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 233,
+       "quote": "(ويصح الطلاق من زوج عاقل مختار ولو مميزا بعقله) أي الطلاق (ولو) كان المميز (دون عشر) لعموم قوله - صلى الله عليه وسلم - «إن الطلاق لمن أخذ بالساق» وقوله «كل الطلاق جائز إلا طلاق المعتوه والمغلوب على عقله» وعن علي اكتموا الصبيان النكاح فيفهم أن فائدته أن لا يطلقوا ولأنه طلاق من عاقل صادف محل الطلاق فوقع كطلاق البالغ ومعنى كون المميز يعقل الطلاق أن (يعلم) المميز (أن زوجته تبين منه وتحرم عليه) إذا طلقها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Valid from a sane husband acting freely, even a discerning boy who understands it — under ten too — that is, who knows his wife is parted from him and forbidden to him.",
+      "tr": "Akıllı ve serbest iradeli kocadan geçerlidir; talâkı anlayan mümeyyiz çocuktan bile — on yaşından küçük olsa da — yani karısının ondan ayrılacağını ve ona haram olacağını bilen.",
+      "ar": "يصح الطلاق من زوج عاقل مختار ولو مميزًا يعقله."
      }
     }
    }

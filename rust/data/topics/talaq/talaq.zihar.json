@@ -1,0 +1,134 @@
+{
+ "id": "talaq.zihar",
+ "path": {
+  "en": [
+   "Divorce",
+   "Ẓihār"
+  ],
+  "tr": [
+   "Talâk",
+   "Zıhâr"
+  ],
+  "ar": [
+   "الطلاق",
+   "الظهار"
+  ]
+ },
+ "title": {
+  "en": "Ẓihār: intimacy during the two months' fast",
+  "tr": "Zıhâr: iki aylık oruç sırasında yakınlık",
+  "ar": "الظهار: الوطء في أثناء صوم الشهرين"
+ },
+ "lead": {
+  "en": "A husband who likens his wife to his mother must expiate before touching her: freeing a slave, or failing that two consecutive months of fasting. The schools differ when he is intimate with her during those months — at night, when the fast itself is not broken.",
+  "tr": "Karısını annesine benzeten koca, ona dokunmadan önce kefaret öder: köle azat etmek, bulamazsa iki ay art arda oruç. Bu aylarda, orucun bozulmadığı gece vakti onunla yakınlık kurarsa mezhepler ayrılır.",
+  "ar": "على المظاهر الكفارة قبل المسيس: عتق رقبة، فإن لم يجد فصيام شهرين متتابعين. واختلفوا إن وطئها ليلًا في أثناء الشهرين."
+ },
+ "questions": [
+  {
+   "id": "night",
+   "text": {
+    "en": "If he is intimate with her at night during the two months, must he start the fast again?",
+    "tr": "İki ay içinde geceleyin onunla birlikte olursa orucu baştan tutmalı mı?",
+    "ar": "إن وطئها ليلًا في خلال الشهرين، هل يستأنف الصوم؟"
+   },
+   "answers": [
+    {
+     "id": "restart",
+     "label": {
+      "en": "yes, he starts again",
+      "tr": "evet, baştan başlar",
+      "ar": "نعم، يستأنف"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; only a lost day breaks the run",
+      "tr": "hayır; diziyi yalnız kaybedilen bir gün bozar",
+      "ar": "لا، إنما يقطع التتابع فوات يوم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:58:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "restart",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 166,
+       "quote": "فإن جامع التي ظاهر منها في خلال الشهرين ليلا عامدا أو نهارا ناسيا استأنف الصوم عند أبي حنيفة ومحمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Intimacy with her at night on purpose, or by day forgetting, means starting again, for Abū Ḥanīfa and Muḥammad.",
+      "tr": "Geceleyin kasten ya da gündüz unutarak birlikte olmak, Ebû Hanîfe ve Muhammed'e göre baştan başlamayı gerektirir.",
+      "ar": "استأنف الصوم عند أبي حنيفة ومحمد."
+     }
+    },
+    "maliki": {
+     "answer": "restart",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 126,
+       "quote": "وانقطع تتابعه بوطء المظاهر منها أو واحدة ممن فيهن كفارة وإن ليلا ناسيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The run is cut by intimacy with her, or with any wife the expiation concerns, even at night and forgetting.",
+      "tr": "Dizi, onunla ya da kefaretin ilgilendiği herhangi bir eşle yakınlıkla kesilir; gece ve unutarak bile.",
+      "ar": "انقطع تتابعه بوطء المظاهر منها وإن ليلا ناسيا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 248,
+       "quote": "ويزول التتابع بفوات يوم بلا عذر وكذا بمرض في الجديد لا بحيض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The run ends when a day is lost without excuse, and through illness in the new school — not through menstruation.",
+      "tr": "Dizi, özürsüz bir gün kaybedilince, yeni mezhepte hastalıkla da biter; hayızla bitmez.",
+      "ar": "يزول التتابع بفوات يوم بلا عذر."
+     }
+    },
+    "hanbali": {
+     "answer": "restart",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 384,
+       "quote": "(أو أصاب المظاهر منها ليلا أو نهارا ولو ناسيا، أو مع عذر يبيح الفطر) كمرض وسفر (انقطع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Intimacy with her by night or day, even forgetting or with an excuse that allows breaking the fast, cuts the run.",
+      "tr": "Onunla gece ya da gündüz, unutarak ya da orucu bozmayı mubah kılan bir özürle bile birlikte olmak diziyi keser.",
+      "ar": "إن أصاب المظاهر منها ليلًا أو نهارًا ولو ناسيًا انقطع."
+     }
+    }
+   }
+  }
+ ]
+}

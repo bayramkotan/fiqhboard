@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Retaliation for deliberate killing: is a Muslim killed for a dhimmī, or a father for his child?",
-  "tr": "Kasten öldürmede kısas: zimmî için Müslüman, çocuk için baba öldürülür mü?",
-  "ar": "القصاص في القتل العمد: هل يقتل المسلم بالذمي والوالد بولده؟"
+  "en": "Retaliation for deliberate killing: a dhimmī, a father, and a heavy blow",
+  "tr": "Kasten öldürmede kısas: zimmî, baba ve ağır darbe",
+  "ar": "القصاص: بالذمي، والوالد، والقتل بالمثقل"
  },
  "lead": {
-  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over a father who kills his child, and over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
-  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür. Çocuğunu öldüren babada ve dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
-  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، واختلفوا في الوالد يقتل ولده، وفي التكافؤ في الدين: فأوجبه الحنفية بالذمي، ومنعه الثلاثة لحديث لا يقتل مؤمن بكافر."
+  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over a father who kills his child, over killing with a heavy blunt object, and over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
+  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür. Çocuğunu öldüren babada, ağır ve kesici olmayan bir şeyle öldürmede ve dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
+  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، واختلفوا في الوالد يقتل ولده، وفي القتل بالمثقل، وفي التكافؤ في الدين: فأوجبه الحنفية بالذمي، ومنعه الثلاثة لحديث لا يقتل مؤمن بكافر."
  },
  "questions": [
   {
@@ -230,6 +230,110 @@
       "en": "The fourth condition: the killer is not the victim's parent — father and mother alike.",
       "tr": "Dördüncü şart: katil maktulün ebeveyni olmamalı — anne baba bu konuda eşittir.",
       "ar": "لا يقتل والد بولده وإن سفل، والأبوان في هذا سواء."
+     }
+    }
+   }
+  },
+  {
+   "id": "heavy",
+   "text": {
+    "en": "Is killing on purpose with a heavy blunt object, such as a large stone, deliberate killing that brings retaliation?",
+    "tr": "Büyük bir taş gibi ağır, kesici olmayan bir şeyle kasten öldürmek kısas gerektiren kasıtlı öldürme midir?",
+    "ar": "هل القتل بالمثقل كالحجر الكبير عمد يوجب القصاص؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; it is like-deliberate, with heavy blood-money",
+      "tr": "hayır; kasda benzer öldürmedir, ağır diyetle",
+      "ar": "لا، هو شبه عمد"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:178"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 184,
+       "quote": "فالعمد: ما تعمد ضربه بسلاح أو ما أجزي مجرى السلاح في تفريق الأجزاء كالمحدد من الخشب والحجر والنار وموجب ذلك المأثم والقرد إلا أن يعفو الأولياء ولا كفار فيه وشبه العمد عند أبي حنيفة: أن يتعمد الضرب بما ليس بسلاح ولا ما أجري مجرى السلاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Deliberate killing is a blow on purpose with a weapon or what acts like one in cutting — sharpened wood or stone, fire; striking on purpose with anything else is like-deliberate for Abū Ḥanīfa.",
+      "tr": "Kasten öldürme, silahla ya da kesmede silah gibi işleyen bir şeyle — yontulmuş tahta ya da taş, ateş — kasten vurmaktır; başka bir şeyle kasten vurmak Ebû Hanîfe'ye göre kasda benzerdir.",
+      "ar": "العمد ما تعمد ضربه بسلاح أو ما أجري مجراه، وشبه العمد عند أبي حنيفة أن يتعمد الضرب بما ليس كذلك."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 229,
+       "quote": "إن قصد ضربا وإن بقضيب كخنق ومنع طعام ومثقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he meant to strike, even with a rod — as by strangling, withholding food, or a heavy object.",
+      "tr": "Vurmayı kastettiyse, bir çubukla bile — boğmak, yiyeceği kesmek ya da ağır bir şeyle olduğu gibi.",
+      "ar": "إن قصد ضربًا وإن بقضيب كخنق ومنع طعام ومثقل."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 269,
+       "quote": "ولا قصاص إلا في العمد وهو قصد الفعل والشخص بما يقتل غالبا جارح أو مثقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Retaliation only for deliberate killing: aiming the act at the person with what usually kills, cutting or heavy.",
+      "tr": "Kısas yalnız kasten öldürmede: insanı, genellikle öldüren kesici ya da ağır bir şeyle hedef alarak.",
+      "ar": "العمد قصد الفعل والشخص بما يقتل غالبًا جارح أو مثقل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 127,
+       "quote": "أحدها: العمد وهو أن يقتله بجرح أو فعل يغلب على الظن أنه يقتله كضربة بمثقل كبير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Deliberate killing is by a wound or an act likely to kill, such as a blow with a large heavy object.",
+      "tr": "Kasten öldürme, yarayla ya da öldürmesi muhtemel bir fiille olur; büyük ağır bir şeyle vurmak gibi.",
+      "ar": "العمد أن يقتله بفعل يغلب على الظن أنه يقتله كضربة بمثقل كبير."
      }
     }
    }

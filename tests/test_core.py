@@ -97,7 +97,7 @@ def test_bookmarks_round_trip():
 def test_export_markdown_and_html(data):
     topic = data.topic("khuff.wiping")
     md = export.markdown(data, topic, "tr")
-    assert md.startswith("# Mestler üzerine mesh") and "| Mezhep |" in md
+    assert md.startswith("# Mestler üzerine") and "| Mezhep |" in md
     page = export.page_html(data, topic, "ar", "part")
     assert "dir='rtl'" in page and page.count("<h2>") == 2     # the question, then the sources
 

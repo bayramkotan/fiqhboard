@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The sacrifice of the Feast: owed or a sunna, and until when",
-  "tr": "Bayram kurbanı: vacip mi sünnet mi, ne zamana kadar",
-  "ar": "أضحية العيد: واجبة أم سنة، وإلى متى"
+  "en": "The sacrifice of the Feast: owed or a sunna, until when, and sharing it",
+  "tr": "Bayram kurbanı: vacip mi sünnet mi, ne zamana kadar ve ortaklık",
+  "ar": "أضحية العيد: حكمها، وآخر وقتها، والاشتراك فيها"
  },
  "lead": {
-  "en": "All four agree that the sacrifice is slaughtered after the Feast prayer on the day of sacrifice and that a camel or a cow suffices for seven. Abū Ḥanīfa alone makes it owed by the resident who can afford it; they also part over its last day.",
-  "tr": "Dördü kurbanın bayram namazından sonra kesildiğinde ve deve ile sığırın yedi kişi yerine geçtiğinde birleşir. Gücü yeten mukime vacip sayan yalnız Ebû Hanîfe'dir; son gününde de ayrılırlar.",
-  "ar": "اتفقوا على أنها تذبح بعد صلاة العيد يوم النحر وأن البدنة والبقرة تجزئ عن سبعة؛ وانفرد أبو حنيفة بإيجابها على المقيم الموسر، واختلفوا في آخر وقتها."
+  "en": "All four agree that the sacrifice is slaughtered after the Feast prayer on the day of sacrifice. Abū Ḥanīfa alone makes it owed by the resident who can afford it; they also part over its last day, and over whether seven may share a camel or a cow.",
+  "tr": "Dördü de kurbanın bayram günü bayram namazından sonra kesildiğinde birleşir. Gücü yeten mukime vacip sayan yalnız Ebû Hanîfe'dir; son gününde ve yedi kişinin bir deve ya da sığırda ortak olup olamayacağında da ayrılırlar.",
+  "ar": "اتفقوا على أنها تذبح بعد صلاة العيد يوم النحر؛ وانفرد أبو حنيفة بإيجابها على المقيم الموسر، واختلفوا في آخر وقتها، وفي اشتراك سبعة في البدنة والبقرة."
  },
  "questions": [
   {
@@ -229,6 +229,110 @@
       "en": "The day of the Feast after its prayer, and the first two days of tashrīq.",
       "tr": "Bayram günü namazdan sonra ve teşrîkin ilk iki günü.",
       "ar": "يوم العيد بعد الصلاة إلى آخر يومين من أيام التشريق."
+     }
+    }
+   }
+  },
+  {
+   "id": "share",
+   "text": {
+    "en": "May seven people share one camel or cow as their sacrifice?",
+    "tr": "Yedi kişi bir deve ya da sığırı kurban olarak paylaşabilir mi?",
+    "ar": "هل يشترك سبعة في بدنة أو بقرة أضحية؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if each intends the sacrifice",
+      "tr": "evet, her biri kurbanı niyet ederse",
+      "ar": "نعم إن أراد كلٌّ القربة"
+     }
+    },
+    {
+     "id": "reward_only",
+     "label": {
+      "en": "no shared ownership; only the reward may be shared",
+      "tr": "ortak mülkiyet olmaz; yalnız sevap paylaşılabilir",
+      "ar": "لا شرك إلا في الأجر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:22:28"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 76,
+       "quote": "والبدنة والبقرة تجزئ كل واحدة منهما عن سبعة إذا كان كل واحد من الشركاء يريد القربة فإن أراد أحدهم بنصيبه اللحم لم يجز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A camel or a cow suffices for seven, if each partner intends the offering; if one wants only the meat with his share, it does not suffice.",
+      "tr": "Deve ya da sığır yedi kişi için yeterlidir, her ortak ibadeti niyet ederse; biri payıyla yalnız et isterse yetmez.",
+      "ar": "البدنة والبقرة تجزئ عن سبعة إذا كان كل واحد يريد القربة."
+     }
+    },
+    "maliki": {
+     "answer": "reward_only",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "بلا شرك إلا في الأجر وإن أكثر من سبعة إن سكن معه وقرب له وأنفق عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Without partnership, except in the reward — even for more than seven — if they live with him, are his kin and he supports them.",
+      "tr": "Ortaklık olmadan, sevap hariç — yediden fazla bile — onunla oturan, akrabası olan ve geçimini sağladığı kimseler için.",
+      "ar": "بلا شرك إلا في الأجر وإن أكثر من سبعة إن سكن معه وقرب له وأنفق عليه."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 320,
+       "quote": "والبعير والبقرة عن سبعة والشاة عن واحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A camel or a cow for seven; a sheep for one.",
+      "tr": "Deve ya da sığır yedi kişi için; koyun bir kişi için.",
+      "ar": "البعير والبقرة عن سبعة والشاة عن واحد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "وتجزئ الشاة عن واحد والبدنة والبقرة عن سبعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sheep for one; a camel or a cow for seven.",
+      "tr": "Koyun bir kişi için; deve ya da sığır yedi kişi için.",
+      "ar": "تجزئ الشاة عن واحد والبدنة والبقرة عن سبعة."
      }
     }
    }

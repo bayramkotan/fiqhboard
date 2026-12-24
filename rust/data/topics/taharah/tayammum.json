@@ -20,9 +20,9 @@
   "ar": "التيمم"
  },
  "lead": {
-  "en": "When water cannot be had or cannot be used, the face and hands are wiped with clean earth. The four agree on the concession and on its intention; they part over what counts as earth, how many strikes, how far up the arms, and how many prayers one tayammum carries.",
-  "tr": "Su bulunamadığında ya da kullanılamadığında yüz ve eller temiz toprakla meshedilir. Dördü ruhsatta ve niyette birleşir; neyin toprak sayıldığında, kaç vuruş yapıldığında, kolların nereye kadar meshedildiğinde ve bir teyemmümle kaç farz kılındığında ayrılırlar.",
-  "ar": "إذا تعذّر الماء أو تعذّر استعماله مُسح الوجه واليدان بالصعيد الطيب. اتفق الأربعة على الرخصة وعلى النية، واختلفوا فيما يُتيمم به، وعدد الضربات، وحدّ المسح في اليدين، وكم فرضًا يُصلّى بالتيمم الواحد."
+  "en": "When water cannot be had or cannot be used, the face and hands are wiped with clean earth. The four agree on the concession and on its intention; they part over what counts as earth, how many strikes, how far up the arms, how many prayers one tayammum carries, and whether it may be done before the prayer's time.",
+  "tr": "Su bulunamaz ya da kullanılamazsa yüz ve eller temiz toprakla meshedilir. Dördü de ruhsatta ve niyetinde birleşir; neyin toprak sayıldığında, kaç darbe olduğunda, kolların ne kadarının meshedileceğinde, bir teyemmümle kaç namaz kılınacağında ve namaz vaktinden önce yapılıp yapılamayacağında ayrılırlar.",
+  "ar": "إذا تعذر الماء مسح الوجه واليدان بالصعيد؛ اتفقوا على الرخصة ونيتها، واختلفوا في الصعيد، وعدد الضربات، وحد المسح، وما يصلى بالتيمم الواحد، وفعله قبل الوقت."
  },
  "questions": [
   {
@@ -501,6 +501,112 @@
       "en": "It ends when the time of the prayer ends; within it, obligatory prayers made up or joined may be prayed with it.",
       "tr": "Namazın vakti çıkınca biter; vakit içinde kaza ve cem edilen farzlar onunla kılınabilir.",
       "ar": "يبطل بخروج الوقت، ويصلي به في الوقت ما شاء من فوائت وفرض مجموع."
+     }
+    }
+   }
+  },
+  {
+   "id": "before_time",
+   "text": {
+    "en": "May one do tayammum for an obligatory prayer before its time has come?",
+    "tr": "Bir farz namaz için vakti girmeden teyemmüm edilebilir mi?",
+    "ar": "هل يجوز التيمم للفريضة قبل دخول وقتها؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 241,
+       "quote": "(وجاز قبل الوقت ولأكثر من فرض، و) جاز (لغيره) كالنفل؛ لأنه بدل مطلق عندنا لا ضروري"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed before the time, for more than one obligatory prayer, and for other prayers — for with us it is a full substitute, not one of necessity.",
+      "tr": "Vakitten önce, birden fazla farz için ve başka namazlar için caizdir — çünkü bize göre mutlak bir bedeldir, zaruri değil.",
+      "ar": "جاز قبل الوقت ولأكثر من فرض لأنه بدل مطلق عندنا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 152,
+       "quote": "( ولزم موالاته ) في نفسه ولما فعل له وفعله في الوقت فإن فرق ولو ناسيا أو فعله قبل الوقت بطل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It must be done without a break, joined to what it is for, and within the time: done before the time, it is void.",
+      "tr": "Ara vermeden, yapıldığı şeye bitişik ve vakit içinde yapılmalıdır: vakitten önce yapılırsa bâtıldır.",
+      "ar": "لزم فعله في الوقت فإن فعله قبل الوقت بطل."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 18,
+       "quote": "ولا يتيمم لفرض قبل وقت فعله وكذا النفل المؤقت في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No tayammum for an obligatory prayer before its time, nor — in the soundest view — for a voluntary prayer tied to a time.",
+      "tr": "Farz için vaktinden önce teyemmüm edilmez; en sahih görüşe göre vakitli nafile için de.",
+      "ar": "لا يتيمم لفرض قبل وقت فعله."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "الثاني: الوقت فلا يتيمم لفريضة قبل وقتها ولا لنافلة في وقت النهي عنها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second condition is the time: no tayammum for an obligatory prayer before its time, nor for a voluntary one in a forbidden time.",
+      "tr": "İkinci şart vakittir: farz için vaktinden önce, nafile için yasak vakitte teyemmüm edilmez.",
+      "ar": "لا يتيمم لفريضة قبل وقتها."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "What may be eaten: sea creatures, horses, beasts of prey, and the name of Allah at slaughter",
-  "tr": "Ne yenir: deniz hayvanları, at, yırtıcılar ve kesimde Allah'ın adı",
-  "ar": "ما يحل أكله: حيوان البحر، والخيل، والسباع، والتسمية عند الذبح"
+  "en": "What may be eaten: sea creatures, horses, beasts of prey, the hyena, and the name of Allah at slaughter",
+  "tr": "Ne yenir: deniz hayvanları, at, yırtıcılar, sırtlan ve kesimde Allah'ın adı",
+  "ar": "ما يحل أكله: حيوان البحر، والخيل، والسباع، والضبع، والتسمية عند الذبح"
  },
  "lead": {
-  "en": "All four allow fish and forbid the domestic donkey and every fanged beast. They differ over sea creatures other than fish, over horse meat, over beasts of prey, and over leaving out Allah's name at slaughter.",
-  "tr": "Dördü de balığı helâl, ehli eşeği ve azı dişli her yırtıcıyı haram sayar. Balık dışındaki deniz hayvanlarında, at etinde, yırtıcılarda ve kesimde besmeleyi terk etmede ayrılırlar.",
-  "ar": "يحل الأربعة السمك ويحرمون الحمار الأهلي وكل ذي ناب من السباع، ويختلفون في حيوان البحر غير السمك، وفي الخيل، وفي السباع، وفي ترك التسمية."
+  "en": "All four allow fish and forbid the domestic donkey. They differ over sea creatures other than fish, over horse meat, over fanged beasts of prey and the hyena, and over leaving out Allah's name at slaughter.",
+  "tr": "Dördü de balığı helâl, ehli eşeği haram sayar. Balık dışındaki deniz hayvanlarında, at etinde, azı dişli yırtıcılarda ve sırtlanda, kesimde besmeleyi terk etmede ayrılırlar.",
+  "ar": "يحل الأربعة السمك ويحرمون الحمار الأهلي، ويختلفون في حيوان البحر غير السمك، وفي الخيل، وفي ذوات الناب من السباع والضبع، وفي ترك التسمية."
  },
  "questions": [
   {
@@ -445,6 +445,119 @@
       "en": "Of land animals every fanged beast and taloned bird is forbidden.",
       "tr": "Kara hayvanlarından azı dişli her yırtıcı ve pençeli her kuş haramdır.",
       "ar": "يحرم من البري كل ذي ناب من السباع."
+     }
+    }
+   }
+  },
+  {
+   "id": "hyena",
+   "text": {
+    "en": "May the hyena be eaten?",
+    "tr": "Sırtlan yenir mi?",
+    "ar": "هل يحل أكل الضبع؟"
+   },
+   "answers": [
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "no, it is forbidden",
+      "tr": "hayır, haramdır",
+      "ar": "محرم"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "disliked, not forbidden",
+      "tr": "mekruh, haram değil",
+      "ar": "مكروه"
+     }
+    },
+    {
+     "id": "lawful",
+     "label": {
+      "en": "yes, it is lawful",
+      "tr": "evet, helâldir",
+      "ar": "مباح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:7:157"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 305,
+       "quote": "(والضبع والثعلب) لأن لهما نابا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The hyena and the fox are among what may not be eaten, because they have fangs.",
+      "tr": "Sırtlan ve tilki yenmeyenlerdendir, çünkü azı dişleri vardır.",
+      "ar": "الضبع والثعلب لا يحلان لأن لهما نابًا."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": "makruh",
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "والمكروه سبع وضبع وثعلب وذئب وهر وإن وحشيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Disliked: the beast of prey, the hyena, the fox, the wolf and the cat.",
+      "tr": "Mekruh: yırtıcı, sırtlan, tilki, kurt ve kedi.",
+      "ar": "المكروه سبع وضبع وثعلب وذئب وهر."
+     }
+    },
+    "shafii": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 322,
+       "quote": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع وفنك وسمور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Of land animals: livestock, horses, wild cattle and asses, gazelle, hyena, lizard, hare, fox, jerboa and others are lawful.",
+      "tr": "Kara hayvanlarından: davar, at, yaban sığırı ve eşeği, ceylan, sırtlan, keler, tavşan, tilki, araptavşanı ve diğerleri helâldir.",
+      "ar": "يحل من حيوان البر الأنعام والخيل وبقر الوحش وحماره والظبي والضبع."
+     }
+    },
+    "hanbali": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 115,
+       "quote": "ويباح أكل الخيل والضبع لأن النبي صلى الله عليه وسلم أذن في لحوم الخيل وسمى الضبع صيدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Horses and the hyena may be eaten: the Prophet ﷺ allowed horse meat and called the hyena game.",
+      "tr": "At ve sırtlan yenebilir: Peygamber ﷺ at etine izin verdi ve sırtlanı av saydı.",
+      "ar": "يباح أكل الخيل والضبع لأن النبي ﷺ سمى الضبع صيدًا."
      }
     }
    }

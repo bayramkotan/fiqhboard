@@ -1,0 +1,141 @@
+{
+ "id": "jinayat.qasama",
+ "path": {
+  "en": [
+   "Crimes",
+   "The fifty oaths (qasāma)"
+  ],
+  "tr": [
+   "Cinâyât",
+   "Kasâme"
+  ],
+  "ar": [
+   "الجنايات",
+   "القسامة"
+  ]
+ },
+ "title": {
+  "en": "The fifty oaths: what they bring",
+  "tr": "Kasâme: elli yeminin sonucu",
+  "ar": "القسامة: ما يجب بها"
+ },
+ "lead": {
+  "en": "All four know the qasāma from the case of ʿAbd Allāh ibn Sahl at Khaybar: fifty oaths over a killing no one saw. They differ on who swears and whether the oaths can bring retaliation for a deliberate killing.",
+  "tr": "Dördü de kasâmeyi Hayber'de Abdullah b. Sehl olayından bilir: kimsenin görmediği bir öldürme üzerine elli yemin. Kimin yemin edeceğinde ve yeminlerin kasten öldürmede kısas getirip getirmeyeceğinde ayrılırlar.",
+  "ar": "القسامة خمسون يمينًا في قتيل لم يُعلم قاتله، أصلها قصة عبد الله بن سهل بخيبر، واختلفوا في من يحلف، وهل يجب بها القود في العمد."
+ },
+ "questions": [
+  {
+   "id": "retaliation",
+   "text": {
+    "en": "Can the fifty oaths bring retaliation for a deliberate killing?",
+    "tr": "Elli yemin, kasten öldürmede kısas getirebilir mi?",
+    "ar": "هل يجب القود بالقسامة في العمد؟"
+   },
+   "answers": [
+    {
+     "id": "no_diya",
+     "label": {
+      "en": "no; the people of the place swear and pay the blood-money",
+      "tr": "hayır; o yerin halkı yemin eder ve diyeti öder",
+      "ar": "لا، يحلف أهل المحلة وتجب الدية"
+     }
+    },
+    {
+     "id": "diya",
+     "label": {
+      "en": "no; blood-money from the accused",
+      "tr": "hayır; sanıktan diyet",
+      "ar": "لا، الدية على المقسم عليه"
+     }
+    },
+    {
+     "id": "qawad",
+     "label": {
+      "en": "yes, against one person",
+      "tr": "evet, tek bir kişiye",
+      "ar": "نعم، القود من واحد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:178"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no_diya",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 192,
+       "quote": "وإذا وجد القتيل في محلة ولا يعلم من قتله استحلف خمسون رجلا منهم يتخيرهم الولي: بالله ما قتلناه ولا علمنا له قاتلا فإذا حلفوا قضي على أهل المحلة بالدية ولا يستحلف الولي ولا يقضي له بالجناية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fifty men of the quarter swear they did not kill him nor know who did; then the quarter is made to pay the blood-money. The victim's kin do not swear and are not awarded the crime.",
+      "tr": "Mahalleden elli kişi onu öldürmediklerine ve öldüreni bilmediklerine yemin eder; sonra mahalle diyete mahkûm edilir. Maktulün yakını yemin etmez ve ona cinayet hükmü verilmez.",
+      "ar": "إذا حلفوا قضي على أهل المحلة بالدية ولا يستحلف الولي."
+     }
+    },
+    "maliki": {
+     "answer": "qawad",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 236,
+       "quote": "ووجب بها الدية في الخطأ والقود في العمد من واحد تعين لها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They bring the blood-money in an accidental killing and retaliation in a deliberate one, against one person named for it.",
+      "tr": "Hata ile öldürmede diyet, kasten öldürmede bunun için belirlenen tek kişiye kısas gerektirir.",
+      "ar": "وجب بها الدية في الخطأ والقود في العمد من واحد تعين لها."
+     }
+    },
+    "shafii": {
+     "answer": "diya",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 289,
+       "quote": "ويجب بالقسامة في قتل الخطأ أو شبه العمد دية على العاقلة وفي العمد على المقسم عليه وفي القديم قصاص"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Blood-money: on the kin group for an accidental or near-deliberate killing, on the accused for a deliberate one; in the old school, retaliation.",
+      "tr": "Diyet: hata ya da kasda benzer öldürmede âkileye, kasten öldürmede sanığa; eski mezhepte kısas.",
+      "ar": "يجب بالقسامة في العمد الدية على المقسم عليه، وفي القديم قصاص."
+     }
+    },
+    "hanbali": {
+     "answer": "qawad",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 134,
+       "quote": "أقسم الأولياء على واحد منهم خمسين يمينا واستحقوا دمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Where there was enmity and suspicion, the kin swear fifty oaths against one of them and are owed his blood.",
+      "tr": "Düşmanlık ve şüphe varsa yakınlar onlardan biri aleyhine elli yemin eder ve onun kanına hak kazanır.",
+      "ar": "أقسم الأولياء على واحد منهم خمسين يمينًا واستحقوا دمه."
+     }
+    }
+   }
+  }
+ ]
+}

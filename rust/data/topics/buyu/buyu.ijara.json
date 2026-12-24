@@ -1,0 +1,135 @@
+{
+ "id": "buyu.ijara",
+ "path": {
+  "en": [
+   "Sales",
+   "Hire and wages"
+  ],
+  "tr": [
+   "Alışveriş",
+   "İcâre (kira ve ücret)"
+  ],
+  "ar": [
+   "البيوع",
+   "الإجارة"
+  ]
+ },
+ "title": {
+  "en": "Hire: a wage for teaching the Qurʾān",
+  "tr": "İcâre: Kur'an öğretmek için ücret",
+  "ar": "الإجارة على تعليم القرآن"
+ },
+ "lead": {
+  "en": "All four allow hiring a person or a thing for a known benefit and a known wage. They differ when the work is an act of worship that only a Muslim performs, such as teaching the Qurʾān.",
+  "tr": "Dördü de bir kişiyi ya da şeyi belirli bir fayda ve belirli bir ücretle kiralamaya izin verir. İş, Kur'an öğretmek gibi yalnız Müslümanın yaptığı bir ibadet olduğunda ayrılırlar.",
+  "ar": "يجيز الأربعة الإجارة على منفعة معلومة بأجرة معلومة، واختلفوا في الاستئجار على القرب كتعليم القرآن."
+ },
+ "questions": [
+  {
+   "id": "quran",
+   "text": {
+    "en": "May someone be hired, for a wage, to teach the Qurʾān?",
+    "tr": "Bir kimse ücretle Kur'an öğretmek için tutulabilir mi?",
+    "ar": "هل يجوز الاستئجار على تعليم القرآن؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the hire is void",
+      "tr": "hayır; kira bâtıldır",
+      "ar": "لا، ولا تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 562,
+       "quote": "على أن المفتى به مذهب المتأخرين من جواز الاستئجار على تعليم القرآن والإمامة والأذان للضرورة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fatwa follows the later scholars: hiring to teach the Qurʾān, lead the prayer and call it is allowed, out of necessity.",
+      "tr": "Fetva sonraki âlimlerin görüşüne göredir: Kur'an öğretmek, imamlık ve ezan için ücretle tutmak zaruretten dolayı caizdir.",
+      "ar": "المفتى به مذهب المتأخرين من جواز الاستئجار على تعليم القرآن للضرورة."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 205,
+       "quote": "وعلى تعليم قرآن مشاهرة أو على الحذاق وأخذها وإن لم تشترط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Allowed: for teaching the Qurʾān by the month or for memorising it, and taking the customary gift even if not stipulated.",
+      "tr": "Caizdir: Kur'an öğretmek için aylık ya da ezberletmek karşılığı, şart koşulmasa da âdet olan hediyeyi almak.",
+      "ar": "تجوز الإجارة على تعليم قرآن مشاهرة أو على الحذاق."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 160,
+       "quote": "وبقدر تعليم القرآن بمدة أو تعيين سور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The benefit must be known: teaching the Qurʾān is measured by a period or by naming the sūras.",
+      "tr": "Fayda belli olmalıdır: Kur'an öğretimi bir süreyle ya da sûreler belirtilerek ölçülür.",
+      "ar": "يقدر تعليم القرآن بمدة أو تعيين سور."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 12,
+       "quote": "(ويحرم ولا تصح إجارة على عمل يختص فاعله أن يكون من أهل القربة وهو المسلم ولا يقع) ذلك العمل (إلا قربة لفاعله كالحج أي النيابة فيه) أي في الحج. (والعمرة والأذان ونحوها كإقامة وإمامة صلاة، وتعليم قرآن وفقه حديث وكذا القضاء قاله ابن حمدان) لما روى عبادة قال: «علمت ناسا من أهل الصفة القرآن فأهدى لي رجل منهم قوسا فذكرت ذلك للنبي - صلى الله عليه وسلم - فقال: إن سرك أن يقلدك الله قوسا من نار فاقبلها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Hiring is forbidden and void for work only a Muslim does and that is always worship — Hajj on another's behalf, the call, leading the prayer, teaching the Qurʾān, fiqh or hadith — citing the bow given to ʿUbāda.",
+      "tr": "Yalnız Müslümanın yaptığı ve her zaman ibadet olan bir iş için kiralama haram ve bâtıldır — başkası adına hac, ezan, imamlık, Kur'an, fıkıh ya da hadis öğretmek — Ubâde'ye verilen yay hadisiyle.",
+      "ar": "يحرم ولا تصح الإجارة على القرب كتعليم القرآن."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "May the Friday prayer be held in a village?",
-  "tr": "Cuma namazı köyde kılınabilir mi?",
-  "ar": "هل تقام الجمعة في القرى؟"
+  "en": "The Friday prayer: the village, the sermon, and praying during it",
+  "tr": "Cuma namazı: köy, hutbe ve hutbe sırasında namaz",
+  "ar": "صلاة الجمعة: القرية، والخطبة، والصلاة والإمام يخطب"
  },
  "lead": {
-  "en": "All four require a settled community for the Friday prayer. They differ on whether a village is enough or a town with a congregational mosque is required.",
-  "tr": "Dördü de cuma için yerleşik bir topluluk şart koşar. Köyün yeterli olup olmadığında ya da cami bulunan bir şehrin gerekip gerekmediğinde ayrılırlar.",
-  "ar": "يشترط الأربعة للجمعة جماعة مستوطنة، ويختلفون في إقامتها في القرى."
+  "en": "All four require a settled community and two sermons for the Friday prayer. They differ on whether a village is enough, on the least that makes the sermon valid, and on whether one who enters during it prays two rakʿas.",
+  "tr": "Dördü de cuma için yerleşik bir topluluk ve iki hutbe şart koşar. Köyün yeterli olup olmadığında, hutbenin geçerli olması için gereken en azda ve hutbe sırasında gelenin iki rekât kılıp kılmayacağında ayrılırlar.",
+  "ar": "يشترط الأربعة للجمعة جماعة مستوطنة وخطبتين، ويختلفون في إقامتها في القرى، وفي أقل ما تصح به الخطبة، وفي صلاة الداخل والإمام يخطب."
  },
  "questions": [
   {
@@ -125,6 +125,223 @@
       "en": "A condition is that it be held in its time in a village (or larger).",
       "tr": "Şartı, vaktinde bir köyde (ya da daha büyük bir yerde) kılınmasıdır.",
       "ar": "من شرط صحتها فعلها في وقتها في قرية."
+     }
+    }
+   }
+  },
+  {
+   "id": "sermon",
+   "text": {
+    "en": "What is the least that makes the Friday sermon valid?",
+    "tr": "Cuma hutbesinin geçerli olması için en az ne gerekir?",
+    "ar": "ما أقل ما تصح به خطبة الجمعة؟"
+   },
+   "answers": [
+    {
+     "id": "dhikr",
+     "label": {
+      "en": "any mention of Allah",
+      "tr": "Allah'ı herhangi bir şekilde anmak",
+      "ar": "ذكر الله ولو قل"
+     }
+    },
+    {
+     "id": "custom",
+     "label": {
+      "en": "what the Arabs call a sermon",
+      "tr": "Arapların hutbe dediği şey",
+      "ar": "ما تسميه العرب خطبة"
+     }
+    },
+    {
+     "id": "pillars",
+     "label": {
+      "en": "set elements: praise, blessing, a verse, admonition",
+      "tr": "belirli unsurlar: hamd, salavat, âyet, öğüt",
+      "ar": "أركان معينة: الحمد والصلاة والآية والوصية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:62:9"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "dhikr",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 39,
+       "quote": "فإن اقتصر على ذكر الله تعالى جاز عند أبي حنيفة وقال أبو يوسف ومحمد: لا بد من ذكر طويل يسمى خطبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he says no more than a mention of Allah, it is valid for Abū Ḥanīfa; Abū Yūsuf and Muḥammad require a long mention that can be called a sermon.",
+      "tr": "Yalnız Allah'ı anmakla yetinirse Ebû Hanîfe'ye göre caizdir; Ebû Yûsuf ve Muhammed hutbe denebilecek uzun bir zikir şart koşar.",
+      "ar": "إن اقتصر على ذكر الله جاز عند أبي حنيفة."
+     }
+    },
+    "maliki": {
+     "answer": "custom",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 45,
+       "quote": "وبخطبتين قبل الصلاة مما تسميه العرب خطبة تحضرهما الجماعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two sermons before the prayer, of what the Arabs call a sermon, in the presence of the congregation.",
+      "tr": "Namazdan önce, Arapların hutbe dediği türden, cemaatin hazır bulunduğu iki hutbe.",
+      "ar": "بخطبتين قبل الصلاة مما تسميه العرب خطبة."
+     }
+    },
+    "shafii": {
+     "answer": "pillars",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 48,
+       "quote": "وأركانهما خمسة حمد الله تعالى والصلاة على رسول الله صلى الله عليه وسلم ولفظهما متعين والوصية بالتقوى ولا يتعين لفظها على الصحيح وهذه الثلاثة أركان في الخطبتين والرابع: قراءة آية في إحداهما وقيل: في الأولى وقيل: فيهما وقيل: لا تجب والخامس: ما يقع عليه اسم دعاء للمؤمنين في الثانية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Five pillars: praise of Allah and blessing the Messenger ﷺ, in set words; counsel to fear Allah; a verse in one of them; and a prayer for the believers in the second.",
+      "tr": "Beş rükün: belirli sözlerle Allah'a hamd ve Resûl'e ﷺ salavat; takvâ öğüdü; birinde bir âyet; ikincisinde müminlere dua.",
+      "ar": "أركانهما خمسة: الحمد والصلاة والوصية بالتقوى وقراءة آية والدعاء للمؤمنين."
+     }
+    },
+    "hanbali": {
+     "answer": "pillars",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "وأن تتقدمها خطبتان في كل خطبة حمد الله تعالى والصلاة على رسوله صلى الله عليه وسلم وقراءة آية والموعظة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two sermons before it, each with praise of Allah, blessing His Messenger ﷺ, a verse and admonition.",
+      "tr": "Önce iki hutbe; her birinde Allah'a hamd, Resûlüne ﷺ salavat, bir âyet ve öğüt.",
+      "ar": "خطبتان في كل خطبة حمد الله والصلاة على رسوله وقراءة آية والموعظة."
+     }
+    }
+   }
+  },
+  {
+   "id": "tahiyya",
+   "text": {
+    "en": "May someone who comes in while the imam is giving the sermon pray two rakʿas before sitting?",
+    "tr": "İmam hutbe okurken gelen kişi oturmadan iki rekât kılabilir mi?",
+    "ar": "هل يصلي الداخل والإمام يخطب ركعتين؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; prayer stops when the imam comes out",
+      "tr": "hayır; imam çıkınca namaz kesilir",
+      "ar": "لا، يترك الصلاة إذا خرج الإمام"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, two short rakʿas",
+      "tr": "evet, kısa iki rekât",
+      "ar": "نعم، ركعتين يوجز فيهما"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:62:9"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 40,
+       "quote": "وإذا خرج الإمام على المنبر يوم الجمعة ترك الناس الصلاة والكلام حتى يفرغ من خطبته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the imam comes out onto the pulpit, people leave off prayer and talk until he finishes his sermon.",
+      "tr": "İmam minbere çıkınca insanlar hutbesini bitirene kadar namazı ve konuşmayı bırakır.",
+      "ar": "إذا خرج الإمام على المنبر ترك الناس الصلاة والكلام."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 46,
+       "quote": "وابتداء صلاة بخروجه وإن لداخل ولا يقطع إن دخل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forbidden: starting a prayer once he comes out, even for one who enters; one already in it does not break it off.",
+      "tr": "Haramdır: o çıktıktan sonra namaza başlamak, yeni giren için bile; zaten namazda olan bozmaz.",
+      "ar": "حرم ابتداء صلاة بخروجه وإن لداخل."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 224,
+       "quote": "قال لسليك لما جاء وهو يخطب أصليت قبل أن تجيء قال لا قال فصل ركعتين وتجوز فيهما» وقوله «أصليت» إلى آخره يمنع حمله على تحية المسجد أي وحدها حتى لا ينافي الاستدلال به لندبها للداخل حال الخطبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended for one entering during the sermon, citing the Prophet's ﷺ words to Sulayk: “Pray two rakʿas, and keep them short.”",
+      "tr": "Hutbe sırasında girene menduptur; Peygamber'in ﷺ Süleyk'e sözüyle: \"Kalk, iki rekât kıl ve kısa tut.\"",
+      "ar": "تندب للداخل حال الخطبة لحديث سليك."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 31,
+       "quote": "فان جاء والإمام يخطب لم يجلس حتى يصلي ركعتين يوجز فيهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he comes while the imam is speaking, he does not sit until he has prayed two short rakʿas.",
+      "tr": "İmam hutbe okurken gelirse, kısa iki rekât kılmadan oturmaz.",
+      "ar": "إن جاء والإمام يخطب لم يجلس حتى يصلي ركعتين يوجز فيهما."
      }
     }
    }

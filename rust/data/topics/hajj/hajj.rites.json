@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "ʿArafa, the farewell circuit, and marrying in consecration",
-  "tr": "Arafat, veda tavafı ve ihramlıyken nikâh",
-  "ar": "عرفة وطواف الوداع والنكاح في الإحرام"
+  "en": "ʿArafa, the farewell circuit, marrying in consecration, and the shaving",
+  "tr": "Arafat, veda tavafı, ihramda nikâh ve tıraş",
+  "ar": "عرفة، وطواف الوداع، ونكاح المحرم، والحلق"
  },
  "lead": {
-  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin and which hours of it carry the pillar, whether the farewell circuit is owed, and whether a marriage contracted in consecration holds.",
-  "tr": "Dördü de kurban bayramı sabahı fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin ne zaman başlayabileceğinde ve rüknün hangi vakte düştüğünde, veda tavafının borç olup olmadığında ve ihramlıyken kıyılan nikâhın geçerliliğinde ayrılırlar.",
-  "ar": "اتفق الأربعة على أن من لم يقف بعرفة حتى طلع فجر يوم النحر فاته الحج، واختلفوا في أول وقت الوقوف وفيما يقع به الركن، وفي وجوب طواف الوداع، وفي صحة النكاح في الإحرام."
+  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin, whether the farewell circuit is owed, whether a marriage contracted in consecration holds, and how much of the head the shaving must take.",
+  "tr": "Dördü de kurban günü fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin ne zaman başlayabileceğinde, veda tavafının borç olup olmadığında, ihramda kıyılan nikâhın geçerliliğinde ve tıraşın başın ne kadarını kapsaması gerektiğinde ayrılırlar.",
+  "ar": "اتفقوا على أن من فاته الوقوف بعرفة قبل فجر النحر فاته الحج، واختلفوا في أول وقت الوقوف، وفي وجوب طواف الوداع، وفي نكاح المحرم، وفي القدر المجزئ من الحلق."
  },
  "questions": [
   {
@@ -355,6 +355,120 @@
       "en": "The seventh of the things consecration forbids; no ransom is owed for it.",
       "tr": "İhramın yasakladıklarının yedincisi; bunun için fidye gerekmez.",
       "ar": "السابع من محظورات الإحرام، ولا فدية فيه."
+     }
+    }
+   }
+  },
+  {
+   "id": "shaving",
+   "text": {
+    "en": "How much of the head must be shaved to leave iḥrām?",
+    "tr": "İhramdan çıkmak için başın ne kadarı tıraş edilmelidir?",
+    "ar": "ما القدر المجزئ من الحلق للتحلل؟"
+   },
+   "answers": [
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter of the head",
+      "tr": "başın dörtte biri",
+      "ar": "ربع الرأس"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "the whole head",
+      "tr": "bütün baş",
+      "ar": "جميع الرأس"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "three hairs",
+      "tr": "üç kıl",
+      "ar": "ثلاث شعرات"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:48:27"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "quarter",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 145,
+       "quote": "ويكتفي في الحلق بربع الرأس اعتبارا بالمسح وحلق الكل أولى اقتداء برسول الله عليه الصلاة والسلام والتقصير أن يأخذ من رءوس شعره مقدار الأنملة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A quarter of the head suffices, as with wiping it; shaving it all is better, following the Messenger ﷺ. Shortening is taking a fingertip's length from the ends.",
+      "tr": "Başın dörtte biri yeter, meshte olduğu gibi; hepsini tıraş etmek Resûl'e ﷺ uyarak daha iyidir. Kısaltma, uçlardan bir parmak ucu kadar almaktır.",
+      "ar": "يكتفى في الحلق بربع الرأس، وحلق الكل أولى."
+     }
+    },
+    "maliki": {
+     "answer": "all",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 70,
+       "quote": "ثم حلقه ولو بنورة إن عم رأسه والتقصير مجز وهو سنة المرأة: تأخذ قدر الأنملة والرجل من قرب أصله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then shaving — even with depilatory — if it covers his whole head; shortening also suffices: a fingertip for a woman, near the root for a man.",
+      "tr": "Sonra tıraş — kıl dökücüyle bile — bütün başını kaplarsa; kısaltma da yeter: kadın için parmak ucu kadar, erkek için köke yakın.",
+      "ar": "ثم حلقه ولو بنورة إن عم رأسه."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 89,
+       "quote": "والحلق نسك على المشهور وأقله ثلاث شعرات حلقا أو تقصيرا أو نتفا أو إحراقا أو قصا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shaving is a rite, and its least is three hairs — shaved, shortened, plucked, burnt or cut.",
+      "tr": "Tıraş bir menasiktir; en azı üç kıldır — tıraş, kısaltma, yolma, yakma ya da kesmeyle.",
+      "ar": "أقله ثلاث شعرات حلقًا أو تقصيرًا."
+     }
+    },
+    "hanbali": {
+     "answer": "all",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 502,
+       "quote": "(وإن قصر فمن جميع شعر رأسه) نص عليه (لا من كل شعرة بعينها) ؛ لأن ذلك لا يعلم إلا بحلقه والأصل في ذلك قوله تعالى {محلقين رءوسكم ومقصرين} [الفتح: 27] وهو عام في جميع شعر الرأس وقد حلق - صلى الله عليه وسلم - جميع رأسه فكان ذلك تفسيرا لمطلق الأمر بالحلق أو التقصير فيجب الرجوع إليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shortening is from all the hair of the head, as Aḥmad stated: the Prophet ﷺ shaved his whole head, which explains the command, so it must be followed.",
+      "tr": "Kısaltma başın bütün saçındandır, Ahmed'in nassı böyle: Peygamber ﷺ bütün başını tıraş etti; bu emri açıklar, ona uyulmalıdır.",
+      "ar": "إن قصر فمن جميع شعر رأسه، وقد حلق ﷺ جميع رأسه فيجب الرجوع إليه."
      }
     }
    }

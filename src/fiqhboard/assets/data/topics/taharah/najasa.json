@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Impurities: hides, semen, the urine of animals one may eat, and what removes an impurity",
-  "tr": "Necasetler: deriler, meni, eti yenen hayvanın idrarı ve necaseti neyin giderdiği",
-  "ar": "النجاسات: الجلود، والمني، وبول مأكول اللحم، وما تزال به النجاسة"
+  "en": "Impurities: hides, semen, urine, what removes an impurity, and what is pardoned",
+  "tr": "Necasetler: deriler, meni, idrar, necaseti ne giderir ve ne affedilir",
+  "ar": "النجاسات: الجلود، والمني، والبول، وما تزال به، وما يعفى عنه"
  },
  "lead": {
-  "en": "The four agree that an impurity must be removed from the body, clothes and place of prayer. They differ over which things are impure and over what may wash it away.",
-  "tr": "Dördü de necasetin bedenden, elbiseden ve namaz yerinden giderilmesinde birleşir; hangi şeylerin necis olduğunda ve onu neyin giderebileceğinde ayrılırlar.",
-  "ar": "يتفق الأربعة على إزالة النجاسة عن البدن والثوب والمكان، ويختلفون في أعيان النجاسات وفيما تزال به."
+  "en": "The four agree that an impurity must be removed from the body, clothes and place of prayer. They differ over which things are impure, over what may wash it away, and over how much of it is pardoned.",
+  "tr": "Dördü de necasetin bedenden, elbiseden ve namaz yerinden giderilmesi gerektiğinde birleşir. Hangi şeylerin necis olduğunda, onu neyin giderebileceğinde ve ne kadarının affedildiğinde ayrılırlar.",
+  "ar": "اتفقوا على وجوب إزالة النجاسة عن البدن والثوب والمكان، واختلفوا في أعيانها، وفيما تزال به، وفي قدر ما يعفى عنه."
  },
  "questions": [
   {
@@ -431,6 +431,118 @@
       "en": "Purity is not had with any other liquid.",
       "tr": "Başka sıvıyla temizlik olmaz.",
       "ar": "لا تحصل الطهارة بمائع غيره."
+     }
+    }
+   }
+  },
+  {
+   "id": "pardoned",
+   "text": {
+    "en": "What impurity on the body or clothes is pardoned in prayer when it is small?",
+    "tr": "Namazda bedende ya da elbisede hangi necaset az olunca affedilir?",
+    "ar": "ما يعفى عن يسيره من النجاسة في الصلاة؟"
+   },
+   "answers": [
+    {
+     "id": "dirham",
+     "label": {
+      "en": "any heavy impurity up to the size of a dirham",
+      "tr": "dirhem büyüklüğüne kadar her ağır necaset",
+      "ar": "قدر الدرهم من النجاسة المغلظة"
+     }
+    },
+    {
+     "id": "blood",
+     "label": {
+      "en": "a little blood and what comes from it",
+      "tr": "az kan ve ondan çıkanlar",
+      "ar": "يسير الدم وما تولد منه"
+     }
+    },
+    {
+     "id": "unavoidable",
+     "label": {
+      "en": "only what cannot be avoided, such as flea blood",
+      "tr": "yalnız sakınılamayan, pire kanı gibi",
+      "ar": "ما يتعذر الاحتراز منه كدم البراغيث"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:74:4"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "dirham",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 21,
+       "quote": "ومن أصابه من النجاسة المغلظة كالدم والبول والغائط والخمر مقدار الدرهم فما دونه جازت الصلاة معه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Heavy impurity — blood, urine, excrement, wine — up to the size of a dirham: prayer with it is valid.",
+      "tr": "Ağır necaset — kan, idrar, dışkı, şarap — dirhem büyüklüğüne kadar olursa onunla namaz caizdir.",
+      "ar": "من أصابه من النجاسة المغلظة مقدار الدرهم فما دونه جازت الصلاة معه."
+     }
+    },
+    "maliki": {
+     "answer": "blood",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 17,
+       "quote": "ودون درهم من دم مطلقا وقيح وصديد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among what is pardoned: less than a dirham of blood of any kind, and pus.",
+      "tr": "Affedilenler arasında: her türden bir dirhemden az kan ve irin.",
+      "ar": "عفي عن دون درهم من دم مطلقًا وقيح وصديد."
+     }
+    },
+    "shafii": {
+     "answer": "unavoidable",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 31,
+       "quote": "وطين الشارع المتيقن نجاسته يعفى عنه عما يتعذر الاحتراز منه غالبا ويختلف بالوقت وموضعه من الثوب والبدن وعن قليل دم البراغيث وونيم الذباب والأصح لا يعفي عن كثيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Street mud known to be impure is pardoned where it cannot usually be avoided, and a little flea blood and fly dung — not, in the soundest view, much of it.",
+      "tr": "Necis olduğu kesin sokak çamuru, genellikle sakınılamadığı ölçüde affedilir; az pire kanı ve sinek pisliği de — en sahih görüşe göre çoğu değil.",
+      "ar": "يعفى عما يتعذر الاحتراز منه وعن قليل دم البراغيث."
+     }
+    },
+    "hanbali": {
+     "answer": "blood",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 13,
+       "quote": "ويعفي عن يسيره ويسير الدم وما تولد منه من القيح والصديد ونحوه وهو ما لا يفحش في النفس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A little madhy is pardoned, and a little blood and what comes from it — pus and the like: what does not seem gross.",
+      "tr": "Az mezî affedilir; az kan ve ondan çıkan irin ve benzeri de: göze fahiş görünmeyen.",
+      "ar": "يعفى عن يسير الدم وما تولد منه."
      }
     }
    }

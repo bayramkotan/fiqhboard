@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "When a sale binds, and selling what the buyer has not seen",
-  "tr": "Satış ne zaman bağlar ve alıcının görmediği malın satışı",
-  "ar": "متى يلزم البيع، وبيع الغائب"
+  "en": "When a sale binds: the session, the unseen, the option, and possession",
+  "tr": "Satış ne zaman bağlar: meclis, görülmeyen mal, muhayyerlik ve teslim",
+  "ar": "لزوم البيع: المجلس، والغائب، والخيار، والقبض"
  },
  "lead": {
-  "en": "All four make a sale by offer and acceptance. They differ on whether the two may still withdraw while they have not parted, and on selling a thing the buyer has not seen.",
-  "tr": "Dördü de satışı icap ve kabulle kurar. Taraflar ayrılmadıkça hâlâ vazgeçebilir mi ve alıcının görmediği bir şey satılabilir mi konularında ayrılırlar.",
-  "ar": "يتفق الأربعة على انعقاد البيع بالإيجاب والقبول، ويختلفون في خيار المجلس، وفي بيع ما لم يره المشتري."
+  "en": "All four make a sale by offer and acceptance. They differ on whether the two may still withdraw while they have not parted, on selling a thing the buyer has not seen, on a sale made without the owner's leave, on how long a stipulated option may last, and on what may be resold before the buyer takes possession.",
+  "tr": "Dördü de satışı icap ve kabulle kurar. Taraflar ayrılmadıkça hâlâ vazgeçebilir mi, alıcının görmediği bir şey satılabilir mi, sahibinin izni olmadan yapılan satış, şart muhayyerliğinin ne kadar sürebileceği ve teslim alınmadan neyin yeniden satılabileceği konularında ayrılırlar.",
+  "ar": "يتفق الأربعة على انعقاد البيع بالإيجاب والقبول، ويختلفون في خيار المجلس، وفي بيع الغائب، وفي بيع الفضولي، وفي مدة خيار الشرط، وفي بيع المبيع قبل قبضه."
  },
  "questions": [
   {
@@ -338,6 +338,235 @@
       "en": "Not valid even in his presence and silence, and even if the owner approves afterwards, because a condition is missing.",
       "tr": "Sahibin huzurunda ve sükûtunda bile, sonradan onaylasa bile geçerli değildir; çünkü bir şart eksiktir.",
       "ar": "لم يصح ولو أجازه المالك بعد لفوات شرطه."
+     }
+    }
+   }
+  },
+  {
+   "id": "option_length",
+   "text": {
+    "en": "How long may a stipulated option to cancel (khiyār al-sharṭ) last?",
+    "tr": "Şart muhayyerliği (hıyâru'ş-şart) ne kadar sürebilir?",
+    "ar": "ما أقصى مدة خيار الشرط؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three days at most",
+      "tr": "en çok üç gün",
+      "ar": "ثلاثة أيام فما دونها"
+     }
+    },
+    {
+     "id": "by_thing",
+     "label": {
+      "en": "as long as the thing needs to be tried",
+      "tr": "malın denenmesine yetecek kadar",
+      "ar": "بقدر الحاجة إلى اختبار المبيع"
+     }
+    },
+    {
+     "id": "any",
+     "label": {
+      "en": "any stated length",
+      "tr": "belirtilen her süre",
+      "ar": "أي مدة معلومة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 80,
+       "quote": "خيار الشرط: جائز في البيع للبائع والمشتري ولهما الخيار ثلاثة أيام فما دونها ولا يجوز أكثر من ذلك عند أبي حنيفة رحمه الله وقال أبو يوسف ومحمد رحمهما الله: يجوز إذا سمى مدة معلومة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three days or less, and no more, for Abū Ḥanīfa; Abū Yūsuf and Muḥammad allow any stated length.",
+      "tr": "Ebû Hanîfe'ye göre üç gün ya da daha az, fazlası olmaz; Ebû Yûsuf ve Muhammed belirtilen her süreye izin verir.",
+      "ar": "لهما الخيار ثلاثة أيام فما دونها ولا يجوز أكثر عند أبي حنيفة."
+     }
+    },
+    "maliki": {
+     "answer": "by_thing",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 152,
+       "quote": "إنما الخيار بشرط كشهر في دار ولا يسكن وكجمعة في رقيق واستخدمه وكثلاثة في دابة وكيوم لركوبها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By what the thing needs: about a month for a house, a week for a slave, three days for a beast, a day to ride it.",
+      "tr": "Malın ihtiyacına göre: ev için bir ay kadar, köle için bir hafta, hayvan için üç gün, binmek için bir gün.",
+      "ar": "كشهر في دار وكجمعة في رقيق وكثلاثة في دابة."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 100,
+       "quote": "وإنما يجوز في مدة معلومة لا تزيد عن ثلاثة أيام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only for a known period of no more than three days.",
+      "tr": "Yalnız üç günü geçmeyen belirli bir süre için.",
+      "ar": "إنما يجوز في مدة معلومة لا تزيد عن ثلاثة أيام."
+     }
+    },
+    "hanbali": {
+     "answer": "any",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 55,
+       "quote": "إلا أن يشترط الخيار لهما أو لأحدهما مدة معلومة فيكونان على شرطهما وإن طالت المدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any known period the two agree on, however long.",
+      "tr": "İki tarafın kararlaştırdığı her belirli süre, ne kadar uzun olursa olsun.",
+      "ar": "مدة معلومة فيكونان على شرطهما وإن طالت المدة."
+     }
+    }
+   }
+  },
+  {
+   "id": "before_possession",
+   "text": {
+    "en": "Which goods may not be resold before the buyer takes possession?",
+    "tr": "Alıcı teslim almadan hangi mallar yeniden satılamaz?",
+    "ar": "ما الذي لا يجوز بيعه قبل قبضه؟"
+   },
+   "answers": [
+    {
+     "id": "movables",
+     "label": {
+      "en": "anything movable; land may be",
+      "tr": "taşınır her şey; arazi satılabilir",
+      "ar": "كل ما ينقل ويحول دون العقار"
+     }
+    },
+    {
+     "id": "food",
+     "label": {
+      "en": "only food bought in an exchange",
+      "tr": "yalnız bedel karşılığı alınan yiyecek",
+      "ar": "طعام المعاوضة فقط"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "nothing at all",
+      "tr": "hiçbir şey",
+      "ar": "لا شيء مطلقًا"
+     }
+    },
+    {
+     "id": "measured",
+     "label": {
+      "en": "what is sold by measure, weight, count or length",
+      "tr": "ölçü, tartı, sayı ya da uzunlukla satılan",
+      "ar": "ما بيع بكيل أو وزن أو عد أو ذرع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "movables",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 86,
+       "quote": "ومن اشترى شيئا مما ينقل ويحول لم يجز له بيعه حتى يقبضه ويجوز بيع العقار قبل القبض عند أبي حنيفة وأبي يوسف وقال محمد: لا يجوز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What can be moved may not be sold until it is received; land may be, for Abū Ḥanīfa and Abū Yūsuf, against Muḥammad.",
+      "tr": "Taşınabilen şey teslim alınmadan satılamaz; arazi Ebû Hanîfe ve Ebû Yûsuf'a göre satılabilir, Muhammed'e göre satılamaz.",
+      "ar": "ما ينقل ويحول لا يجوز بيعه حتى يقبضه، ويجوز بيع العقار قبل القبض عندهما."
+     }
+    },
+    "maliki": {
+     "answer": "food",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 157,
+       "quote": "وجاز البيع قبل القبض إلا مطلق طعام المعاوضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling before receiving is allowed, except food of any kind obtained in an exchange.",
+      "tr": "Teslim almadan satmak caizdir; bedel karşılığı edinilen her tür yiyecek hariç.",
+      "ar": "جاز البيع قبل القبض إلا مطلق طعام المعاوضة."
+     }
+    },
+    "shafii": {
+     "answer": "all",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 103,
+       "quote": "ولا يصح بيع المبيع قبل قبضه والأصح أن بيعه للبائع كغيره وأن الإجارة والرهن والهبة كالبيع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling what was bought before receiving it is not valid — even to the seller, in the soundest view; leasing, pledging and giving are like selling.",
+      "tr": "Satın alınanı teslim almadan satmak geçerli değildir — en sahih görüşe göre satıcıya bile; kira, rehin ve hibe de satış gibidir.",
+      "ar": "لا يصح بيع المبيع قبل قبضه."
+     }
+    },
+    "hanbali": {
+     "answer": "measured",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 241,
+       "quote": "(ومن اشترى شيئا بكيل أو وزن أو عد أو ذرع ملكه) بالعقد. (ولزم) البيع (بالعقد) إن لم يكن فيه خيار كباقي المبيعات (ولو كان) المبيع (قفيزا من صبرة أو) كان (رطلا من زبرة) حديد ونحوه (ولم يصح) من المشتري (تصرفه فيه) أي فيما اشتراه بكيل أو وزن أو عد أو ذرع (قبل قبضه ولو) تصرف فيه مشتر (من بائعه) له (ببيع) متعلق بتصرفه أي لم يصح بيعه لنهيه - عليه السلام - عن بيع الطعام قبل قبضه متفق عليه وكان الطعام يومئذ مستعملا غالبا فيما يكال ويوزن وقيس عليهما المعدود والمذروع لاحتياجهما لحق توفية. (ولا) يصح التصرف فيه أيضا ب (إجارة ولا هبة ولو بلا عوض ولا رهن ولو بعد قبض ثمنه ولا الحوالة عليه ولا) الحوالة (به ولا غير ذلك) من التصرفات (حتى يقبضه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is bought by measure, weight, count or length is owned by the contract, but may not be sold, leased, given or pledged until it is received.",
+      "tr": "Ölçü, tartı, sayı ya da uzunlukla alınan şey akitle mülk olur, ama teslim alınmadan satılamaz, kiraya verilemez, hibe ya da rehin edilemez.",
+      "ar": "من اشترى بكيل أو وزن أو عد أو ذرع لم يصح تصرفه فيه حتى يقبضه."
      }
     }
    }

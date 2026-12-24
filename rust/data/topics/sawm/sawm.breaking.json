@@ -16,13 +16,13 @@
  },
  "title": {
   "en": "What breaks the fast, and its expiation",
-  "tr": "Orucu bozanlar ve keffâreti",
-  "ar": "مفسدات الصوم وكفارته"
+  "tr": "Orucu ne bozar ve kefareti",
+  "ar": "المفطرات والكفارة"
  },
  "lead": {
-  "en": "The four agree that eating, drinking and intercourse by day break the fast, and that intercourse in a day of Ramadan brings the great expiation. They part over eating by forgetfulness, over cupping, over whether deliberate eating brings the expiation too, and over whether its three forms come in order.",
-  "tr": "Dördü gündüz yemenin, içmenin ve cinsel ilişkinin orucu bozduğunda ve Ramazan gündüzündeki ilişkinin büyük keffâreti gerektirdiğinde birleşir. Unutarak yemede, hacamatta, kasten yemenin de keffâret gerektirip gerektirmediğinde ve keffâretin üç şeklinin sırayla mı olduğunda ayrılırlar.",
-  "ar": "اتفق الأربعة على أن الأكل والشرب والجماع نهارًا تفسد الصوم، وأن الجماع في نهار رمضان يوجب الكفارة الكبرى؛ واختلفوا في الأكل نسيانًا، وفي الحجامة، وفي وجوب الكفارة بالأكل عمدًا، وفي ترتيب خصالها."
+  "en": "The four agree that eating, drinking and intercourse by day break the fast, and that intercourse in a day of Ramadan brings the great expiation. They part over eating by forgetfulness, over cupping and kohl, over whether deliberate eating brings the expiation too, and over whether its three forms come in order.",
+  "tr": "Dördü de gündüz yemenin, içmenin ve cinsel birleşmenin orucu bozduğunda ve Ramazan gününde birleşmenin büyük kefaret gerektirdiğinde birleşir. Unutarak yemede, hacamat ve sürmede, kasten yemenin de kefaret gerektirip gerektirmediğinde ve üç şeklinin sıralı olup olmadığında ayrılırlar.",
+  "ar": "اتفقوا على أن الأكل والشرب والجماع نهارًا تفطر، وأن الجماع في نهار رمضان يوجب الكفارة الكبرى، واختلفوا في أكل الناسي، وفي الحجامة والكحل، وفي الكفارة بالأكل عمدًا، وفي ترتيبها."
  },
  "questions": [
   {
@@ -454,6 +454,111 @@
       "en": "And one who cannot do any of them is free of it, as in the hadith of the Bedouin.",
       "tr": "Hiçbirine gücü yetmeyenden düşer, bedevînin hadisinde olduğu gibi.",
       "ar": "ومن عجز عن الجميع سقطت عنه كما في حديث الأعرابي."
+     }
+    }
+   }
+  },
+  {
+   "id": "kohl",
+   "text": {
+    "en": "Does kohl in the eyes break the fast?",
+    "tr": "Gözlere sürme çekmek orucu bozar mı?",
+    "ar": "هل يفطر الكحل؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if it reaches the throat",
+      "tr": "evet, boğaza ulaşırsa",
+      "ar": "نعم إن وصل إلى الحلق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:187"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 62,
+       "quote": "وإن نام فاحتلم أو نظر إلى امرأة فأنزل أو ادهن أو احتجم أو اكتحل أو اكتحل أو قبل لم يفطره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A wet dream, emission from looking, oiling, cupping, kohl or a kiss do not break it.",
+      "tr": "İhtilam, bakmakla gelen meni, yağlanma, hacamat, sürme ya da öpmek bozmaz.",
+      "ar": "إن ادهن أو احتجم أو اكتحل أو قبل لم يفطره."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وإيصال متحلل أو غيره على المختار: لمعدة بحقنة بمائع أو حلق وإن من أنف وأذن وعين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By making anything reach the stomach, or the throat — even through the nose, ear or eye.",
+      "tr": "Mideye ya da boğaza herhangi bir şeyi ulaştırmakla — burun, kulak ya da gözden bile.",
+      "ar": "بإيصال متحلل أو غيره لحلق وإن من أنف وأذن وعين."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 75,
+       "quote": "وشرط الواصل كونه من منفذ مفتوح فلا يضر وصول الدهن بتشرب المسام ولا الاكتحال وإن وجد طعمه بحلقه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What enters must come through an open passage: oil soaking through the pores does no harm, nor kohl, even if its taste is found in the throat.",
+      "tr": "Giren şeyin açık bir menfezden gelmesi şarttır: gözeneklerden emilen yağ zarar vermez, sürme de — tadı boğazda duyulsa bile.",
+      "ar": "لا يضر الاكتحال وإن وجد طعمه بحلقه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 318,
+       "quote": "(أو اكتحل بكحل أو صبر أو قطور أو ذرور أو إثمد ولو غير مطيب يتحقق معه وصوله إلى حلقه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Or kohl, aloes, drops, powder or antimony, even unscented, when it is certain to reach his throat.",
+      "tr": "Ya da sürme, sabır otu, damla, toz ya da ismid — kokusuz bile — boğazına ulaştığı kesinse.",
+      "ar": "أو اكتحل بما يتحقق معه وصوله إلى حلقه."
      }
     }
    }

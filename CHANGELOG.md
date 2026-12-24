@@ -2,6 +2,19 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.11] — 2026-12-24
+
+- **Eight more topics, 33 more questions**, every position quoted from the school's own text with volume and page, the notes saying only what the passage says:
+  - **New topics**: vows (vowing all one's wealth), ẓihār (intimacy by night during the two months' fast), freeing slaves (which relative is freed by ownership), usurpation (land lost in the usurper's hands), coming of age (the age when no sign has appeared), hire (a wage for teaching the Qurʾān), the fifty oaths of qasāma (do they bring retaliation), and voluntary prayer (the tarāwīḥ).
+  - **Prayer**: making up a missed prayer at the forbidden times, the least that makes the Friday sermon, praying two rakʿas while the imam preaches, when the witr's qunūt is said, shortening on a journey made for a sin.
+  - **Purity**: intimacy after menstruation stops but before the bath, how much impurity is pardoned, tayammum before the prayer's time, wiping the turban.
+  - **Zakat**: when the alms of the Fiṭr fall due. **Fasting**: the intention of a voluntary fast, kohl. **Hajj**: how much of the head the shaving takes. **Sacrifice**: seven sharing a camel or a cow.
+  - **Sales**: how long a stipulated option lasts, reselling before possession. **Food**: the hyena. **Marriage**: annulling for madness, leprosy or vitiligo. **Divorce**: a boy's divorce.
+  - **Crimes**: killing with a heavy blunt object, blood-money in silver. **Fixed punishments**: drinks other than grape wine, the apostate's estate. **Judgement**: a woman as judge, a slave's testimony.
+- The titles and leads of twenty-five topics now name every difference they hold, in English, Turkish and Arabic.
+- Seven more verses as evidence. 79 topics in seventeen sections, 201 questions, 804 positions — 803 checked against the text.
+- **fiqhboard.com**: a new start page — the comparison in numbers read live from the data, a passage from each school's book side by side, the drawings, the downloads for every platform, a light and a dark theme, and the site in nineteen languages.
+
 ## [0.0.10] — 2026-12-24
 
 - **Drawings at the head of a topic**: faceless pictograms in the app's lapis and gold, with a caption in English, Turkish and Arabic — the four washings of wuḍūʾ, the postures of the prayer, tayammum, the five times on the sun's path with the one-shadow and two-shadow question, the funeral prayer, the thresholds of zakat, and the days of the Hajj. They live in an optional `figures.json` beside catalog.json, so the data download carries them and older versions simply leave it unread; the validator refuses any SVG with scripts, event handlers or outside links. `Data.figures_for(topic)` in Python, `Data::figures_for` in the Rust crate.

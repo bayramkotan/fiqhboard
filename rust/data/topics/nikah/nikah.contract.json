@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who contracts a marriage: the guardian, the witnesses, and the bride's consent",
-  "tr": "Nikâhı kim kıyar: velî, şahitler ve gelinin rızası",
-  "ar": "من يعقد النكاح: الولي والشهود ورضا المرأة"
+  "en": "Who contracts a marriage, the bride's consent, and annulling for defects",
+  "tr": "Nikâhı kim kıyar, gelinin rızası ve kusur sebebiyle fesih",
+  "ar": "عقد النكاح: الولي والشهود ورضا البكر، والفسخ بالعيوب"
  },
  "lead": {
-  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation rather than at the contract; and only the Hanafis forbid a father to marry off his adult virgin daughter against her will.",
-  "tr": "Dördü nikâhın icap ve kabulle kurulduğunda ve dul kadının rızası olmadan evlendirilemeyeceğinde birleşir. Ergin kadının kendi nikâhını kıymasına yalnız Ebû Hanîfe izin verir; şahitliği akitte değil zifaftan önce yeterli sayan yalnız Mâlik'tir; babanın ergin bakire kızını rızası olmadan evlendirmesini yalnız Hanefîler yasaklar.",
-  "ar": "اتفق الأربعة على أن النكاح ينعقد بالإيجاب والقبول وأن الثيب لا تزوج إلا برضاها؛ وانفرد أبو حنيفة بتصحيح نكاح البالغة نفسها، ومالك بالاكتفاء بالإشهاد قبل الدخول، والحنفية بمنع الأب من إجبار البكر البالغة."
+  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation rather than at the contract; only the Hanafis forbid a father to marry off his adult virgin daughter against her will; and the Hanafis alone give neither spouse the right to annul for madness, leprosy or vitiligo.",
+  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Ergin kadının kendi nikâhını kıymasına yalnız Ebû Hanîfe izin verir; şahitliği akit yerine zifaftan önceye yalnız Mâlik bırakır; babanın ergin bakire kızını zorla evlendirmesini yalnız Hanefîler yasaklar; delilik, cüzzam ya da alaca sebebiyle eşlere fesih hakkını yalnız Hanefîler vermez.",
+  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول، وأن الثيب لا تزوج إلا برضاها؛ وانفرد أبو حنيفة بتجويز عقد البالغة نكاحها، ومالك بالإشهاد قبل الدخول، والحنفية بمنع إجبار البكر البالغة، وبعدم الفسخ بالجنون والجذام والبرص."
  },
  "questions": [
   {
@@ -331,6 +331,108 @@
       "en": "Asking the adult one is recommended; no other guardian may marry off an adult woman without her consent.",
       "tr": "Ergin olana danışmak müstehaptır; başka hiçbir velî ergin kadını rızası olmadan evlendiremez.",
       "ar": "ويستحب استئذان البالغة، وليس لسائر الأولياء تزويج كبيرة إلا بإذنها."
+     }
+    }
+   }
+  },
+  {
+   "id": "defects",
+   "text": {
+    "en": "May a spouse annul the marriage for a defect in the other, such as madness, leprosy or vitiligo?",
+    "tr": "Eşlerden biri diğerindeki delilik, cüzzam ya da alaca gibi bir kusur yüzünden nikâhı feshedebilir mi?",
+    "ar": "هل يفسخ النكاح بالعيوب كالجنون والجذام والبرص؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, except the wife for impotence or castration",
+      "tr": "hayır; yalnız kadın, iktidarsızlık ya da hadımlık için",
+      "ar": "لا، إلا المرأة بالعنة والجب"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, either spouse",
+      "tr": "evet, iki eş de",
+      "ar": "نعم لكل من الزوجين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 150,
+       "quote": "وإن كان بالزوجة عيب فلا خيار لزوجها وإذا كان بالزوج جنون أو جذام أو برص فلا خيار للمرأة عند أبي حنيفة وأبي يوسف وقال محمد: لها الخيار فإن كان عنينا أجله الحاكم حولا فإن وصل إليها وإلا فرق بينهما إن طلبت المرأة ذلك والفرقة تطليقه بائنة ولها كمال المهر إن كان قد خلا بها وإن كان مجنونا فرق القاضي بينهما في الحال ولم يؤجله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A defect in the wife gives the husband no option; madness, leprosy or vitiligo in the husband give the wife none, for Abū Ḥanīfa and Abū Yūsuf — Muḥammad gives her one. An impotent husband is given a year by the judge, then separated if she asks.",
+      "tr": "Kadındaki kusur kocaya muhayyerlik vermez; kocadaki delilik, cüzzam ya da alaca, Ebû Hanîfe ve Ebû Yûsuf'a göre kadına vermez — Muhammed verir. İktidarsız kocaya hâkim bir yıl mühlet verir, sonra kadın isterse ayırır.",
+      "ar": "إن كان بالزوجة عيب فلا خيار لزوجها، وبالزوج جنون أو جذام أو برص فلا خيار لها عندهما."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 102,
+       "quote": "ببرص وعذيطة وجذام لا جذام لأب وبخصائه وجبه وعنته واعتراضه وبقرنها ورتقها وبخرها وعفلها وإفضائها قبل العقد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The option to annul, unless he knew or accepted: for vitiligo, incontinence at intercourse, leprosy — not a father's leprosy — castration, impotence, and the wife's physical defects, when present before the contract.",
+      "tr": "Bilmediyse ya da razı olmadıysa fesih muhayyerliği: alaca, cinsel birleşmede tutamama, cüzzam — babanın cüzzamı değil — hadımlık, iktidarsızlık ve kadının bedensel kusurları için, akitten önce varsa.",
+      "ar": "الخيار ببرص وعذيطة وجذام وبخصائه وجبه وعنته وبقرنها ورتقها."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 215,
+       "quote": "وجد أحد زوجين بالآخر جنونا أو جذاما أو برصا أو وجدها رتقاء أو قرناء أو وجدته عنينا أو مجبوبا ثبت الخيار في فسخ النكاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If either spouse finds madness, leprosy or vitiligo in the other, or he finds her closed, or she finds him impotent or castrated, there is an option to annul.",
+      "tr": "Eşlerden biri diğerinde delilik, cüzzam ya da alaca bulursa, ya da erkek kadını kapalı, kadın erkeği iktidarsız ya da hadım bulursa, fesih muhayyerliği vardır.",
+      "ar": "وجد أحد الزوجين بالآخر جنونًا أو جذامًا أو برصًا ثبت الخيار."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 96,
+       "quote": "متى وجد أحد الزوجين الآخر مملوكا أو مجنونا أو أبرص أو مجذوما أو وجد الرجل المرأة رتقاء أو وجدته مجبوبا فله فسخ النكاح إن لم يكن علم ذلك قبل العقد ولا يجوز الفسخ إلا بحكم حاكم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If either finds the other a slave, mad, with vitiligo or leprosy — or he finds her closed, or she finds him castrated — he may annul, if he did not know before the contract; only by a judge's ruling.",
+      "tr": "Biri diğerini köle, deli, alacalı ya da cüzzamlı bulursa — ya da erkek kadını kapalı, kadın erkeği hadım bulursa — akitten önce bilmiyorsa feshedebilir; yalnız hâkim hükmüyle.",
+      "ar": "متى وجد أحد الزوجين الآخر مجنونًا أو أبرص أو مجذومًا فله الفسخ."
      }
     }
    }

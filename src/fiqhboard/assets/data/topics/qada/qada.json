@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Judging with one witness and the claimant's oath",
-  "tr": "Bir şahit ve davacının yeminiyle hüküm",
-  "ar": "القضاء بالشاهد واليمين"
+  "en": "Judgement: one witness and an oath, the absent defendant, the judge, and the witness",
+  "tr": "Kazâ: bir şahit ve yemin, gâib davalı, hâkim ve şahit",
+  "ar": "القضاء: الشاهد واليمين، والقضاء على الغائب، والقاضي، والشاهد"
  },
  "lead": {
-  "en": "All four judge property claims by two men, or a man and two women. They differ on whether one witness with the claimant's oath is enough.",
-  "tr": "Dördü de mal davalarında iki erkek ya da bir erkek ve iki kadın şahitle hüküm verir. Bir şahit ve davacının yemininin yeterli olup olmadığında ayrılırlar.",
-  "ar": "يقضي الأربعة في الأموال برجلين أو رجل وامرأتين، ويختلفون في القضاء بشاهد ويمين."
+  "en": "All four judge property claims by two men, or a man and two women. They differ on whether one witness with the claimant's oath is enough, on ruling against an absent defendant, on whether a woman may judge, and on a slave's testimony.",
+  "tr": "Dördü de mal davalarında iki erkek ya da bir erkek ve iki kadın şahitle hüküm verir. Bir şahit ve davacının yemininin yeterli olup olmadığında, gâib davalı aleyhine hükümde, kadının hâkim olup olamayacağında ve kölenin şahitliğinde ayrılırlar.",
+  "ar": "يقضي الأربعة في الأموال برجلين أو رجل وامرأتين، ويختلفون في القضاء بشاهد ويمين، وعلى الغائب، وفي قضاء المرأة، وفي شهادة العبد."
  },
  "questions": [
   {
@@ -228,6 +228,213 @@
       "en": "Allowed when the claimant has evidence; another town's judge must accept the written ruling.",
       "tr": "Davacının delili varsa caizdir; diğer şehrin hâkimi yazılı hükmü kabul etmek zorundadır.",
       "ar": "يجوز الحكم على الغائب إذا كانت للمدعي بينة."
+     }
+    }
+   }
+  },
+  {
+   "id": "woman_judge",
+   "text": {
+    "en": "May a woman be appointed judge?",
+    "tr": "Kadın hâkim olarak atanabilir mi?",
+    "ar": "هل يجوز أن تكون المرأة قاضية؟"
+   },
+   "answers": [
+    {
+     "id": "except_hudud",
+     "label": {
+      "en": "yes, except in fixed punishments and retaliation",
+      "tr": "evet, had ve kısas dışında",
+      "ar": "نعم إلا في الحدود والقصاص"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a judge must be a man",
+      "tr": "hayır; hâkim erkek olmalıdır",
+      "ar": "لا، يشترط الذكورة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "except_hudud",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 226,
+       "quote": "ويجوز قضاء المرأة في كل شيء إلا في الحدود والقصاص"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman may judge in everything except fixed punishments and retaliation.",
+      "tr": "Kadın had ve kısas dışında her şeyde hüküm verebilir.",
+      "ar": "يجوز قضاء المرأة في كل شيء إلا في الحدود والقصاص."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 218,
+       "quote": "أهل القضاء: عدل ذكر فطن مجتهد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fit to judge: an upright, male, perceptive man, a mujtahid if one can be found.",
+      "tr": "Hâkimliğe ehil olan: âdil, erkek, zeki, bulunursa müctehid.",
+      "ar": "أهل القضاء عدل ذكر فطن مجتهد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 336,
+       "quote": "وشرط القاضي مسلم مكلف حر ذكر عدل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A judge must be a Muslim, adult, free, male and upright.",
+      "tr": "Hâkim Müslüman, mükellef, hür, erkek ve âdil olmalıdır.",
+      "ar": "شرط القاضي مسلم مكلف حر ذكر عدل."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 294,
+       "quote": "[فصل ويشترط في القاضي عشر صفات] : أن يكون بالغا عاقلا) لأن غيرهما لا ينفذ قوله في نفسه، فلئلا ينعقد في غيره أولى وهما يستحقان الحجر عليهما والقاضي يستحقه على غيره وبين الحالتين منافاة (ذكرا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the ten qualities of a judge: male.",
+      "tr": "Hâkimin on vasfı arasında: erkek olmak.",
+      "ar": "يشترط في القاضي عشر صفات منها أن يكون ذكرًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "slave_witness",
+   "text": {
+    "en": "Is the testimony of a slave accepted?",
+    "tr": "Kölenin şahitliği kabul edilir mi?",
+    "ar": "هل تقبل شهادة العبد؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a witness must be free",
+      "tr": "hayır; şahit hür olmalıdır",
+      "ar": "لا، يشترط الحرية"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, except in fixed punishments and retaliation",
+      "tr": "evet, had ve kısas dışında",
+      "ar": "نعم إلا في الحدود والقصاص"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:282"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 220,
+       "quote": "ولا تقبل شهادة الأعمى ولا المملوك ولا المحدود في قذف وإن تاب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Not accepted: the testimony of the blind, the slave, or one flogged for false accusation even if he repents.",
+      "tr": "Kabul edilmez: körün, kölenin ve tövbe etse bile kazf haddi vurulanın şahitliği.",
+      "ar": "لا تقبل شهادة الأعمى ولا المملوك."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 222,
+       "quote": "باب في أحكام الشهادة العدل: حر مسلم عاقل بالغ بلا فسق وحجر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The upright witness is free, Muslim, sane and adult, without sin or interdiction.",
+      "tr": "Âdil şahit hür, Müslüman, akıllı ve ergen olandır; fısk ve hacr olmaksızın.",
+      "ar": "العدل حر مسلم عاقل بالغ."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 345,
+       "quote": "كتاب الشهادات شرط الشاهد مسلم حر مكلف عدل ذو مروءوة غير متهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A witness must be Muslim, free, of full capacity, upright, of good character and not suspect.",
+      "tr": "Şahit Müslüman, hür, mükellef, âdil, mürüvvet sahibi ve töhmetsiz olmalıdır.",
+      "ar": "شرط الشاهد مسلم حر مكلف عدل."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 151,
+       "quote": "وتقبل شهادة العبد في كل شيء إلا الحدود والقصاص"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The slave's testimony is accepted in everything except fixed punishments and retaliation.",
+      "tr": "Kölenin şahitliği had ve kısas dışında her şeyde kabul edilir.",
+      "ar": "تقبل شهادة العبد في كل شيء إلا الحدود والقصاص."
      }
     }
    }

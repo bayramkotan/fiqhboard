@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Menstruation and childbirth bleeding: their shortest and longest, and reciting the Qurʾān",
-  "tr": "Hayız ve nifas: en azı, en çoğu ve Kur'ân okumak",
-  "ar": "الحيض والنفاس: أقله وأكثره، وقراءة القرآن"
+  "en": "Menstruation and childbirth bleeding: their limits, reciting the Qurʾān, and intimacy before the bath",
+  "tr": "Hayız ve nifas: sınırları, Kur'an okuma ve yıkanmadan önce birliktelik",
+  "ar": "الحيض والنفاس: حدودهما، وقراءة القرآن، والوطء قبل الغسل"
  },
  "lead": {
-  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ; they differ too on whether she may recite the Qurʾān.",
-  "tr": "Bu sınırlar kadının namaz ve orucu ne zaman bırakıp ne zaman başlayacağını belirler. Her mezhep onları kadınların gördüğünden çıkarır ve sayılar farklıdır; Kur'ân okuyup okuyamayacağında da ayrılırlar.",
-  "ar": "بهذه الحدود تعرف المرأة متى تترك الصلاة والصوم ومتى تعود إليهما، وقد اختلفت المذاهب في مقاديرها، وفي قراءتها القرآن."
+  "en": "The limits decide when a woman stops and resumes prayer and fasting. Each school sets them from what women were found to see, and the numbers differ; they differ too on whether she may recite the Qurʾān, and on intimacy after the bleeding stops but before she bathes.",
+  "tr": "Sınırlar, kadının namazı ve orucu ne zaman bırakıp yeniden başlayacağını belirler. Her mezhep onları kadınlarda görülenden çıkarır ve sayılar farklıdır; Kur'an okuyabilmesinde ve kan kesildikten sonra yıkanmadan önce birliktelikte de ayrılırlar.",
+  "ar": "تحدد المذاهب أقل الحيض والنفاس وأكثرهما بالاستقراء فتختلف الأعداد، واختلفوا في قراءة الحائض القرآن، وفي الوطء بعد الانقطاع وقبل الغسل."
  },
  "questions": [
   {
@@ -548,6 +548,110 @@
       "en": "One of the ten things menstruation bars.",
       "tr": "Hayzın engel olduğu on şeyden biridir.",
       "ar": "من العشرة التي يمنعها الحيض."
+     }
+    }
+   }
+  },
+  {
+   "id": "before_ghusl",
+   "text": {
+    "en": "Once the bleeding stops, may her husband be intimate with her before she bathes?",
+    "tr": "Kan kesilince, kocası o yıkanmadan onunla birlikte olabilir mi?",
+    "ar": "هل يجوز وطء الحائض إذا انقطع دمها قبل أن تغتسل؟"
+   },
+   "answers": [
+    {
+     "id": "if_ten",
+     "label": {
+      "en": "yes if it stopped at ten days; before that, once she bathes or a prayer time passes",
+      "tr": "on günde kesildiyse evet; daha önce kesildiyse yıkanınca ya da bir namaz vakti geçince",
+      "ar": "إن انقطع لعشرة جاز، ولأقل حتى تغتسل أو يمضي وقت صلاة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, not until she bathes",
+      "tr": "hayır, yıkanana kadar olmaz",
+      "ar": "لا حتى تغتسل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:222"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "if_ten",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 19,
+       "quote": "وإذا انقطع دم الحيض لأقل من عشرة أيام لم يجز وطؤها حتى تغتسل أو يمضي عليها وقت صلاة كامل فإن انقطع دمها لعشرة أيام جاز وط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it stops before ten days, not until she bathes or a whole prayer time passes; if it stops at ten, intimacy is allowed.",
+      "tr": "On günden önce kesilirse, yıkanana ya da tam bir namaz vakti geçene kadar olmaz; onda kesilirse caizdir.",
+      "ar": "إذا انقطع لأقل من عشرة لم يجز حتى تغتسل أو يمضي وقت صلاة، ولعشرة جاز."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 26,
+       "quote": "ومنع صحة صلاة وصوم ووجوبهما وطلاقا وبدء عدة ووطء فرج أو تحت إزار ولو بعد نقاء وتيمم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It bars intimacy in the private part or beneath the waist-wrapper, even after the bleeding has stopped and she has done tayammum.",
+      "tr": "Kan kesildikten ve teyemmüm ettikten sonra bile fercde ve izar altında birlikteliği engeller.",
+      "ar": "منع وطء فرج أو تحت إزار ولو بعد نقاء وتيمم."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 19,
+       "quote": "فإذا انقطع لم يحل قبل الغسل غير الصوم والطلاق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When it stops, nothing becomes lawful before the bath except fasting and divorce.",
+      "tr": "Kesilince yıkanmadan önce oruç ve talâk dışında hiçbir şey helâl olmaz.",
+      "ar": "إذا انقطع لم يحل قبل الغسل غير الصوم والطلاق."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "فإذا انقطع الدم أبيح فعل الصوم والطلاق ولم يبح سائرها حتى تغتسل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the blood stops, fasting and divorce become allowed; the rest not until she bathes.",
+      "tr": "Kan kesilince oruç ve talâk mubah olur; geri kalanı yıkanana kadar olmaz.",
+      "ar": "إذا انقطع الدم أبيح الصوم والطلاق ولم يبح سائرها حتى تغتسل."
      }
     }
    }

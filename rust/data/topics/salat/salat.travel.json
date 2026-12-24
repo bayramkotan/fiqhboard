@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The traveller's prayer: distance, shortening and joining",
-  "tr": "Yolcunun namazı: mesafe, kısaltma ve birleştirme",
-  "ar": "صلاة المسافر: المسافة والقصر والجمع"
+  "en": "The traveller's prayer: distance, shortening, joining, and a sinful journey",
+  "tr": "Yolcu namazı: mesafe, kısaltma, birleştirme ve günah yolculuğu",
+  "ar": "صلاة المسافر: المسافة، والقصر، والجمع، وسفر المعصية"
  },
  "lead": {
-  "en": "All four let the traveller shorten the four-unit prayers. They differ on the distance, on whether shortening is a duty or a choice, and on joining two prayers in one time.",
-  "tr": "Dördü de yolcunun dört rekâtlı namazları kısaltmasına izin verir. Mesafede, kısaltmanın borç mu tercih mi olduğunda ve iki namazı bir vakitte birleştirmede ayrılırlar.",
-  "ar": "يقصر المسافر الرباعية عند الأربعة، ويختلفون في المسافة، وفي القصر أعزيمة هو أم رخصة، وفي الجمع بين الصلاتين."
+  "en": "All four let the traveller shorten the four-unit prayers. They differ on the distance, on whether shortening is a duty or a choice, on joining two prayers in one time, and on whether a journey made for a sin carries the allowance.",
+  "tr": "Dördü de yolcunun dört rekâtlı namazları kısaltmasına izin verir. Mesafede, kısaltmanın vacip mi tercih mi olduğunda, iki namazı bir vakitte birleştirmede ve günah için yapılan yolculuğun ruhsat getirip getirmediğinde ayrılırlar.",
+  "ar": "يقصر المسافر الرباعية عند الأربعة، ويختلفون في المسافة، وفي كون القصر عزيمة أو رخصة، وفي الجمع، وفي ترخص العاصي بسفره."
  },
  "questions": [
   {
@@ -338,6 +338,110 @@
       "en": "For a traveller entitled to shorten; and for rain between sunset and night.",
       "tr": "Kısaltma hakkı olan yolcuya; yağmurda da akşamla yatsı arasında.",
       "ar": "يجوز للمسافر الذي له القصر، وفي المطر بين العشائين."
+     }
+    }
+   }
+  },
+  {
+   "id": "sinful_journey",
+   "text": {
+    "en": "May one travelling for a sinful purpose shorten the prayer?",
+    "tr": "Günah için yolculuk eden namazı kısaltabilir mi?",
+    "ar": "هل يقصر العاصي بسفره؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; the sinner and the obedient are alike in the allowance",
+      "tr": "evet; ruhsatta günahkâr ile itaatkâr eşittir",
+      "ar": "نعم، العاصي والمطيع في الرخصة سواء"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:101"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 38,
+       "quote": "والعاصي والمطيع في السفر في الرخصة سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In travel, the one disobeying and the one obeying are alike in the allowance.",
+      "tr": "Yolculukta isyan eden ile itaat eden ruhsatta eşittir.",
+      "ar": "العاصي والمطيع في السفر في الرخصة سواء."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 43,
+       "quote": "سن لمسافر غير عاص به ولاه أربعة برد ولو ببحر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shortening is a sunna for a traveller whose journey is not itself a sin, going four postal stages or more, even by sea.",
+      "tr": "Kısaltma, yolculuğu günah olmayan ve dört berid ya da daha fazla giden yolcu için sünnettir, denizde bile.",
+      "ar": "سن لمسافر غير عاص به أربعة برد."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 45,
+       "quote": "ولا يترخص العاصي بسفره كآبق وناشزة فلو أنشأ مباحا ثم جعله معصية فلا ترخص في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One whose journey is a sin — a runaway slave, a wife leaving against her husband's right — takes no allowance; nor, in the soundest view, one who began lawfully and then turned it to sin.",
+      "tr": "Yolculuğu günah olan — kaçak köle, kocasının hakkına karşı çıkan kadın — ruhsattan yararlanamaz; en sahih görüşe göre meşru başlayıp sonra günaha çeviren de.",
+      "ar": "لا يترخص العاصي بسفره."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 30,
+       "quote": "وإذا كانت مسافة سفره ستة عشر فرسخا وهي مسيرة يومين قاصدين وكان مباحا فله قصر الرباعية خاصة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If his journey is sixteen parasangs — two days' moderate travel — and lawful, he may shorten the four-rakʿa prayers only.",
+      "tr": "Yolculuğu on altı fersah — iki günlük orta yol — ve mubahsa, yalnız dört rekâtlı namazları kısaltabilir.",
+      "ar": "إذا كانت مسافة سفره ستة عشر فرسخًا وكان مباحًا فله القصر."
      }
     }
    }

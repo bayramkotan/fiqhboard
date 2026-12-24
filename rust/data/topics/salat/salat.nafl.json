@@ -1,0 +1,132 @@
+{
+ "id": "salat.nafl",
+ "path": {
+  "en": [
+   "Prayer",
+   "Voluntary prayers"
+  ],
+  "tr": [
+   "Namaz",
+   "Nafile namazlar"
+  ],
+  "ar": [
+   "الصلاة",
+   "صلاة التطوع"
+  ]
+ },
+ "title": {
+  "en": "Voluntary prayer: the night prayers of Ramadan (tarāwīḥ)",
+  "tr": "Nafile: Ramazan gecelerinin namazı (teravih)",
+  "ar": "التطوع: قيام رمضان (التراويح)"
+ },
+ "lead": {
+  "en": "All four make the tarāwīḥ a sunna prayed in congregation after the night prayer in Ramadan. They differ in the number of rakʿas they record.",
+  "tr": "Dördü de teravihi Ramazan'da yatsıdan sonra cemaatle kılınan bir sünnet sayar. Kaydettikleri rekât sayısında ayrılırlar.",
+  "ar": "التراويح سنة تصلى جماعة بعد العشاء في رمضان عند الأربعة، واختلفوا في عدد ركعاتها."
+ },
+ "questions": [
+  {
+   "id": "tarawih",
+   "text": {
+    "en": "How many rakʿas are the tarāwīḥ?",
+    "tr": "Teravih kaç rekâttır?",
+    "ar": "كم ركعة التراويح؟"
+   },
+   "answers": [
+    {
+     "id": "twenty",
+     "label": {
+      "en": "twenty",
+      "tr": "yirmi",
+      "ar": "عشرون"
+     }
+    },
+    {
+     "id": "thirty_six",
+     "label": {
+      "en": "twenty-three, later made thirty-six",
+      "tr": "yirmi üç, sonra otuz altıya çıkarıldı",
+      "ar": "ثلاث وعشرون ثم جعلت ستًّا وثلاثين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "twenty",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 45,
+       "quote": "يستحب أن يجتمع الناس في شهر رمضان بعد العشاء فيصلي بهم إمامهم خمس ترويحات في كل ترويحه تسليمتان ويجلس بن كل ترويحتين مقدار ترويحة ثم يوتر بهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Five tarwīḥas, each of two salāms, with a pause between every two, then the witr — twenty rakʿas.",
+      "tr": "Beş terviha, her biri iki selâmla, her ikisi arasında bir dinlenme, sonra vitir — yirmi rekât.",
+      "ar": "يصلي بهم خمس ترويحات في كل ترويحة تسليمتان ثم يوتر بهم."
+     }
+    },
+    "maliki": {
+     "answer": "thirty_six",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 39,
+       "quote": "والختم فيها وسورة تجزىء ثلاث وعشرون ثم جعلت ستا وثلاثين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Twenty-three, later made thirty-six.",
+      "tr": "Yirmi üç, sonra otuz altıya çıkarıldı.",
+      "ar": "ثلاث وعشرون ثم جعلت ستًّا وثلاثين."
+     }
+    },
+    "shafii": {
+     "answer": "twenty",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 240,
+       "quote": "وهي عندنا لغير أهل المدينة عشرون ركعة كما أطبقوا عليها في زمن عمر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For all but the people of Medina, twenty rakʿas, as they agreed on in the time of ʿUmar.",
+      "tr": "Medine halkı dışındakiler için yirmi rekât; Hz. Ömer zamanında üzerinde birleştikleri gibi.",
+      "ar": "هي عندنا لغير أهل المدينة عشرون ركعة."
+     }
+    },
+    "hanbali": {
+     "answer": "twenty",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 27,
+       "quote": "أحدها: التراويح وهي عشرون ركعة بعد العشاء في رمضان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Twenty rakʿas after the night prayer in Ramadan.",
+      "tr": "Ramazan'da yatsıdan sonra yirmi rekât.",
+      "ar": "التراويح عشرون ركعة بعد العشاء في رمضان."
+     }
+    }
+   }
+  }
+ ]
+}

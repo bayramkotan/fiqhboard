@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The woman who leaves Islam",
-  "tr": "İslâm'dan dönen kadın",
-  "ar": "المرتدة"
+  "en": "Apostasy: the woman, and the estate",
+  "tr": "İrtidat: kadın ve mirası",
+  "ar": "الردة: المرتدة، ومال المرتد"
  },
  "lead": {
-  "en": "All four ask the apostate to repent before any punishment. They differ on whether a woman who leaves Islam is put to death like a man.",
-  "tr": "Dördü de mürtedi cezadan önce tövbeye çağırır. İslâm'dan dönen kadının erkek gibi öldürülüp öldürülmeyeceğinde ayrılırlar.",
-  "ar": "يستتاب المرتد عند الأربعة، ويختلفون في قتل المرأة المرتدة."
+  "en": "All four ask the apostate to repent before any punishment. They differ on whether a woman who leaves Islam is put to death like a man, and on what becomes of the wealth of one who dies an apostate.",
+  "tr": "Dördü de mürtedden cezadan önce tövbe ister. İslâm'dan dönen kadının erkek gibi öldürülüp öldürülmeyeceğinde ve mürted olarak ölenin malının ne olacağında ayrılırlar.",
+  "ar": "يستتيب الأربعة المرتد قبل العقوبة، ويختلفون في قتل المرتدة، وفي مال من مات مرتدًّا."
  },
  "questions": [
   {
@@ -125,6 +125,110 @@
       "en": "Whoever leaves Islam, man or woman, must be killed.",
       "tr": "İslâm'dan dönen, erkek olsun kadın olsun, öldürülür.",
       "ar": "من ارتد من الرجال والنساء وجب قتله."
+     }
+    }
+   }
+  },
+  {
+   "id": "estate",
+   "text": {
+    "en": "What becomes of the wealth of one who dies an apostate?",
+    "tr": "Mürted olarak ölen kişinin malı ne olur?",
+    "ar": "ما حكم مال من مات مرتدًّا؟"
+   },
+   "answers": [
+    {
+     "id": "split",
+     "label": {
+      "en": "what he earned as a Muslim goes to his Muslim heirs; what he earned after, to the treasury",
+      "tr": "Müslümanken kazandığı Müslüman mirasçılarına, sonra kazandığı hazineye",
+      "ar": "ما كسبه في الإسلام لورثته المسلمين وما كسبه في ردته فيء"
+     }
+    },
+    {
+     "id": "fay",
+     "label": {
+      "en": "all of it goes to the treasury",
+      "tr": "hepsi hazineye",
+      "ar": "كله فيء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "split",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 246,
+       "quote": "ومال المرتد لورثته من المسلمين وما اكتسبه في حال ردته فيء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The apostate's wealth goes to his Muslim heirs; what he earned while apostate is fayʾ for the treasury.",
+      "tr": "Mürtedin malı Müslüman mirasçılarınadır; irtidat hâlinde kazandığı fey'dir.",
+      "ar": "مال المرتد لورثته من المسلمين وما اكتسبه في حال ردته فيء."
+     }
+    },
+    "maliki": {
+     "answer": "fay",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 4,
+       "page": 414,
+       "quote": "ووقفت ) أم ولده ( كمدبره إن فر ) المرتد ( لدار الحرب ) حتى يسلم فتعود له أو يموت كافرا فتعتق من رأس المال وكذا مدبره وسائر ماله إلا أن ماله يكون بعد موته فيئا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "His wealth is held until he returns to Islam or dies an unbeliever; after his death it becomes fayʾ.",
+      "tr": "Malı, İslâm'a dönene ya da kâfir olarak ölene kadar bekletilir; ölümünden sonra fey' olur.",
+      "ar": "ماله يكون بعد موته فيئًا."
+     }
+    },
+    "shafii": {
+     "answer": "fay",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 6,
+       "page": 416,
+       "quote": "(ولا يورث) بحال بل ماله فيء لبيت المال سواء ما اكتسبه في الإسلام والردة ارتد في صحته أو مرضه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is never inherited from: his wealth is fayʾ for the treasury, whether earned in Islam or in apostasy.",
+      "tr": "Ondan hiçbir şekilde miras alınmaz: malı, İslâm'da ya da irtidatta kazanılmış olsun, hazineye fey'dir.",
+      "ar": "لا يورث بحال بل ماله فيء لبيت المال."
+     }
+    },
+    "hanbali": {
+     "answer": "fay",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 82,
+       "quote": "والمرتد لا يرث أحدا وإن مات فماله فيء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The apostate inherits from no one, and if he dies his wealth is fayʾ.",
+      "tr": "Mürted kimseden miras almaz; ölürse malı fey'dir.",
+      "ar": "المرتد لا يرث أحدًا وإن مات فماله فيء."
      }
     }
    }

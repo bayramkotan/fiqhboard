@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "How many lashes for drinking wine?",
-  "tr": "İçki içmenin haddi kaç celdedir?",
-  "ar": "كم حد شارب الخمر؟"
+  "en": "Drinking: how many lashes, and drinks other than wine",
+  "tr": "İçki: kaç celde ve şarap dışındaki içkiler",
+  "ar": "حد الشرب: عدد الجلدات، والأشربة غير الخمر"
  },
  "lead": {
-  "en": "All four punish the Muslim who drinks an intoxicant knowingly and by choice, and halve it for a slave. The books trace the number to the Companions: al-ʿUmda reports forty from the Prophet ﷺ, and the Kashshāf reports that ʿUmar ؓ made it eighty after consulting them.",
-  "tr": "Dördü de sarhoş edici içkiyi bilerek ve isteyerek içen Müslümanı cezalandırır ve köle için yarıya indirir. Kitaplar sayıyı sahâbeye dayandırır: el-Umde Peygamber'den ﷺ kırkı, Keşşâf ise Hz. Ömer'in sahâbeye danıştıktan sonra seksen yaptığını nakleder.",
-  "ar": "يحد الأربعة الشارب المختار العالم وينصفونه على العبد؛ ونقلت العمدة أن النبي ﷺ جلد أربعين، ونقل الكشاف أن عمر ؓ جعله ثمانين بعد مشورة الصحابة."
+  "en": "All four punish the Muslim who drinks an intoxicant knowingly and by choice, and halve it for a slave. The books trace the number to the Companions: al-ʿUmda reports forty from the Prophet ﷺ, and the Kashshāf reports that ʿUmar ؓ made it eighty after consulting them. They differ too on a little of an intoxicating drink other than grape wine.",
+  "tr": "Dördü de sarhoş edici bir şeyi bilerek ve isteyerek içen Müslümanı cezalandırır ve köleye yarısını uygular. Kitaplar sayıyı Sahâbe'ye dayandırır: el-Umde Peygamber'den ﷺ kırk rivayet eder, Keşşâf ise Hz. Ömer'in ؓ onlara danışarak seksene çıkardığını nakleder. Üzüm şarabı dışındaki sarhoş edici içkinin azında da ayrılırlar.",
+  "ar": "يحد الأربعة المسلم الشارب للمسكر عالمًا مختارًا، وينصفونه على العبد، ويروون العدد عن الصحابة: في العمدة أربعون عن النبي ﷺ، وفي الكشاف أن عمر ؓ جعله ثمانين بعد المشاورة؛ واختلفوا في قليل المسكر من غير الخمر."
  },
  "questions": [
   {
@@ -145,6 +145,110 @@
        }
       }
      ]
+    }
+   }
+  },
+  {
+   "id": "other_drinks",
+   "text": {
+    "en": "Is someone who drinks a little of an intoxicating drink other than grape wine, without getting drunk, given the fixed punishment?",
+    "tr": "Üzüm şarabı dışındaki sarhoş edici bir içkiden sarhoş olmadan biraz içene had vurulur mu?",
+    "ar": "هل يحد من شرب قليلًا من مسكر غير الخمر ولم يسكر؟"
+   },
+   "answers": [
+    {
+     "id": "if_drunk",
+     "label": {
+      "en": "only if he got drunk",
+      "tr": "yalnız sarhoş olduysa",
+      "ar": "إلا إن سكر"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, a little or much",
+      "tr": "evet, azı da çoğu da",
+      "ar": "نعم، قليله وكثيره"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:90"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "if_drunk",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 198,
+       "quote": "ومن سكر من النبيذ حد ولا حد على من وجد منه رائحة الخمر أو تقيأها ولا يحد السكران حتى يعلم أنه سكر من النبيذ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever gets drunk on nabīdh is punished; the drunkard is not punished until it is known he got drunk on it.",
+      "tr": "Nebizden sarhoş olana had vurulur; sarhoşa ondan sarhoş olduğu bilinmedikçe had vurulmaz.",
+      "ar": "من سكر من النبيذ حد."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 246,
+       "quote": "بشرب المسلم المكلف ما يسكر جنسه طوعا بلا عذر وضرورة وظنه غيرا وإن قل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a Muslim adult who drinks, willingly and without need, what intoxicates of its kind — even a little.",
+      "tr": "Ergen bir Müslümanın, isteyerek ve zaruret olmadan, cinsi sarhoş eden şeyi içmesiyle — az olsa bile.",
+      "ar": "بشرب المسلم المكلف ما يسكر جنسه طوعًا وإن قل."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 303,
+       "quote": "كتاب الأشربة كل شراب أسكر كثيرة حرم قليله وحد شاربه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Any drink of which much intoxicates: a little is forbidden and its drinker punished.",
+      "tr": "Çoğu sarhoş eden her içkinin azı haramdır ve içene had vurulur.",
+      "ar": "كل شراب أسكر كثيره حرم قليله وحد شاربه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 137,
+       "quote": "ومن شرب مسكرا قل أو كثر مختارا عالما أن كثيره يسكر جلد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever drinks an intoxicant, little or much, by choice, knowing that much of it intoxicates, is flogged.",
+      "tr": "Sarhoş edici bir şeyi, azını ya da çoğunu, isteyerek ve çoğunun sarhoş ettiğini bilerek içen celdelenir.",
+      "ar": "من شرب مسكرًا قل أو كثر مختارًا جلد."
+     }
     }
    }
   }

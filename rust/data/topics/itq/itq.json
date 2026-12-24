@@ -1,0 +1,141 @@
+{
+ "id": "itq",
+ "path": {
+  "en": [
+   "Freeing slaves",
+   "Freeing slaves"
+  ],
+  "tr": [
+   "Itk",
+   "Köle azadı"
+  ],
+  "ar": [
+   "العتق",
+   "العتق"
+  ]
+ },
+ "title": {
+  "en": "Freeing slaves: a relative freed by ownership",
+  "tr": "Köle azadı: mülk ile azat olan akraba",
+  "ar": "العتق: من يعتق بالملك من الأقارب"
+ },
+ "lead": {
+  "en": "The books count freeing a slave among the best of deeds, and all four make some relatives free the moment a person comes to own them. They differ on which relatives.",
+  "tr": "Kitaplar köle azadını en faziletli işlerden sayar; dördü de bazı akrabaları, kişi onlara sahip olduğu anda hür kabul eder. Hangi akrabalar olduğunda ayrılırlar.",
+  "ar": "يعدّ الأربعة العتق من أفضل القربات، ويعتق بعض الأقارب بمجرد الملك عندهم جميعًا، واختلفوا في من هم."
+ },
+ "questions": [
+  {
+   "id": "relatives",
+   "text": {
+    "en": "Which relatives become free when a person comes to own them?",
+    "tr": "Kişi hangi akrabalarına sahip olunca onlar hür olur?",
+    "ar": "من يعتق على المالك من أقاربه بمجرد الملك؟"
+   },
+   "answers": [
+    {
+     "id": "mahram",
+     "label": {
+      "en": "every relative one may not marry (dhū raḥim maḥram)",
+      "tr": "nikâhı ebediyen haram olan her akraba (zû rahim mahrem)",
+      "ar": "كل ذي رحم محرم"
+     }
+    },
+    {
+     "id": "near",
+     "label": {
+      "en": "parents, children, brothers and sisters",
+      "tr": "anne-baba, çocuklar, kardeşler",
+      "ar": "الأصول والفروع والإخوة"
+     }
+    },
+    {
+     "id": "line",
+     "label": {
+      "en": "ascendants and descendants only",
+      "tr": "yalnız usûl ve fürû",
+      "ar": "الأصل والفرع فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:90:13"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "mahram",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 175,
+       "quote": "وإذا ملك الرجل ذا رحم محرم منه عتق عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever comes to own a relative he may never marry, that relative is freed upon him.",
+      "tr": "Ebediyen evlenemeyeceği bir akrabaya sahip olan kimse için o akraba azat olur.",
+      "ar": "إذا ملك الرجل ذا رحم محرم منه عتق عليه."
+     }
+    },
+    "maliki": {
+     "answer": "near",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 247,
+       "quote": "وعتق بنفس الملك: الأبوان وإن علوا والولد إن سفل: كبنت وأخ وأخت مطلقا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Freed by ownership itself: the parents however high, the child however low, and brother and sister in every case.",
+      "tr": "Mülkün kendisiyle azat olanlar: ne kadar yukarı olursa olsun anne-baba, ne kadar aşağı olursa olsun çocuk, ve her durumda erkek ve kız kardeş.",
+      "ar": "عتق بنفس الملك الأبوان وإن علوا والولد وإن سفل والأخ والأخت مطلقًا."
+     }
+    },
+    "shafii": {
+     "answer": "line",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 359,
+       "quote": "فصل إذا ملك أهل تبرع أصله أو فرعه عتق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One able to give who comes to own his ascendant or descendant: that relative is freed.",
+      "tr": "Bağış ehliyeti olan kimse usûlüne ya da fürûuna sahip olunca o akraba azat olur.",
+      "ar": "إذا ملك أهل تبرع أصله أو فرعه عتق."
+     }
+    },
+    "hanbali": {
+     "answer": "mahram",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 85,
+       "quote": "وأما الفعل فمن ملك ذا رحم محرم عتق عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever comes to own a relative he may never marry, that relative is freed upon him.",
+      "tr": "Ebediyen evlenemeyeceği bir akrabaya sahip olan kimse için o akraba azat olur.",
+      "ar": "من ملك ذا رحم محرم عتق عليه."
+     }
+    }
+   }
+  }
+ ]
+}

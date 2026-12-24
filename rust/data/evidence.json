@@ -1496,5 +1496,103 @@
    "en": "And settlement is best.",
    "tr": "Barış daha hayırlıdır."
   }
+ },
+ {
+  "id": "quran:76:7",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Insān 76:7",
+   "tr": "Kur'ân, İnsân 76:7",
+   "ar": "الإنسان ٧٦: ٧"
+  },
+  "ar": "يُوفُونَ بِالنَّذْرِ وَيَخَافُونَ يَوْمًا كَانَ شَرُّهُ مُسْتَطِيرًا",
+  "text": {
+   "en": "They fulfil their vows and fear a day whose evil spreads far.",
+   "tr": "Adaklarını yerine getirirler ve kötülüğü her yeri saran bir günden korkarlar."
+  }
+ },
+ {
+  "id": "quran:58:4",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Mujādila 58:4",
+   "tr": "Kur'ân, Mücâdele 58:4",
+   "ar": "المجادلة ٥٨: ٤"
+  },
+  "ar": "فَمَنْ لَمْ يَجِدْ فَصِيَامُ شَهْرَيْنِ مُتَتَابِعَيْنِ مِنْ قَبْلِ أَنْ يَتَمَاسَّا",
+  "text": {
+   "en": "Whoever cannot find one must fast two consecutive months before they touch each other.",
+   "tr": "Bulamayan, birbirlerine dokunmadan önce iki ay art arda oruç tutar."
+  }
+ },
+ {
+  "id": "quran:90:13",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Balad 90:13",
+   "tr": "Kur'ân, Beled 90:13",
+   "ar": "البلد ٩٠: ١٣"
+  },
+  "ar": "فَكُّ رَقَبَةٍ",
+  "text": {
+   "en": "The freeing of a neck.",
+   "tr": "Bir boynu (köleyi) özgürlüğe kavuşturmak."
+  }
+ },
+ {
+  "id": "quran:2:188",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:188",
+   "tr": "Kur'ân, Bakara 2:188",
+   "ar": "البقرة ٢: ١٨٨"
+  },
+  "ar": "وَلَا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ",
+  "text": {
+   "en": "Do not consume one another's wealth unjustly.",
+   "tr": "Mallarınızı aranızda haksız yollarla yemeyin."
+  }
+ },
+ {
+  "id": "quran:48:27",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Fatḥ 48:27",
+   "tr": "Kur'ân, Fetih 48:27",
+   "ar": "الفتح ٤٨: ٢٧"
+  },
+  "ar": "مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ لَا تَخَافُونَ",
+  "text": {
+   "en": "Heads shaved or hair shortened, without fear.",
+   "tr": "Başlarınızı tıraş etmiş ve saçlarınızı kısaltmış olarak, korkmadan."
+  }
+ },
+ {
+  "id": "quran:4:6",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:6",
+   "tr": "Kur'ân, Nisâ 4:6",
+   "ar": "النساء ٤: ٦"
+  },
+  "ar": "وَابْتَلُوا الْيَتَامَى حَتَّى إِذَا بَلَغُوا النِّكَاحَ فَإِنْ آنَسْتُمْ مِنْهُمْ رُشْدًا فَادْفَعُوا إِلَيْهِمْ أَمْوَالَهُمْ",
+  "text": {
+   "en": "Test the orphans until they reach marriageable age; then if you find them sound of judgement, hand over their wealth to them.",
+   "tr": "Yetimleri evlilik çağına erişinceye kadar deneyin; onlarda olgunluk görürseniz mallarını kendilerine verin."
+  }
+ },
+ {
+  "id": "quran:65:6",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ṭalāq 65:6",
+   "tr": "Kur'ân, Talâk 65:6",
+   "ar": "الطلاق ٦٥: ٦"
+  },
+  "ar": "فَإِنْ أَرْضَعْنَ لَكُمْ فَآتُوهُنَّ أُجُورَهُنَّ",
+  "text": {
+   "en": "If they nurse for you, give them their wages.",
+   "tr": "Eğer sizin için emzirirlerse ücretlerini verin."
+  }
  }
 ]

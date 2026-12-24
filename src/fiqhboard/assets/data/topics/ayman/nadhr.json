@@ -1,0 +1,143 @@
+{
+ "id": "nadhr",
+ "path": {
+  "en": [
+   "Oaths and vows",
+   "Vows"
+  ],
+  "tr": [
+   "Yeminler ve adaklar",
+   "Adak (nezir)"
+  ],
+  "ar": [
+   "الأيمان والنذور",
+   "النذر"
+  ]
+ },
+ "title": {
+  "en": "Vows: giving away all one's wealth",
+  "tr": "Adak: bütün malını tasadduk etmek",
+  "ar": "النذر: التصدق بجميع المال"
+ },
+ "lead": {
+  "en": "All four bind a person to a vow of obedience to Allah. They differ on what a vow to give away all one's wealth in charity requires.",
+  "tr": "Dördü de Allah'a itaat için yapılan adağı bağlayıcı sayar. Bütün malını sadaka olarak vermeyi adayanın ne vermesi gerektiğinde ayrılırlar.",
+  "ar": "يلزم الأربعة الوفاء بنذر الطاعة، واختلفوا فيمن نذر التصدق بجميع ماله ماذا يلزمه."
+ },
+ "questions": [
+  {
+   "id": "all_wealth",
+   "text": {
+    "en": "If someone vows to give all his wealth in charity, what must he give?",
+    "tr": "Bütün malını sadaka olarak vermeyi adayan ne vermelidir?",
+    "ar": "من نذر أن يتصدق بماله كله، ماذا يلزمه؟"
+   },
+   "answers": [
+    {
+     "id": "zakatable",
+     "label": {
+      "en": "the kinds of wealth zakat is due on",
+      "tr": "zekâta tabi mal türlerini",
+      "ar": "ما تجب فيه الزكاة من جنسه"
+     }
+    },
+    {
+     "id": "third",
+     "label": {
+      "en": "a third of it",
+      "tr": "üçte birini",
+      "ar": "ثلثه"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "all of it",
+      "tr": "tamamını",
+      "ar": "جميعه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:76:7"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "zakatable",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 125,
+       "quote": "ومن نذر أن يتصدق بماله لزمه أن يتصدق بجنس ما تجب فيه الزكاة ومن نذر أن يتصدق بجنس ما تجب في الزكاة ومن نذر أن يتصدق بملكه لزمه أن يتصدق بالجميع ويقال له: أمسك منه مقدار ما تنفقه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Vowing his wealth (māl), he gives the kinds zakat is due on; vowing all he owns (milk), he gives everything, keeping back what he will spend on himself.",
+      "tr": "Malını (mâl) adarsa zekâta tabi türleri verir; bütün mülkünü adarsa hepsini verir, kendine harcayacağı kadarını ayırarak.",
+      "ar": "من نذر أن يتصدق بماله لزمه جنس ما تجب فيه الزكاة."
+     }
+    },
+    "maliki": {
+     "answer": "third",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 86,
+       "quote": "وثلثه حين يمينه إلا أن ينقص فما بقي بمالي في كسبيل الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For \"my wealth\", a third of it as it stood when he swore, or what is left if it has shrunk.",
+      "tr": "\"Malım\" dediğinde, yemin ettiği andaki malının üçte biri; azalmışsa kalanın.",
+      "ar": "يلزمه ثلثه حين يمينه إلا أن ينقص فما بقي."
+     }
+    },
+    "shafii": {
+     "answer": "all",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 10,
+       "page": 96,
+       "quote": "لو نذر التصدق بجميع ماله لزمه إلا بساتر عورته وإن كان عليه دين مستغرق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He must give it all, except what covers his nakedness, even with a debt that swallows it.",
+      "tr": "Hepsini vermesi gerekir; avret yerini örtecek kadarı hariç, malı yutan bir borcu olsa bile.",
+      "ar": "لزمه إلا بساتر عورته."
+     }
+    },
+    "hanbali": {
+     "answer": "third",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 278,
+       "quote": "(ومن نذر الصدقة بكل ماله) أجزأه ثلثه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A third of it suffices.",
+      "tr": "Üçte biri yeterlidir.",
+      "ar": "من نذر الصدقة بكل ماله أجزأه ثلثه."
+     }
+    }
+   }
+  }
+ ]
+}

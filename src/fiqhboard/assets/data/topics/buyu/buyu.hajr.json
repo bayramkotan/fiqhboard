@@ -1,0 +1,135 @@
+{
+ "id": "buyu.hajr",
+ "path": {
+  "en": [
+   "Sales",
+   "Interdiction and coming of age"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Hacr ve buluğ"
+  ],
+  "ar": [
+   "البيوع",
+   "الحجر والبلوغ"
+  ]
+ },
+ "title": {
+  "en": "Coming of age: at what age, when no sign has appeared?",
+  "tr": "Buluğ: hiçbir alamet görülmezse hangi yaşta?",
+  "ar": "البلوغ بالسن إذا لم تظهر علامة"
+ },
+ "lead": {
+  "en": "All four keep a child's wealth under a guardian until coming of age and sound judgement, and take the bodily signs as proof of coming of age. When none appears, they differ on the age that counts.",
+  "tr": "Dördü de çocuğun malını buluğa ve rüşde kadar velinin elinde tutar ve bedensel alametleri buluğ delili sayar. Hiçbiri görülmezse esas alınan yaşta ayrılırlar.",
+  "ar": "يحجر الأربعة على الصبي حتى يبلغ رشيدًا، ويثبتون البلوغ بالعلامات، واختلفوا في سنه إذا لم تظهر علامة."
+ },
+ "questions": [
+  {
+   "id": "age",
+   "text": {
+    "en": "At what age does a child count as having come of age when no sign has appeared?",
+    "tr": "Hiçbir alamet görülmezse çocuk kaç yaşında bulûğa ermiş sayılır?",
+    "ar": "بأي سن يحكم بالبلوغ إذا لم تظهر علامة؟"
+   },
+   "answers": [
+    {
+     "id": "fifteen",
+     "label": {
+      "en": "fifteen",
+      "tr": "on beş",
+      "ar": "خمس عشرة سنة"
+     }
+    },
+    {
+     "id": "eighteen",
+     "label": {
+      "en": "eighteen",
+      "tr": "on sekiz",
+      "ar": "ثماني عشرة سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:6"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 153,
+       "quote": "(بلوغ الغلام بالاحتلام والإحبال والإنزال) والأصل هو الإنزال (والجارية بالاحتلام والحيض والحبل) ولم يذكر الإنزال صريحا لأنه قلما يعلم منها (فإن لم يوجد فيهما) شيء (فحتى يتم لكل منهما خمس عشرة سنة به يفتى) لقصر أعمار أهل زماننا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If no sign appears in either, then at fifteen full years — the fatwa is on this, because of the shorter lives of our time.",
+      "tr": "İkisinde de alamet görülmezse on beş yaş tamamlanınca — fetva buna göredir, zamanımız insanlarının ömrü kısaldığı için.",
+      "ar": "فإن لم يوجد فحتى يتم لكل منهما خمس عشرة سنة، به يفتى."
+     }
+    },
+    "maliki": {
+     "answer": "eighteen",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 172,
+       "quote": "والصبي لبلوغه بثمان عشرة أو الحلم أو الحيض أو الحمل أو الإنبات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The child is under interdiction until coming of age: eighteen, or a wet dream, menstruation, pregnancy or pubic hair.",
+      "tr": "Çocuk buluğa kadar kısıtlıdır: on sekiz yaş ya da ihtilam, hayız, gebelik veya kıl bitmesi.",
+      "ar": "الصبي محجور لبلوغه بثمان عشرة أو الحلم أو الحيض."
+     }
+    },
+    "shafii": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 123,
+       "quote": "والبلوغ باستكمال خمس عشرة سنة أو خروج المنى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Coming of age is by completing fifteen years or the emission of semen.",
+      "tr": "Buluğ on beş yaşın tamamlanması ya da meninin gelmesiyledir.",
+      "ar": "البلوغ باستكمال خمس عشرة سنة أو خروج المني."
+     }
+    },
+    "hanbali": {
+     "answer": "fifteen",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 443,
+       "quote": "(أو بلوغ خمس عشرة سنة) أي استكمالها لما روى ابن عمر قال «عرضت على النبي - صلى الله عليه وسلم - يوم أحد وأنا ابن أربع عشرة سنة فلم يجزني وعرضت عليه يوم الخندق وأنا ابن خمس عشرة فأجازني"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Or completing fifteen years, by Ibn ʿUmar's report: refused at Uḥud at fourteen, allowed at the Trench at fifteen.",
+      "tr": "Ya da on beş yaşı tamamlamak; İbn Ömer'in haberiyle: Uhud'da on dört yaşında kabul edilmedi, Hendek'te on beşinde kabul edildi.",
+      "ar": "أو بلوغ خمس عشرة سنة لحديث ابن عمر."
+     }
+    }
+   }
+  }
+ ]
+}

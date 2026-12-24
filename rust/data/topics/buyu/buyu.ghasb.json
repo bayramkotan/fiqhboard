@@ -1,0 +1,135 @@
+{
+ "id": "buyu.ghasb",
+ "path": {
+  "en": [
+   "Sales",
+   "Usurpation"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Gasp"
+  ],
+  "ar": [
+   "البيوع",
+   "الغصب"
+  ]
+ },
+ "title": {
+  "en": "Usurpation: land lost in the usurper's hands",
+  "tr": "Gasp: gâsıbın elinde yok olan arazi",
+  "ar": "الغصب: هلاك العقار في يد الغاصب"
+ },
+ "lead": {
+  "en": "All four make the usurper return what he took and answer for movable things that perish with him. They differ over land and buildings lost to a flood or collapse while he held them.",
+  "tr": "Dördü de gâsıbın aldığını geri vermesini ve elindeyken yok olan taşınır malı tazmin etmesini gerektirir. Elindeyken sel ya da çöküntüyle yok olan arazi ve binada ayrılırlar.",
+  "ar": "يوجب الأربعة على الغاصب رد المغصوب وضمان المنقول إذا هلك عنده، واختلفوا في العقار يهلك في يده."
+ },
+ "questions": [
+  {
+   "id": "land",
+   "text": {
+    "en": "Does the usurper owe for land or a house that perishes in his hands without his doing?",
+    "tr": "Gâsıp, elindeyken kendi fiili olmadan yok olan arazi ya da evi tazmin eder mi?",
+    "ar": "هل يضمن الغاصب العقار إذا هلك في يده بلا فعل منه؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; usurpation is of movables",
+      "tr": "hayır; gasp taşınırda olur",
+      "ar": "لا، الغصب فيما ينقل"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:188"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 129,
+       "quote": "والغصب فيما ينقل ويحول وإذا غصب عقارا فهلك في يده لم يضمنه عند أبي حنيفة وأبي يوسف وقال محمد: يضمنه كهدمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Usurpation is of what can be moved; if land he took perishes with him, he owes nothing for Abū Ḥanīfa and Abū Yūsuf; Muḥammad makes him liable, as if he had pulled it down.",
+      "tr": "Gasp taşınabilen şeyde olur; aldığı arazi elinde yok olursa Ebû Hanîfe ve Ebû Yûsuf'a göre tazmin etmez; Muhammed, yıkmış gibi tazmin ettirir.",
+      "ar": "الغصب فيما ينقل ويحول، وإذا غصب عقارًا فهلك لم يضمنه عند أبي حنيفة وأبي يوسف."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 3,
+       "page": 443,
+       "quote": "( وضمن ) الغاصب المميز ( بالاستيلاء ) على المغصوب عقارا أو غيره ولو تلف بسماوي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The usurper is liable from the moment he takes hold, land or other, even if it perishes by an act of heaven.",
+      "tr": "Gâsıp, el koyduğu andan itibaren — arazi olsun başka olsun — semavi bir afetle yok olsa bile tazminle yükümlüdür.",
+      "ar": "ضمن بالاستيلاء عقارًا أو غيره ولو تلف بسماوي."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 146,
+       "quote": "ولو دخل داره وأزعجه عنها أو أزعجه وقهره على الدار ولم يدخل فغاصب وفي الثانية وجه واه ولو سكن بيتا ومنع المالك منه دون باقي الدار فغاصب للبيت فقط ولو دخل بقصد الاستيلاء وليس المالك فيها فغاصب وإن كان ولم يزعجه فغاصب لنصف الدار إلا أن يكون ضعيفا لا يعد مستوليا على صاحب الدار وعلى الغاصب الرد فإن تلف عنده ضمنه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Driving the owner from his house, or seizing it, is usurpation; the usurper must return it, and if it perishes with him he is liable.",
+      "tr": "Sahibini evinden çıkarmak ya da eve el koymak gasptır; gâsıp geri vermeli, elinde yok olursa tazmin eder.",
+      "ar": "من أزعج المالك عن داره فغاصب، فإن تلف عنده ضمنه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 77,
+       "quote": "فيضمن الغاصب العقار (إذا تلف بغرق ونحوه) كسائر المغصوبات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The usurper is liable for land lost to a flood and the like, as for anything else usurped.",
+      "tr": "Gâsıp, sel ve benzeriyle yok olan araziyi diğer gasp edilen mallar gibi tazmin eder.",
+      "ar": "يضمن الغاصب العقار إذا تلف بغرق ونحوه."
+     }
+    }
+   }
+  }
+ ]
+}
