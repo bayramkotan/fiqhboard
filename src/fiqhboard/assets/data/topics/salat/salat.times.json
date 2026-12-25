@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The prayer times: the end of noon and the best time for dawn",
-  "tr": "Namaz vakitleri: öğlenin sonu ve sabahın en faziletli vakti",
-  "ar": "المواقيت: آخر وقت الظهر وأفضل وقت الفجر"
+  "en": "The prayer times: the end of noon, the best time for dawn, and the length of sunset",
+  "tr": "Namaz vakitleri: öğlenin sonu, sabahın en iyi vakti ve akşamın uzunluğu",
+  "ar": "مواقيت الصلاة: آخر الظهر، والإسفار، ووقت المغرب"
  },
  "lead": {
-  "en": "The four agree on the five prayers and on their beginnings at noon, sunset and true dawn. They differ on where noon ends and on whether dawn prayer is better early in the dark or in the spreading light.",
-  "tr": "Dördü de beş vakitte ve öğlenin, akşamın ve sabahın başlangıcında birleşir; öğlenin nerede bittiğinde ve sabah namazının karanlıkta erken mi yoksa ortalık ağarınca mı daha faziletli olduğunda ayrılırlar.",
-  "ar": "يتفق الأربعة على الصلوات الخمس وأوائل أوقاتها، ويختلفون في آخر وقت الظهر وفي التغليس والإسفار بالفجر."
+  "en": "The four agree on the five prayers and on their beginnings at noon, sunset and true dawn. They differ on where noon ends, on whether dawn prayer is better early in the dark or in the spreading light, and on whether the sunset prayer's time lasts until the twilight is gone.",
+  "tr": "Dördü de beş vakitte ve onların öğle, gün batımı ve sadık fecirdeki başlangıçlarında birleşir. Öğlenin nerede bittiğinde, sabah namazının karanlıkta erken mi aydınlıkta mı daha iyi olduğunda ve akşam namazının vaktinin şafak kaybolana kadar sürüp sürmediğinde ayrılırlar.",
+  "ar": "اتفقوا على الصلوات الخمس وأوائل أوقاتها، واختلفوا في آخر الظهر، والتغليس والإسفار، وامتداد وقت المغرب."
  },
  "questions": [
   {
@@ -235,6 +235,109 @@
       "en": "The beginning of the time is better, except the late evening prayer and noon in great heat.",
       "tr": "Vaktin başı efdaldir; yatsı ve sıcakta öğle hariç.",
       "ar": "الصلاة في أول الوقت أفضل إلا العشاء والظهر في شدة الحر."
+     }
+    }
+   }
+  },
+  {
+   "id": "maghrib_end",
+   "text": {
+    "en": "Does the time of the sunset prayer last until the twilight is gone?",
+    "tr": "Akşam namazının vakti şafak kaybolana kadar sürer mi?",
+    "ar": "هل يمتد وقت المغرب إلى مغيب الشفق؟"
+   },
+   "answers": [
+    {
+     "id": "twilight",
+     "label": {
+      "en": "yes: until the twilight is gone",
+      "tr": "evet: şafak kaybolana kadar",
+      "ar": "نعم، إلى مغيب الشفق"
+     }
+    },
+    {
+     "id": "one_time",
+     "label": {
+      "en": "its chosen time is only as long as it takes to pray it",
+      "tr": "seçilmiş vakti yalnız onu kılacak kadardır",
+      "ar": "وقته المختار مقدر بفعلها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "twilight",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 40,
+       "quote": "وأول وقت المغرب إذا غربت الشمس وآخر وقتها مالم يغب الشفق وقال الشافعي رحمه الله مقدار ما يصلى فيه ثلاث ركعات لأن جبريل عليه السلام أم في اليومين في وقت واحد. ولنا قوله عليه الصلاة والسلام أول وقت المغرب حين تغرب الشمس وآخر وقتها حين يغيب الشفق وما رواه كان للتحرز عن الكراهة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The time of the sunset prayer begins when the sun has set and lasts until the twilight is gone. Al-Shāfiʿī said: as long as it takes to pray three rakʿas, because Jibrīl led it at the same time on both days. Ours is the Prophet's ﷺ word: \"the first of the time of maghrib is when the sun sets, and its last when the twilight is gone\"; what he reported was to keep clear of what is disliked.",
+      "tr": "Akşam namazının vakti güneş batınca başlar ve şafak kaybolana kadar sürer. Şâfiî: üç rekât kılacak kadar, dedi, çünkü Cebrâil iki günde de onu aynı vakitte kıldırdı. Bizimki Peygamber'in ﷺ sözüdür: \"Akşamın vaktinin başı güneşin battığı, sonu şafağın kaybolduğu andır\"; onun rivayet ettiği, mekruhtan sakınmak içindir.",
+      "ar": "وأول وقت المغرب إذا غربت الشمس وآخر وقتها ما لم يغب الشفق."
+     }
+    },
+    "maliki": {
+     "answer": "one_time",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 27,
+       "quote": "الوقت المختار للظهر … ولمغرب غروب الشمس يقدر بفعلها بعد شروطها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The chosen time … for the sunset prayer is the setting of the sun, measured by praying it after its conditions are met.",
+      "tr": "Seçilmiş vakit … akşam için güneşin batışıdır; şartları yerine getirildikten sonra onu kılma süresiyle ölçülür.",
+      "ar": "ولمغرب غروب الشمس يقدر بفعلها بعد شروطها."
+     }
+    },
+    "shafii": {
+     "answer": "twilight",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 21,
+       "quote": "والمغرب بالغروب ويبقى حتى يغيب الشفق الأحمر في القديم وفي الجديد ينقضي بمضي قدر وضوء وستر عورة وأذان وإقامة وخمس ركعات ولو شرع في الوقت ومد حتى غاب الشفق الأحمر جاز على الصحيح. قلت: القديم أظهر والله أعلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sunset prayer begins at sunset and lasts until the red twilight is gone, in the old school; in the new, it ends once the time for wuḍūʾ, covering, the call, the iqāma and five rakʿas has passed — and if he began in time and drew it out until the red twilight was gone, that is allowed, by the sound view. (Al-Nawawī:) the old school is the more evident.",
+      "tr": "Akşam güneş batınca başlar ve eski mezhebe göre kızıl şafak kaybolana kadar sürer; yeni mezhebe göre abdest, örtünme, ezan, kamet ve beş rekât süresi geçince biter — vaktinde başlayıp kızıl şafak kaybolana kadar uzatırsa sahih görüşe göre caizdir. (Nevevî:) eski mezhep daha zahirdir.",
+      "ar": "ويبقى حتى يغيب الشفق الأحمر في القديم، قلت: القديم أظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "twilight",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 22,
+       "quote": "ووقت المغرب إلى أن يغيب الشفق الأحمر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The time of the sunset prayer lasts until the red twilight is gone.",
+      "tr": "Akşam namazının vakti kızıl şafak kaybolana kadar sürer.",
+      "ar": "ووقت المغرب إلى أن يغيب الشفق الأحمر."
      }
     }
    }

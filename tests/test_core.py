@@ -97,7 +97,7 @@ def test_bookmarks_round_trip():
 def test_export_markdown_and_html(data):
     topic = data.topic("khuff.wiping")
     md = export.markdown(data, topic, "tr")
-    assert md.startswith("# Mestler üzerine") and "| Mezhep |" in md
+    assert md.startswith("# Mestler, çoraplar ve sarık üzerine") and "| Mezhep |" in md
     page = export.page_html(data, topic, "ar", "part")
     assert "dir='rtl'" in page and page.count("<h2>") == 2     # the question, then the sources
 
@@ -461,3 +461,21 @@ def test_sections_follow_the_books():
         if c.apart:
             same, total = stats.pairwise(data, set(c.topics))[c.apart]
             assert total - same == c.apart_count
+
+
+def test_settings_are_read_again_only_when_changed(tmp_path, monkeypatch):
+    """The settings are cached between reads, but a change — by this program or another — is seen at once."""
+    import json
+
+    from fiqhboard import config
+
+    monkeypatch.setenv("FIQHBOARD_DATA_DIR", str(tmp_path))
+    config.set("view.theme", "dark")
+    assert config.get("view.theme") == "dark"
+    config.set("view.theme", "paper")
+    assert config.get("view.theme") == "paper"
+    path = config.settings_path()
+    data = json.loads(path.read_text(encoding="utf-8"))
+    data["view.theme"] = "slate"
+    path.write_text(json.dumps(data) + "   ", encoding="utf-8")   # another size: another process wrote it
+    assert config.get("view.theme") == "slate"

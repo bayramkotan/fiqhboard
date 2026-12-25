@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "What breaks the fast, and its expiation",
-  "tr": "Orucu ne bozar ve kefareti",
-  "ar": "المفطرات والكفارة"
+  "en": "What breaks the fast, its expiation, and the siwāk",
+  "tr": "Orucu ne bozar, kefareti ve misvak",
+  "ar": "المفطرات والكفارة والسواك"
  },
  "lead": {
-  "en": "The four agree that eating, drinking and intercourse by day break the fast, and that intercourse in a day of Ramadan brings the great expiation. They part over eating by forgetfulness, over cupping and kohl, over whether deliberate eating brings the expiation too, and over whether its three forms come in order.",
-  "tr": "Dördü de gündüz yemenin, içmenin ve cinsel birleşmenin orucu bozduğunda ve Ramazan gününde birleşmenin büyük kefaret gerektirdiğinde birleşir. Unutarak yemede, hacamat ve sürmede, kasten yemenin de kefaret gerektirip gerektirmediğinde ve üç şeklinin sıralı olup olmadığında ayrılırlar.",
-  "ar": "اتفقوا على أن الأكل والشرب والجماع نهارًا تفطر، وأن الجماع في نهار رمضان يوجب الكفارة الكبرى، واختلفوا في أكل الناسي، وفي الحجامة والكحل، وفي الكفارة بالأكل عمدًا، وفي ترتيبها."
+  "en": "The four agree that eating, drinking and intercourse by day break the fast, and that intercourse in a day of Ramadan brings the great expiation. They part over eating by forgetfulness, over cupping and kohl, over whether deliberate eating brings the expiation too, over whether its three forms come in order, and over cleaning the teeth after midday.",
+  "tr": "Dördü de gündüz yemenin, içmenin ve cinsel ilişkinin orucu bozduğunda ve Ramazan gününde cinsel ilişkinin büyük kefaret gerektirdiğinde birleşir. Unutarak yemekte, hacamatta ve sürmede, kasten yemenin de kefaret gerektirip gerektirmediğinde, üç şeklinin sıralı olup olmadığında ve öğleden sonra misvakta ayrılırlar.",
+  "ar": "اتفقوا على المفطرات الثلاثة وكفارة الجماع، واختلفوا في الناسي، والحجامة، والكحل، وكفارة الأكل عمدا، وترتيبها، والسواك بعد الزوال."
  },
  "questions": [
   {
@@ -559,6 +559,110 @@
       "en": "Or kohl, aloes, drops, powder or antimony, even unscented, when it is certain to reach his throat.",
       "tr": "Ya da sürme, sabır otu, damla, toz ya da ismid — kokusuz bile — boğazına ulaştığı kesinse.",
       "ar": "أو اكتحل بما يتحقق معه وصوله إلى حلقه."
+     }
+    }
+   }
+  },
+  {
+   "id": "siwak",
+   "text": {
+    "en": "Is cleaning the teeth with a stick (siwāk) disliked for the fasting person after midday?",
+    "tr": "Oruçlunun öğleden sonra misvak kullanması mekruh mudur?",
+    "ar": "هل يكره السواك للصائم بعد الزوال؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: it is fine all day",
+      "tr": "hayır: bütün gün caizdir",
+      "ar": "لا، يجوز كل النهار"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "yes: it is disliked after midday",
+      "tr": "evet: öğleden sonra mekruhtur",
+      "ar": "نعم، يكره بعد الزوال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 123,
+       "quote": "ولا بأس بالسواك الرطب بالغداة والعشي للصائم لقوله صلى الله عليه وسلم خير حلال الصائم السواك من غير فصل وقال الشافعي يكره بالعشي لما فيه من إزالة الأثر المحمود وهو الخلوف فشابه دم الشهيد قلنا هو أثر العبادة والأليق به الإخفاء بخلاف دم الشهيد لأنه أثر الظلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no harm in a fresh siwāk for the fasting person morning and evening, by the Prophet's ﷺ word \"the best of the fasting man's habits is the siwāk\", without distinction. Al-Shāfiʿī said it is disliked in the evening, since it removes a praised trace, the smell of the fasting mouth, like the martyr's blood. We say: it is a trace of worship, best kept hidden — unlike the martyr's blood, the trace of a wrong done to him.",
+      "tr": "Oruçlu için sabah akşam yaş misvakta sakınca yoktur, Peygamber'in ﷺ \"oruçlunun en hayırlı âdeti misvaktır\" sözüyle, ayrım yapmadan. Şâfiî, övülmüş bir izi — oruçlunun ağız kokusunu — giderdiği için akşamleyin mekruhtur dedi, şehidin kanı gibi. Biz deriz ki: o bir ibadet izidir, gizlenmesi daha uygundur — kendisine yapılan zulmün izi olan şehit kanının aksine.",
+      "ar": "ولا بأس بالسواك الرطب بالغداة والعشي للصائم."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 63,
+       "quote": "وجاز سواك كل النهار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The siwāk is allowed all day.",
+      "tr": "Misvak bütün gün caizdir.",
+      "ar": "وجاز سواك كل النهار."
+     }
+    },
+    "shafii": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك عرضا بكل خشن لا أصبعه في الأصح ويسن للصلاة وتغير الفم ولا يكره إلا للصائم بعد الزوال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of wuḍūʾ is the siwāk, across the teeth, with anything rough — not his finger, by the more correct view; it is recommended for the prayer and when the mouth has changed, and it is disliked only for the fasting person after midday.",
+      "tr": "Abdestin sünnetlerinden misvaktır, dişlere enine, her pürüzlü şeyle — en doğru görüşe göre parmakla değil; namaz için ve ağız değiştiğinde sünnettir, yalnız oruçlu için öğleden sonra mekruhtur.",
+      "ar": "ولا يكره إلا للصائم بعد الزوال."
+     }
+    },
+    "hanbali": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 72,
+       "quote": "(ويباح) السواك (له) أي للصائم (ب) عود (رطب قبله) أي قبل الزوال لما يتحلل منه بخلاف اليابس. (ويكره) التسوك (له) أي للصائم (بعده) أي بعد الزوال (بيابس ورطب) لحديث أبي هريرة يرفعه «لخلوف فم الصائم أطيب عند الله من ريح المسك» متفق عليه وهو إنما يظهر غالبا بعد الزوال، فوجب اختصاص الحكم به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The siwāk is allowed for the fasting person with a fresh stick before midday … and disliked after midday, dry or fresh, by the hadith \"the smell of the fasting man's mouth is better with Allah than the scent of musk\" (agreed upon), which mostly appears after midday, so the ruling is tied to that time.",
+      "tr": "Oruçlu için öğleden önce yaş çubukla misvak mubahtır … öğleden sonra kuru da yaş da mekruhtur; \"oruçlunun ağız kokusu Allah katında miskten daha güzeldir\" hadisiyle (müttefekun aleyh), bu koku çoğunlukla öğleden sonra belirdiği için hüküm o vakte bağlanmıştır.",
+      "ar": "ويكره التسوك للصائم بعد الزوال بيابس ورطب."
      }
     }
    }

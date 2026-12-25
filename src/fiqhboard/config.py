@@ -101,11 +101,20 @@ class ConfigError(ValueError):
 PORTABLE = "fiqhboard-portable"
 
 
+_PORTABLE: list = []      # [the answer of portable_dir], once per run: the program does not move while it runs
+
+
 def portable_dir() -> Path | None:
     """The desktop applications are portable: a folder named fiqhboard-portable beside the .exe, the AppImage or
     the .app keeps the settings and saved questions there (fiqhboard on a USB stick). None when there is none."""
     if not getattr(sys, "frozen", False):
         return None
+    if not _PORTABLE:
+        _PORTABLE.append(_find_portable())
+    return _PORTABLE[0]
+
+
+def _find_portable() -> Path | None:
     exe = Path(os.environ.get("APPIMAGE") or sys.executable).resolve()
     base = exe.parent
     for parent in exe.parents:                      # macOS: beside fiqhboard.app, not inside it
@@ -136,19 +145,40 @@ def settings_path() -> Path:
     return data_dir() / "settings.json"
 
 
+_CACHE: dict = {}         # path → (modified time, size, settings): the window asks for settings hundreds of times
+
+
 def _read(strict: bool = False) -> dict:
-    """The settings; an unreadable settings.json reads as the defaults, and (strict) refuses to be written over."""
+    """The settings; an unreadable settings.json reads as the defaults, and (strict) refuses to be written over.
+
+    Read from disk only when the file changed since the last read (its time or size), so asking for a setting does
+    not open the file each time — on Windows every opening is also looked at by the virus scanner."""
+    path = settings_path()
     try:
-        data = read_json(settings_path(), {})
+        st = path.stat()
+        stamp = (st.st_mtime_ns, st.st_size)
+    except OSError:
+        stamp = None
+    if not strict and stamp is not None:
+        hit = _CACHE.get(str(path))
+        if hit and hit[0] == stamp:
+            return dict(hit[1])
+    try:
+        data = read_json(path, {})
     except StoreError:
         if strict:
             raise
         return {}
-    return data if isinstance(data, dict) else {}
+    data = data if isinstance(data, dict) else {}
+    if stamp is not None:
+        _CACHE[str(path)] = (stamp, dict(data))
+    return data
 
 
 def _write(data: dict) -> None:
+    _CACHE.pop(str(settings_path()), None)
     write_json(settings_path(), data)
+    _CACHE.pop(str(settings_path()), None)
 
 
 def validate(key: str, value):

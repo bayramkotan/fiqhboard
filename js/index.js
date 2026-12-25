@@ -6,7 +6,7 @@
  * API; the logic itself stays in the Python core, never rewritten here.
  */
 
-export const version = "0.0.13";
+export const version = "0.0.14";
 export const name = "fiqhboard";
 
 /** Returns basic package information. */

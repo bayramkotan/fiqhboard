@@ -337,5 +337,6 @@
  "Play": "Reproducir",
  "Stop": "Detener",
  "All years": "Todos los años",
- "Up to {y} AH ({c} CE)": "Hasta {y} H ({c} d. C.)"
+ "Up to {y} AH ({c} CE)": "Hasta {y} H ({c} d. C.)",
+ "Creating the shortcut…": "Creando el acceso directo…"
 }

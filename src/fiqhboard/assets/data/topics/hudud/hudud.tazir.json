@@ -1,0 +1,148 @@
+{
+ "id": "hudud.tazir",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "Discretionary punishment"
+  ],
+  "tr": [
+   "Hadler",
+   "Ta'zîr"
+  ],
+  "ar": [
+   "الحدود",
+   "التعزير"
+  ]
+ },
+ "title": {
+  "en": "Discretionary punishment (taʿzīr): how far it may go",
+  "tr": "Ta'zîr: ne kadar ileri gidebilir",
+  "ar": "التعزير: أكثره"
+ },
+ "lead": {
+  "en": "For a sin with no fixed punishment and no expiation, the ruler punishes at his discretion — by prison, reproach or lashes. The schools differ widely on how many lashes that may reach.",
+  "tr": "Belirli bir cezası ve kefareti olmayan bir günah için imam takdirine göre cezalandırır — hapis, kınama ya da değnekle. Mezhepler bunun kaç değneğe varabileceğinde çok farklıdır.",
+  "ar": "يعزر الإمام في المعصية التي لا حد فيها ولا كفارة، واختلفوا في أكثر التعزير بالجلد."
+ },
+ "questions": [
+  {
+   "id": "most",
+   "text": {
+    "en": "How many lashes may a discretionary punishment (taʿzīr) reach?",
+    "tr": "Ta'zîr cezası en çok kaç değneğe varabilir?",
+    "ar": "ما أكثر التعزير بالجلد؟"
+   },
+   "answers": [
+    {
+     "id": "thirty_nine",
+     "label": {
+      "en": "thirty-nine at most",
+      "tr": "en çok otuz dokuz",
+      "ar": "تسعة وثلاثون"
+     }
+    },
+    {
+     "id": "no_limit",
+     "label": {
+      "en": "the ruler may go beyond a fixed punishment",
+      "tr": "imam had cezasını bile aşabilir",
+      "ar": "يجوز أن يزيد على الحد"
+     }
+    },
+    {
+     "id": "under_forty",
+     "label": {
+      "en": "under forty for a free man, under twenty for a slave",
+      "tr": "hür için kırktan, köle için yirmiden az",
+      "ar": "دون أربعين للحر ودون عشرين للعبد"
+     }
+    },
+    {
+     "id": "ten",
+     "label": {
+      "en": "ten at most",
+      "tr": "en çok on",
+      "ar": "لا يزاد على عشر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "thirty_nine",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 200,
+       "quote": "والتعزير: أكثره تسعة وثلاثون سوطا وأقله ثلاث جلدات وقال أبو يوسف: يبلغ بالتعزير خمسة وسبعين سوطا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The most of a taʿzīr is thirty-nine lashes and the least three; Abū Yūsuf said it may reach seventy-five lashes.",
+      "tr": "Ta'zîrin en çoğu otuz dokuz, en azı üç değnektir; Ebû Yûsuf yetmiş beşe varabileceğini söyledi.",
+      "ar": "والتعزير أكثره تسعة وثلاثون سوطا."
+     }
+    },
+    "maliki": {
+     "answer": "no_limit",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 246,
+       "quote": "وعزر الإمام لمعصية الله أو لحق آدمي حبسا ولوما وبالإقامة ونزع العمامة وضرب بسوط أو غيره وإن زاد على الحد أو أتى على النفس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ruler punishes at his discretion for a sin against Allah or for a person's right: by prison, reproach, making him stand, taking off his turban, or beating with a whip or otherwise — even beyond a fixed punishment, or if it costs the life.",
+      "tr": "İmam, Allah'a karşı bir günah ya da bir insanın hakkı için ta'zîr eder: hapis, kınama, ayağa dikme, sarığını çıkarma, kamçıyla ya da başka şeyle dövme — had cezasını aşsa ya da cana mal olsa bile.",
+      "ar": "وعزر الإمام … وضرب بسوط أو غيره وإن زاد على الحد."
+     }
+    },
+    "shafii": {
+     "answer": "under_forty",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 304,
+       "quote": "فإن جلد وجب أن ينقص في عبد عن عشرين جلدة وحر عن أربعين وقيل: عشرين ويستوي في هذا جميع المعاصي في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he flogs, he must stay below twenty lashes for a slave and below forty for a free man — another view: twenty — and all sins are alike in this, by the more correct view.",
+      "tr": "Değnek vuracaksa köle için yirmiden, hür için kırktan aşağıda kalmalıdır — bir görüşe göre yirmi — en doğru görüşe göre bunda bütün günahlar eşittir.",
+      "ar": "وجب أن ينقص في عبد عن عشرين وحر عن أربعين."
+     }
+    },
+    "hanbali": {
+     "answer": "ten",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 123,
+       "quote": "(ولا يزاد في التعزير على عشر جلدات) لحديث أبي بردة مرفوعا: «لا يجلد أحد فوق عشر جلدات إلا في حد من حدود الله تعالى» متفق عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A taʿzīr does not go beyond ten lashes, by the hadith of Abū Burda from the Prophet ﷺ: \"no one is flogged more than ten lashes except in one of Allah's fixed punishments\" (agreed upon).",
+      "tr": "Ta'zîr on değneği aşmaz; Ebû Bürde'nin Peygamber'den ﷺ rivayet ettiği \"Allah'ın hadlerinden biri dışında kimseye ondan fazla değnek vurulmaz\" hadisiyle (müttefekun aleyh).",
+      "ar": "ولا يزاد في التعزير على عشر جلدات."
+     }
+    }
+   }
+  }
+ ]
+}

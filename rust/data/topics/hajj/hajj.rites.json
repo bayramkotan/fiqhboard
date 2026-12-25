@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "ʿArafa, the farewell circuit, marrying in consecration, the shaving, and perfume after the first release",
-  "tr": "Arafat, veda tavafı, ihramda nikâh, tıraş ve ilk tahallülden sonra koku",
-  "ar": "عرفة، وطواف الوداع، ونكاح المحرم، والحلق، والطيب بعد التحلل الأول"
+  "en": "ʿArafa, the farewell circuit, marrying in consecration, the shaving, perfume after the first release, and the talbiya",
+  "tr": "Arafat, veda tavafı, ihramda nikâh, tıraş, ilk tahallülden sonra koku ve telbiye",
+  "ar": "عرفة، وطواف الوداع، ونكاح المحرم، والحلق، والطيب بعد التحلل الأول، والتلبية"
  },
  "lead": {
-  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin, whether the farewell circuit is owed, whether a marriage contracted in consecration holds, how much of the head the shaving must take, and whether perfume is lawful after the first release.",
-  "tr": "Dördü de kurban günü fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin başlangıcında, veda tavafının borç olup olmadığında, ihramda kıyılan nikâhta, tıraşın miktarında ve ilk tahallülden sonra kokunun helâl olup olmadığında ayrılırlar.",
-  "ar": "اتفقوا على أن من فاته الوقوف بعرفة قبل فجر النحر فاته الحج، واختلفوا في أول وقت الوقوف، وطواف الوداع، ونكاح المحرم، وقدر الحلق، والطيب بعد التحلل الأول."
+  "en": "All four hold that hajj is missed by one who is not at ʿArafa before dawn on the day of sacrifice. They differ on when the standing may begin, whether the farewell circuit is owed, whether a marriage contracted in consecration holds, how much of the head the shaving must take, whether perfume is lawful after the first release, and whether the talbiya is needed to enter consecration.",
+  "tr": "Dördü de kurban günü fecirden önce Arafat'ta bulunmayanın haccı kaçırdığında birleşir. Vakfenin ne zaman başlayabileceğinde, veda tavafının vacip olup olmadığında, ihramda kıyılan nikâhın geçerli olup olmadığında, tıraşın başın ne kadarını alması gerektiğinde, ilk tahallülden sonra kokunun helal olup olmadığında ve ihrama girmek için telbiyenin gerekip gerekmediğinde ayrılırlar.",
+  "ar": "اتفقوا على فوات الحج بفوات عرفة، واختلفوا في أول وقت الوقوف، وطواف الوداع، ونكاح المحرم، وقدر الحلق، والطيب بعد التحلل الأول، واشتراط التلبية."
  },
  "questions": [
   {
@@ -575,6 +575,118 @@
       "en": "Then he shaves or shortens, and now everything is lawful to him but women.",
       "tr": "Sonra başını tıraş eder ya da kısaltır; artık kadınlar dışında her şey ona helâldir.",
       "ar": "ثم قد حل له كل شيء إلا النساء."
+     }
+    }
+   }
+  },
+  {
+   "id": "talbiya",
+   "text": {
+    "en": "Is the talbiya needed to enter the pilgrim's sacred state (iḥrām)?",
+    "tr": "İhrama girmek için telbiye gerekli midir?",
+    "ar": "هل يشترط التلبية لانعقاد الإحرام؟"
+   },
+   "answers": [
+    {
+     "id": "needed",
+     "label": {
+      "en": "yes: the intention alone does not enter it without the talbiya or another words of glorifying",
+      "tr": "evet: telbiye ya da başka bir tazim sözü olmadan yalnız niyetle ihrama girilmez",
+      "ar": "لا يصير محرما بمجرد النية ما لم يلب"
+     }
+    },
+    {
+     "id": "word_or_act",
+     "label": {
+      "en": "the intention, joined to a word or act tied to it",
+      "tr": "niyet, ona bağlı bir söz ya da fiille birlikte",
+      "ar": "ينعقد بالنية مع قول أو فعل تعلقا به"
+     }
+    },
+    {
+     "id": "intention",
+     "label": {
+      "en": "no: the intention alone enters it; the talbiya is a sunna",
+      "tr": "hayır: yalnız niyetle girilir; telbiye sünnettir",
+      "ar": "ينعقد بالنية والتلبية سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "needed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 135,
+       "quote": "قال: وإذا لبى فقد أحرم يعني إذا نوى لأن العبادة لا تتأدى إلا بالنية إلا أنه لم يذكرها لتقدم الإشارة إليها في قوله اللهم إني أريد الحج ولا يصير شارعا في الإحرام بمجرد النية ما لم يأت بالتلبية خلافا للشافعي رحمه الله لأنه عقد على الأداء فلا بد من ذكركما في تحريمة الصلاة ويصير شارعا بذكر يقصد به التعظيم سوى التلبية فارسية كانت أو عربية هذا هو المشهور عن أصحابنا رحمهم الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When he says the talbiya he has entered iḥrām — meaning, with the intention, for worship is done only with intention … He does not enter iḥrām by the intention alone until he says the talbiya — against al-Shāfiʿī — because it is an undertaking to perform, which needs words, as the opening takbīr of the prayer does; and he enters it by any words meant to glorify, other than the talbiya, in Persian or Arabic: this is the well-known view of our masters.",
+      "tr": "Telbiye getirince ihrama girmiş olur — yani niyet ederek, çünkü ibadet ancak niyetle eda edilir … Telbiye getirmedikçe yalnız niyetle ihrama başlamış olmaz — Şâfiî'ye karşı — çünkü bu, edaya bir bağlanmadır, namazın iftitah tekbiri gibi bir söz ister; telbiye dışında tazim kastedilen herhangi bir sözle de, Farsça ya da Arapça, ihrama girer: ashabımızdan meşhur olan budur.",
+      "ar": "ولا يصير شارعا في الإحرام بمجرد النية ما لم يأت بالتلبية."
+     }
+    },
+    "maliki": {
+     "answer": "word_or_act",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 68,
+       "quote": "وإنما ينعقد بالنية وإن خالفها لفظه ولا دم وإن بجماع مع قول أو فعل تعلقا به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (iḥrām) is entered only by the intention, even if his words differ from it — and no blood is owed — even with intercourse; joined to a word or an act tied to it.",
+      "tr": "(İhram) yalnız niyetle bağlanır, sözü ona aykırı olsa bile — dem gerekmez — cinsel ilişkiyle bile; ona bağlı bir söz ya da fiille birlikte.",
+      "ar": "وإنما ينعقد بالنية مع قول أو فعل تعلقا به."
+     }
+    },
+    "shafii": {
+     "answer": "intention",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 85,
+       "quote": "المحرم ينوي ويلبي فإن لبى بلا نية لم ينعقد إحرامه وإن نوى ولم يلب انعقد على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one entering iḥrām intends and says the talbiya; if he said the talbiya without intention, his iḥrām is not entered, and if he intended without the talbiya, it is entered, by the sound view.",
+      "tr": "İhrama giren niyet eder ve telbiye getirir; niyetsiz telbiye getirirse ihramı bağlanmaz, telbiyesiz niyet ederse sahih görüşe göre bağlanır.",
+      "ar": "وإن نوى ولم يلب انعقد على الصحيح."
+     }
+    },
+    "hanbali": {
+     "answer": "intention",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 419,
+       "quote": "فصل (والتلبية سنة) لفعله - صلى الله عليه وسلم - وأمره بها وهي ذكر فيه فلم تجب كسائر الأذكار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The talbiya is a sunna, because the Prophet ﷺ did it and ordered it; it is a remembrance within it (the iḥrām), so it is not owed, like the other remembrances.",
+      "tr": "Telbiye sünnettir, çünkü Peygamber ﷺ onu yaptı ve emretti; o, ihramın içindeki bir zikirdir, diğer zikirler gibi vacip değildir.",
+      "ar": "والتلبية سنة."
      }
     }
    }

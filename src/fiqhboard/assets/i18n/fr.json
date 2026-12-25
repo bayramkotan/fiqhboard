@@ -337,5 +337,6 @@
  "Play": "Lire",
  "Stop": "Arrêter",
  "All years": "Toutes les années",
- "Up to {y} AH ({c} CE)": "Jusqu'en {y} H ({c} apr. J.-C.)"
+ "Up to {y} AH ({c} CE)": "Jusqu'en {y} H ({c} apr. J.-C.)",
+ "Creating the shortcut…": "Création du raccourci…"
 }

@@ -337,5 +337,6 @@
  "Play": "Main",
  "Stop": "Henti",
  "All years": "Semua tahun",
- "Up to {y} AH ({c} CE)": "Hingga {y} H ({c} M)"
+ "Up to {y} AH ({c} CE)": "Hingga {y} H ({c} M)",
+ "Creating the shortcut…": "Mencipta pintasan…"
 }

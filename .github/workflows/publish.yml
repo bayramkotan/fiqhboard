@@ -115,11 +115,11 @@ jobs:
       - name: Gather the files and their checksums
         run: |
           mkdir release
-          find artifacts -type f \( -name '*.exe' -o -name '*.AppImage' -o -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
+          find artifacts -type f \( -name '*.exe' -o -name 'fiqhboard-*-windows.zip' -o -name '*.AppImage' -o -name '*.whl' -o -name '*.tar.gz' \) -exec cp {} release/ \;
           # the same applications under names without the version, so .../releases/latest/download/NAME always
           # gives the newest one (the website and any other link can point there and never change)
           cd release
-          for kind in windows-portable.exe linux-x86_64.AppImage; do
+          for kind in windows.zip windows-portable.exe linux-x86_64.AppImage; do
             for f in fiqhboard-*-"$kind"; do [ -e "$f" ] && cp "$f" "fiqhboard-$kind"; done
           done
           sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt

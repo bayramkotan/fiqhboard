@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Wiping over leather socks, and over the turban",
-  "tr": "Mestler üzerine ve sarık üzerine mesh",
-  "ar": "المسح على الخفين وعلى العمامة"
+  "en": "Wiping over leather socks, cloth socks and the turban",
+  "tr": "Mestler, çoraplar ve sarık üzerine mesh",
+  "ar": "المسح على الخفين والجوربين والعمامة"
  },
  "lead": {
-  "en": "A concession: in wudu, leather socks (khuffs) put on in purity are wiped instead of the feet being washed. The four allow it; they part over its time, its conditions and how much is wiped — and over wiping the turban instead of the head.",
-  "tr": "Bir ruhsat: abdestte, taharet üzere giyilen mestler ayakları yıkamak yerine meshedilir. Dördü de izin verir; süresinde, şartlarında ve ne kadar meshedildiğinde — ve baş yerine sarığa meshte — ayrılırlar.",
-  "ar": "رخصة: يمسح على الخفين الملبوسين على طهارة بدل غسل الرجلين؛ اتفقوا عليها واختلفوا في مدتها وشروطها وقدر الممسوح، وفي المسح على العمامة."
+  "en": "A concession: in wudu, leather socks (khuffs) put on in purity are wiped instead of the feet being washed. The four allow it; they part over its time, its conditions and how much is wiped — over socks that are not leather, and over wiping the turban instead of the head.",
+  "tr": "Bir ruhsat: abdestte, temizken giyilen mestler ayakları yıkamak yerine meshedilir. Dördü de buna izin verir; süresinde, şartlarında ve ne kadarının meshedileceğinde ayrılırlar — deri olmayan çoraplarda ve başın yerine sarığa meshte de.",
+  "ar": "المسح على الخفين رخصة عند الأربعة، واختلفوا في مدته وشروطه وقدره، وفي الجوربين، والعمامة."
  },
  "questions": [
   {
@@ -544,6 +544,110 @@
       "en": "Wiping over the turban is allowed if it has a hanging tail and covers the whole head except what is usually left bare.",
       "tr": "Sarkık ucu olan ve âdeten açık bırakılan yerler dışında bütün başı örten sarık üzerine mesh caizdir.",
       "ar": "يجوز المسح على العمامة إذا كانت ذات ذؤابة ساترة لجميع الرأس."
+     }
+    }
+   }
+  },
+  {
+   "id": "socks",
+   "text": {
+    "en": "May one wipe over thick socks that are not leather?",
+    "tr": "Deri olmayan kalın çoraplar üzerine mesh edilebilir mi?",
+    "ar": "هل يجوز المسح على الجوربين الثخينين؟"
+   },
+   "answers": [
+    {
+     "id": "thick",
+     "label": {
+      "en": "yes, if they are thick enough to walk in and keep out water",
+      "tr": "evet, içinde yürünecek ve su geçirmeyecek kadar kalınsa",
+      "ar": "نعم إذا كانا ثخينين يمكن المشي فيهما"
+     }
+    },
+    {
+     "id": "leather",
+     "label": {
+      "en": "no: only socks covered in leather inside and out",
+      "tr": "hayır: yalnız içi ve dışı deriyle kaplı çoraplar",
+      "ar": "لا إلا جوربا جلد ظاهره وباطنه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "thick",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 32,
+       "quote": "ولا يجوز المسح على الجوربين عند أبي حنيفة إلا أن يكونا مجلدين أو منعلين وقالا يجوز إذا كانا ثخينين لا يشفان لما روي أن النبي عليه الصلاة والسلام مسح على جوربيه ولأنه يمكنه المشي فيه إذا كان ثخينا وهو أن يستمسك على الساق من غير أن يربط بشيء فأشبه الخف وله أنه ليس في معنى الخف لأنه لا يمكن مواظبة المشي فيه إلا إذا كان منعلا وهو محمل الحديث وعنه أنه رجع إلى قولهما وعليه الفتوى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping over socks is not allowed according to Abū Ḥanīfa unless they are leathered or soled; the two (Abū Yūsuf and Muḥammad) said it is allowed if they are thick and let no water through, because the Prophet ﷺ is reported to have wiped over his socks, and one can walk in them when thick — that is, when they hold on the shin without being tied — so they resemble the khuff. From Abū Ḥanīfa it is reported that he came round to their view, and the fatwa is on it.",
+      "tr": "Ebû Hanîfe'ye göre çoraplar deri kaplı ya da tabanlı olmadıkça mesh caiz değildir; İmâmeyn, su geçirmeyecek kadar kalınsa caizdir dediler, çünkü Peygamber'in ﷺ çorapları üzerine meshettiği rivayet edilir ve kalın olunca — bağlanmadan baldırda durunca — içinde yürünebilir, bu yüzden mestlere benzer. Ebû Hanîfe'nin onların görüşüne döndüğü rivayet edilir; fetva buna göredir.",
+      "ar": "وعنه أنه رجع إلى قولهما وعليه الفتوى."
+     }
+    },
+    "maliki": {
+     "answer": "leather",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "رخص لرجل وامرأة وإن مستحاضة بحضر أو سفر مسح جورب جلد ظاهره وباطنه وخف ولو على خف بلا حائل: كطين إلا المهماز ولا حد بشرط جلد طاهر خرز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping is a licence for man and woman, even one with irregular bleeding, at home or travelling: over socks covered in leather outside and inside, and over the khuff, even one khuff over another, with nothing between such as mud … on condition that it is clean leather, sewn.",
+      "tr": "Mesh, erkek ve kadın için, istihâzalı olsa bile, evde ya da yolculukta bir ruhsattır: dışı ve içi deriyle kaplı çorap ve mest üzerine, mest üstüne mest bile olsa, arada çamur gibi bir şey olmadan … temiz, dikişli deri olması şartıyla.",
+      "ar": "مسح جورب جلد ظاهره وباطنه … بشرط جلد طاهر خرز."
+     }
+    },
+    "shafii": {
+     "answer": "thick",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "وشرطه أن يلبس بعد كمال طهر ساترا محل فرضه طاهرا يمكن تباع المشي فيه لتردد مسافر لحاجاته قيل: وحلالا ولا يجزىء منسوج لا يمنع ماء في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its condition is that, after his purity is complete, he puts on something clean covering the part that must be washed, in which one can walk about as a traveller goes about his needs — some add: lawful — and a woven one that does not keep out water does not suffice, by the more correct view.",
+      "tr": "Şartı, tam bir temizlikten sonra, yıkanması farz olan yeri örten, temiz, yolcunun ihtiyaçları için gidip geldiği gibi içinde yürünebilecek bir şey giymesidir — bazıları: helal olması da — su geçiren dokuma ise en doğru görüşe göre yetmez.",
+      "ar": "ساترا محل فرضه طاهرا يمكن تباع المشي فيه، ولا يجزئ منسوج لا يمنع ماء."
+     }
+    },
+    "hanbali": {
+     "answer": "thick",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 111,
+       "quote": "(و) يصح المسح أيضا على (جورب صفيق من صوف أو غيره) قال الزركشي: هو غشاء من صوف يتخذ للدفء. وقال في شرح المنتهى: ولعله اسم لكل ما يلبس في الرجل على هيئة الخف من غير الجلد قال ابن المنذر يروى إباحة المسح على الجوربين عن تسعة من أصحاب رسول الله - صلى الله عليه وسلم - علي وعمار وابن مسعود وأنس وابن عمر والبراء وبلال وابن أبي أوفى وسهل بن سعد نعلا أو لم ينعلا كما أشار إليه بقوله. (وإن كان) الجورب (غير مجلد أو) منعل (أو كان) الجورب (من خرق) وأمكنت متابعة المشي فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping is also valid over thick socks of wool or anything else … Ibn al-Mundhir said wiping over socks is reported as allowed from nine of the Companions of the Messenger of Allah ﷺ — ʿAlī, ʿAmmār, Ibn Masʿūd, Anas, Ibn ʿUmar, al-Barāʾ, Bilāl, Ibn Abī Awfā and Sahl ibn Saʿd — soled or not; even if the socks are neither leathered nor soled, or are of cloth, so long as one can walk in them.",
+      "tr": "Yünden ya da başka şeyden kalın çoraplar üzerine de mesh sahihtir … İbnü'l-Münzir, çoraplar üzerine meshin Resûlullah'ın ﷺ dokuz sahabisinden — Ali, Ammâr, İbn Mes'ûd, Enes, İbn Ömer, Berâ, Bilâl, İbn Ebî Evfâ ve Sehl b. Sa'd — tabanlı olsun olmasın caiz olarak rivayet edildiğini söyledi; çoraplar deri kaplı ya da tabanlı olmasa, ya da bezden olsa bile, içinde yürünebildikçe.",
+      "ar": "ويصح المسح على جورب صفيق وإن كان غير مجلد أو منعل."
      }
     }
    }

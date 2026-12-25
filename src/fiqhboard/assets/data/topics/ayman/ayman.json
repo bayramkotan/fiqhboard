@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Oaths: the false oath about the past, expiating before breaking, and feeding the poor",
-  "tr": "Yeminler: geçmişe dair yalan yemin, bozmadan önce kefaret ve fakir doyurma",
-  "ar": "الأيمان: الغموس، والتكفير قبل الحنث، والإطعام"
+  "en": "Oaths: the false oath about the past, expiating before breaking, feeding the poor, and the fast",
+  "tr": "Yeminler: geçmişe dair yalan yemin, bozmadan önce kefaret, fakir doyurma ve oruç",
+  "ar": "الأيمان: الغموس، والتكفير قبل الحنث، والإطعام، والصيام"
  },
  "lead": {
-  "en": "A binding oath about the future is expiated when broken, by all four. They differ over the deliberately false oath about the past (al-ghamūs), over paying the expiation before the oath is broken, and over how much wheat each poor person is given.",
-  "tr": "Geleceğe dair bağlayıcı yemin bozulunca dördüne göre de kefaret gerekir. Geçmişe dair kasten yalan yeminde (gamûs), yemin bozulmadan önce kefaret ödemekte ve her fakire ne kadar buğday verileceğinde ayrılırlar.",
-  "ar": "تكفر اليمين المنعقدة بالحنث عند الأربعة، واختلفوا في الغموس، والتكفير قبل الحنث، وقدر الإطعام."
+  "en": "A binding oath about the future is expiated when broken, by all four, and one who can do none of the other three fasts three days. They differ over the deliberately false oath about the past (al-ghamūs), over paying the expiation before the oath is broken, over how much wheat each poor person is given, and over whether the three days must be consecutive.",
+  "tr": "Geleceğe dair bağlayıcı yemin bozulunca dördüne göre de kefaret gerekir; diğer üçünü yapamayan üç gün oruç tutar. Geçmişe dair kasten yalan yeminde (gamûs), yemin bozulmadan önce kefaret ödemekte, her fakire ne kadar buğday verileceğinde ve üç günün peş peşe olması gerekip gerekmediğinde ayrılırlar.",
+  "ar": "تكفر اليمين المنعقدة بالحنث، واختلفوا في الغموس، والتكفير قبل الحنث، وقدر الإطعام، وتتابع الصيام."
  },
  "questions": [
   {
@@ -348,6 +348,120 @@
       "en": "Less than a mudd of wheat does not suffice.",
       "tr": "Buğdaydan bir müdden azı yetmez.",
       "ar": "لا يجزئ من البر أقل من مد."
+     }
+    }
+   }
+  },
+  {
+   "id": "fast_consecutive",
+   "text": {
+    "en": "Must the three days of fasting in an oath's expiation be consecutive?",
+    "tr": "Yemin kefaretindeki üç gün oruç peş peşe mi tutulmalıdır?",
+    "ar": "هل يشترط التتابع في صيام كفارة اليمين؟"
+   },
+   "answers": [
+    {
+     "id": "required",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يجب التتابع"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "it is recommended, not required",
+      "tr": "müstehaptır, şart değildir",
+      "ar": "يندب التتابع"
+     }
+    },
+    {
+     "id": "not_required",
+     "label": {
+      "en": "no, it is not required",
+      "tr": "hayır, gerekmez",
+      "ar": "لا يجب التتابع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:89"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "required",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 210,
+       "quote": "فإن لم يقدر على أحد الأشياء الثلاثة صام ثلاثة أيام متتابعات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot do any of the three, he fasts three consecutive days.",
+      "tr": "Üçünden hiçbirine gücü yetmezse peş peşe üç gün oruç tutar.",
+      "ar": "فإن لم يقدر صام ثلاثة أيام متتابعات."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 133,
+       "quote": "ثم أشار إلى النوع الرابع الذي لا يجزىء إلا عند العجز عن الثلاثة التي على التخيير بقوله ( ثم ) إذا عجز وقت الإخراج عن الأنواع الثلاثة بأن لم يكن عنده ما يباع على المفلس لزمه ( صوم ثلاثة أيام ) وندب تتابعها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he turns to the fourth kind, which suffices only when he cannot do the three that are at his choice: if, when the expiation is due, he cannot — having nothing that would be sold from a bankrupt — he owes three days of fasting, and their being consecutive is recommended.",
+      "tr": "Sonra yalnız seçimine bırakılan üçüne gücü yetmediğinde yeten dördüncü türe geçer: kefaret ödeneceği vakit — iflas edenden satılacak bir şeyi olmadığı için — gücü yetmezse üç gün oruç tutması gerekir, peş peşe tutması müstehaptır.",
+      "ar": "لزمه صوم ثلاثة أيام وندب تتابعها."
+     }
+    },
+    "shafii": {
+     "answer": "not_required",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 327,
+       "quote": "فإن عجز عن الثلاثة لزمه صوم ثلاثة أيام ولا يجب تتابعها في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot do the three, he must fast three days, and they need not be consecutive, by the more evident view.",
+      "tr": "Üçüne gücü yetmezse üç gün oruç tutması gerekir; en zahir görüşe göre peş peşe olması gerekmez.",
+      "ar": "لزمه صوم ثلاثة أيام ولا يجب تتابعها في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "required",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 243,
+       "quote": "(وتقدم بعض ذلك في الظهار ويجب التتابع في الصوم) لقراءة أبي وابن مسعود فصيام ثلاثة أيام متتابعات حكاه أحمد ورواه الأثرم وكصوم الظهار (إن لم يكن عذر) فيسقط به وجوب التتابع كما تقدم في الظهار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fast must be consecutive, by the reading of Ubayy and Ibn Masʿūd, \"then a fast of three consecutive days\", which Aḥmad reported, and as with the fast of ẓihār — unless there is an excuse, which drops the requirement, as in ẓihār.",
+      "tr": "Oruç peş peşe olmalıdır; Übey ve İbn Mes'ûd'un \"peş peşe üç gün oruç\" kıraatiyle — Ahmed nakletti — ve zıhâr orucunda olduğu gibi; bir özür olmadıkça, o zaman zıhârda olduğu gibi peş peşe şartı düşer.",
+      "ar": "ويجب التتابع في الصوم إن لم يكن عذر."
      }
     }
    }

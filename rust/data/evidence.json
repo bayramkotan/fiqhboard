@@ -1748,5 +1748,19 @@
    "en": "And wherever you are, turn your faces toward it.",
    "tr": "Nerede olursanız yüzlerinizi onun tarafına çevirin."
   }
+ },
+ {
+  "id": "quran:24:31",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nūr 24:31",
+   "tr": "Kur'ân, Nûr 24:31",
+   "ar": "النور ٢٤: ٣١"
+  },
+  "ar": "وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا",
+  "text": {
+   "en": "And let them not show their adornment except what is apparent of it.",
+   "tr": "Görünen kısmı dışında zinetlerini göstermesinler."
+  }
  }
 ]

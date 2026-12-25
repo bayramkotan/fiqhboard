@@ -337,5 +337,6 @@
  "Play": "Abspielen",
  "Stop": "Anhalten",
  "All years": "Alle Jahre",
- "Up to {y} AH ({c} CE)": "Bis {y} n. H. ({c} n. Chr.)"
+ "Up to {y} AH ({c} CE)": "Bis {y} n. H. ({c} n. Chr.)",
+ "Creating the shortcut…": "Verknüpfung wird erstellt…"
 }

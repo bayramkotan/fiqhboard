@@ -81,11 +81,12 @@ def main() -> None:
 
 | System | File |
 |---|---|
-| Windows 10/11 (64-bit) | `fiqhboard-{version}-windows-portable.exe` — portable: nothing to install, run it from anywhere. Windows may say the publisher is unknown (the app is not signed): *More info → Run anyway* |
+| Windows 10/11 (64-bit) | `fiqhboard-{version}-windows.zip` — unzip it anywhere and run `fiqhboard\\fiqhboard.exe`: it starts at once. Windows may say the publisher is unknown (the app is not signed): *More info → Run anyway* |
+| Windows, one file | `fiqhboard-{version}-windows-portable.exe` — the same application as a single file; it unpacks itself at every start, so it opens more slowly |
 | Linux (x86-64) | `fiqhboard-{version}-linux-x86_64.AppImage` — portable: `chmod +x` it and run; needs `libxcb-cursor0` on some systems |
 | Python | `pip install -U fiqhboard` (or `fqb update`) |
 
-Both applications are portable. Put a folder named `fiqhboard-portable` beside the file and fiqhboard keeps its
+All the applications are portable. Put a folder named `fiqhboard-portable` beside the file and fiqhboard keeps its
 settings and saved questions there — fiqhboard on a USB stick. On macOS, use `pip install fiqhboard`.
 `SHA256SUMS.txt` lists the checksum of every file. The same version is on PyPI and npm.
 """

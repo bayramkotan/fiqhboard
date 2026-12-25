@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The Friday prayer: the village, the sermon, and praying during it",
-  "tr": "Cuma namazı: köy, hutbe ve hutbe sırasında namaz",
-  "ar": "صلاة الجمعة: القرية، والخطبة، والصلاة والإمام يخطب"
+  "en": "The Friday prayer: the village, the sermon, praying during it, and selling after the call",
+  "tr": "Cuma namazı: köy, hutbe, hutbe sırasında namaz ve ezandan sonra satış",
+  "ar": "الجمعة: القرية، والخطبة، وتحية المسجد، والبيع بعد النداء"
  },
  "lead": {
-  "en": "All four require a settled community and two sermons for the Friday prayer. They differ on whether a village is enough, on the least that makes the sermon valid, and on whether one who enters during it prays two rakʿas.",
-  "tr": "Dördü de cuma için yerleşik bir topluluk ve iki hutbe şart koşar. Köyün yeterli olup olmadığında, hutbenin geçerli olması için gereken en azda ve hutbe sırasında gelenin iki rekât kılıp kılmayacağında ayrılırlar.",
-  "ar": "يشترط الأربعة للجمعة جماعة مستوطنة وخطبتين، ويختلفون في إقامتها في القرى، وفي أقل ما تصح به الخطبة، وفي صلاة الداخل والإمام يخطب."
+  "en": "All four require a settled community and two sermons for the Friday prayer, and tell people to leave off trade at its call. They differ on whether a village is enough, on the least that makes the sermon valid, on whether one who enters during it prays two rakʿas, and on whether a sale made after the call stands.",
+  "tr": "Dördü de Cuma namazı için yerleşik bir topluluk ve iki hutbe şart koşar ve ezanı okununca alışverişin bırakılmasını ister. Köyün yetip yetmediğinde, hutbeyi geçerli kılan en azda, hutbe sırasında girenin iki rekât kılıp kılmadığında ve ezandan sonra yapılan satışın geçerli olup olmadığında ayrılırlar.",
+  "ar": "تشترط الجمعة الاستيطان والخطبتين ويترك البيع عند ندائها، واختلفوا في القرية، وأقل الخطبة، وتحية المسجد، وصحة البيع بعد النداء."
  },
  "questions": [
   {
@@ -342,6 +342,112 @@
       "en": "If he comes while the imam is speaking, he does not sit until he has prayed two short rakʿas.",
       "tr": "İmam hutbe okurken gelirse, kısa iki rekât kılmadan oturmaz.",
       "ar": "إن جاء والإمام يخطب لم يجلس حتى يصلي ركعتين يوجز فيهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "sale_after_call",
+   "text": {
+    "en": "Is a sale made after the Friday call to prayer valid?",
+    "tr": "Cuma ezanından sonra yapılan satış geçerli midir?",
+    "ar": "هل يصح البيع بعد نداء الجمعة؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid, though forbidden or disliked",
+      "tr": "geçerli, ama yasak ya da mekruh",
+      "ar": "يصح مع الإثم أو الكراهة"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "not valid: it is undone",
+      "tr": "geçersiz: bozulur",
+      "ar": "لا يصح ويفسخ"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:62:9"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 54,
+       "quote": "قال: والبيع عند أذان الجمعة قال الله تعالى: {وذروا البيع} [الجمعة:9] ثم فيه إخلال بواجب السعي على بعض الوجوه، وقد ذكرنا الأذان المعتبر فيه في كتاب الصلاة. قال: وكل ذلك يكره لما ذكرنا، ولا يفسد به البيع ؛ لأن الفساد في معنى خارج زائد لا في صلب العقد ولا في شرائط الصحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Forbidden is) selling at the Friday call, by \"and leave off trade\", since it neglects the duty of hastening to the prayer in some cases … All of that is disliked, for the reason given, and the sale is not spoiled by it, because the defect lies in something outside the contract, not in its essence nor in the conditions of its validity.",
+      "tr": "(Yasak olanlardan) Cuma ezanı sırasında satış, \"alışverişi bırakın\" âyetiyle, çünkü bazı durumlarda koşma vazifesini aksatır … Bunların hepsi, söylenen sebeple mekruhtur, satış bununla bozulmaz; çünkü kusur akdin özünde ve sıhhat şartlarında değil, dışarıdaki bir şeydedir.",
+      "ar": "وكل ذلك يكره ولا يفسد به البيع."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 46,
+       "quote": "وفسخ بيع وإجارة وتولية وشركة وإقالة وشفعة بأذان ثان فإن مات فالقيمة حين القبض: كالبيع الفاسد لا نكاح وهبة وصدقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sale, a hire, a transfer at cost, a partnership, a cancellation and a pre-emption made at the second call are undone; if the goods perished, their value at the time of taking possession is owed, as in an invalid sale — not a marriage, a gift or an alms.",
+      "tr": "İkinci ezanda yapılan satış, kira, tevliye, ortaklık, ikale ve şuf'a feshedilir; mal telef olduysa, fâsit satışta olduğu gibi kabz anındaki değeri gerekir — nikâh, hibe ve sadaka değil.",
+      "ar": "وفسخ بيع … بأذان ثان."
+     }
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 49,
+       "quote": "ويحرم على ذي الجمعة التشاغل بالبيع وغيره بعد الشروع في الأذان بين يدي الخطيب فإن باع صح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is forbidden for one owing the Friday prayer to occupy himself with selling and the like once the call before the preacher has begun; but if he sells, the sale is valid.",
+      "tr": "Cuma kendisine farz olanın, hatibin önündeki ezan başladıktan sonra alışveriş ve benzeriyle meşgul olması haramdır; ama satarsa satış sahihtir.",
+      "ar": "ويحرم التشاغل بالبيع بعد الشروع في الأذان، فإن باع صح."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 180,
+       "quote": "فصل ويحرم البيع والشراء (ولا يصح البيع ولا الشراء قليله وكثيره) قال في المبدع: حتى شرب الماء إلا لحاجة كمضطر (ممن تلزمه الجمعة ولو كان) الذي تلزمه الجمعة (أحد العاقدين) والآخر لا تلزمه (وكره) البيع والشراء (للآخر) الذي لا تلزمه، لما فيه من الإعانة على الإثم (أو) كان (وجد أحد شقي البيع) من إيجاب أو قبول ممن تلزمه (بعد الشروع في ندائها) أي آذان الجمعة (الثاني الذي عند الخطبة) لقوله تعالى {إذا نودي للصلاة من يوم الجمعة فاسعوا إلى ذكر الله وذروا البيع} [الجمعة: 9] فنهى عن البيع بعد النداء وهو ظاهر في التحريم؛ لأنه يشغل عن الصلاة، ويكون ذريعة إلى فواتها أو فوات بعضها فلم ينعقد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Buying and selling are forbidden and not valid, little or much, for one who owes the Friday prayer — even if only one party owes it, it being disliked for the other — once the second call, at the sermon, has begun, by \"when the call is made to prayer on Friday, hasten to the remembrance of Allah and leave off trade\": the forbidding is plainly a prohibition, since it distracts from the prayer and leads to missing it or part of it, so the sale is not concluded.",
+      "tr": "Cuma kendisine farz olan için, az da çok da olsa alım satım haramdır ve sahih değildir — taraflardan yalnız biri yükümlü olsa bile; diğeri için mekruhtur — hutbe sırasındaki ikinci ezan başladıktan sonra; \"Cuma günü namaza çağrıldığında Allah'ı anmaya koşun ve alışverişi bırakın\" âyetiyle: yasak açıkça haramlık bildirir, çünkü namazdan alıkoyar ve onun ya da bir kısmının kaçmasına yol açar; bu yüzden satış kurulmaz.",
+      "ar": "ويحرم البيع والشراء ولا يصح ممن تلزمه الجمعة بعد الشروع في ندائها الثاني."
      }
     }
    }

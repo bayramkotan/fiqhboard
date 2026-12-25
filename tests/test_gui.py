@@ -138,3 +138,11 @@ def test_scholars_page_draws_every_view(app, window, tmp_path):
     page._mode("chains")
     page.save(str(tmp_path / "chains.png"))
     assert (tmp_path / "chains.png").stat().st_size > 10_000
+
+
+def test_pages_are_made_when_first_shown(window):
+    """Start makes only the page it shows: making all nine took most of the start on Windows."""
+    assert "scholars" not in window._pages and "diagrams" not in window._pages
+    window.navigate(("scholars",))
+    assert window.stack.currentWidget() is window.scholars
+    assert window._pages["scholars"] is window.scholars

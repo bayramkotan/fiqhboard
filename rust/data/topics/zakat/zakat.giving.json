@@ -20,9 +20,9 @@
   "ar": "إخراج الزكاة: القيمة، والأصناف، والتعجيل، وزكاة الفطر"
  },
  "lead": {
-  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over paying before the year is out, over how much wheat makes the alms of the Fiṭr, who pays it for a wife or a non-Muslim slave, and the moment it falls due.",
-  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa gittiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın kendisi yerine değerini ödemekte, her sınıfa pay verilip verilmeyeceğinde, yıl dolmadan ödemekte, fıtır sadakasının ne kadar buğday olduğunda, eş ve gayrimüslim köle için onu kimin ödeyeceğinde ve vaktinin ne zaman girdiğinde ayrılırlar.",
-  "ar": "اتفقوا على مصارف الزكاة الثمانية وعلى وجوب الفطرة عن النفس ومن يمونه، واختلفوا في القيمة، وتعميم الأصناف، والتعجيل، وقدر البر، وفطرة الزوجة والعبد الكافر، ووقت الوجوب."
+  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over paying before the year is out, over how much wheat makes the alms of the Fiṭr, who pays it for a wife or a non-Muslim slave, whether it may go to a poor dhimmī, and the moment it falls due.",
+  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa gittiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın kendisi yerine değerini ödemekte, her sınıfa pay verilip verilmeyeceğinde, yıl dolmadan ödemekte, fıtır sadakasının ne kadar buğday olduğunda, eş ve gayrimüslim köle için onu kimin ödeyeceğinde, fakir bir zimmîye verilip verilemeyeceğinde ve vaktinin ne zaman girdiğinde ayrılırlar.",
+  "ar": "اتفقوا على مصارف الزكاة الثمانية وعلى وجوب الفطرة عن النفس ومن يمونه، واختلفوا في القيمة، وتعميم الأصناف، والتعجيل، وقدر البر، وفطرة الزوجة والعبد الكافر، ودفعها إلى الذمي، ووقت الوجوب."
  },
  "questions": [
   {
@@ -759,6 +759,110 @@
       "en": "The Muslim owes the fiṭr of the Muslims he supports — wives, slave women, relatives and freed slaves; he does not owe it for non-Muslims he supports, because it purifies the one paid for, and only Islam purifies him.",
       "tr": "Müslüman, geçindirdiği Müslümanların — eşler, câriyeler, akrabalar ve azatlılar — fıtrını verir; geçindirdiği gayrimüslimler için vermez, çünkü fıtır kendisi için verileni temizler ve onu ancak İslâm temizler.",
       "ar": "ويلزم المسلم فطرة من يمونه من المسلمين، فلا تلزمه فطرة من يمونه من الكفار."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_dhimmi",
+   "text": {
+    "en": "May the alms of breaking the fast be given to a poor non-Muslim subject (dhimmī)?",
+    "tr": "Fıtır sadakası fakir bir zimmîye verilebilir mi?",
+    "ar": "هل يجوز دفع صدقة الفطر إلى الذمي؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — though not zakat on wealth",
+      "tr": "evet — ama mal zekâtı değil",
+      "ar": "نعم، دون زكاة المال"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 111,
+       "quote": "ولا يجوز أن يدفع الزكاة إلى ذمي لقوله عليه الصلاة والسلام لمعاذ رضي الله عنه خذها من أغنيائهم وردها في فقرائهم . قال: ويدفع إليه ما سوى ذلك من الصدقة وقال الشافعي رحمه الله: لا يدفع وهو رواية عن أبي يوسف رحمه الله اعتبارا بالزكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat may not be given to a dhimmī, by the Prophet's ﷺ word to Muʿādh: \"take it from their rich and return it to their poor\". Other alms besides it may be given to him; al-Shāfiʿī said they may not — a report from Abū Yūsuf too — by analogy with zakat.",
+      "tr": "Zekât zimmîye verilemez; Peygamber'in ﷺ Muâz'a \"onu zenginlerinden al, fakirlerine ver\" sözüyle. Onun dışındaki sadakalar ona verilebilir; Şâfiî verilemez dedi — Ebû Yûsuf'tan bir rivayet de böyledir — zekâta kıyasla.",
+      "ar": "ويدفع إليه ما سوى ذلك من الصدقة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "ولا تسقط بمضي زمنها وإنما تدفع لحر مسلم فقير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (the alms of breaking the fast) does not lapse when its time has passed, and it is given only to a free, Muslim, poor person.",
+      "tr": "(Fıtır sadakası) vakti geçmekle düşmez; yalnız hür, Müslüman ve fakir birine verilir.",
+      "ar": "وإنما تدفع لحر مسلم فقير."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 201,
+       "quote": "وشرط آخذ الزكاة من هذه الأصناف الثمانية الإسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition for whoever takes zakat, of these eight kinds, is being a Muslim.",
+      "tr": "Bu sekiz sınıftan zekât alanın şartı Müslüman olmaktır.",
+      "ar": "وشرط آخذ الزكاة الإسلام."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 289,
+       "quote": "(فصل ولا يجوز دفعها) أي الزكاة (إلى كافر) قال في المبدع: إجماعا وحديث معاذ نص فيه، ولأنها مواساة تجب على المسلم، فلم تجب للكافر كالنفقة (ما لم يكن مؤلفا) فيعطى عند الحاجة إلى تأليفه كما تقدم. (ولو) كانت (زكاة فطر) فلا تدفع إلى كافر كزكاة المال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat may not be given to an unbeliever — the hadith of Muʿādh states it, and it is a help owed by the Muslim, so not owed to the unbeliever, like maintenance — unless his heart is to be won … even if it is the alms of breaking the fast: it is not given to an unbeliever, like zakat on wealth.",
+      "tr": "Zekât kâfire verilemez — Muâz hadisi bunu açıkça söyler; ayrıca Müslümana farz bir yardımlaşmadır, nafaka gibi kâfire farz olmaz — kalbi kazanılacak biri değilse … fıtır sadakası olsa bile: mal zekâtı gibi kâfire verilmez.",
+      "ar": "ولو كانت زكاة فطر فلا تدفع إلى كافر."
      }
     }
    }

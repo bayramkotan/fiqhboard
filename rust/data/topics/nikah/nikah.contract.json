@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Contracting a marriage: the guardian, the witnesses, the words, the bride's consent, defects, and the marriage that makes lawful",
-  "tr": "Nikâh akdi: veli, şahitler, lafız, gelinin rızası, kusurlar ve hülle nikâhı",
-  "ar": "عقد النكاح: الولي، والشهود، والصيغة، ورضا البكر، والعيوب، ونكاح المحلل"
+  "en": "Contracting a marriage: the guardian, the witnesses, the words, the bride's consent, defects, the marriage that makes lawful, and the wedding feast",
+  "tr": "Nikâh akdi: veli, şahitler, sözler, gelinin rızası, kusurlar, hülle ve düğün yemeği",
+  "ar": "عقد النكاح: الولي، والشهود، والصيغة، والإجبار، والعيوب، والتحليل، والوليمة"
  },
  "lead": {
-  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation; only the Hanafis forbid a father to marry off his adult virgin daughter against her will, deny annulment for madness, leprosy or vitiligo, contract marriage with words of gift, and hold valid a marriage made to return a thrice-divorced woman to her first husband.",
-  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Ergin kadının kendi nikâhını kıymasına yalnız Ebû Hanîfe izin verir; şahitliği zifaftan önceye yalnız Mâlik bırakır; babanın ergin bakire kızını zorla evlendirmesini yasaklayan, delilik, cüzzam ya da alaca için feshi kabul etmeyen, nikâhı hibe lafzıyla kuran ve üç talâkla boşanmış kadını ilk kocasına döndürmek için kıyılan nikâhı geçerli sayan yalnız Hanefîlerdir.",
-  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول، وأن الثيب لا تزوج إلا برضاها؛ وانفرد أبو حنيفة بتجويز عقد البالغة نكاحها، ومالك بالإشهاد قبل الدخول، والحنفية بمنع إجبار البكر البالغة، وعدم الفسخ بالعيوب، والانعقاد بلفظ الهبة، وتصحيح نكاح المحلل."
+  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation; only the Hanafis forbid a father to marry off his adult virgin daughter against her will, deny annulment for madness, leprosy or vitiligo, contract marriage with words of gift, hold valid a marriage made to return a thrice-divorced woman to her first husband, and make answering a wedding-feast invitation a sunna rather than a duty.",
+  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Yalnız Ebû Hanîfe ergin kadının kendi nikâhını kıymasına izin verir; yalnız Mâlik şahitliği zifaftan önceye bırakır; yalnız Hanefîler babanın ergin bakire kızını rızası olmadan evlendirmesini yasaklar, delilik, cüzzam ya da alaca sebebiyle feshi kabul etmez, hibe sözleriyle nikâh kıyar, üç talâkla boşanmış kadını ilk kocasına döndürmek için yapılan nikâhı geçerli sayar ve düğün davetine icabeti vazife değil sünnet sayar.",
+  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول وعلى استئذان الثيب، وانفرد الحنفية بمسائل منها أن إجابة دعوة الوليمة سنة."
  },
  "questions": [
   {
@@ -648,6 +648,109 @@
       "en": "Marriage is contracted only by an offer from the guardian or his deputy — \"I have wed you\" or \"I have married you\" — and an acceptance from the husband or his deputy — \"I accept\" or \"I have married\".",
       "tr": "Nikâh ancak veliden ya da vekilinden icapla — \"enkahtüke\" ya da \"zevvectüke\" — ve kocadan ya da vekilinden kabulle — \"kabul ettim\" ya da \"evlendim\" — kurulur.",
       "ar": "لا ينعقد النكاح إلا بإيجاب فيقول أنكحتك أو زوجتك وقبول."
+     }
+    }
+   }
+  },
+  {
+   "id": "walima_invitation",
+   "text": {
+    "en": "Must one accept an invitation to a wedding feast?",
+    "tr": "Düğün yemeğine davete icabet etmek gerekir mi?",
+    "ar": "هل تجب إجابة دعوة وليمة العرس؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "it is a sunna",
+      "tr": "sünnettir",
+      "ar": "سنة"
+     }
+    },
+    {
+     "id": "required",
+     "label": {
+      "en": "yes, it is owed",
+      "tr": "evet, vaciptir",
+      "ar": "واجبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 365,
+       "quote": "ومن دعي إلى وليمة أو طعام فوجد ثمة لعبا أو غناء فلا بأس بأن يقعد ويأكل قال أبو حنيفة رحمه الله: ابتليت بهذا مرة فصبرت. وهذا لأن إجابة الدعوة سنة. قال عليه الصلاة والسلام: من لم يجب الدعوة فقد عصى أبا القاسم فلا يتركها لما اقترن بها من البدعة من غيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever is invited to a wedding feast or a meal and finds amusement or singing there may sit and eat — Abū Ḥanīfa said: I was tried with this once and bore it — because answering the invitation is a sunna; the Prophet ﷺ said: \"whoever does not answer the invitation has disobeyed Abū l-Qāsim\"; so he does not leave it for an innovation others joined to it.",
+      "tr": "Bir düğün yemeğine ya da yemeğe davet edilip orada eğlence ya da şarkı bulan oturup yiyebilir — Ebû Hanîfe: Bununla bir kez sınandım ve sabrettim, dedi — çünkü davete icabet sünnettir; Peygamber ﷺ: \"Davete icabet etmeyen Ebu'l-Kâsım'a isyan etmiştir\" dedi; başkasının ona kattığı bid'at yüzünden onu bırakmaz.",
+      "ar": "لأن إجابة الدعوة سنة."
+     }
+    },
+    "maliki": {
+     "answer": "required",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 110,
+       "quote": "الوليمة مندوبة بعد البناء يوما وتجب إجابة من عين وإن صائما إن لم يحضر من يتأذى به ومنكر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wedding feast is recommended, after the marriage is consummated, for one day; answering is owed by one named, even if fasting, provided no one is there who would hurt him, and nothing forbidden.",
+      "tr": "Düğün yemeği, zifaftan sonra bir gün için müstehaptır; ismen davet edilen, oruçlu bile olsa icabet etmek zorundadır — orada kendisine eziyet verecek biri ve münker bir şey yoksa.",
+      "ar": "وتجب إجابة من عين وإن صائما."
+     }
+    },
+    "shafii": {
+     "answer": "required",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 223,
+       "quote": "وليمة العرس سنة وفي قول أو وجه واجبة والإجابة إليها فرض عين وقيل: كفاية وقيل: سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wedding feast is a sunna — in one opinion or view, owed — and answering it is a duty on each person; others said a communal duty, or a sunna.",
+      "tr": "Düğün yemeği sünnettir — bir kavle ya da vecihle vaciptir — ona icabet farz-ı ayındır; farz-ı kifâye ya da sünnet diyenler de olmuştur.",
+      "ar": "والإجابة إليها فرض عين."
+     }
+    },
+    "hanbali": {
+     "answer": "required",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 113,
+       "quote": "باب الوليمة وهي دعوة العرس وهي مستحبة لقول رسول الله صلى الله عليه وسلم لعبد الرحمن بن عوف حين أخبره أنه تزوج: بارك الله لك أولم ولو بشاة 1 والإجابة إليها واجبة لقول رسول الله صلى الله عليه وسلم: ومن لم يجب فقد عصى الله ورسوله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wedding feast is recommended — the Prophet ﷺ said to ʿAbd al-Raḥmān ibn ʿAwf when he told him he had married: \"may Allah bless you; give a feast, even with one sheep\" — and answering it is owed, by his word: \"whoever does not answer has disobeyed Allah and His Messenger\".",
+      "tr": "Düğün yemeği müstehaptır — Peygamber ﷺ evlendiğini haber veren Abdurrahman b. Avf'a \"Allah mübarek kılsın; bir koyunla da olsa ziyafet ver\" dedi — ona icabet vaciptir; \"icabet etmeyen Allah'a ve Resûlüne isyan etmiştir\" sözüyle.",
+      "ar": "والإجابة إليها واجبة."
      }
     }
    }

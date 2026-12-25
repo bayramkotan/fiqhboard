@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Fornication: exile for the unmarried, and how many confessions",
-  "tr": "Zina: bekâra sürgün ve kaç ikrar",
-  "ar": "الزنا: تغريب البكر، وعدد الإقرار"
+  "en": "Fornication: exile for the unmarried, how many confessions, and the married dhimmī",
+  "tr": "Zina: bekâra sürgün, kaç ikrar ve evli zimmî",
+  "ar": "الزنا: التغريب، وعدد الإقرار، ورجم الذمي"
  },
  "lead": {
-  "en": "All four flog the free unmarried fornicator a hundred lashes. They differ on adding a year's exile, and on how many times a confession must be made before the punishment is due.",
-  "tr": "Dördü de hür bekâr zâniye yüz değnek vurur. Bir yıllık sürgün eklemekte ve cezanın gerekmesi için ikrarın kaç kez yapılması gerektiğinde ayrılırlar.",
-  "ar": "يجلد البكر الحر مائة عند الأربعة، واختلفوا في التغريب، وفي عدد الإقرار."
+  "en": "All four flog the free unmarried fornicator a hundred lashes and stone the married one. They differ on adding a year's exile, on how many times a confession must be made, and on whether a married non-Muslim subject counts as married for stoning.",
+  "tr": "Dördü de hür bekâr zâniye yüz değnek vurur, evliyi recmeder. Bir yıllık sürgün eklemekte, ikrarın kaç kez yapılması gerektiğinde ve evli bir zimmînin recim bakımından muhsan sayılıp sayılmadığında ayrılırlar.",
+  "ar": "يجلد البكر الحر مائة ويرجم المحصن، واختلفوا في التغريب، وعدد الإقرار، وإحصان الذمي."
  },
  "questions": [
   {
@@ -239,6 +239,109 @@
       "en": "The first of the two ways: that he confesses four times, in one sitting or several — because Māʿiz confessed before the Prophet ﷺ four times.",
       "tr": "İki yoldan birincisi: bir ya da birkaç mecliste dört kez ikrar etmesi — çünkü Mâiz Peygamber'in ﷺ huzurunda dört kez ikrar etti.",
       "ar": "أن يقر به أربع مرات في مجلس أو مجالس."
+     }
+    }
+   }
+  },
+  {
+   "id": "dhimmi_stoning",
+   "text": {
+    "en": "Can a married non-Muslim subject (dhimmī) be stoned for fornication?",
+    "tr": "Evli bir zimmî zina sebebiyle recmedilebilir mi?",
+    "ar": "هل يرجم الذمي المحصن؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: being a Muslim is a condition of the married status that brings stoning",
+      "tr": "hayır: recmi gerektiren evlilik durumunun şartlarından biri Müslüman olmaktır",
+      "ar": "لا، الإسلام شرط الإحصان"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 196,
+       "quote": "وشرط إحصان الرجم: أن يكون حرا بالغا عاقلا مسلما قد تزوج امرأة نكاحا صحيحا ودخل بها وهما على صفة الإحصان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition of the married status that brings stoning is that he be free, adult, sane and Muslim, and have married a woman by a valid marriage and consummated it, both of them having these qualities.",
+      "tr": "Recmi gerektiren ihsânın şartı, kişinin hür, ergin, akıllı ve Müslüman olması, bir kadınla sahih nikâhla evlenip zifafa girmesi ve ikisinin de bu niteliklere sahip olmasıdır.",
+      "ar": "وشرط إحصان الرجم أن يكون حرا بالغا عاقلا مسلما."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 240,
+       "quote": "يرجم المكلف الحر المسلم إن صاب بعدهن بنكاح لازم صح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Stoned is the legally responsible, free Muslim who, after these (qualities), had intercourse in a binding, valid marriage.",
+      "tr": "Recmedilen, bu niteliklerden sonra bağlayıcı ve sahih bir nikâhla birleşmiş olan mükellef, hür Müslümandır.",
+      "ar": "يرجم المكلف الحر المسلم."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 295,
+       "quote": "وحد المحصن الرجم وهو مكلف حر ولو ذمي غيب حشفته بقبل في نكاح صحيح لا فاسد في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The punishment of the married is stoning; he is a legally responsible free man, even a dhimmī, who has had intercourse in a valid marriage — not an invalid one, by the more evident view.",
+      "tr": "Muhsanın cezası recimdir; o, zimmî bile olsa, sahih bir nikâhta — en zahir görüşe göre fâsitte değil — birleşmiş mükellef bir hürdür.",
+      "ar": "وحد المحصن الرجم وهو مكلف حر ولو ذمي."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 90,
+       "quote": "(ومن وطئ امرأته ولو) كانت (كتابية في قبلها وطئا حصل به تغييب الحشفة أو قدرها) من مقطوعها (في نكاح صحيح وهما) أي الزوجان (بالغان عاقلان حران ملتزمان فهما محصنان) يرجم من زنى منهما بشروطه ودخل في الملتزمين الذميان وإنما يعتبر ذلك في لزوم الحد لا في حصول الإحصان بدليل قوله كغيره ويثبت لمستأمنين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever has had intercourse with his wife — even one of the People of the Book — in a valid marriage, both being adult, sane, free and bound by the law, the two are married in this sense, and whichever of them fornicates is stoned on its conditions; protected non-Muslims are among those bound by the law, and it holds for those given safe conduct too.",
+      "tr": "Karısıyla — Ehl-i kitaptan bile olsa — sahih bir nikâhta birleşen, ikisi de ergin, akıllı, hür ve hükümlere bağlı ise, ikisi de muhsandır ve hangisi zina ederse şartlarıyla recmedilir; zimmîler hükümlere bağlı olanlara dahildir, emanla gelenler için de geçerlidir.",
+      "ar": "وهما بالغان عاقلان حران ملتزمان فهما محصنان، ودخل في الملتزمين الذميان."
      }
     }
    }

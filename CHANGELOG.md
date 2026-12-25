@@ -2,6 +2,18 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.14] — 2026-12-25
+
+- **The desktop window opens much faster.** Each page is now made the first time it is shown, not all nine at start (making the window took about 1.8 s here, now about 0.4 s); the settings file is read once and kept until it changes, instead of being opened hundreds of times at start — on Windows every opening is also checked by the virus scanner.
+- **A Windows build that starts at once**: `fiqhboard-…-windows.zip` holds the application as a folder — unzip it and run `fiqhboard\fiqhboard.exe`. The single `…-windows-portable.exe` is still there, but it unpacks about a hundred megabytes into the temporary folder at every start, which is what made it slow. fiqhboard.com's Windows button now points to the zip.
+- **Creating the desktop shortcut no longer freezes the window**: it runs in the background, and on Windows makes both shortcuts in a single PowerShell run instead of three.
+- **The shortcut keeps its icon at every size.** On Windows the shortcut pointed at an icon inside the folder the portable program unpacks itself into, which Windows deletes on exit, so the large views fell back on an older cached icon. The icon is now copied to fiqhboard's own data folder under a name that carries the version, and Windows' icon cache is refreshed. Create the shortcut again once to get it.
+- **One more topic, 20 more questions**, every position quoted from the school's own text with volume and page:
+  - **New topic**: the discretionary punishment (taʿzīr) — how many lashes it may reach.
+  - **Prayer**: the length of the sunset prayer's time, prayer in a graveyard, what of a woman may be uncovered in prayer, whether the man's knee is covered, the recitation of the solar eclipse prayer, a sale made after the Friday call. **Purity**: wiping over socks that are not leather. **Fasting**: the siwāk after midday, abstaining for the rest of the day when an excuse ends. **Zakat**: the alms of the Fiṭr to a poor dhimmī. **Hajj**: whether the talbiya is needed to enter iḥrām.
+  - **Marriage and divorce**: answering a wedding-feast invitation, the mourning of a widow of the People of the Book, the inheritance of a wife divorced in her husband's final illness. **Sales**: the buy-back (ʿīna). **Oaths**: whether the three days of fasting are consecutive. **Inheritance**: heirs of different non-Muslim religions. **Fixed punishments**: stoning a married dhimmī, stealing a free child.
+- The titles and leads of seventeen topics now name every difference they hold, in English, Turkish and Arabic. One more verse as evidence (24:31). 91 topics, 296 questions, 1184 positions — 1183 checked against the text.
+
 ## [0.0.13] — 2026-12-25
 
 - **Three more topics, 37 more questions**, every position quoted from the school's own text with volume and page:

@@ -116,28 +116,71 @@ def _quote(arg: str) -> str:
 
 
 # ------------------------------------------------------------------ Windows
+def _stable_ico() -> Path | None:
+    """The .ico copied out of the package to the data folder, named with the version.
+
+    The package's own copy will not do: in the portable .exe it lies in the folder the program unpacks itself into
+    at each start, which Windows deletes on exit, so the shortcut lost its icon and Windows kept showing whatever it
+    had cached — in the large views, the icon of an older version. The version in the name gives each version's icon
+    a path of its own, so Windows' icon cache cannot hand back an old picture for it."""
+    from fiqhboard import __version__, config
+
+    src = _icon("ico")
+    if not src:
+        return None
+    folder = config.data_dir() / "icons"
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / f"fiqhboard-{__version__}.ico"
+    if not target.exists():
+        shutil.copyfile(src, target)
+    for old in folder.glob("fiqhboard-*.ico"):        # earlier versions' copies
+        if old != target:
+            try:
+                old.unlink()
+            except OSError:
+                pass
+    return target
+
+
+_WINDOWS_SCRIPT = r"""
+$ErrorActionPreference = 'Stop'
+$shell = New-Object -ComObject WScript.Shell
+$places = @()
+if ($env:FIQHBOARD_DESKTOP -eq '1') { $places += ,@('desktop', [Environment]::GetFolderPath('Desktop')) }
+if ($env:FIQHBOARD_MENU -eq '1') { $places += ,@('menu', [Environment]::GetFolderPath('Programs')) }
+foreach ($p in $places) {
+  New-Item -ItemType Directory -Force $p[1] | Out-Null
+  $lnk = Join-Path $p[1] 'fiqhboard.lnk'
+  if (Test-Path $lnk) { Remove-Item -Force $lnk }
+  $s = $shell.CreateShortcut($lnk)
+  $s.TargetPath = $env:FIQHBOARD_TARGET; $s.Arguments = $env:FIQHBOARD_ARGS
+  $s.WorkingDirectory = $env:USERPROFILE; $s.Description = 'fiqhboard - comparative fiqh'
+  if ($env:FIQHBOARD_ICON) { $s.IconLocation = $env:FIQHBOARD_ICON + ',0' }
+  $s.Save()
+  Write-Output ($p[0] + '|' + $lnk)
+}
+$refresh = Join-Path $env:SystemRoot 'System32\ie4uinit.exe'
+if (Test-Path $refresh) { & $refresh -show 2>$null | Out-Null }
+"""
+
+
 def _windows(program: str, args: list[str], desktop: bool, menu: bool) -> list[tuple[str, Path]]:
-    icon = _icon("ico")
-    targets = []
-    if desktop:
-        targets.append(("desktop", desktop_dir() / "fiqhboard.lnk"))
-    if menu:
-        start = Path(os.environ.get("APPDATA", str(Path.home() / "AppData/Roaming"))) / "Microsoft/Windows/Start Menu/Programs"
-        targets.append(("menu", start / "fiqhboard.lnk"))
+    """Both shortcuts in one PowerShell run (each run costs a second or more to start), which also asks Windows for
+    the Desktop and Start-menu folders and refreshes the icon cache."""
+    icon = _stable_ico()
+    env = dict(os.environ, FIQHBOARD_TARGET=program, FIQHBOARD_ARGS=subprocess.list2cmdline(args),
+               FIQHBOARD_ICON=str(icon) if icon else "", FIQHBOARD_DESKTOP="1" if desktop else "0",
+               FIQHBOARD_MENU="1" if menu else "0")
+    out = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
+                          "-Command", _WINDOWS_SCRIPT], env=env, capture_output=True, text=True,
+                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     made = []
-    for what, path in targets:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        ps = (
-            "$s = (New-Object -ComObject WScript.Shell).CreateShortcut($env:FIQHBOARD_LNK); "
-            "$s.TargetPath = $env:FIQHBOARD_TARGET; $s.Arguments = $env:FIQHBOARD_ARGS; "
-            "$s.WorkingDirectory = $env:USERPROFILE; $s.Description = 'fiqhboard - comparative fiqh'; "
-            "if ($env:FIQHBOARD_ICON) { $s.IconLocation = $env:FIQHBOARD_ICON + ',0' }; $s.Save()")
-        env = dict(os.environ, FIQHBOARD_LNK=str(path), FIQHBOARD_TARGET=program,
-                   FIQHBOARD_ARGS=subprocess.list2cmdline(args), FIQHBOARD_ICON=str(icon) if icon else "")
-        out = subprocess.run(["powershell", "-NoProfile", "-Command", ps], env=env, capture_output=True, text=True)
-        if out.returncode != 0 or not path.exists():
-            raise OSError(f"Windows could not write {path}: {out.stderr.strip() or 'no reason given'}")
-        made.append((what, path))
+    for line in out.stdout.splitlines():
+        what, _, path = line.strip().partition("|")
+        if path and Path(path).exists():
+            made.append((what, Path(path)))
+    if out.returncode != 0 or len(made) != int(desktop) + int(menu):
+        raise OSError(f"Windows could not write the shortcuts: {out.stderr.strip() or 'no reason given'}")
     return made
 
 

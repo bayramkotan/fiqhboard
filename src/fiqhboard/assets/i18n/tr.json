@@ -337,5 +337,6 @@
  "Play": "Oynat",
  "Stop": "Durdur",
  "All years": "Bütün yıllar",
- "Up to {y} AH ({c} CE)": "{y} h. yılına kadar ({c} m.)"
+ "Up to {y} AH ({c} CE)": "{y} h. yılına kadar ({c} m.)",
+ "Creating the shortcut…": "Kısayol oluşturuluyor…"
 }

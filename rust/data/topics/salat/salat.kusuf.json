@@ -16,13 +16,13 @@
  },
  "title": {
   "en": "The eclipse prayer and the prayer for rain",
-  "tr": "Küsuf namazı ve yağmur duası namazı",
+  "tr": "Tutulma namazı ve yağmur duası",
   "ar": "صلاة الكسوف والاستسقاء"
  },
  "lead": {
-  "en": "All four turn to prayer at an eclipse and to asking forgiveness in drought. They differ on how many bowings each unit of the eclipse prayer has, and on whether the prayer for rain is a congregational prayer at all.",
-  "tr": "Dördü de güneş tutulmasında namaza, kuraklıkta istiğfara yönelir. Küsuf namazının her rekâtında kaç rükû olduğunda ve yağmur duasının cemaatle kılınan bir namaz olup olmadığında ayrılırlar.",
-  "ar": "يفزع الأربعة إلى الصلاة في الكسوف وإلى الاستغفار في الجدب، ويختلفون في عدد الركوع في ركعة الكسوف، وفي مشروعية صلاة الاستسقاء جماعة."
+  "en": "All four turn to prayer at an eclipse and to asking forgiveness in drought. They differ on how many bowings each unit of the eclipse prayer has, on whether its recitation is aloud when the sun is eclipsed, and on whether the prayer for rain is a congregational prayer at all.",
+  "tr": "Dördü de tutulmada namaza, kuraklıkta istiğfara yönelir. Tutulma namazının her rekâtında kaç rükû olduğunda, güneş tutulmasında kıraatin sesli olup olmadığında ve yağmur duasının cemaatle kılınan bir namaz olup olmadığında ayrılırlar.",
+  "ar": "يفزع إلى الصلاة في الكسوف وإلى الاستغفار في الجدب، واختلفوا في عدد الركوع، والجهر في كسوف الشمس، وصلاة الاستسقاء."
  },
  "questions": [
   {
@@ -229,6 +229,109 @@
       "en": "The ruler goes out with the people humbly and prays two units with them like the Eid prayer.",
       "tr": "Devlet başkanı halkla birlikte huşu içinde çıkar ve onlara bayram namazı gibi iki rekât kıldırır.",
       "ar": "يصلي بهم ركعتين كصلاة العيد."
+     }
+    }
+   }
+  },
+  {
+   "id": "loud",
+   "text": {
+    "en": "Is the recitation of the solar eclipse prayer said aloud?",
+    "tr": "Güneş tutulması namazında kıraat sesli mi okunur?",
+    "ar": "هل يجهر بالقراءة في كسوف الشمس؟"
+   },
+   "answers": [
+    {
+     "id": "quiet",
+     "label": {
+      "en": "no: quietly",
+      "tr": "hayır: gizli",
+      "ar": "يسر"
+     }
+    },
+    {
+     "id": "aloud",
+     "label": {
+      "en": "yes: aloud",
+      "tr": "evet: sesli",
+      "ar": "يجهر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "quiet",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 43,
+       "quote": "إذا انكسفت الشمس صلى الإمام بالناس ركعتين كهيئة النافلة في كل ركعة ركوع واحد ويطول القراءة فيهما ويخفي عند أبي حنيفة وقال أبو يوسف ومحمد: يجهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the sun is eclipsed the imam leads the people in two rakʿas like a voluntary prayer, one bowing in each; he lengthens the recitation in them and says it quietly, according to Abū Ḥanīfa; Abū Yūsuf and Muḥammad said: aloud.",
+      "tr": "Güneş tutulunca imam insanlara nafile gibi, her rekâtta bir rükûyla iki rekât kıldırır; kıraati uzatır ve Ebû Hanîfe'ye göre gizli okur; Ebû Yûsuf ve Muhammed: sesli, dediler.",
+      "ar": "ويطول القراءة فيهما ويخفي عند أبي حنيفة."
+     }
+    },
+    "maliki": {
+     "answer": "quiet",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 48,
+       "quote": "لكسوف الشمس ركعتان سرا بزيادة قيامين وركوعين وركعتان ركعتان لخسوف قمر كالنوافل جهرا بلا جمع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For the solar eclipse, two rakʿas said quietly, with two extra standings and bowings; and for the lunar eclipse, two rakʿas at a time like voluntary prayers, aloud, without a congregation.",
+      "tr": "Güneş tutulması için iki fazla kıyam ve rükûyla gizli okunan iki rekât; ay tutulması için nafileler gibi ikişer rekât, sesli, cemaatsiz.",
+      "ar": "لكسوف الشمس ركعتان سرا."
+     }
+    },
+    "shafii": {
+     "answer": "quiet",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 54,
+       "quote": "وتسن جماعة ويجهر بقراءة كسوف القمر لا الشمس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A congregation is recommended, and the recitation of the lunar eclipse is said aloud, not of the solar one.",
+      "tr": "Cemaat sünnettir; ay tutulmasında kıraat sesli okunur, güneşte değil.",
+      "ar": "ويجهر بقراءة كسوف القمر لا الشمس."
+     }
+    },
+    "hanbali": {
+     "answer": "aloud",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 62,
+       "quote": "(جهرا ولو في كسوف الشمس) لقول عائشة «أن النبي - صلى الله عليه وسلم - جهر في صلاة الخسوف بقراءته فصلى أربع ركعات في ركعتين وأربع سجدات» متفق عليه. وفي لفظ «صلى صلاة الكسوف فجهر بالقراءة فيها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Aloud, even in the solar eclipse, by ʿĀʾisha's report that the Prophet ﷺ recited aloud in the eclipse prayer, praying four bowings in two rakʿas and four prostrations (agreed upon); in another wording, \"he prayed the eclipse prayer and recited aloud in it\".",
+      "tr": "Güneş tutulmasında bile sesli; Âişe'nin, Peygamber'in ﷺ tutulma namazında kıraati sesli okuduğu, iki rekâtta dört rükû ve dört secde kıldığı rivayetiyle (müttefekun aleyh); başka bir lafızda: \"tutulma namazını kıldı ve onda kıraati sesli okudu\".",
+      "ar": "جهرا ولو في كسوف الشمس."
      }
     }
    }

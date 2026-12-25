@@ -11,15 +11,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.13-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.14-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS%20(pip)-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.13-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.14-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <a href="https://crates.io/crates/fiqhboard">
-    <img src="https://img.shields.io/badge/crates.io-v0.0.13-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.14-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -42,7 +42,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.13).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1103 of the 1104 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.14).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-one topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1183 of the 1184 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -138,7 +138,7 @@ fqb
 
 On Linux distributions that protect the system Python (Arch, CachyOS, Debian, Ubuntu), use `pipx install fiqhboard`, a virtual environment, or add `--break-system-packages`. `fqb update` brings every installed copy up to date where it is; `fqb doctor` lists them.
 
-**Portable applications** — nothing to install — are on the [latest release](https://github.com/bayramkotan/fiqhboard/releases/latest): `fiqhboard-…-windows-portable.exe` and `fiqhboard-…-linux-x86_64.AppImage`; on macOS, `pip install fiqhboard`. A folder named `fiqhboard-portable` beside the file keeps the settings and saved questions there.
+**Portable applications** — nothing to install — are on the [latest release](https://github.com/bayramkotan/fiqhboard/releases/latest): `fiqhboard-…-windows.zip` (unzip it and run `fiqhboard\fiqhboard.exe`: it starts at once), `fiqhboard-…-windows-portable.exe` (the same as one file, which unpacks itself at every start and so opens more slowly) and `fiqhboard-…-linux-x86_64.AppImage`; on macOS, `pip install fiqhboard`. A folder named `fiqhboard-portable` beside the file keeps the settings and saved questions there.
 
 **Rust** — the same data as a crate, and the `fiqhboard-rs` command:
 

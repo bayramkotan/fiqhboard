@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Theft: the least amount, paying for what was stolen, the treasury, and spouses",
-  "tr": "Hırsızlık: en az miktar, çalınanın tazmini, hazine ve eşler",
-  "ar": "السرقة: النصاب، والضمان، وبيت المال، والزوجان"
+  "en": "Theft: the least amount, paying for what was stolen, the treasury, spouses, and a free child",
+  "tr": "Hırsızlık: en az miktar, çalınanın tazmini, hazine, eşler ve hür çocuk",
+  "ar": "السرقة: النصاب، والضمان، وبيت المال، والزوجان، والصبي الحر"
  },
  "lead": {
-  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, and have him return the goods if they are still there. They differ on that minimum, on whether he must also pay for goods that are gone, and on theft from the public treasury and between husband and wife.",
-  "tr": "Dördü de hırsızın elini ancak korunan bir yerden alınan ve asgari miktara ulaşan bir şey için keser ve mal duruyorsa iade ettirir. O asgari miktarda, yok olan malı da tazmin edip etmeyeceğinde ve hazineden ve karı koca arasında hırsızlıkta ayrılırlar.",
-  "ar": "لا يقطع إلا في نصاب من حرز، واختلفوا في قدره، وفي ضمان التالف، والسرقة من بيت المال، وبين الزوجين."
+  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, and have him return the goods if they are still there. They differ on that minimum, on whether he must also pay for goods that are gone, on theft from the public treasury and between husband and wife, and on stealing a free child.",
+  "tr": "Dördü de hırsızın elini ancak korunan bir yerden alınan ve asgari miktara ulaşan bir şey için keser ve mal duruyorsa iade ettirir. O asgari miktarda, yok olan malı da tazmin edip etmeyeceğinde, hazineden ve karı koca arasında hırsızlıkta ve hür bir çocuğu çalmakta ayrılırlar.",
+  "ar": "لا يقطع إلا في نصاب من حرز، واختلفوا في قدره، وضمان التالف، والسرقة من بيت المال، وبين الزوجين، وسرقة الصبي الحر."
  },
  "questions": [
   {
@@ -472,6 +472,109 @@
       "en": "Neither spouse is cut for stealing from the other, even from what was locked away from him — reported from ʿUmar — and because each inherits from the other.",
       "tr": "Eşlerden hiçbiri diğerinin malından, kendisinden kilitli tutulandan bile, çaldığı için kesilmez — Ömer'den rivayet edildi — ve her biri diğerine vâris olduğu için.",
       "ar": "لا يقطع أحد الزوجين بسرقته من مال الآخر ولو من محرز عنه."
+     }
+    }
+   }
+  },
+  {
+   "id": "free_child",
+   "text": {
+    "en": "Is the hand cut for stealing a free child?",
+    "tr": "Hür bir çocuğu çalmak el kesmeyi gerektirir mi?",
+    "ar": "هل يقطع سارق الصبي الحر؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا يقطع"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if taken from where such a child is kept",
+      "tr": "evet, böyle bir çocuğun korunduğu yerden alındıysa",
+      "ar": "يقطع إن سرقه من حرز مثله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 201,
+       "quote": "ولا قطع على سارق الصبي الحر وإن كان عليه حلي ولا قطع في سرقة العبد الكبير ويقطع في سرقة العبد الصغير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no cutting for the thief of a free boy, even if he wears jewellery; nor for stealing a grown slave; but there is for stealing a young slave.",
+      "tr": "Hür çocuğu çalana, üzerinde ziynet olsa bile el kesme yoktur; büyük köleyi çalmakta da yoktur; küçük köleyi çalmakta ise el kesilir.",
+      "ar": "ولا قطع على سارق الصبي الحر."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 243,
+       "quote": "فرجله اليمنى بسرقة طفل من حرز مثله أو ربع دينار أو ثلاثة دراهم خالصة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The right hand is cut, … then) his right foot — for stealing a child from the place where such a child is kept, or a quarter of a dinar, or three pure dirhams.",
+      "tr": "(Sağ el kesilir, … sonra) sağ ayak — bir çocuğu, böyle bir çocuğun korunduğu yerden çalmak için, ya da çeyrek dinar ya da üç saf dirhem için.",
+      "ar": "بسرقة طفل من حرز مثله."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 300,
+       "quote": "ولا يضمن حر بيد ولا يقطع سارقه ولو سرق صغيرا بقلادة فكذا في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A free person is not owned by taking hold of him, and his thief is not cut; if he stole a child wearing a necklace, likewise, by the more correct view.",
+      "tr": "Hür kişi el koymakla tazmin edilmez ve onu çalanın eli kesilmez; gerdanlıklı bir çocuğu çaldıysa da en doğru görüşe göre öyledir.",
+      "ar": "ولا يضمن حر بيد ولا يقطع سارقه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 130,
+       "quote": "(ولا يقطع بسرقة حر وإن كان) الحر (صغيرا) لأنه ليس بمال أشبه الكبير (ولا) يقطع (بما عليه) أي الحر الصغير (من حلي وثياب) تبلغ قيمتها نصابا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no cutting for stealing a free person, even a child, since he is not property, like an adult; nor for the jewellery and clothes on the child, even if worth the minimum.",
+      "tr": "Hür birini, çocuk bile olsa, çalmakta el kesme yoktur, çünkü o mal değildir, yetişkin gibi; çocuğun üzerindeki ziynet ve elbiseler asgari miktara ulaşsa bile yoktur.",
+      "ar": "ولا يقطع بسرقة حر وإن كان صغيرا."
      }
     }
    }

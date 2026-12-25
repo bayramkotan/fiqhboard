@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "When the shares do not use up the estate: returning the surplus, the wider kin, and the killer",
-  "tr": "Paylar mirası tüketmeyince: fazlanın iadesi, zevi'l-erhâm ve katil",
-  "ar": "الرد، وتوريث ذوي الأرحام، وميراث القاتل"
+  "en": "When the shares do not use up the estate, the wider kin, the killer, and heirs of different religions",
+  "tr": "Paylar tereke'yi tüketmezse, uzak akrabalar, katil ve farklı dinden mirasçılar",
+  "ar": "الرد، وذوو الأرحام، والقاتل، واختلاف الملل"
  },
  "lead": {
-  "en": "When the fixed shares leave something over and there is no agnatic heir, two schools return the surplus to the sharers and let the wider kin inherit, while the other two send it to the public treasury. A further difference: whether one who killed by mistake inherits.",
-  "tr": "Sabit paylardan bir şey artar ve asabe yoksa, iki mezhep fazlayı pay sahiplerine iade eder ve zevi'l-erhâmı mirasçı yapar; diğer ikisi onu beytülmâle verir. Bir başka ihtilaf: hataen öldürenin mirasçı olup olmadığı.",
-  "ar": "إذا فضل عن الفروض ولا عصبة رد الحنفية والحنابلة على ذوي الفروض وورثوا ذوي الأرحام، وجعله المالكية والشافعية لبيت المال؛ واختلفوا في ميراث القاتل خطأ."
+  "en": "When the fixed shares leave something over and there is no agnatic heir, two schools return the surplus to the sharers and let the wider kin inherit, while the other two send it to the public treasury. Further differences: whether one who killed by mistake inherits, and whether non-Muslims of different religions inherit from each other.",
+  "tr": "Sabit paylar bir şey artırır ve asabe yoksa, iki mezhep fazlayı pay sahiplerine geri verir ve uzak akrabaları mirasçı kılar, diğer ikisi onu hazineye gönderir. Başka farklar: yanlışlıkla öldürenin mirasçı olup olmadığı ve farklı dinlerden gayrimüslimlerin birbirine mirasçı olup olmadığı.",
+  "ar": "اختلفوا في الرد وتوريث ذوي الأرحام، وفي ميراث القاتل خطأ، وفي التوارث بين أهل الملل المختلفة."
  },
  "questions": [
   {
@@ -331,6 +331,108 @@
       "en": "The killer does not inherit from one he killed without right; killing by right, as a punishment or retaliation, does not bar him.",
       "tr": "Haksız yere öldürdüğünden katil mirasçı olmaz; had ya da kısas gibi hakla öldürme engel değildir.",
       "ar": "لا يرث القاتل المقتول بغير حق."
+     }
+    }
+   }
+  },
+  {
+   "id": "religions",
+   "text": {
+    "en": "Does a Jew inherit from a Christian relative?",
+    "tr": "Bir Yahudi, Hristiyan akrabasına mirasçı olur mu?",
+    "ar": "هل يتوارث أهل الملل المختلفة من الكفار؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: unbelief is one religion for inheritance",
+      "tr": "evet: miras bakımından küfür tek dindir",
+      "ar": "نعم، الكفر ملة واحدة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: followers of different religions do not inherit from each other",
+      "tr": "hayır: farklı din mensupları birbirine mirasçı olmaz",
+      "ar": "لا يتوارث أهل ملتين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 246,
+       "quote": "ولا يرث القاتل من المقتول والكفر كله ملة واحدة يتوارث به أهله ولا يرث المسلم من الكافر ولا الكافر من المسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The killer does not inherit from the one he killed; all unbelief is one religion, by which its people inherit from each other; the Muslim does not inherit from the unbeliever, nor the unbeliever from the Muslim.",
+      "tr": "Katil öldürdüğüne mirasçı olmaz; küfrün hepsi tek dindir, ehli onunla birbirine mirasçı olur; Müslüman kâfire, kâfir Müslümana mirasçı olmaz.",
+      "ar": "والكفر كله ملة واحدة يتوارث به أهله."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 263,
+       "quote": "ولا مخالف في دين كمسلم مع مرتد أو غيره وكيهودي مع نصراني وسواهما ملة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor does one of another religion inherit — as a Muslim with an apostate or anyone else, and as a Jew with a Christian; all others besides those two are one religion.",
+      "tr": "Başka dinden olan da mirasçı olmaz — Müslümanla mürted ya da başkası gibi, Yahudiyle Hristiyan gibi; bu ikisinin dışındakiler tek dindir.",
+      "ar": "ولا مخالف في دين … وكيهودي مع نصراني."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 185,
+       "quote": "لا يتوارث مسلم وكافر ولا يرث مرتد ولا يورث ويرث الكافر الكافر وإن اختلفت ملتهما لكن المشهور أنه لا توارث بين حربي وذمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A Muslim and an unbeliever do not inherit from each other; an apostate neither inherits nor is inherited from; an unbeliever inherits from an unbeliever even if their religions differ — but the well-known view is that there is no inheritance between a hostile non-Muslim and a protected one.",
+      "tr": "Müslümanla kâfir birbirine mirasçı olmaz; mürted ne mirasçı olur ne mirası alınır; kâfir kâfire, dinleri farklı olsa bile mirasçı olur — ama meşhur görüşe göre harbî ile zimmî arasında miras yoktur.",
+      "ar": "ويرث الكافر الكافر وإن اختلفت ملتهما."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 82,
+       "quote": "أحدها: اختلاف الدين فلا يرث أهل ملة أهل ملة أخرى لقول رسول الله صلى الله عليه وسلم: لا يرث المسلم الكافر ولا الكافر المسلم 1. ولقوله صلى الله عليه وسلم: لا يتوارث أهل ملتين شتى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The first (impediment) is difference of religion: the people of one religion do not inherit from the people of another, by the Prophet's ﷺ word \"the Muslim does not inherit from the unbeliever, nor the unbeliever from the Muslim\" and \"the people of two different religions do not inherit from each other\".",
+      "tr": "Birincisi (engel) din farkıdır: bir dinin ehli başka bir dinin ehline mirasçı olmaz; Peygamber'in ﷺ \"Müslüman kâfire, kâfir Müslümana mirasçı olmaz\" ve \"iki ayrı dinin ehli birbirine mirasçı olmaz\" sözleriyle.",
+      "ar": "فلا يرث أهل ملة أهل ملة أخرى."
      }
     }
    }

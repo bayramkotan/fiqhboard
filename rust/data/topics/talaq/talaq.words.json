@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who can divorce, and when: coercion, before marriage, a boy, and the oath of abstinence (īlāʾ)",
-  "tr": "Kim ve ne zaman boşayabilir: zorlama, nikâhtan önce, çocuk ve îlâ",
-  "ar": "من يقع طلاقه: المكره، وقبل النكاح، والصبي، والإيلاء"
+  "en": "Who can divorce, and when: coercion, before marriage, a boy, the oath of abstinence (īlāʾ), and the final illness",
+  "tr": "Kim boşayabilir ve ne zaman: zorlama, evlilikten önce, çocuk, îlâ ve ölüm hastalığı",
+  "ar": "من يقع طلاقه ومتى: المكره، وقبل النكاح، والصبي، والإيلاء، وطلاق المريض"
  },
  "lead": {
-  "en": "All four hold that a sane adult husband's divorce takes effect. They differ on a divorce forced out of him, on one tied to a marriage not yet made, on a boy who understands divorce, and on what happens when four months pass after he swore off his wife.",
-  "tr": "Dördü de akıllı ve ergen kocanın talâkının geçerli olduğunda birleşir. Zorla aldırılan talâkta, henüz kıyılmamış bir nikâha bağlanan talâkta, talâkı anlayan çocukta ve karısına yaklaşmamaya yemin ettikten sonra dört ay geçince ne olacağında ayrılırlar.",
-  "ar": "يقع طلاق الزوج العاقل البالغ عند الأربعة، واختلفوا في طلاق المكره، والطلاق المعلق على النكاح، وطلاق الصبي المميز، وفي مضي أربعة أشهر في الإيلاء."
+  "en": "All four hold that a sane adult husband's divorce takes effect, even in his final illness. They differ on a divorce forced out of him, on one tied to a marriage not yet made, on a boy who understands divorce, on what happens when four months pass after he swore off his wife, and on whether a wife he divorced irrevocably in his final illness still inherits from him.",
+  "tr": "Dördü de akıllı, ergin kocanın talâkının, ölüm hastalığında bile, geçerli olduğunda birleşir. Zorla aldırılan talâkta, henüz yapılmamış bir nikâha bağlanan talâkta, talâkı anlayan çocukta, karısına yemin ettikten sonra dört ay geçince ne olacağında ve ölüm hastalığında bâin talâkla boşadığı kadının ona hâlâ mirasçı olup olmadığında ayrılırlar.",
+  "ar": "يقع طلاق الزوج البالغ العاقل ولو في مرض موته، واختلفوا في المكره، والطلاق قبل النكاح، والصبي، والإيلاء، وميراث المبانة في مرض الموت."
  },
  "questions": [
   {
@@ -445,6 +445,125 @@
       "en": "He is ordered to return to her; if he will not, to divorce; if he will not, the judge divorces for him.",
       "tr": "Dönmesi emredilir; dönmezse boşaması; boşamazsa hâkim onun adına boşar.",
       "ar": "أمر بالفيئة فإن لم يف أمر بالطلاق وإلا طلق الحاكم عليه."
+     }
+    }
+   }
+  },
+  {
+   "id": "sick_divorce",
+   "text": {
+    "en": "If a man in his final illness divorces his wife irrevocably and dies, does she inherit from him?",
+    "tr": "Ölüm hastalığındaki adam karısını bâin talâkla boşar ve ölürse, kadın ona mirasçı olur mu?",
+    "ar": "هل ترث المبانة في مرض الموت؟"
+   },
+   "answers": [
+    {
+     "id": "in_idda",
+     "label": {
+      "en": "yes, if he dies while she is in her waiting period",
+      "tr": "evet, kadın iddetindeyken ölürse",
+      "ar": "ترث ما دامت في العدة"
+     }
+    },
+    {
+     "id": "always",
+     "label": {
+      "en": "yes, even after the waiting period and even if she has married another",
+      "tr": "evet, iddetten sonra ve başkasıyla evlenmiş olsa bile",
+      "ar": "ترثه وإن انقضت العدة وتزوجت"
+     }
+    },
+    {
+     "id": "until_married",
+     "label": {
+      "en": "yes, even after the waiting period, unless she has married again",
+      "tr": "evet, iddetten sonra da, yeniden evlenmedikçe",
+      "ar": "ترثه ولو بعد العدة ما لم تتزوج"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا ترث"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "in_idda",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 158,
+       "quote": "وإذا طلق الرجل امرأته في مرض موته طلاقا بائنا وهي في العدة ورثت منه وإن مات بعد انقضاء عدتها فلا ميراث لها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a man in his final illness divorces his wife irrevocably and she is in her waiting period, she inherits from him; if he dies after her waiting period is over, she has no inheritance.",
+      "tr": "Adam ölüm hastalığında karısını bâin talâkla boşarsa ve kadın iddetindeyse ona mirasçı olur; iddeti bittikten sonra ölürse mirası yoktur.",
+      "ar": "وإذا طلقها في مرض موته طلاقا بائنا وهي في العدة ورثت منه."
+     }
+    },
+    "maliki": {
+     "answer": "always",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 112,
+       "quote": "ونفذ خلع المريض وورثته دونها كمخيرة ومملكة فيه ومولى منها وملاعنة أو أحنثته فيه أو أسلمت أو عتقت أو تزوجت غيره وورثت أزواجا وإن في عصمة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The divorce for payment made by the sick man takes effect, and she inherits from him, not he from her — as do the wife given the choice or the decision in his illness, the wife of his abstention oath, the wife of the mutual cursing … or the one who married another: she may inherit from several husbands, even while married to one.",
+      "tr": "Hasta adamın hul'u geçerli olur; kadın ona mirasçı olur, o kadına olmaz — hastalığında muhayyer ya da yetkili kılınan, îlâ ve liân yapılan kadın da böyledir … başkasıyla evlenen de: bir kocanın nikâhındayken bile birkaç kocaya mirasçı olabilir.",
+      "ar": "ونفذ خلع المريض وورثته دونها … أو تزوجت غيره وورثت أزواجا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 233,
+       "quote": "ويقع في مرض موته ويتوارثان في عدة رجعي لا بائن وفي القدم ترثه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (the divorce) takes effect in his final illness; they inherit from each other in the waiting period of a revocable divorce, not an irrevocable one — in the old school, she inherits from him.",
+      "tr": "Talâk ölüm hastalığında da geçerli olur; ric'î talâkın iddetinde birbirlerine mirasçı olurlar, bâinde olmaz — eski mezhebe göre kadın ona mirasçı olur.",
+      "ar": "ويتوارثان في عدة رجعي لا بائن، وفي القديم ترثه."
+     }
+    },
+    "hanbali": {
+     "answer": "until_married",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 482,
+       "quote": "(ولو) مات (بعد) انقضاء (العدة) ، قال أبو بكر: لا يختلف قول أبي عبد الله في المدخول بها إذا طلقها المريض أنها ترثه في العدة وبعدها (ما لم تتزوج) ؛ لما روى أبو سلمة بن عبد الرحمن أن أباه طلق أمه وهو مريض فمات فورثته بعد انقضاء عدتها فإن تزوجت لم ترث من الأول (أبانها الثاني أو لا، أو ترتد) فإن ارتدت فلا ميراث لها منه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The wife he divorced irrevocably in his final illness, suspected of meaning to deprive her, inherits) even if he dies after her waiting period — Abū Bakr said Aḥmad never wavered that she inherits in the waiting period and after it — as long as she has not married again, by the report that ʿAbd al-Raḥmān divorced his wife while ill and she inherited after her waiting period. If she married, she does not inherit from the first, whether or not the second has separated from her; nor if she apostatized.",
+      "tr": "(Ölüm hastalığında, onu mirastan mahrum etmek kastıyla itham edilerek bâin talâkla boşanan kadın,) koca iddetinden sonra ölse bile mirasçı olur — Ebû Bekir, Ahmed'in onun iddette de sonrasında da mirasçı olacağında hiç tereddüt etmediğini söyledi — yeniden evlenmediği sürece; Abdurrahman'ın hastayken karısını boşadığı ve kadının iddetinden sonra mirasçı olduğu rivayetiyle. Evlendiyse — ikinci koca onu bıraksın bırakmasın — birinciye mirasçı olmaz; irtidat etmişse de.",
+      "ar": "وترثه ولو بعد العدة ما لم تتزوج أو ترتد."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Conditions of the prayer: freedom from impurity, and praying inside the Kaʿba",
-  "tr": "Namazın şartları: necasetten temizlik ve Kâbe'nin içinde namaz",
-  "ar": "شروط الصلاة: الطهارة من النجاسة، والصلاة في الكعبة"
+  "en": "Conditions of the prayer: impurity, covering, the Kaʿba and the graveyard",
+  "tr": "Namazın şartları: necaset, örtünme, Kâbe ve mezarlık",
+  "ar": "شروط الصلاة: النجاسة، والعورة، والكعبة، والمقبرة"
  },
  "lead": {
-  "en": "All four require the one who prays to remove impurity from body, clothing and place, and to face the qibla. They differ on whether freedom from impurity is a condition without which the prayer is void, and on whether an obligatory prayer is valid inside the Kaʿba.",
-  "tr": "Dördü de namaz kılandan bedeninden, elbisesinden ve yerinden necaseti gidermesini ve kıbleye dönmesini ister. Necasetten temizliğin, olmadan namazın bâtıl olacağı bir şart olup olmadığında ve Kâbe'nin içinde farz namazın sahih olup olmadığında ayrılırlar.",
-  "ar": "اتفقوا على إزالة النجاسة واستقبال القبلة، واختلفوا في كون الطهارة من النجس شرطا، وفي الفريضة في الكعبة."
+  "en": "All four require the one who prays to remove impurity, to cover what must be covered and to face the qibla, and all let a woman's face be seen in prayer. They differ on whether freedom from impurity is a condition without which the prayer is void, on whether a man's knee and a woman's hands and feet must be covered, on an obligatory prayer inside the Kaʿba, and on prayer in a graveyard.",
+  "tr": "Dördü de namaz kılandan necaseti gidermesini, örtülmesi gerekeni örtmesini ve kıbleye dönmesini ister ve hepsi namazda kadının yüzünün açık kalmasına izin verir. Necasetten temizliğin namazı bâtıl kılan bir şart olup olmadığında, erkeğin dizinin ve kadının ellerinin ve ayaklarının örtülmesi gerekip gerekmediğinde, Kâbe'nin içinde farz namazda ve mezarlıkta namazda ayrılırlar.",
+  "ar": "اتفقوا على إزالة النجاسة وستر العورة واستقبال القبلة، واختلفوا في شرطية الطهارة من النجس، وركبة الرجل، وكفي الحرة وقدميها، والفريضة في الكعبة، والصلاة في المقبرة."
  },
  "questions": [
   {
@@ -231,6 +231,333 @@
       "en": "An obligatory prayer is not valid inside the noble Kaʿba nor on its roof, by the verse \"wherever you are, turn your faces toward it\" — toward its direction; one who prays in it or on its roof is not facing its direction, and he has his back to a part of the Kaʿba which, had he faced it from outside, his prayer would have been valid.",
       "tr": "Farz namaz şerefli Kâbe'nin içinde de damında da sahih değildir, \"nerede olursanız yüzlerinizi onun tarafına çevirin\" âyetiyle — yönüne; içinde ya da damında kılan onun yönüne dönmüş değildir ve Kâbe'nin, dışarıdan dönseydi namazı sahih olacak bir kısmını arkasına almıştır.",
       "ar": "ولا تصح الفريضة في الكعبة ولا على ظهرها."
+     }
+    }
+   }
+  },
+  {
+   "id": "graveyard",
+   "text": {
+    "en": "Is prayer in a graveyard valid?",
+    "tr": "Mezarlıkta namaz sahih midir?",
+    "ar": "هل تصح الصلاة في المقبرة؟"
+   },
+   "answers": [
+    {
+     "id": "disliked",
+     "label": {
+      "en": "valid but disliked",
+      "tr": "sahih ama mekruh",
+      "ar": "تصح مع الكراهة"
+     }
+    },
+    {
+     "id": "allowed",
+     "label": {
+      "en": "allowed, if the place is safe from impurity",
+      "tr": "yer necasetten güvendeyse caiz",
+      "ar": "تجوز إن أمنت من النجس"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "not valid",
+      "tr": "sahih değil",
+      "ar": "لا تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 654,
+       "quote": "بقي في المكروهات أشياء أخر ذكرها في المنية ونور الإيضاح وغيرهما … والصلاة في مظان النجاسة كمقبرة وحمام؛ إلا إذا غسل موضعا منه ولا تمثال؛ أو صلى في موضع نزع الثياب، أو كان في المقبرة موضع أعد للصلاة ولا قبر ولا نجاسة فلا بأس كما في الخانية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Other disliked things remain, mentioned in al-Munya, Nūr al-īḍāḥ and others … among them praying in places likely to be impure, such as a graveyard or a bathhouse — unless he washed a spot in it and there is no image, or prayed where clothes are taken off, or there is a place in the graveyard set aside for prayer, with no grave and no impurity: then there is no harm.",
+      "tr": "Münye, Nûru'l-îzâh ve başkalarında anılan başka mekruhlar da vardır … bunlardan biri mezarlık ve hamam gibi necaset ihtimali olan yerlerde namazdır — içinde bir yeri yıkamış ve resim yoksa, ya da elbise çıkarılan yerde kılmışsa, ya da mezarlıkta kabir ve necaset olmayan, namaz için ayrılmış bir yer varsa: o zaman sakınca yoktur.",
+      "ar": "ومن المكروهات الصلاة في مظان النجاسة كمقبرة وحمام."
+     }
+    },
+    "maliki": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 28,
+       "quote": "وجازت بمربض بقر أو غنم كمقبرة ولو لمشرك ومزبلة ومحجح ومجزرة إن أمنت من النجس وإلا فلا إعادة على الأحسن إن لم تتحقق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is allowed in a resting place of cattle or sheep, as in a graveyard — even of idolaters — a rubbish heap, a road and a slaughterhouse, if safe from impurity; otherwise, by the best view, it is not repeated unless the impurity is certain.",
+      "tr": "Sığır ya da koyun ağılında caizdir, mezarlıkta da — müşriklerinki bile olsa — çöplükte, yolda ve mezbahada da, necasetten güvendeyse; aksi hâlde en güzel görüşe göre necaset kesin olmadıkça iade edilmez.",
+      "ar": "وجازت كمقبرة ولو لمشرك إن أمنت من النجس."
+     }
+    },
+    "shafii": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 33,
+       "quote": "والصلاة في الحمام والطريق والمزبلة والكنيسة وعطن الإبل والمقبرة الطاهرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Disliked is) praying in a bathhouse, on a road, on a rubbish heap, in a church, in the resting place of camels, and in a graveyard that is clean.",
+      "tr": "Hamamda, yolda, çöplükte, kilisede, deve ağılında ve temiz mezarlıkta namaz kılmak (mekruhtur).",
+      "ar": "ويكره الصلاة في المقبرة الطاهرة."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 23,
+       "quote": "والأرض كلها مسجد تصح الصلاة فيها إلا المقبرة والحمام والحش وأعطان الإبل وقارعة الطريق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "All the earth is a place of prayer: prayer is valid on it except in a graveyard, a bathhouse, a latrine, the resting places of camels and the middle of the road.",
+      "tr": "Bütün yeryüzü mesciddir: mezarlık, hamam, helâ, deve ağılları ve yolun ortası dışında her yerde namaz sahihtir.",
+      "ar": "تصح الصلاة في الأرض كلها إلا المقبرة."
+     }
+    }
+   }
+  },
+  {
+   "id": "woman_cover",
+   "text": {
+    "en": "In prayer, what of a free woman's body may be left uncovered?",
+    "tr": "Namazda hür kadının bedeninin neresi açık kalabilir?",
+    "ar": "ما الذي يجوز للحرة كشفه في الصلاة؟"
+   },
+   "answers": [
+    {
+     "id": "face_hands_feet",
+     "label": {
+      "en": "the face, the hands and the feet",
+      "tr": "yüz, eller ve ayaklar",
+      "ar": "الوجه والكفان والقدمان"
+     }
+    },
+    {
+     "id": "face_hands",
+     "label": {
+      "en": "the face and the hands",
+      "tr": "yüz ve eller",
+      "ar": "الوجه والكفان"
+     }
+    },
+    {
+     "id": "face",
+     "label": {
+      "en": "only the face",
+      "tr": "yalnız yüz",
+      "ar": "الوجه فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:24:31"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "face_hands_feet",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 26,
+       "quote": "والعورة من الرجل: ما تحت السرة إلى الركبة والركبة من العورة وبدن المرأة الحرة كله عورة إلا وجهها وكفيها وقدميها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The man's nakedness is what lies below the navel down to the knee, and the knee is part of it; the whole body of the free woman is nakedness except her face, her hands and her feet.",
+      "tr": "Erkeğin avreti göbeğin altından dize kadardır, diz de avrettir; hür kadının bütün bedeni avrettir, yüzü, elleri ve ayakları hariç.",
+      "ar": "وبدن المرأة الحرة كله عورة إلا وجهها وكفيها وقدميها."
+     }
+    },
+    "maliki": {
+     "answer": "face_hands",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 30,
+       "quote": "وهي من رجل وأمة وإن بشائبة وحرة مع امرأة ما بين سرة وركبة ومع أجنبي غير الوجه والكفين وأعادت لصدرها وأطرافها بوقت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (the nakedness) is, for a man and a slave woman, even one partly free, and for a free woman before another woman, what lies between the navel and the knee; and before a man not related to her, all but the face and hands — and she repeats the prayer within its time for (uncovering) her chest and extremities.",
+      "tr": "Avret, erkek ve câriye için — kısmen hür olsa bile — ve hür kadın için başka bir kadının yanında göbekle diz arasıdır; yabancı erkeğin yanında yüz ve eller dışındaki her yerdir — göğsünü ve uzuvlarının uçlarını (açarsa) namazı vakti içinde iade eder.",
+      "ar": "ومع أجنبي غير الوجه والكفين، وأعادت لصدرها وأطرافها بوقت."
+     }
+    },
+    "shafii": {
+     "answer": "face_hands",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 30,
+       "quote": "وعورة الرجل ما بين سرته وركبته وكذا الأمة في الأصح والحرة ما سوى الوجه والكفين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The man's nakedness is what lies between his navel and his knee, and so is the slave woman's, by the more correct view; the free woman's is all but the face and the hands.",
+      "tr": "Erkeğin avreti göbeğiyle dizi arasıdır, en doğru görüşe göre câriyeninki de öyledir; hür kadınınki yüz ve eller dışındaki her yerdir.",
+      "ar": "والحرة ما سوى الوجه والكفين."
+     }
+    },
+    "hanbali": {
+     "answer": "face",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 266,
+       "quote": "(والحرة البالغة كلها عورة في الصلاة، حتى ظفرها وشعرها) «لقول النبي - صلى الله عليه وسلم - المرأة عورة» رواه الترمذي وقال حسن صحيح. وعن أم سلمة «أنها سألت النبي - صلى الله عليه وسلم - أتصلي المرأة في درع وخمار وليس عليها إزار قال: إذا كان الدرع سابغا يغطي ظهور قدميها» رواه، أبو داود وصحح عبد الحق وغيره أنه موقوف على أم سلمة (إلا وجهها) . لا خلاف في المذهب أنه يجوز للمرأة الحرة كشف وجهها في الصلاة ذكره في المغني وغيره. (قال جمع وكفيها) واختاره المجد وجزم به في العمدة والوجيز لقوله تعالى {ولا يبدين زينتهن إلا ما ظهر منها} [النور: 31] قال ابن عباس وعائشة وجهها وكفيها رواه البيهقي وفيه ضعف وخالفهما ابن مسعود"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grown free woman is all nakedness in prayer, even her nails and hair — by the Prophet's ﷺ word \"woman is nakedness\" (al-Tirmidhī) and Umm Salama's report \"if the shift is full and covers the backs of her feet\" — except her face: there is no disagreement in the school that she may uncover it in prayer. A group added her hands, among them al-Majd, and al-ʿUmda states it, by the verse \"except what is apparent of it\", which Ibn ʿAbbās and ʿĀʾisha read as the face and hands; Ibn Masʿūd disagreed.",
+      "tr": "Ergin hür kadın namazda baştan başa avrettir, tırnakları ve saçı bile — Peygamber'in ﷺ \"kadın avrettir\" sözüyle (Tirmizî) ve Ümmü Seleme'nin \"gömlek bol olup ayaklarının üstünü örterse\" rivayetiyle — yüzü hariç: mezhepte namazda onu açabileceğinde ihtilaf yoktur. Bir grup elleri de ekledi, aralarında Mecd var, el-Umde de bunu kesin söyler; \"görünen kısmı hariç\" âyetiyle, İbn Abbâs ve Âişe bunu yüz ve eller diye okudu; İbn Mes'ûd muhalefet etti.",
+      "ar": "والحرة البالغة كلها عورة في الصلاة إلا وجهها."
+     }
+    }
+   }
+  },
+  {
+   "id": "knee",
+   "text": {
+    "en": "Is the man's knee part of what he must cover?",
+    "tr": "Erkeğin dizi örtmesi gereken avrete dahil midir?",
+    "ar": "هل الركبة من عورة الرجل؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: the nakedness is between the navel and the knee",
+      "tr": "hayır: avret göbekle diz arasıdır",
+      "ar": "لا، العورة ما بين السرة والركبة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 26,
+       "quote": "والعورة من الرجل: ما تحت السرة إلى الركبة والركبة من العورة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The man's nakedness is what lies below the navel down to the knee, and the knee is part of the nakedness.",
+      "tr": "Erkeğin avreti göbeğin altından dize kadardır, diz de avrettir.",
+      "ar": "والركبة من العورة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 30,
+       "quote": "وهي من رجل وأمة وإن بشائبة وحرة مع امرأة ما بين سرة وركبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is, for a man, a slave woman even partly free, and a free woman before another woman, what lies between the navel and the knee.",
+      "tr": "Erkek, kısmen hür bile olsa câriye ve başka bir kadının yanında hür kadın için göbekle diz arasıdır.",
+      "ar": "وهي من رجل ما بين سرة وركبة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 30,
+       "quote": "وعورة الرجل ما بين سرته وركبته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The man's nakedness is what lies between his navel and his knee.",
+      "tr": "Erkeğin avreti göbeğiyle dizi arasıdır.",
+      "ar": "وعورة الرجل ما بين سرته وركبته."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 266,
+       "quote": "وحديث أبي أيوب أن النبي - صلى الله عليه وسلم - قال «أسفل السرة وفوق الركبتين من العورة» رواه أبو بكر ولأنهما حد العورة فلم يكونا منها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By the hadith of Abū Ayyūb that the Prophet ﷺ said, \"below the navel and above the knees is nakedness\" (Abū Bakr), and because the two are the boundary of the nakedness, they are not part of it.",
+      "tr": "Ebû Eyyûb'un, Peygamber'in ﷺ \"göbeğin altı ve dizlerin üstü avrettir\" dediği hadisiyle (Ebû Bekir) ve ikisi avretin sınırı olduğu için avretten değildir.",
+      "ar": "أسفل السرة وفوق الركبتين من العورة، ولأنهما حد العورة فلم يكونا منها."
      }
     }
    }

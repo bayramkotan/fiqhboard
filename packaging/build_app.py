@@ -1,6 +1,7 @@
 """Build the fiqhboard desktop application for this system — one script for the three:
 
-    python packaging/build_app.py windows VERSION   → dist-app/fiqhboard-VERSION-windows-portable.exe (one file)
+    python packaging/build_app.py windows VERSION   → dist-app/fiqhboard-VERSION-windows.zip (a folder: starts at once)
+                                                      and dist-app/fiqhboard-VERSION-windows-portable.exe (one file)
     python packaging/build_app.py linux   VERSION   → dist-app/fiqhboard-VERSION-linux-x86_64.AppImage
     python packaging/build_app.py macos   VERSION   → dist-app/fiqhboard-VERSION-macos-<arch>.zip (fiqhboard.app inside)
 
@@ -54,7 +55,14 @@ def pyinstaller(target: str, onefile: bool = False) -> Path:
 
 
 def windows(version: str) -> Path:
-    """One portable .exe: no installer, no administrator rights; it unpacks itself at each start."""
+    """Two portable builds: the folder in a zip, which starts at once, and the one .exe, which unpacks itself at each
+    start (a hundred megabytes into the temporary folder, every file looked at by the virus scanner — seconds)."""
+    folder = pyinstaller("windows")
+    zipped = OUT / f"fiqhboard-{version}-windows.zip"
+    if zipped.exists():
+        zipped.unlink()
+    shutil.make_archive(str(zipped.with_suffix("")), "zip", root_dir=folder.parent, base_dir=folder.name)
+    print(f"built {zipped.name} ({zipped.stat().st_size / 1e6:.0f} MB)")
     exe = pyinstaller("windows", onefile=True)
     target = OUT / f"fiqhboard-{version}-windows-portable.exe"
     shutil.copy2(exe, target)

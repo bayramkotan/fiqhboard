@@ -337,5 +337,6 @@
  "Play": "تشغيل",
  "Stop": "إيقاف",
  "All years": "كل السنين",
- "Up to {y} AH ({c} CE)": "حتى سنة {y} هـ ({c} م)"
+ "Up to {y} AH ({c} CE)": "حتى سنة {y} هـ ({c} م)",
+ "Creating the shortcut…": "جارٍ إنشاء الاختصار…"
 }

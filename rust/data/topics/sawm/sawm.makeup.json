@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Making up and redeeming a fast, the traveller, the insane, the elderly, and six days of Shawwāl",
-  "tr": "Orucun kazası ve fidyesi, yolcu, deli, yaşlı ve Şevval'in altı günü",
-  "ar": "قضاء الصوم وفديته، والمسافر، والمجنون، والشيخ الكبير، وست شوال"
+  "en": "Making up and redeeming a fast, the traveller, the insane, the elderly, the rest of the day, and six days of Shawwāl",
+  "tr": "Orucun kazası ve fidyesi, yolcu, deli, yaşlı, günün kalanı ve Şevval'in altı günü",
+  "ar": "قضاء الصوم وفديته، والمسافر، والمجنون، والشيخ، والإمساك، وست شوال"
  },
  "lead": {
-  "en": "A day of Ramadan missed for a reason is made up. The four part over a broken voluntary fast, over the one who lets the make-up run into the next Ramadan, over the nursing mother, over whether fasting or breaking is better for a traveller, over one who was insane for the whole month, over the redemption owed by the very old, and over fasting six days of Shawwāl.",
-  "tr": "Bir özürle kaçırılan Ramazan günü kaza edilir. Dördü bozulan nafile oruçta, kazayı bir sonraki Ramazan'a bırakanda, emzikli kadında, yolcu için orucun mu iftarın mı daha iyi olduğunda, bütün ay deli olanda, çok yaşlının fidyesinde ve Şevval'de altı gün oruçta ayrılır.",
-  "ar": "يقضى ما أفطر لعذر، واختلفوا في قضاء النفل، وتأخير القضاء، والمرضع، والمسافر، والمجنون، وفدية الشيخ، وست شوال."
+  "en": "A day of Ramadan missed for a reason is made up. The four part over a broken voluntary fast, over the one who lets the make-up run into the next Ramadan, over the nursing mother, over whether fasting or breaking is better for a traveller, over one who was insane for the whole month, over the redemption owed by the very old, over whether one whose excuse ends by day abstains for the rest of it, and over fasting six days of Shawwāl.",
+  "tr": "Bir özürle kaçırılan Ramazan günü kaza edilir. Dördü bozulan nafile oruçta, kazayı bir sonraki Ramazan'a bırakanda, emzikli kadında, yolcu için orucun mu iftarın mı daha iyi olduğunda, bütün ay deli olanda, çok yaşlının fidyesinde, özrü gündüz kalkanın günün kalanında uzak durup durmayacağında ve Şevval'de altı gün oruçta ayrılır.",
+  "ar": "يقضى ما أفطر لعذر، واختلفوا في قضاء النفل، وتأخير القضاء، والمرضع، والمسافر، والمجنون، وفدية الشيخ، والإمساك لمن زال عذره، وست شوال."
  },
  "questions": [
   {
@@ -765,6 +765,117 @@
       "en": "Fasting six days of Shawwāl is recommended, even spread out; whoever fasts them after Ramadan, it is as if he fasted all time — by Abū Ayyūb: the Prophet ﷺ said, \"whoever fasts Ramadan and follows it with six of Shawwāl, it is as if he fasted all time.\"",
       "tr": "Şevval'den altı gün oruç tutmak, ayrı ayrı bile olsa sünnettir; onları Ramazan'dan sonra tutan bütün zamanı oruçlu geçirmiş gibidir — Ebû Eyyûb'dan: Peygamber ﷺ \"Ramazan'ı tutup ardından Şevval'den altı gün tutan, bütün zamanı oruçlu geçirmiş gibidir\" dedi.",
       "ar": "ويسن صوم ستة أيام من شوال ولو متفرقة."
+     }
+    }
+   }
+  },
+  {
+   "id": "arrival_imsak",
+   "text": {
+    "en": "A traveller arrives home, or a menstruating woman becomes clean, during a day of Ramadan: must they abstain for the rest of the day?",
+    "tr": "Yolcu Ramazan gününde evine varırsa ya da hayızlı kadın temizlenirse, günün kalanında yemekten uzak durmaları gerekir mi?",
+    "ar": "هل يلزم الإمساك من زال عذره في نهار رمضان؟"
+   },
+   "answers": [
+    {
+     "id": "required",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يلزمه الإمساك"
+     }
+    },
+    {
+     "id": "not",
+     "label": {
+      "en": "no: abstaining is not even recommended",
+      "tr": "hayır: uzak durmak müstehap bile değildir",
+      "ar": "لا يندب له الإمساك"
+     }
+    },
+    {
+     "id": "not_required",
+     "label": {
+      "en": "no, it is not required",
+      "tr": "hayır, gerekmez",
+      "ar": "لا يلزمه الإمساك"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "required",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 64,
+       "quote": "وإذا قدم السافر أو طهرت الحائض في بعض النهار أمسكا عن الطعام والشراب بقية يومهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the traveller arrives, or the menstruating woman becomes clean, during part of the day, they abstain from food and drink for the rest of their day.",
+      "tr": "Yolcu gelir ya da hayızlı kadın gündüzün bir kısmında temizlenirse, günlerinin kalanında yemekten ve içmekten uzak dururlar.",
+      "ar": "إذا قدم المسافر أو طهرت الحائض في بعض النهار أمسكا بقية يومهما."
+     }
+    },
+    "maliki": {
+     "answer": "not",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وندب إمساكه ليتحقق لا لتزكية شاهدين أو زوال عذر مباح له الفطر مع العلم برمضان: كمضطر فلقادم وطء زوجة طهرت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is recommended to hold back on (the day of doubt) until it is certain — not while awaiting the vetting of two witnesses, nor (to hold back) when an excuse ends that had allowed breaking the fast while knowing it was Ramadan, such as one compelled by need; so a man arriving home may have relations with a wife who has become clean.",
+      "tr": "(Şek gününde) kesinleşene kadar uzak durmak müstehaptır — iki şahidin tezkiyesi beklenirken değil, Ramazan olduğu bilinirken oruç açmayı mubah kılan bir özür kalktığında da değil; zorda kalan gibi; dolayısıyla eve varan adam temizlenmiş karısıyla birlikte olabilir.",
+      "ar": "لا … زوال عذر مباح له الفطر، كمضطر، فلقادم وطء زوجة طهرت."
+     }
+    },
+    "shafii": {
+     "answer": "not_required",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 77,
+       "quote": "ولا يلزمهم إمساك بقية النهار في الأصح ويلزم من تعدى بالفطر أو نسي النية لا مسافرا ومريضا زال عذرهما بعد الفطر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They (the boy who came of age, the insane who recovered, the convert) need not abstain for the rest of the day, by the more correct view; it is owed by one who broke the fast wrongfully or forgot the intention — not by a traveller or sick man whose excuse ended after he had broken the fast.",
+      "tr": "Onların (ergenliğe eren çocuk, iyileşen deli, Müslüman olan) günün kalanında uzak durması en doğru görüşe göre gerekmez; haksız yere oruç açan ya da niyeti unutan için gerekir — oruç açtıktan sonra özrü kalkan yolcu ve hasta için değil.",
+      "ar": "ويلزم من تعدى بالفطر لا مسافرا ومريضا زال عذرهما بعد الفطر."
+     }
+    },
+    "hanbali": {
+     "answer": "required",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 309,
+       "quote": "(ومن أفطر يظن أن الفجر لم يطلع وقد كان طلع أو) يظن (الشمس قد غابت ولم تغب أو الناسي النية أو طهرت حائض أو نفساء أو تعمدت) مكلفة (الفطر ثم حاضت) أو نفست (أو تعمده) أي: الفطر (مقيم ثم سافر) فكلهم يلزمهم الإمساك والقضاء لما سبق، (أو قدم مسافر) أو أقام ما يمنع القصر (أو برئ مريض مفطرين فعليهم القضاء والإمساك) لما سبق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever broke the fast thinking dawn had not come when it had … or a menstruating woman or one after childbirth became clean … they all must abstain and make it up; or a traveller arrived, or settled so that shortening stops, or a sick man recovered after breaking the fast: they owe the make-up and the abstaining.",
+      "tr": "Fecrin doğmadığını sanarak oruç açan … ya da hayızlı ya da lohusa kadın temizlendiyse … hepsi uzak durmak ve kaza etmek zorundadır; ya da yolcu geldiyse ya da kısaltmayı engelleyecek şekilde kaldıysa ya da hasta oruç açtıktan sonra iyileştiyse: kaza ve uzak durma gerekir.",
+      "ar": "أو قدم مسافر أو برئ مريض مفطرين فعليهم القضاء والإمساك."
      }
     }
    }

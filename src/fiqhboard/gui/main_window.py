@@ -79,6 +79,22 @@ class DataSync(QThread):
         self.finished_with.emit(result)
 
 
+class ShortcutMaker(QThread):
+    """core.shortcut.create() off the window's thread: on Windows it runs PowerShell, which takes a second or more
+    to start, and the window must not freeze meanwhile."""
+
+    finished_with = Signal(object)
+
+    def run(self) -> None:
+        from fiqhboard.core import shortcut
+
+        try:
+            result = shortcut.create()
+        except OSError as error:
+            result = error
+        self.finished_with.emit(result)
+
+
 class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
@@ -117,29 +133,11 @@ class MainWindow(QMainWindow):
         rbox.setSpacing(0)
         rbox.addWidget(self._top_bar())
         self.stack = QStackedWidget()
-        self.home = HomePage(self.data, self.lang)
-        self.topics = TopicPage(self.data, self.lang)
-        self.glossary = GlossaryPage(self.data, self.lang)
-        self.sources = SourcesPage(self.data, self.lang)
-        self.saved = BookmarksPage(self.data, self.lang)
-        self.results = SearchPage(self.data, self.lang)
-        self.diagrams = DiagramPage(self.data, self.lang)
-        self.schools = SchoolsPage(self.data, self.lang)
-        self.scholars = ScholarsPage(self.data, self.lang)
-        for page in (self.home, self.topics, self.glossary, self.sources, self.saved, self.results, self.diagrams,
-                     self.schools, self.scholars):
-            self.stack.addWidget(page)
-        self.home.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
-        self.home.search_requested.connect(self.run_search)
-        self.topics.selection_changed.connect(self._row_selected)
-        self.topics.open_term.connect(lambda term: self.navigate(("glossary", term)))
-        self.topics.bookmarks_changed.connect(self._bookmarks_changed)
-        self.sources.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
-        self.saved.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
-        self.saved.changed.connect(self._bookmarks_changed)
-        self.glossary.open_term.connect(lambda term: self.navigate(("glossary", term)))
-        self.schools.open_term.connect(lambda term: self.navigate(("glossary", term)))
-        self.results.open_hit.connect(self._open_hit)
+        # Each page is made the first time it is shown, not all at start: making all nine took most of the start
+        # (the scholars' graph, the diagrams, every source's citations), and on Windows that was seconds.
+        self._pages: dict[str, QWidget] = {}
+        for _key in STACK:
+            self.stack.addWidget(QWidget())
         rbox.addWidget(self.stack, 1)
         row.addWidget(right, 1)
         self.setCentralWidget(root)
@@ -152,6 +150,51 @@ class MainWindow(QMainWindow):
         self.statusBar().showMessage(t("{n} questions in {topics} topics · {checked} of {positions} positions "
                                        "checked against the text", n=totals["questions"], topics=totals["topics"],
                                        checked=totals["checked"], positions=totals["positions"]))
+
+    def _page(self, key: str) -> QWidget:
+        """The page for a STACK key, made on first use and put in its place in the stack."""
+        page = self._pages.get(key)
+        if page is not None:
+            return page
+        make = {"home": HomePage, "topics": TopicPage, "glossary": GlossaryPage, "sources": SourcesPage,
+                "bookmarks": BookmarksPage, "search": SearchPage, "diagrams": DiagramPage, "schools": SchoolsPage,
+                "scholars": ScholarsPage}[key]
+        page = make(self.data, self.lang)
+        self._pages[key] = page
+        if key == "home":
+            page.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
+            page.search_requested.connect(self.run_search)
+        elif key == "topics":
+            page.selection_changed.connect(self._row_selected)
+            page.open_term.connect(lambda term: self.navigate(("glossary", term)))
+            page.bookmarks_changed.connect(self._bookmarks_changed)
+        elif key in ("sources", "bookmarks"):
+            page.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
+            if key == "bookmarks":
+                page.changed.connect(self._bookmarks_changed)
+        elif key in ("glossary", "schools"):
+            page.open_term.connect(lambda term: self.navigate(("glossary", term)))
+        elif key == "search":
+            page.open_hit.connect(self._open_hit)
+        index = STACK.index(key)
+        current = self.stack.currentIndex()
+        placeholder = self.stack.widget(index)
+        self.stack.insertWidget(index, page)
+        self.stack.removeWidget(placeholder)
+        placeholder.deleteLater()
+        if current == index:
+            self.stack.setCurrentIndex(index)
+        return page
+
+    home = property(lambda self: self._page("home"))
+    topics = property(lambda self: self._page("topics"))
+    glossary = property(lambda self: self._page("glossary"))
+    sources = property(lambda self: self._page("sources"))
+    saved = property(lambda self: self._page("bookmarks"))
+    results = property(lambda self: self._page("search"))
+    diagrams = property(lambda self: self._page("diagrams"))
+    schools = property(lambda self: self._page("schools"))
+    scholars = property(lambda self: self._page("scholars"))
 
     def _top_bar(self) -> QFrame:
         bar = QFrame()
@@ -279,7 +322,7 @@ class MainWindow(QMainWindow):
 
     def _bookmarks_changed(self) -> None:
         self._update_saved_count()
-        if self.state[0] == "bookmarks":
+        if self.state[0] == "bookmarks" and "bookmarks" in self._pages:
             self.saved.render()
 
     # ---------------------------------------------------------------- navigation
@@ -313,6 +356,7 @@ class MainWindow(QMainWindow):
                 page = kind
         finally:
             self._restoring = False
+        self._page(page)
         self.stack.setCurrentIndex(STACK.index(page))
         nav_key = "topics" if page == "topics" else page
         for i in range(self.nav.count()):
@@ -391,13 +435,14 @@ class MainWindow(QMainWindow):
             self.navigate(("topic", topic_id, ""))
 
     def _sync_tree(self) -> None:
-        current = self.topics.topic.id if self.topics.topic and self.state[0] == "topic" else None
+        tp = self._pages.get("topics")
+        current = tp.topic.id if tp is not None and tp.topic and self.state[0] == "topic" else None
         for i in range(self.tree.topLevelItemCount()):
             parent = self.tree.topLevelItem(i)
             for j in range(parent.childCount()):
                 child = parent.child(j)
                 child.setSelected(child.data(0, Qt.ItemDataRole.UserRole) == current
-                                  and self.stack.currentWidget() is self.topics)
+                                  and tp is not None and self.stack.currentWidget() is tp)
 
     def show_page(self, key: str) -> None:
         """Kept for tools/make_screenshots.py: the page by its key."""
@@ -565,11 +610,12 @@ class MainWindow(QMainWindow):
     # ---------------------------------------------------------------- actions
     def rebuild(self) -> None:
         """Make the window again (a theme, a text size or a language changed), keeping where the reader is."""
-        t_ = self.topics
-        keep = (t_.topic.id if t_.topic else None, t_.selected, t_.filter, t_.pair)
-        school = self.diagrams.school if hasattr(self, "diagrams") else "all"
-        section = self.schools.section if hasattr(self, "schools") else "all"
-        scholar = (self.scholars.mode, self.scholars.selected) if hasattr(self, "scholars") else None
+        made = getattr(self, "_pages", {})
+        t_ = made.get("topics")
+        keep = (t_.topic.id if t_.topic else None, t_.selected, t_.filter, t_.pair) if t_ else (None,) * 4
+        school = made["diagrams"].school if "diagrams" in made else "all"
+        section = made["schools"].section if "schools" in made else "all"
+        scholar = (made["scholars"].mode, made["scholars"].selected) if "scholars" in made else None
         state, history, position = self.state, self.history, self.position
         self._build_menus()
         self._build()
@@ -709,16 +755,25 @@ class MainWindow(QMainWindow):
 
     def create_shortcut(self) -> None:
         """File → Create desktop shortcut: the desktop and the applications menu, with fiqhboard's own icon."""
+        if getattr(self, "_shortcut_maker", None) and self._shortcut_maker.isRunning():
+            return
+        self.statusBar().showMessage(t("Creating the shortcut…"))
+        QGuiApplication.setOverrideCursor(Qt.CursorShape.BusyCursor)
+        self._shortcut_maker = ShortcutMaker(self)
+        self._shortcut_maker.finished_with.connect(self._shortcut_made)
+        self._shortcut_maker.start()
+
+    def _shortcut_made(self, made) -> None:
         import html as _html
 
         from fiqhboard.core import shortcut
 
-        program, args, how = shortcut.launch_command()
-        try:
-            made = shortcut.create()
-        except OSError as exc:
-            QMessageBox.warning(self, t("Create desktop shortcut"), t("The shortcut could not be created.") + f"\n\n{exc}")
+        QGuiApplication.restoreOverrideCursor()
+        self.statusBar().clearMessage()
+        if isinstance(made, OSError):
+            QMessageBox.warning(self, t("Create desktop shortcut"), t("The shortcut could not be created.") + f"\n\n{made}")
             return
+        program, args, how = shortcut.launch_command()
         where = {"desktop": t("On the desktop"), "menu": t("In the applications menu")}
         lines = "".join(f"<li><b>{where.get(w, w)}</b>: <code>{_html.escape(str(p))}</code></li>" for w, p in made)
         command = _html.escape(" ".join([program, *args]))

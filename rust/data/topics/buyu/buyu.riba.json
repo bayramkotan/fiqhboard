@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Like for like, hand to hand: the cause of usury, and the ʿarāyā",
-  "tr": "Mislen bi-mislin, peşin: ribânın illeti ve arâyâ",
-  "ar": "الربا: العلة، والعرايا"
+  "en": "Like for like, hand to hand: the cause of usury, the ʿarāyā, and the buy-back (ʿīna)",
+  "tr": "Mislen bi-mislin, peşin: ribânın illeti, arâyâ ve îne",
+  "ar": "الربا: العلة، والعرايا، والعينة"
  },
  "lead": {
-  "en": "All four take the ḥadīth of the six things — gold, silver, wheat, barley, dates and salt — and extend it by a cause (ʿilla), but each finds a different cause; the answer decides, for example, whether one egg may be sold for two. They also differ on the ʿarāyā: selling fresh dates on the palm for an estimated amount of dry ones.",
-  "tr": "Dördü de altı şey hadisini — altın, gümüş, buğday, arpa, hurma ve tuz — alır ve bir illetle genişletir, ama her biri farklı bir illet bulur; cevap, örneğin bir yumurtanın ikiye satılıp satılamayacağını belirler. Arâyâda da — ağaçtaki yaş hurmayı tahmini kuru hurmayla satmakta — ayrılırlar.",
-  "ar": "اتفقوا على الأصناف الستة واختلفوا في العلة، وفي العرايا."
+  "en": "All four take the ḥadīth of the six things — gold, silver, wheat, barley, dates and salt — and extend it by a cause (ʿilla), but each finds a different cause; the answer decides, for example, whether one egg may be sold for two. They also differ on the ʿarāyā — selling fresh dates on the palm for an estimated amount of dry ones — and on the ʿīna: selling on credit and buying the thing back for less in cash.",
+  "tr": "Dördü de altı şey hadisini — altın, gümüş, buğday, arpa, hurma ve tuz — alır ve bir illetle genişletir, ama her biri farklı bir illet bulur; cevap, örneğin bir yumurtanın ikiye satılıp satılamayacağını belirler. Arâyâda — ağaçtaki yaş hurmayı tahmini kuru hurmayla satmakta — ve îne'de — veresiye satıp malı peşin olarak daha ucuza geri almakta — da ayrılırlar.",
+  "ar": "اتفقوا على الأصناف الستة واختلفوا في العلة، وفي العرايا، وفي بيع العينة."
  },
  "questions": [
   {
@@ -245,6 +245,111 @@
       "en": "The Messenger of Allah ﷺ forbade muzābana — buying dates for dates on the palm-heads — and licensed the sale of ʿarāyā below five wasqs, sold by their estimate, for their owners to eat fresh.",
       "tr": "Resûlullah ﷺ müzâbeneyi — ağaç başındaki hurmayı hurmayla satın almayı — yasakladı ve arâyâ satışına, beş vesktan azda, tahminleriyle satılıp sahiplerinin yaş olarak yemesi için ruhsat verdi.",
       "ar": "ورخص في بيع العرايا فيما دون خمسة أوسق."
+     }
+    }
+   }
+  },
+  {
+   "id": "ina",
+   "text": {
+    "en": "May a seller who sold on credit buy the thing back for less, before the price is paid (ʿīna)?",
+    "tr": "Veresiye satan kişi, bedel ödenmeden malı daha ucuza geri alabilir mi (îne)?",
+    "ar": "هل يجوز بيع العينة؟"
+   },
+   "answers": [
+    {
+     "id": "void",
+     "label": {
+      "en": "no: the second sale is not valid",
+      "tr": "hayır: ikinci satış sahih değildir",
+      "ar": "لا يجوز البيع الثاني"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is valid, though disliked",
+      "tr": "sahihtir ama mekruhtur",
+      "ar": "يصح مع الكراهة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "void",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 47,
+       "quote": "ومن اشترى جارية بألف درهم حالة أو نسيئة فقبضها ثم باعها من البائع بخمسمائة قبل أن ينقد الثمن الأول لا يجوز البيع الثاني وقال الشافعي رحمه الله: يجوز لأن الملك قد تم فيها بالقبض فصار البيع من البائع ومن غيره سواء وصار كما لو باع بمثل الثمن الأول أو بالزيادة أو بالعرض. ولنا قول عائشة رضي الله عنها: لتلك المرأة وقد باعت بستمائة بعدما اشترت بثمانمائة: بئسما شريت واشتريت، أبلغي زيد بن أرقم أن الله تعالى أبطل حجه وجهاده مع رسول الله صلى الله عليه وسلم إن لم يتب؛ ولأن الثمن لم يدخل في ضمانه فإذا وصل إليه المبيع ووقعت المقاصة بقي له فضل خمسمائة وذلك بلا عوض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever buys a slave woman for a thousand dirhams, cash or on credit, takes her, then sells her back to the seller for five hundred before paying the first price — the second sale is not allowed. Al-Shāfiʿī said it is allowed, since ownership was complete on taking her. Ours is the word of ʿĀʾisha to the woman who sold for six hundred after buying for eight hundred: \"how evil what you sold and bought; tell Zayd ibn Arqam that Allah has voided his Hajj and his jihad with the Messenger of Allah ﷺ unless he repents\"; and because when the goods return to him and the debts are set off, five hundred remain to him for nothing.",
+      "tr": "Bir câriyeyi peşin ya da veresiye bin dirheme satın alıp teslim alan, sonra ilk bedeli ödemeden onu satıcıya beş yüze satarsa ikinci satış caiz değildir. Şâfiî, teslimle mülkiyet tamamlandığı için caizdir dedi. Bizimki Âişe'nin sekiz yüze alıp altı yüze satan kadına sözüdür: \"Ne kötü sattın ve aldın; Zeyd b. Erkam'a bildir ki tövbe etmezse Allah onun Resûlullah ﷺ ile yaptığı haccını ve cihadını boşa çıkarmıştır\"; ayrıca mal ona dönüp borçlar takas edilince beş yüz karşılıksız ona kalır.",
+      "ar": "باعها من البائع بخمسمائة قبل أن ينقد الثمن الأول لا يجوز البيع الثاني."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 150,
+       "quote": "ومنع للتهمة ما كثر قصده: كبيع وسلف وسلف بمنفعة لا ما قل: كضمان بجعل أو أسلفني وأسلفك فمن باع لأجل ثم اشتراه بجنس ثمنه من عين وطعام وعرض: فإما نقداء أو لأجل أو أقل أو أكثر بمثل الثمن أو أقل أو أكثر يمنع منها ثلاث وهي ما تعجل فيه الأقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is often intended is forbidden on suspicion — like a sale with a loan, or a loan bringing a benefit — not what is rarely intended. So whoever sells on credit and buys it back for its price's kind, in coin, food or goods, cash or on credit, for the same price, less or more: three of these cases are forbidden, those in which the lesser sum is paid first.",
+      "tr": "Çokça kastedilen şey töhmet sebebiyle yasaktır — satışla birlikte borç, ya da menfaat getiren borç gibi — az kastedilen değil. Dolayısıyla veresiye satıp bedelinin cinsinden — para, yiyecek ya da mal — peşin ya da vadeli, aynı bedele, daha azına ya da fazlasına geri alanın durumlarından üçü yasaktır: az olanın önce ödendiği durumlar.",
+      "ar": "فمن باع لأجل ثم اشتراه … يمنع منها ثلاث وهي ما تعجل فيه الأقل."
+     }
+    },
+    "shafii": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 322,
+       "quote": "وقد يكره كبيع العينة وكل بيع اختلف في حله كالحيل المخرجة عن الربا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(A sale) may be disliked, like the ʿīna sale and every sale whose lawfulness is disputed, such as the devices for getting round usury.",
+      "tr": "(Satış) mekruh olabilir; îne satışı ve helalliği ihtilaflı her satış gibi, ribâdan kurtaran hileler gibi.",
+      "ar": "وقد يكره كبيع العينة."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 185,
+       "quote": "فصل ومن باع سلعة بنسيئة أي بثمن مؤجل (أو بثمن) حال (لم يقبضه صح) الشراء حيث لا مانع (وحرم عليه) أي: على بائعها (شراؤها ولم يصح) منه شراؤها (نصا بنفسه أو بوكيله ب) نقد من جنس الأول (أقل مما باعها) به (بنقد) أي حال (أو نسيئة ولو بعد حل أجله) أي: أجل الثمن الأول (نصا) نقله ابن القاسم وسندي لما روى غندر عن شعبة عن أبي إسحاق السبيعي عن امرأته العالية قالت «دخلت أنا وأم ولد زيد بن أرقم على عائشة فقالت أم ولد زيد بن أرقم إني بعت غلاما من زيد بثمانمائة درهم إلى العطاء ثم اشتريته منه بستمائة درهم نقدا فقالت لها: بئس ما اشتريت وبئس ما شريت أبلغي زيدا أن جهاده مع رسول الله - صلى الله عليه وسلم - بطل، إلا أن يتوب» رواه أحمد وسعيد. ولا تقول مثل ذلك إلا توقيفا ولأنه ذريعة إلى الربا ليستبيح بيع ألف بنحو خمسمائة إلى أجل والذرائع معتبرة في الشرع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever sells goods on credit, or for a cash price not yet received, may not buy them back — and it is not valid, by Aḥmad's text — himself or through an agent, for less of the same coin, cash or credit, even after the term is due; by the report of the mother of Zayd ibn Arqam's child, who sold a slave to Zayd for eight hundred on credit and bought him back for six hundred cash, and ʿĀʾisha said: \"how evil what you bought and sold; tell Zayd his jihad with the Messenger of Allah ﷺ is void unless he repents\" (Aḥmad, Saʿīd) — she would only say so from the Prophet — and because it is a means to usury, and means count in the law.",
+      "tr": "Malı veresiye ya da henüz tahsil etmediği peşin bedelle satan, onu kendisi ya da vekili aracılığıyla aynı paradan daha azına, peşin ya da vadeli, vade dolduktan sonra bile geri alamaz ve bu, Ahmed'in nassıyla sahih değildir; Zeyd b. Erkam'ın ümmü veledinin Zeyd'e bir köleyi sekiz yüze veresiye satıp altı yüze peşin geri aldığı, Âişe'nin de \"ne kötü aldın ve sattın; Zeyd'e bildir ki tövbe etmezse Resûlullah ﷺ ile yaptığı cihad boşa çıkmıştır\" dediği rivayetle (Ahmed, Saîd) — bunu ancak Peygamber'den işiterek söyler — ve bu ribâya bir vasıta olduğu ve vasıtalar şeriatta muteber olduğu için.",
+      "ar": "وحرم عليه شراؤها ولم يصح بأقل مما باعها."
      }
     }
    }
