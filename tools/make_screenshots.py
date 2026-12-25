@@ -52,6 +52,9 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     app = QApplication(sys.argv[:1])
     theme.load_fonts()
+    # The pictures show the data in this checkout: no download from fiqhboard-data, whose copy may be older and
+    # would replace it in the windows opened after it arrives.
+    os.environ["FIQHBOARD_NO_SYNC"] = "1"
     bookmarks.add("wudu.obligatory", "niyya", "Compare with ghusl: the Hanafis call it a sunna in both.")
     bookmarks.add("khuff.wiping", "time_limit", "The Maliki position — read Khalīl's commentary.")
     bookmarks.add("wudu.nullifiers", "touch_woman")

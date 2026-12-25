@@ -1,0 +1,141 @@
+{
+ "id": "hudud.hiraba",
+ "path": {
+  "en": [
+   "Fixed punishments",
+   "Highway robbery"
+  ],
+  "tr": [
+   "Hadler",
+   "Hirâbe (yol kesme)"
+  ],
+  "ar": [
+   "الحدود",
+   "حد الحرابة"
+  ]
+ },
+ "title": {
+  "en": "Highway robbery: does the punishment follow the crime?",
+  "tr": "Yol kesme: ceza suça göre mi belirlenir?",
+  "ar": "الحرابة: هل العقوبة على ترتيب الجناية أم على التخيير؟"
+ },
+ "lead": {
+  "en": "All four take the punishments of highway robbery from the verse — death, crucifixion, cutting hand and foot on opposite sides, banishment. They differ on whether each crime has its own punishment, or the ruler may choose among them.",
+  "tr": "Dördü de yol kesme cezalarını ayetten alır — öldürme, asma, el ve ayağı çaprazlama kesme, sürgün. Her suçun kendi cezası mı olduğunda, yoksa devlet başkanının aralarından seçebileceğinde ayrılırlar.",
+  "ar": "يأخذ الأربعة عقوبات الحرابة من الآية، ويختلفون في ترتيبها على الجنايات أو التخيير فيها."
+ },
+ "questions": [
+  {
+   "id": "choice",
+   "text": {
+    "en": "Does the punishment of highway robbers follow what they did, or may the ruler choose among the four punishments?",
+    "tr": "Yol kesenlerin cezası yaptıklarına göre mi belirlenir, yoksa devlet başkanı dört ceza arasından seçebilir mi?",
+    "ar": "هل عقوبة المحاربين على ترتيب جناياتهم أم للإمام التخيير؟"
+   },
+   "answers": [
+    {
+     "id": "by_crime",
+     "label": {
+      "en": "it follows the crime: taking property — hand and foot; killing — death; both — death and crucifixion",
+      "tr": "suça göredir: mal alma — el ve ayak; öldürme — ölüm; ikisi — ölüm ve asma",
+      "ar": "على ترتيب الجناية"
+     }
+    },
+    {
+     "id": "by_crime_choice",
+     "label": {
+      "en": "it follows the crime, but if they both killed and took property the ruler chooses",
+      "tr": "suça göredir, ama hem öldürüp hem mal aldılarsa devlet başkanı seçer",
+      "ar": "على الترتيب، فإن قتلوا وأخذوا المال فالإمام بالخيار"
+     }
+    },
+    {
+     "id": "ruler",
+     "label": {
+      "en": "the ruler chooses — though one who killed must be killed",
+      "tr": "devlet başkanı seçer — ama öldüren mutlaka öldürülür",
+      "ar": "التعيين للإمام، ويتعين القتل بالقتل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:33"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "by_crime_choice",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 202,
+       "quote": "وإن أخذوا مال مسلم أو ذمي والمأخوذ إذا قسم على جماعتهم أصاب كل واحد منهم عشرة دراهم فصاعدا أو ما قيمته ذلك قطع الإمام أيديهم وأرجلهم من خلاف وإن قتلوا ولم يأخذوا مالا قتلهم الإمام حدا فإن عفا الأولياء عنهم لم يلتفت إلى عفوهم وإن قتلوا وأخذوا المال فالإمام بالخيار: إن شاء قطع أيديهم وأرجلهم من خلاف وقتلهم وصلبهم وإن شاء قتلهم وإن شاء صلبهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If they took property reaching ten dirhams a head, the ruler cuts their hands and feet on opposite sides; if they killed without taking property he kills them as a fixed punishment, and the heirs' pardon is ignored; if they killed and took property, the ruler chooses: cut and then kill and crucify them, or kill them, or crucify them.",
+      "tr": "Kişi başı on dirheme ulaşan mal aldılarsa devlet başkanı ellerini ve ayaklarını çaprazlama keser; mal almadan öldürdülerse onları had olarak öldürür ve vârislerin affına bakılmaz; öldürüp mal aldılarsa devlet başkanı seçer: kesip sonra öldürmek ve asmak, ya da öldürmek, ya da asmak.",
+      "ar": "وإن قتلوا وأخذوا المال فالإمام بالخيار."
+     }
+    },
+    "maliki": {
+     "answer": "ruler",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 245,
+       "quote": "ثم يصلب فيقتل أو ينفي الحر: كالزنا والقتل أو تقطع يمينه ورجله اليسرى: ولاء وبالقتل: يجب قتله ولو بكافر أو بإعانة ولو جاء تائبا وليس للولي: العفو وندب لذي التدبير: القتل والبطش: القطع ولغيرهما ولمن وقعت منه فلتة: النفي والضرب والتعيين للإمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is crucified and killed, or the free man banished, or his right hand and left foot cut in succession; for killing, he must be killed — even for an unbeliever, or for helping — and the heir cannot pardon; for the man of counsel killing is recommended, for the strong man cutting, for others and the one who slipped once banishment and beating; the choice is the ruler's.",
+      "tr": "Asılıp öldürülür, ya da hür ise sürülür, ya da sağ eli ve sol ayağı peş peşe kesilir; öldürdüyse mutlaka öldürülür — kâfir için ya da yardım için de — ve vâris affedemez; tedbir sahibine öldürme, güçlüye kesme, diğerlerine ve bir kez kayana sürgün ve dayak menduptur; belirleme devlet başkanınındır.",
+      "ar": "يصلب فيقتل أو ينفى أو تقطع يمينه ورجله اليسرى، وبالقتل يجب قتله، والتعيين للإمام."
+     }
+    },
+    "shafii": {
+     "answer": "by_crime",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 301,
+       "quote": "وإذا أخذ القاطع نصاب السرقة قطع يده اليمنى ورجله اليسرى فإن عاد فيسراه ويمناه وإن قتل قتل حتما وإن قتل وأخذ مالا قتل ثم صلب ثلاثا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the robber takes a thief's minimum, his right hand and left foot are cut — if he does it again, the other two; if he kills, he is killed without fail; if he kills and takes property, he is killed and then crucified for three days.",
+      "tr": "Yol kesen hırsızlık nisabını alırsa sağ eli ve sol ayağı kesilir — tekrarlarsa diğer ikisi; öldürürse kesinlikle öldürülür; öldürüp mal alırsa öldürülür, sonra üç gün asılır.",
+      "ar": "إذا أخذ القاطع نصاب السرقة قطع يده اليمنى ورجله اليسرى وإن قتل قتل حتما وإن قتل وأخذ مالا قتل ثم صلب."
+     }
+    },
+    "hanbali": {
+     "answer": "by_crime",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 137,
+       "quote": "فمن قتل منهم وأخذ المال قتل وصلب حتى يشتهر ودفع إلى أهله ومن قتل ولم يأخذ المال قتل ولم يصلب ومن أخذ المال ولم يقتل قطعت يده اليمنى ورجله اليسرى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever of them killed and took property is killed and crucified until it is known, then given to his family; whoever killed without taking property is killed and not crucified; whoever took property without killing has his right hand and left foot cut.",
+      "tr": "İçlerinden öldürüp mal alan öldürülür ve duyuluncaya kadar asılır, sonra ailesine verilir; mal almadan öldüren öldürülür, asılmaz; öldürmeden mal alanın sağ eli ve sol ayağı kesilir.",
+      "ar": "من قتل وأخذ المال قتل وصلب ومن قتل ولم يأخذ المال قتل ومن أخذ المال قطعت يده اليمنى ورجله اليسرى."
+     }
+    }
+   }
+  }
+ ]
+}

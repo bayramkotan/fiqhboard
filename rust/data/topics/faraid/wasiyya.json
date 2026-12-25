@@ -1,0 +1,246 @@
+{
+ "id": "wasiyya",
+ "path": {
+  "en": [
+   "Inheritance",
+   "Bequests"
+  ],
+  "tr": [
+   "Miras",
+   "Vasiyet"
+  ],
+  "ar": [
+   "الفرائض",
+   "الوصايا"
+  ]
+ },
+ "title": {
+  "en": "Bequests: a boy's bequest and a bequest to the killer",
+  "tr": "Vasiyet: çocuğun vasiyeti ve katile vasiyet",
+  "ar": "الوصايا: وصية الصبي والوصية للقاتل"
+ },
+ "lead": {
+  "en": "All four limit a bequest to a third of the estate unless the heirs allow more. They differ on whether a boy who has reached discernment may make a bequest, and on whether a bequest to the person who killed the testator stands.",
+  "tr": "Dördü de vasiyeti, mirasçılar daha fazlasına izin vermedikçe terekenin üçte biriyle sınırlar. Temyiz çağındaki çocuğun vasiyet edip edemeyeceğinde ve vasiyet edeni öldürene yapılan vasiyetin geçerli olup olmadığında ayrılırlar.",
+  "ar": "تتقيد الوصية بالثلث عند الأربعة إلا بإجازة الورثة، واختلفوا في وصية الصبي المميز، وفي الوصية للقاتل."
+ },
+ "questions": [
+  {
+   "id": "child",
+   "text": {
+    "en": "Is a bequest by a boy who has reached discernment valid?",
+    "tr": "Temyiz çağına gelmiş çocuğun vasiyeti geçerli midir?",
+    "ar": "هل تصح وصية الصبي المميز؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا تصح"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:180"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 516,
+       "quote": "قال: ولا تصح وصية الصبي وقال الشافعي: تصح إذا كان في وجوه الخير لأن عمر رضي الله عنه أجاز وصية يفاع أو يافاع وهو الذي راهق الحلم، ولأنه نظر له بصرفه إلى نفسه في نيل الزلفى، ولو لم تنفذ يبقى على غيره. ولنا أنه تبرع والصبي ليس من أهله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A boy's bequest is not valid. Al-Shāfiʿī said it is valid if for good causes, because ʿUmar allowed the bequest of a boy near puberty… Our view: it is a gift, and a boy is not one who may give gifts.",
+      "tr": "Çocuğun vasiyeti sahih değildir. Şâfiî, hayır yollarında ise sahih olduğunu söyledi, çünkü Ömer ergenliğe yaklaşmış bir çocuğun vasiyetine cevaz verdi… Bizim görüşümüz: o bir teberrudur ve çocuk teberru ehli değildir.",
+      "ar": "ولا تصح وصية الصبي لأنه تبرع والصبي ليس من أهله."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 256,
+       "quote": "صح إيصاء حر مميز مالك وإن سفيها أو صغيرا وهل إن لم يتناقص قوله أو أوصى بقربة؟ تأويلان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A bequest is valid from a free, discerning owner, even a spendthrift or a minor — is that only if his words are not contradictory, or if he bequeaths for a pious cause? Two interpretations.",
+      "tr": "Hür, temyiz sahibi bir mal sahibinin vasiyeti sahihtir, sefih ya da küçük olsa bile — bu, sözleri çelişkili olmadığında mı, yoksa bir hayır için vasiyet ettiğinde mi? İki yorum vardır.",
+      "ar": "صح إيصاء حر مميز مالك وإن سفيها أو صغيرا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 189,
+       "quote": "تصح وصية كل مكلف حر وإن كان كافرا وكذا محجور عليه بسفه على المذهب لا مجنون ولا مغمى عليه وصبي وفي قول تصح من صبي مميز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The bequest of every free, legally responsible person is valid, even a non-Muslim, and likewise one barred for foolishness, by the school's view — not the insane, the unconscious, or a boy; one opinion: valid from a discerning boy.",
+      "tr": "Mükellef her hür kişinin vasiyeti sahihtir, kâfir olsa bile, mezhebe göre sefehten hacr altındakinin de — deli, baygın ve çocuğunki değil; bir kavle göre temyiz sahibi çocuktan sahihtir.",
+      "ar": "تصح وصية كل مكلف حر، لا صبي، وفي قول تصح من صبي مميز."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 336,
+       "quote": "(و) وتصح الوصية (من مميز عاقل) للوصية لأنها تصرف تمحض نفعا له فصح منه كالإسلام والصلاة. و (لا) تصح الوصية (من سكران أو مجنون) مطبق (ومبرسم وطفل دون التمييز) لأنه لا حكم لكلامهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A bequest is valid from a discerning boy who understands bequests, since it is a dealing of pure benefit to him, like his Islam and prayer — not from one drunk or insane, the delirious, or a child below discernment, since their words carry no ruling.",
+      "tr": "Vasiyeti anlayan, temyiz sahibi çocuğun vasiyeti sahihtir, çünkü bu, İslâm'ı ve namazı gibi tamamen onun yararına bir tasarruftur — sarhoş, deli, sayıklayan ve temyiz çağına gelmemiş çocuğunki değil, çünkü onların sözlerinin hükmü yoktur.",
+      "ar": "وتصح الوصية من مميز عاقل."
+     }
+    }
+   }
+  },
+  {
+   "id": "killer",
+   "text": {
+    "en": "Is a bequest to the person who killed the testator valid?",
+    "tr": "Vasiyet edeni öldüren kişiye yapılan vasiyet geçerli midir?",
+    "ar": "هل تصح الوصية للقاتل؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا تصح"
+     }
+    },
+    {
+     "id": "after_wound",
+     "label": {
+      "en": "only if made after the wound, knowing of it",
+      "tr": "yalnız yaralanmadan sonra, bunu bilerek yapıldıysa",
+      "ar": "تصح إن كانت بعد الجرح والعلم به"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 242,
+       "quote": "ولا تجوز الوصية لوارث إلا أن يجيزها الورثة ولا يجوز الوصية بما زاد على الثلث ولا للقاتل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A bequest to an heir is not allowed unless the heirs allow it; a bequest beyond a third is not allowed, nor to the killer.",
+      "tr": "Mirasçıya vasiyet, mirasçılar izin vermedikçe caiz değildir; üçte birden fazla vasiyet caiz değildir, katile de.",
+      "ar": "ولا تجوز الوصية للقاتل."
+     }
+    },
+    "maliki": {
+     "answer": "after_wound",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 256,
+       "quote": "ولذمي وقاتل علم الموصي بالسبب وإلا فتأويلان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid to a non-Muslim subject, and to a killer if the testator knew of the cause; otherwise there are two interpretations.",
+      "tr": "Zimmîye ve vasiyet eden sebebi bildiyse katile sahihtir; aksi hâlde iki yorum vardır.",
+      "ar": "وصح لقاتل علم الموصي بالسبب."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 189,
+       "quote": "ولذمي وكذا حربي ومرتد في الأصح وقاتل في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid to a non-Muslim subject, and likewise to a hostile non-Muslim and an apostate, by the more correct view, and to a killer, by the more evident view.",
+      "tr": "Zimmîye, en doğru görüşe göre harbîye ve mürtede de, en zahir görüşe göre katile de sahihtir.",
+      "ar": "وتصح لقاتل في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "after_wound",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 358,
+       "quote": "(وإن أوصى لقاتله لم تصح) الوصية لما تقدم. (وإن جرحه ثم أوصى له فمات من الجرح لم تبطل) وصيته لأنها صدرت من أهلها في محلها لم يطرأ عليها ما يبطلها بخلاف ما إذا تقدمت فإن القتل طرأ عليها فأبطلها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he bequeaths to his killer, it is not valid. If the man wounded him and then he bequeathed to him and died of the wound, the bequest is not void, since it came from one entitled to make it, for a valid object, and nothing arose to void it — unlike when it came first, for then the killing arose on it and voided it.",
+      "tr": "Katiline vasiyet ederse sahih değildir. Adam onu yaraladıktan sonra ona vasiyet edip yaradan ölürse vasiyet bâtıl olmaz, çünkü ehlinden, yerinde sâdır olmuştur ve onu bozan bir şey sonradan gelmemiştir — önce yapıldığında ise öldürme sonradan gelip onu bozar.",
+      "ar": "وإن جرحه ثم أوصى له فمات من الجرح لم تبطل."
+     }
+    }
+   }
+  }
+ ]
+}

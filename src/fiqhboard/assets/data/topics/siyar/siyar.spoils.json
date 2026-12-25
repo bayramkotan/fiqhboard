@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Dividing the spoils: the horseman's share",
-  "tr": "Ganimet taksimi: süvarinin payı",
-  "ar": "قسمة الغنيمة: سهم الفارس"
+  "en": "Dividing the spoils: the horseman's share, and the slain man's gear",
+  "tr": "Ganimet taksimi: süvarinin payı ve öldürülenin eşyası",
+  "ar": "قسمة الغنيمة: سهم الفارس، والسلب"
  },
  "lead": {
-  "en": "All four set aside a fifth and divide the rest among the fighters, a foot soldier taking one share. They differ on whether a horseman takes two shares or three.",
-  "tr": "Dördü de beşte biri ayırır, kalanını savaşanlar arasında böler; piyade bir pay alır. Süvarinin iki mi üç mü pay alacağında ayrılırlar.",
-  "ar": "يخمس الأربعة الغنيمة ويقسمون الباقي على الغانمين، للراجل سهم، ويختلفون في سهم الفارس: سهمان أم ثلاثة."
+  "en": "All four set aside a fifth and divide the rest among the fighters, a foot soldier taking one share. They differ on whether a horseman takes two shares or three, and on whether the man who kills an enemy fighter takes his gear by right.",
+  "tr": "Dördü de beşte birini ayırır ve kalanı savaşanlara böler, piyade bir pay alır. Süvarinin iki mi üç mü pay aldığında ve düşman savaşçısını öldürenin onun eşyasını hak olarak alıp almadığında ayrılırlar.",
+  "ar": "يخمس الأربعة الغنيمة ويقسمون الباقي، واختلفوا في سهم الفارس، وفي استحقاق القاتل السلب."
  },
  "questions": [
   {
@@ -125,6 +125,110 @@
       "en": "Three: one for him and two for his horse.",
       "tr": "Üç: biri kendisine, ikisi atına.",
       "ar": "للفارس ثلاثة: سهم له ولفرسه سهمان."
+     }
+    }
+   }
+  },
+  {
+   "id": "salab",
+   "text": {
+    "en": "Does the man who kills an enemy fighter in battle take what the fallen man carried (salab) by right?",
+    "tr": "Savaşta bir düşman askerini öldüren, ölenin üzerindekileri (seleb) hak olarak alır mı?",
+    "ar": "هل يستحق القاتل سلب المقتول بلا تنفيل من الإمام؟"
+   },
+   "answers": [
+    {
+     "id": "if_granted",
+     "label": {
+      "en": "only if the commander has announced it",
+      "tr": "yalnız komutan bunu ilan ettiyse",
+      "ar": "إن نفله الإمام"
+     }
+    },
+    {
+     "id": "by_right",
+     "label": {
+      "en": "yes, by right",
+      "tr": "evet, hak olarak",
+      "ar": "نعم، هو للقاتل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:8:41"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "if_granted",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 234,
+       "quote": "ولا بأس أن ينقل الإمام في حال القتال ويحرض بالنفل على القتال فيقول: من قتل قتيلا فله سلبه أو يقول لسرية: قد جعلت لكم الربع بعد الخمس ولا ينقبل بعد إحراز الغنيمة إلا من الخمس وإذا لم يجعل السلب للقاتل فهو من جملة الغنيمة والقاتل وغيره فيه سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ruler may award extra shares during the fighting to urge men on — \"whoever kills a man has his spoils\"; if he has not given the spoils to the killer, they are part of the booty, and the killer and the rest share alike.",
+      "tr": "Devlet başkanı savaş sırasında askerleri teşvik için fazladan pay verebilir — \"kim bir adam öldürürse onun selebi onundur\"; selebi öldürene vermemişse ganimetin parçasıdır, öldüren ve diğerleri onda eşittir.",
+      "ar": "إذا لم يجعل السلب للقاتل فهو من جملة الغنيمة والقاتل وغيره فيه سواء."
+     }
+    },
+    "maliki": {
+     "answer": "if_granted",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 90,
+       "quote": "ونفل منه السلب لمصلحة ولم يجز إن لم ينقض القتال من قتل قتيلا فله السلب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ruler may award the spoils from it (the fifth) for a benefit; it is not allowed before the fighting is over to say \"whoever kills a man has his spoils\".",
+      "tr": "Devlet başkanı ondan (beşte birden) bir maslahat için selebi verebilir; savaş bitmeden \"kim bir adam öldürürse seleb onundur\" demek caiz değildir.",
+      "ar": "ونفل منه السلب لمصلحة."
+     }
+    },
+    "shafii": {
+     "answer": "by_right",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 199,
+       "quote": "فصل الغنيمة مال حصل من كفار بقتال وإيجاف فيقدم منه السلب للقاتل وهو ثياب القتيل والخف والران وآلات الحرب كدرع وسلاح ومركوب وسرج ولجام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Booty is wealth taken from unbelievers by fighting; from it the spoils go first to the killer — the dead man's clothes, boots, leggings and weapons of war, his mount, saddle and bridle.",
+      "tr": "Ganimet, kâfirlerden savaşla alınan maldır; ondan önce seleb öldürene verilir — ölenin elbisesi, mesti, tozluğu, savaş aletleri, bineği, eyeri ve gemi.",
+      "ar": "الغنيمة يقدم منها السلب للقاتل."
+     }
+    },
+    "hanbali": {
+     "answer": "by_right",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 142,
+       "quote": "أحدها: سلب المقتول غير مخموس لقاتله لقول رسول الله صلى الله عليه وسلم: من قتل قتيلا فله سلبه 1 وهو ما عليه من لباس وحلي وسلاح وفرسه بآلتها وإنما يستحقه من قتله حال قيام الحرب غير مثخن ولا ممنوع من القتال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The dead man's spoils go to his killer, without the fifth being taken from them — by the hadith \"whoever kills a man has his spoils\" — if he killed him while the battle was on, not already disabled or kept from fighting.",
+      "tr": "Ölenin selebi, beşte biri alınmadan öldürene aittir — \"kim bir adam öldürürse seleb onundur\" hadisiyle — savaş sürerken, zaten etkisiz kalmamış ya da savaştan alıkonmamış birini öldürdüyse.",
+      "ar": "سلب المقتول غير مخموس لقاتله."
      }
     }
    }

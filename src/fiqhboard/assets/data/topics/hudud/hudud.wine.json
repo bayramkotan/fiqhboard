@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Drinking: how many lashes, and drinks other than wine",
-  "tr": "İçki: kaç celde ve şarap dışındaki içkiler",
-  "ar": "حد الشرب: عدد الجلدات، والأشربة غير الخمر"
+  "en": "Drinking: how many lashes, drinks other than wine, and the smell",
+  "tr": "İçki: kaç değnek, şarap dışındaki içkiler ve koku",
+  "ar": "حد الشرب: عدد الجلد، وغير الخمر، والرائحة"
  },
  "lead": {
-  "en": "All four punish the Muslim who drinks an intoxicant knowingly and by choice, and halve it for a slave. The books trace the number to the Companions: al-ʿUmda reports forty from the Prophet ﷺ, and the Kashshāf reports that ʿUmar ؓ made it eighty after consulting them. They differ too on a little of an intoxicating drink other than grape wine.",
-  "tr": "Dördü de sarhoş edici bir şeyi bilerek ve isteyerek içen Müslümanı cezalandırır ve köleye yarısını uygular. Kitaplar sayıyı Sahâbe'ye dayandırır: el-Umde Peygamber'den ﷺ kırk rivayet eder, Keşşâf ise Hz. Ömer'in ؓ onlara danışarak seksene çıkardığını nakleder. Üzüm şarabı dışındaki sarhoş edici içkinin azında da ayrılırlar.",
-  "ar": "يحد الأربعة المسلم الشارب للمسكر عالمًا مختارًا، وينصفونه على العبد، ويروون العدد عن الصحابة: في العمدة أربعون عن النبي ﷺ، وفي الكشاف أن عمر ؓ جعله ثمانين بعد المشاورة؛ واختلفوا في قليل المسكر من غير الخمر."
+  "en": "All four punish the Muslim who drinks an intoxicant knowingly and by choice, and halve it for a slave. The books trace the number to the Companions: al-ʿUmda reports forty from the Prophet ﷺ, and the Kashshāf reports that ʿUmar ؓ made it eighty after consulting them. They differ too on a little of an intoxicating drink other than grape wine, and on punishing on the smell alone.",
+  "tr": "Dördü de sarhoş edici bir şeyi bilerek ve isteyerek içen Müslümanı cezalandırır ve köle için yarıya indirir. Kitaplar sayıyı sahabeye dayandırır: el-Umde Peygamber'den ﷺ kırk rivayet eder, Keşşâf ise Ömer'in ؓ onlara danıştıktan sonra seksene çıkardığını bildirir. Üzüm şarabı dışındaki sarhoş edici bir içkinin azında ve yalnız koku üzerine cezalandırmakta da ayrılırlar.",
+  "ar": "يحد المسلم إذا شرب مسكرا عالما مختارا، واختلفوا في العدد، وفي قليل غير الخمر، وفي الحد بالرائحة."
  },
  "questions": [
   {
@@ -248,6 +248,111 @@
       "en": "Whoever drinks an intoxicant, little or much, by choice, knowing that much of it intoxicates, is flogged.",
       "tr": "Sarhoş edici bir şeyi, azını ya da çoğunu, isteyerek ve çoğunun sarhoş ettiğini bilerek içen celdelenir.",
       "ar": "من شرب مسكرًا قل أو كثر مختارًا جلد."
+     }
+    }
+   }
+  },
+  {
+   "id": "smell",
+   "text": {
+    "en": "Is the punishment for drinking given on the smell of wine alone?",
+    "tr": "İçki haddi yalnız içki kokusuna dayanarak uygulanır mı?",
+    "ar": "هل يحد الشارب بوجود رائحة الخمر؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no — only on confession or two witnesses",
+      "tr": "hayır — yalnız ikrar ya da iki şahitle",
+      "ar": "لا، بالإقرار أو شاهدين فقط"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if two witnesses attest the smell",
+      "tr": "evet, iki şahit kokuya şahitlik ederse",
+      "ar": "نعم إذا شهدا بالشم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:90"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 198,
+       "quote": "ولا حد على من وجد منه رائحة الخمر أو تقيأها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no punishment on one from whom the smell of wine is found, or who vomits it.",
+      "tr": "Kendisinden içki kokusu alınan ya da onu kusan kimseye had yoktur.",
+      "ar": "لا حد على من وجد منه رائحة الخمر أو تقيأها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 246,
+       "quote": "إن أقر أو شهدا بشرب أو شم وإن خولفا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Eighty lashes if he confesses, or two witnesses attest his drinking or the smell — even if others contradict them.",
+      "tr": "İkrar ederse ya da iki şahit içtiğine veya kokuya şahitlik ederse seksen değnek — başkaları onlara muhalefet etse de.",
+      "ar": "إن أقر أو شهدا بشرب أو شم وإن خولفا."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 303,
+       "quote": "ويحد بإقراره أو شهادة رجلين لا بريح خمر وسكر وقيء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is punished on his confession or the testimony of two men — not on the smell of wine, drunkenness or vomit.",
+      "tr": "İkrarı ya da iki erkeğin şahitliğiyle had uygulanır — içki kokusu, sarhoşluk ya da kusmukla değil.",
+      "ar": "يحد بإقراره أو شهادة رجلين لا بريح خمر وسكر وقيء."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 118,
+       "quote": "(ولا يحد بوجود رائحة) الخمر (منه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is not punished because the smell of wine is found on him.",
+      "tr": "Kendisinde içki kokusu bulunduğu için had uygulanmaz.",
+      "ar": "لا يحد بوجود رائحة الخمر منه."
      }
     }
    }

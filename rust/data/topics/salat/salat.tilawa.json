@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The prostration of recitation: how binding, and the second verse of al-Ḥajj",
-  "tr": "Tilâvet secdesi: bağlayıcılığı ve Hac sûresindeki ikinci âyet",
-  "ar": "سجود التلاوة: حكمه، وسجدة الحج الثانية"
+  "en": "The prostration of recitation: how binding, the second verse of al-Ḥajj, and Ṣād",
+  "tr": "Tilâvet secdesi: hükmü, Hac'ın ikinci âyeti ve Sâd",
+  "ar": "سجود التلاوة: حكمه، وثانية الحج، وسجدة ص"
  },
  "lead": {
-  "en": "At certain verses the reciter and the listener prostrate. The schools differ on whether this is obligatory, and on which verses carry it — most visibly the second verse of al-Ḥajj.",
-  "tr": "Belli âyetlerde okuyan ve dinleyen secde eder. Mezhepler bunun vacip olup olmadığında ve hangi âyetlerde olduğunda — en belirgin olarak Hac sûresinin ikinci secde âyetinde — ayrılır.",
-  "ar": "يسجد التالي والمستمع عند آيات مخصوصة، واختلفوا في وجوبه، وفي مواضعه، وأظهرها سجدة الحج الثانية."
+  "en": "At certain verses the reciter and the listener prostrate. The schools differ on whether this is obligatory, and on which verses carry it — most visibly the second verse of al-Ḥajj and the verse of Ṣād.",
+  "tr": "Belirli âyetlerde okuyan ve dinleyen secde eder. Mezhepler bunun vacip olup olmadığında ve hangi âyetlerde olduğunda ayrılır — en belirgin olarak Hac'ın ikinci âyeti ve Sâd âyetinde.",
+  "ar": "يسجد القارئ والمستمع عند آيات السجدة، واختلفوا في الوجوب، وفي ثانية الحج وسجدة ص."
  },
  "questions": [
   {
@@ -229,6 +229,109 @@
       "en": "Fourteen, two of them in al-Ḥajj.",
       "tr": "On dört; ikisi Hac sûresinde.",
       "ar": "أربع عشرة في الحج منها اثنتان."
+     }
+    }
+   }
+  },
+  {
+   "id": "sad",
+   "text": {
+    "en": "Is the prostration in Sūrat Ṣād a prostration of recitation?",
+    "tr": "Sâd sûresindeki secde bir tilâvet secdesi midir?",
+    "ar": "هل سجدة ص من سجدات التلاوة؟"
+   },
+   "answers": [
+    {
+     "id": "tilawa",
+     "label": {
+      "en": "yes: it is one of the recitation prostrations",
+      "tr": "evet: tilâvet secdelerindendir",
+      "ar": "نعم، هي من سجدات التلاوة"
+     }
+    },
+    {
+     "id": "shukr",
+     "label": {
+      "en": "no: it is a prostration of thanks, made outside the prayer",
+      "tr": "hayır: namaz dışında yapılan bir şükür secdesidir",
+      "ar": "لا، بل سجدة شكر خارج الصلاة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "tilawa",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 37,
+       "quote": "سجود التلاوة في القرآن أربعة عشر: في آخر الأعراف وفي الرعد والنحل وبني إسرائيل ومريم والأولى من الحج والفرقان والنمل و {الم * تنزيل} وص {حم} السجدة و {إذا السماء انشقت} و {اقرأ باسم ربك} والسجود واجب في هذه المواضع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The recitation prostrations in the Qurʾān are fourteen: at the end of al-Aʿrāf, in al-Raʿd, al-Naḥl, Banī Isrāʾīl, Maryam, the first of al-Ḥajj, al-Furqān, al-Naml, Alif Lām Mīm Tanzīl, Ṣād, Ḥā Mīm al-Sajda, al-Inshiqāq and Iqraʾ; and the prostration is required at these places.",
+      "tr": "Kur'ân'daki tilâvet secdeleri on dörttür: A'râf'ın sonunda, Ra'd, Nahl, Benî İsrâîl, Meryem, Hac'ın birincisi, Furkân, Neml, Elif Lâm Mîm Tenzîl, Sâd, Hâ Mîm Secde, İnşikâk ve İkra'da; bu yerlerde secde vaciptir.",
+      "ar": "سجود التلاوة أربعة عشر، منها ص، والسجود واجب فيها."
+     }
+    },
+    "maliki": {
+     "answer": "tilawa",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 38,
+       "quote": "سجد بشرط الصلاة بلا إحرام وسلام قارىء ومستمع فقط إن جلس ليتعلم ولو ترك القارىء إن صلح ليؤم ولم يجلس ليسمع في إحدى عشرة لا ثانية الحج والنجم والانشقاق والقلم … وص: وأناب وفصلت: تعبدون"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The reciter and the listener prostrate, with the conditions of prayer, without an opening takbīr or salām, in eleven places — not the second of al-Ḥajj, al-Najm, al-Inshiqāq or al-Qalam. In Ṣād it is at \"and he turned in repentance\", and in Fuṣṣilat at \"you worship\".",
+      "tr": "Okuyan ve dinleyen, namazın şartlarıyla, iftitah tekbiri ve selam olmadan on bir yerde secde eder — Hac'ın ikincisi, Necm, İnşikâk ve Kalem'de değil. Sâd'da \"ve tövbe ile yöneldi\" âyetinde, Fussilet'te \"ibadet ediyorsanız\" âyetindedir.",
+      "ar": "سجد في إحدى عشرة، وص عند وأناب."
+     }
+    },
+    "shafii": {
+     "answer": "shukr",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 35,
+       "quote": "سجدات التلاوة وهن في الجديد أربع عشرة منها سجدتا الحج لا ص بل هي سجدة شكر تستحب في غير الصلاة وتحرم فيها على الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The recitation prostrations, in the new school, are fourteen, including the two of al-Ḥajj — not Ṣād: that is a prostration of thanks, recommended outside the prayer and forbidden within it, by the more correct view.",
+      "tr": "Tilâvet secdeleri yeni mezhebe göre on dörttür, Hac'ın ikisi dahil — Sâd değil: o bir şükür secdesidir, namaz dışında müstehaptır, namaz içinde en doğru görüşe göre haramdır.",
+      "ar": "لا ص، بل هي سجدة شكر تستحب في غير الصلاة وتحرم فيها."
+     }
+    },
+    "hanbali": {
+     "answer": "shukr",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 447,
+       "quote": "(وسجدة ص ليست من عزائم السجود، بل سجدة شكر) لما روى البخاري عن ابن عباس قال «ص ليست من عزائم السجود وقد رأيت النبي - صلى الله عليه وسلم - يسجد فيها وقال النبي - صلى الله عليه وسلم - سجدها داود توبة ونحن نسجدها شكرا» رواه النسائي فعلى هذا (يسجدها خارج الصلاة و) إن سجد لها (فيها) أي الصلاة (تبطل صلاة غير الجاهل والناسي) كسائر سجدات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prostration of Ṣād is not one of the binding prostrations but a prostration of thanks — Ibn ʿAbbās: \"Ṣād is not one of the binding prostrations, yet I saw the Prophet ﷺ prostrate in it\", and the Prophet ﷺ said: \"Dāwūd made it in repentance and we make it in thanks\". So it is made outside the prayer, and if made within the prayer it voids the prayer of one who is neither ignorant nor forgetful, like other prostrations of thanks.",
+      "tr": "Sâd secdesi azîmet secdelerinden değil, bir şükür secdesidir — İbn Abbâs: \"Sâd azîmet secdelerinden değildir, ama Peygamber'in ﷺ orada secde ettiğini gördüm\"; Peygamber ﷺ de \"Dâvûd onu tövbe için yaptı, biz şükür için yaparız\" dedi. Bu yüzden namaz dışında yapılır; namaz içinde yapılırsa, bilmeyen ve unutan dışındakinin namazını bozar, diğer şükür secdeleri gibi.",
+      "ar": "سجدة ص ليست من عزائم السجود بل سجدة شكر."
      }
     }
    }

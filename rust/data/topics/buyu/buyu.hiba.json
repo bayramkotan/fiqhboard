@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Gifts: may the giver take back what he gave?",
-  "tr": "Hibe: bağışlayan verdiğini geri alabilir mi?",
-  "ar": "الهبة: هل يرجع الواهب فيها؟"
+  "en": "Gifts: taking possession, and taking back",
+  "tr": "Hibe: kabz ve geri alma",
+  "ar": "الهبة: القبض والرجوع"
  },
  "lead": {
-  "en": "A gift is made by offer and acceptance and completed by taking possession. The schools differ on whether the giver may take it back afterwards.",
-  "tr": "Hibe icap ve kabulle yapılır, teslimle tamamlanır. Mezhepler bağışlayanın sonradan geri alıp alamayacağında ayrılır.",
-  "ar": "تنعقد الهبة بالإيجاب والقبول وتتم بالقبض، ويختلفون في رجوع الواهب."
+  "en": "A gift is made by offer and acceptance. The schools differ on whether, before the recipient takes it, the giver can be made to hand it over, and on whether the giver may take it back afterwards.",
+  "tr": "Hibe icap ve kabulle yapılır. Mezhepler, alan kişi teslim almadan önce bağışlayanın teslime zorlanıp zorlanamayacağında ve bağışlayanın sonradan geri alıp alamayacağında ayrılır.",
+  "ar": "تنعقد الهبة بالإيجاب والقبول، واختلفوا في إجبار الواهب على الإقباض، وفي الرجوع."
  },
  "questions": [
   {
@@ -125,6 +125,109 @@
       "en": "Binding on possession; no one takes it back but the father.",
       "tr": "Teslimle bağlayıcıdır; babadan başkası geri alamaz.",
       "ar": "تلزم بالقبض ولا يجوز الرجوع فيها إلا الأب."
+     }
+    }
+   }
+  },
+  {
+   "id": "possession",
+   "text": {
+    "en": "Before the recipient takes the gift, can the giver be made to hand it over?",
+    "tr": "Hediye alınmadan önce hediye eden onu teslime zorlanabilir mi?",
+    "ar": "هل تلزم الهبة قبل القبض فيجبر الواهب على التسليم؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; the gift is completed only by taking possession",
+      "tr": "hayır; hibe ancak teslim almakla tamamlanır",
+      "ar": "لا، تتم بالقبض"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; it binds by the words, and he is compelled to hand it over",
+      "tr": "evet; sözle bağlar ve teslime zorlanır",
+      "ar": "نعم، وحيز وإن بلا إذن وأجبر عليه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 124,
+       "quote": "الهبة: تصح بالإيجاب والقبول وتتم القبض فإذا قبض الموهوب له في المجلس بغير أمر الواهب جاز وإن قبض بعد الافتراق لم تصح إلا أن يأذن له الواهب في القبض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A gift is valid by offer and acceptance and completed by taking possession; if the recipient takes it in the session without the giver's word it holds, but after they part it does not, unless the giver allows him to take it.",
+      "tr": "Hibe icap ve kabulle sahih olur, teslim almakla tamamlanır; alan, mecliste hediye edenin emri olmadan alırsa geçerli; ayrıldıktan sonra alırsa, hediye eden izin vermedikçe geçerli değildir.",
+      "ar": "الهبة تصح بالإيجاب والقبول وتتم بالقبض."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 214,
+       "quote": "بصيغة أو مفهمها وإن بفعل: كتحلية ولده لا بابن مع قوله داره وحيز: وإن بلا إذن وأجبر عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is made by a form of words or what conveys it, even an act such as adorning one's child; and it is taken into possession even without leave, and the giver is compelled to that.",
+      "tr": "Bir sîga ya da onu anlatan bir şeyle olur, çocuğunu süslemek gibi bir fiille de; izin olmadan da teslim alınır ve hediye eden buna zorlanır.",
+      "ar": "بصيغة أو مفهمها، وحيز وإن بلا إذن وأجبر عليه."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 171,
+       "quote": "ولا يملك موهوب إلا بقبض بإذن الواهب فلو مات أحدهما بين الهبة والقبض قام وارثه مقامه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A gift is not owned except by taking possession with the giver's leave; if either dies between the gift and the taking, his heir takes his place.",
+      "tr": "Hibe, hediye edenin izniyle teslim alınmadıkça mülk olmaz; ikisinden biri hibe ile teslim arasında ölürse mirasçısı onun yerine geçer.",
+      "ar": "لا يملك موهوب إلا بقبض بإذن الواهب."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 301,
+       "quote": "(وتلزم) الهبة (بقبضها بإذن واهب) ، و (لا) تلزم (قبلهما)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The gift becomes binding by taking it with the giver's leave, and not before.",
+      "tr": "Hibe, hediye edenin izniyle teslim almakla bağlayıcı olur, ondan önce değil.",
+      "ar": "تلزم الهبة بقبضها بإذن واهب لا قبله."
      }
     }
    }

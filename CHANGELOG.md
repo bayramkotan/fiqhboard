@@ -2,6 +2,19 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.13] — 2026-12-25
+
+- **Three more topics, 37 more questions**, every position quoted from the school's own text with volume and page:
+  - **New topics**: highway robbery (does the punishment follow the crime, or may the ruler choose), sunna and innovated divorce (three at once, taking her back after a divorce in menstruation), and bequests (a boy's bequest, a bequest to the killer).
+  - **Prayer**: the length of stay that ends shortening, the opening supplication, how one sits for the final tashahhud, following a seated imam, the prostration of Ṣād, an obligatory prayer inside the Kaʿba, the shape of the grave. **Zakat**: paying before the year is out, the alms of the Fiṭr for a non-Muslim slave. **Fasting**: the very old who cannot fast, six days of Shawwāl, which mosque a man's iʿtikāf needs. **Sacrifice**: how old the sheep must be.
+  - **Sales**: a sale by handing over without words, the ʿarāyā, a gift before it is handed over. **Food**: the fetus in a slaughtered animal, animals fed on filth. **Marriage**: marrying another man's slave woman, the dower after seclusion. **Divorce**: the believing slave in the ẓihār expiation. **Oaths**: how much wheat feeds the poor. **Freeing slaves**: selling the mudabbar.
+  - **Crimes**: a free man killed for a slave. **Fixed punishments**: how many confessions to fornication, the smell of wine, theft from the treasury and between spouses, the apostate's time to repent. **War**: the slain man's gear. **Judgement**: non-Muslim witnesses, the blind witness.
+- The titles and leads of twenty-five topics now name every difference they hold, in English, Turkish and Arabic.
+- Five more verses as evidence. 90 topics in seventeen sections, 276 questions, 1104 positions — 1103 checked against the text.
+- **The window fits a laptop screen**: the Diagrams and Scholars pages put their controls on two rows, so the window no longer has to be over 1,500 pixels wide; on the start page a long Arabic title wraps inside its card and the six figures share one row.
+- **The desktop icon has rounded corners**, as an app icon should; the phone keeps its square, which the launcher shapes itself.
+- **fiqhboard.com** points macOS to `pip install fiqhboard`, since the portable builds are for Windows and Linux.
+
 ## [0.0.12] — 2026-12-24
 
 - **Eight more topics, 38 more questions**, every position quoted from the school's own text with volume and page:

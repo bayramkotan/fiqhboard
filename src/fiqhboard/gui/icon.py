@@ -113,8 +113,25 @@ def _draw(size: int, family: str) -> QImage:
     return img
 
 
+def _rounded(img: QImage) -> QImage:
+    """The phone's launcher rounds the tile itself; on the desktop the corners are cut here, as a rounded square with a
+    corner of about a fifth of the side (the shape the Windows, macOS and Linux docks give their icons)."""
+    s = img.width()
+    out = QImage(s, s, QImage.Format.Format_ARGB32)
+    out.fill(Qt.GlobalColor.transparent)
+    p = QPainter(out)
+    p.setRenderHint(QPainter.RenderHint.Antialiasing)
+    clip = QPainterPath()
+    r = s * 0.22
+    clip.addRoundedRect(QRectF(0, 0, s, s), r, r)
+    p.setClipPath(clip)
+    p.drawImage(0, 0, img)
+    p.end()
+    return out
+
+
 def pixmap(size: int = 256) -> QPixmap:
-    return QPixmap.fromImage(_draw(size, "Amiri"))
+    return QPixmap.fromImage(_rounded(_draw(size, "Amiri")))
 
 
 def app_icon() -> QIcon:

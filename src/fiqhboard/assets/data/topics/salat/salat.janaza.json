@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The funeral prayer: the Fātiḥa, the mosque, one who is absent, and the martyr",
-  "tr": "Cenaze namazı: Fâtiha, mescit, gâib ve şehit",
-  "ar": "صلاة الجنازة: الفاتحة، والمسجد، والغائب، والشهيد"
+  "en": "The funeral: the Fātiḥa, the mosque, one who is absent, the martyr, and the grave",
+  "tr": "Cenaze: Fâtiha, mescit, gâib, şehit ve kabir",
+  "ar": "الجنائز: الفاتحة، والمسجد، والغائب، والشهيد، والقبر"
  },
  "lead": {
-  "en": "All four pray over the dead with four takbīrs and leave the martyr of the battlefield unwashed. They differ on whether the Fātiḥa is part of the prayer, on holding it inside a mosque, on praying over someone who died in another town, and on praying over the martyr.",
-  "tr": "Dördü de ölüye dört tekbirle namaz kılar ve savaş şehidini yıkamaz. Fâtiha'nın namazın parçası olup olmadığında, mescit içinde kılınmasında, başka şehirde ölen için namazda ve şehidin namazında ayrılırlar.",
-  "ar": "يصلي الأربعة على الميت بأربع تكبيرات ولا يغسلون شهيد المعركة، ويختلفون في قراءة الفاتحة، وفي الصلاة في المسجد، وعلى الغائب، وعلى الشهيد."
+  "en": "All four pray over the dead with four takbīrs and leave the martyr of the battlefield unwashed. They differ on whether the Fātiḥa is part of the prayer, on holding it inside a mosque, on praying over someone who died in another town, on praying over the martyr, and on whether the grave is humped or flat.",
+  "tr": "Dördü de ölüye dört tekbirle namaz kılar ve savaş meydanının şehidini yıkamaz. Fâtiha'nın namazın parçası olup olmadığında, mescitte kılmakta, başka şehirde ölene namaz kılmakta, şehide namaz kılmakta ve kabrin tümsek mi düz mü olacağında ayrılırlar.",
+  "ar": "يصلى على الميت بأربع تكبيرات، واختلفوا في الفاتحة، والصلاة في المسجد، وعلى الغائب، وعلى الشهيد، وتسنيم القبر."
  },
  "questions": [
   {
@@ -445,6 +445,109 @@
       "en": "The martyr who dies on the battlefield is not washed and not prayed over.",
       "tr": "Savaş alanında ölen şehit yıkanmaz ve namazı kılınmaz.",
       "ar": "الشهيد إذا مات في المعركة لم يغسل ولم يصل عليه."
+     }
+    }
+   }
+  },
+  {
+   "id": "grave_shape",
+   "text": {
+    "en": "Is the grave mound shaped like a hump or left flat?",
+    "tr": "Kabir toprağı tümsek mi yapılır, düz mü bırakılır?",
+    "ar": "هل يسنم القبر أم يسطح؟"
+   },
+   "answers": [
+    {
+     "id": "humped",
+     "label": {
+      "en": "humped",
+      "tr": "tümsek",
+      "ar": "يسنم"
+     }
+    },
+    {
+     "id": "flat",
+     "label": {
+      "en": "flat is better",
+      "tr": "düz olması daha evlâdır",
+      "ar": "التسطيح أولى"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "humped",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 48,
+       "quote": "ثم ينهال التراب عليه ويسنم القبر ولا يصطح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then earth is poured over him, and the grave is humped, not flattened.",
+      "tr": "Sonra üzerine toprak dökülür, kabir tümsek yapılır, düzlenmez.",
+      "ar": "ويسنم القبر ولا يسطح."
+     }
+    },
+    "maliki": {
+     "answer": "humped",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 50,
+       "quote": "ورفع قبر: كشبر مسنما وتؤولت أيضا على كراهته فيسطح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended is) raising the grave about a span, humped; it was also read as disliking that, so it is flattened.",
+      "tr": "Kabri bir karış kadar, tümsek olarak yükseltmek (müstehaptır); bunun mekruh olduğu şeklinde de yorumlanmıştır, o zaman düzlenir.",
+      "ar": "ورفع قبر كشبر مسنما."
+     }
+    },
+    "shafii": {
+     "answer": "flat",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 61,
+       "quote": "ويرفع القبر شبرا فقط والصحيح أن تسطيحه أولى من تسنيمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grave is raised a span only, and the sound view is that flattening it is better than humping it.",
+      "tr": "Kabir yalnız bir karış yükseltilir; sahih olan, düzlemenin tümsek yapmaktan daha evlâ olmasıdır.",
+      "ar": "والصحيح أن تسطيحه أولى من تسنيمه."
+     }
+    },
+    "hanbali": {
+     "answer": "humped",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 138,
+       "quote": "(وتسنيمه) أي: القبر (أفضل من تسطيحه) لقول سفيان التمار رأيت قبر النبي - صلى الله عليه وسلم - مسنما رواه البخاري، وعن الحسن مثله ولأن التسطيح أشبه بأبنية أهل الدنيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Humping the grave is better than flattening it, by Sufyān al-Tammār: \"I saw the grave of the Prophet ﷺ humped\" (al-Bukhārī), and likewise from al-Ḥasan; and because flattening is more like the buildings of the people of this world.",
+      "tr": "Kabri tümsek yapmak düzlemekten daha faziletlidir; Süfyân et-Temmâr: \"Peygamber'in ﷺ kabrini tümsek gördüm\" (Buhârî), Hasan'dan da benzeri; ayrıca düzlemek dünya ehlinin binalarına daha çok benzer.",
+      "ar": "وتسنيمه أفضل من تسطيحه."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Women one may not marry together: the wife's sister during the waiting period",
-  "tr": "Birlikte nikâhlanamayanlar: iddet içinde karının kız kardeşi",
-  "ar": "الجمع: نكاح أخت المطلقة في عدتها"
+  "en": "Whom one may not marry: the wife's sister during the waiting period, and another man's slave woman",
+  "tr": "Kimlerle evlenilemez: iddet içindeki eşin kız kardeşi ve başkasının câriyesi",
+  "ar": "المحرمات: أخت المعتدة، ونكاح الأمة"
  },
  "lead": {
-  "en": "All four forbid having two sisters as wives together, and forbid marrying the sister of a wife still in a revocable waiting period. They differ once the divorce is final but the waiting period is not over.",
-  "tr": "Dördü de iki kız kardeşi birlikte eş olarak tutmayı ve ric'î iddetteki karının kız kardeşiyle evlenmeyi haram sayar. Talâk bâin olup iddet henüz bitmediğinde ayrılırlar.",
-  "ar": "يحرم الأربعة الجمع بين الأختين ونكاح أخت الرجعية في عدتها، ويختلفون في أخت البائن في العدة."
+  "en": "All four forbid having two sisters as wives together, and forbid marrying the sister of a wife still in a revocable waiting period. They differ once the divorce is final but the waiting period is not over, and on when a free man may marry another man's slave woman.",
+  "tr": "Dördü de iki kız kardeşi birlikte nikâhta tutmayı ve ric'î iddetteki eşin kız kardeşiyle evlenmeyi yasaklar. Boşama kesinleşip iddet bitmeden ve hür erkeğin başkasının câriyesiyle ne zaman evlenebileceğinde ayrılırlar.",
+  "ar": "يحرم الجمع بين الأختين، واختلفوا في نكاح أخت المبانة في العدة، وفي نكاح الحر الأمة."
  },
  "questions": [
   {
@@ -125,6 +125,110 @@
       "en": "Whoever divorces a woman and marries her sister, her aunt or a fifth wife during her waiting period — the marriage is not valid, whether the divorce was revocable or final.",
       "tr": "Bir kadını boşayıp iddeti içinde kız kardeşiyle, teyzesiyle ya da beşinci bir kadınla evlenenin nikâhı geçerli değildir; talâk ister ric'î ister bâin olsun.",
       "ar": "من طلق امرأة ونكح أختها في عدتها لم يصح سواء كان الطلاق رجعيا أو بائنا."
+     }
+    }
+   }
+  },
+  {
+   "id": "slave_wife",
+   "text": {
+    "en": "May a free man marry another man's slave woman?",
+    "tr": "Hür bir erkek başkasının câriyesiyle evlenebilir mi?",
+    "ar": "هل يجوز للحر نكاح أمة غيره؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, unless he already has a free wife",
+      "tr": "evet, nikâhında hür bir kadın yoksa",
+      "ar": "يجوز ما لم تكن تحته حرة"
+     }
+    },
+    {
+     "id": "conditions",
+     "label": {
+      "en": "only if he cannot afford a free wife and fears falling into fornication",
+      "tr": "yalnız hür bir kadınla evlenmeye gücü yetmez ve zinaya düşmekten korkarsa",
+      "ar": "لا إلا بعدم الطول وخوف العنت"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:25"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 149,
+       "quote": "ويجوز تزويج الأمة مسلمة كانت أو كتابية ولا يجوز أن يتزوج أمة على حرة ويجوز الحرة عليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Marrying a slave woman is allowed, whether Muslim or of the People of the Book; he may not marry a slave woman on top of a free wife, but may marry a free woman on top of her.",
+      "tr": "Câriyeyle evlenmek caizdir, Müslüman da olsa Ehl-i kitap da olsa; hür bir eşin üzerine câriye alamaz, ama câriyenin üzerine hür kadın alabilir.",
+      "ar": "ويجوز تزويج الأمة، ولا يجوز أن يتزوج أمة على حرة."
+     }
+    },
+    "maliki": {
+     "answer": "conditions",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 100,
+       "quote": "وملك غيره كحر لا يولد له وكأمة الجد وإلا فإن خاف زنا وعدم ما يتزوج به حرة غير مغالية ولو كتابية أو تحته حرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(He may marry) another's slave if he is a free man who cannot father children, or she is his grandfather's slave; otherwise only if he fears fornication and lacks the means to marry a free woman not asking an excessive dower — even one of the People of the Book — even if he has a free wife.",
+      "tr": "Başkasının câriyesiyle, çocuğu olmayan hür bir erkekse ya da câriye dedesininse (evlenebilir); aksi hâlde ancak zinadan korkar ve aşırı mehir istemeyen hür bir kadınla — Ehl-i kitaptan bile olsa — evlenecek imkânı yoksa; nikâhında hür bir kadın olsa bile.",
+      "ar": "وإلا فإن خاف زنا وعدم ما يتزوج به حرة."
+     }
+    },
+    "shafii": {
+     "answer": "conditions",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 211,
+       "quote": "ولا الحر امة غيره إلا بشروط أن لا يكون تحته حرة تصلح للاستمتاع قيل: ولا غير صالحة وأن يعجز عن حرة تصلح قيل: أو لا تصلح فلو قدر على غائبة حلت أمة إن لحقه مشقة ظاهرة في قصدها أو خاف زنا مدته ولو وجد حرة بمؤجل أو بدون مهر مثل فالأصح حل أمة في الأولى دون الثانية وأن يخاف زنا فلو أمكنه تسر فلا خوف في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor may a free man marry another's slave woman except on conditions: that he has no free wife fit for enjoyment; that he cannot get a fit free woman — if he could reach one who is absent, a slave woman is lawful if travelling to her would be clearly hard, or he fears fornication meanwhile; if he finds a free woman for a deferred dower or less than the fair dower, the slave woman is lawful in the first case and not the second, by the more correct view — and that he fears fornication; if he can take a concubine there is no such fear, by the more correct view.",
+      "tr": "Hür erkek başkasının câriyesiyle ancak şartlarla evlenebilir: nikâhında istifadeye elverişli hür bir kadın olmaması; elverişli bir hür kadına gücünün yetmemesi — uzaktaki birine ulaşabiliyorsa, ona gitmek açıkça zahmetliyse ya da bu arada zinadan korkarsa câriye helal olur; vadeli mehirle ya da mehr-i mislden azıyla hür bir kadın bulursa, en doğru görüşe göre birincide câriye helaldir, ikincide değil — ve zinadan korkması; câriye edinebiliyorsa en doğru görüşe göre korku yoktur.",
+      "ar": "لا ينكح الحر أمة غيره إلا بشروط: ألا تكون تحته حرة، وأن يعجز عن حرة، وأن يخاف زنا."
+     }
+    },
+    "hanbali": {
+     "answer": "conditions",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 92,
+       "quote": "وليس للمسلم وإن كان عبدا نكاح أمة كافرة ولا لحر نكاح أمة مسلمة إلا أن لا يجد طول حرة ولا ثمن أمة ويخاف العنت وله نكاح أربع إذا كان الشرطان فيه قائمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A Muslim, even a slave, may not marry a non-Muslim slave woman; nor may a free man marry a Muslim slave woman unless he cannot afford a free wife or the price of a slave woman and fears falling into sin; he may marry up to four if the two conditions remain in him.",
+      "tr": "Müslüman, köle bile olsa, gayrimüslim bir câriyeyle evlenemez; hür erkek de Müslüman bir câriyeyle, hür bir eşe ya da bir câriyenin bedeline gücü yetmez ve günaha düşmekten korkmadıkça evlenemez; iki şart onda devam ettikçe dörde kadar evlenebilir.",
+      "ar": "ولا لحر نكاح أمة مسلمة إلا أن لا يجد طول حرة ويخاف العنت."
      }
     }
    }

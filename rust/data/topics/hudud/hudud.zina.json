@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The unmarried fornicator: a hundred lashes, and exile?",
-  "tr": "Evlenmemiş zâni: yüz değnek ve sürgün?",
-  "ar": "حد البكر: الجلد والتغريب"
+  "en": "Fornication: exile for the unmarried, and how many confessions",
+  "tr": "Zina: bekâra sürgün ve kaç ikrar",
+  "ar": "الزنا: تغريب البكر، وعدد الإقرار"
  },
  "lead": {
-  "en": "All four flog the free unmarried fornicator a hundred lashes. They differ on adding a year's exile.",
-  "tr": "Dördü de hür, evlenmemiş zâniye yüz değnek vurur. Buna bir yıllık sürgünün eklenip eklenmeyeceğinde ayrılırlar.",
-  "ar": "يجلد البكر الحر مائة عند الأربعة، ويختلفون في تغريبه عامًا."
+  "en": "All four flog the free unmarried fornicator a hundred lashes. They differ on adding a year's exile, and on how many times a confession must be made before the punishment is due.",
+  "tr": "Dördü de hür bekâr zâniye yüz değnek vurur. Bir yıllık sürgün eklemekte ve cezanın gerekmesi için ikrarın kaç kez yapılması gerektiğinde ayrılırlar.",
+  "ar": "يجلد البكر الحر مائة عند الأربعة، واختلفوا في التغريب، وفي عدد الإقرار."
  },
  "questions": [
   {
@@ -134,6 +134,111 @@
       "en": "Man or woman: a hundred lashes and a year's exile.",
       "tr": "Erkek ya da kadın: yüz değnek ve bir yıl sürgün.",
       "ar": "رجلًا كان أو امرأة جلد مائة وغرب عامًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "confession",
+   "text": {
+    "en": "How many times must one confess to fornication for the punishment to be due?",
+    "tr": "Haddin gerekmesi için zina kaç kez itiraf edilmelidir?",
+    "ar": "كم مرة يقر الزاني ليثبت الحد؟"
+   },
+   "answers": [
+    {
+     "id": "four",
+     "label": {
+      "en": "four times",
+      "tr": "dört kez",
+      "ar": "أربع مرات"
+     }
+    },
+    {
+     "id": "once",
+     "label": {
+      "en": "once",
+      "tr": "bir kez",
+      "ar": "مرة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:24:2"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "four",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 195,
+       "quote": "والإقرار: أن يقر البالغ العاقل على نفسه بالزنا أربع مرات في أربعة مجالس من مجالس المقر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Confession is that the sane adult confesses fornication against himself four times, in four separate sittings of his.",
+      "tr": "İkrar, akıllı ergenin zinayı kendi aleyhine dört kez, kendi dört ayrı meclisinde itiraf etmesidir.",
+      "ar": "الإقرار أن يقر البالغ العاقل على نفسه بالزنا أربع مرات في أربعة مجالس."
+     }
+    },
+    "maliki": {
+     "answer": "once",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 240,
+       "quote": "ويثبت بإقرار مرة إلا أن يرجع مطلقا أو يهرب وإن في الحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is established by one confession — unless he withdraws it, in any case, or flees, even during the punishment.",
+      "tr": "Bir kez ikrarla sabit olur — her durumda dönmedikçe ya da had sırasında bile kaçmadıkça.",
+      "ar": "يثبت بإقرار مرة إلا أن يرجع مطلقا أو يهرب."
+     }
+    },
+    "shafii": {
+     "answer": "once",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 296,
+       "quote": "ويثبت ببينة أو إقرار مرة ولو أقر ثم رجع سقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is established by evidence or by one confession; if he confesses and then withdraws, it falls away.",
+      "tr": "Delille ya da bir kez ikrarla sabit olur; ikrar edip sonra dönerse düşer.",
+      "ar": "يثبت ببينة أو إقرار مرة."
+     }
+    },
+    "hanbali": {
+     "answer": "four",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 98,
+       "quote": "(أحدهما: أن يقر به أربع مرات في مجلس أو مجالس) لأن ماعزا أقر عنده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The first of the two ways: that he confesses four times, in one sitting or several — because Māʿiz confessed before the Prophet ﷺ four times.",
+      "tr": "İki yoldan birincisi: bir ya da birkaç mecliste dört kez ikrar etmesi — çünkü Mâiz Peygamber'in ﷺ huzurunda dört kez ikrar etti.",
+      "ar": "أن يقر به أربع مرات في مجلس أو مجالس."
      }
     }
    }

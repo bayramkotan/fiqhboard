@@ -59,9 +59,9 @@
         <a class="os-btn" data-asset="linux-x86_64.AppImage" href="https://github.com/kotan-tech/fiqhboard/releases/latest">
           <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2C9.2 2 7.7 4.3 7.7 7.1c0 1.5-.8 2.6-1.7 3.9C4.9 12.6 4 14.6 4 16.8 4 19.9 7.6 22 12 22s8-2.1 8-5.2c0-2.2-.9-4.2-2-5.8-.9-1.3-1.7-2.4-1.7-3.9C16.3 4.3 14.8 2 12 2zm0 8.6c-2.1 0-3.4 2.6-3.4 5.6 0 2.6 1.4 3.9 3.4 3.9s3.4-1.3 3.4-3.9c0-3-1.3-5.6-3.4-5.6zM10.4 5.6a.9 1.1 0 1 0 0 2.2.9 1.1 0 1 0 0-2.2zm3.2 0a.9 1.1 0 1 0 0 2.2.9 1.1 0 1 0 0-2.2zM12 8.2l-1.5.9 1.5 1 1.5-1z"/></svg>
           <span><small data-i="dl_for">Download for</small><b data-i="linux">Linux</b></span></a>
-        <a class="os-btn" data-asset="macos-arm64.zip" href="https://github.com/kotan-tech/fiqhboard/releases/latest">
+        <a class="os-btn" href="#packages">
           <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9s-2-.9-3.4-.9C5.9 6.8 4.2 7.9 3.3 9.6c-1.9 3.3-.5 8.1 1.3 10.8.9 1.3 2 2.7 3.4 2.7 1.4-.1 1.9-.9 3.5-.9s2.1.9 3.5.9 2.4-1.3 3.2-2.6c1-1.5 1.4-2.9 1.4-3-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
-          <span><small data-i="dl_for">Download for</small><b>macOS</b></span></a>
+          <span><small>pip install fiqhboard</small><b>macOS</b></span></a>
       </div>
       <p class="hero-free" data-i="hero_free">Free and open source. Portable: nothing to install.</p>
       <p class="hero-links"><a href="compare.html" data-i="hero_try">Compare online</a><span class="hero-ver"><span data-i="latest">Latest release</span> <span class="latest-version">{{VERSION}}</span></span></p>
@@ -76,9 +76,9 @@
 
 <section class="figband">
   <div class="wrap"><dl class="figures">
-    <div><dd class="n-topics">87</dd><dt data-i="fig_topics">topics</dt></div>
-    <div><dd class="n-questions">239</dd><dt data-i="fig_questions">questions</dt></div>
-    <div><dd class="n-positions">956</dd><dt data-i="fig_positions">positions, each quoted from its book</dt></div>
+    <div><dd class="n-topics">90</dd><dt data-i="fig_topics">topics</dt></div>
+    <div><dd class="n-questions">276</dd><dt data-i="fig_questions">questions</dt></div>
+    <div><dd class="n-positions">1104</dd><dt data-i="fig_positions">positions, each quoted from its book</dt></div>
     <div><dd class="n-langs">19</dd><dt data-i="fig_langs">languages of the site</dt></div>
   </dl></div>
 </section>
@@ -190,14 +190,11 @@
       <li><span class="os" data-i="linux">Linux</span>
         <a data-asset="linux-x86_64.AppImage" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-linux-x86_64.AppImage</a>
         <small data-i="linux_note"></small></li>
-      <li><span class="os" data-i="mac_arm">macOS, Apple silicon</span>
-        <a data-asset="macos-arm64.zip" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-macos-arm64.zip</a>
-        <small data-i="mac_note"></small></li>
-      <li><span class="os" data-i="mac_intel">macOS, Intel</span>
-        <a data-asset="macos-x86_64.zip" href="https://github.com/kotan-tech/fiqhboard/releases/latest">fiqhboard-…-macos-x86_64.zip</a>
-        <small data-i="mac_note"></small></li>
+      <li><span class="os">macOS</span>
+        <a href="#packages"><code>pip install fiqhboard</code></a>
+        <small>fqb · fiqhboard</small></li>
     </ul>
-    <h3 data-i="packages_title">From a terminal</h3>
+    <h3 data-i="packages_title" id="packages">From a terminal</h3>
     <div class="pkgs">
       <div class="pkg-tabs" role="tablist">
         <button type="button" role="tab" aria-selected="true" data-pkg="py">Python</button>

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Beyond the six things named in the ḥadīth: what makes a thing subject to the rule \"like for like, hand to hand\"?",
-  "tr": "Hadiste sayılan altı şeyin ötesinde: bir malı \"misli misline, peşin peşine\" kuralına ne tabi kılar?",
-  "ar": "ما علة ربا الفضل التي يتعدى بها حكم الأصناف الستة إلى غيرها؟"
+  "en": "Like for like, hand to hand: the cause of usury, and the ʿarāyā",
+  "tr": "Mislen bi-mislin, peşin: ribânın illeti ve arâyâ",
+  "ar": "الربا: العلة، والعرايا"
  },
  "lead": {
-  "en": "All four take the ḥadīth of the six things — gold, silver, wheat, barley, dates and salt — and extend it by a cause (ʿilla), but each finds a different cause. The answer decides, for example, whether one egg may be sold for two.",
-  "tr": "Dördü de altı şey hadisini — altın, gümüş, buğday, arpa, hurma ve tuz — esas alır ve bir illetle genişletir; ama her biri farklı bir illet bulur. Cevap, örneğin bir yumurtanın iki yumurtaya satılıp satılamayacağını belirler.",
-  "ar": "يأخذ الأربعة بحديث الأصناف الستة ويعدّونه بعلة، ويختلفون في العلة، وعليها يبنى مثلًا جواز بيع بيضة ببيضتين."
+  "en": "All four take the ḥadīth of the six things — gold, silver, wheat, barley, dates and salt — and extend it by a cause (ʿilla), but each finds a different cause; the answer decides, for example, whether one egg may be sold for two. They also differ on the ʿarāyā: selling fresh dates on the palm for an estimated amount of dry ones.",
+  "tr": "Dördü de altı şey hadisini — altın, gümüş, buğday, arpa, hurma ve tuz — alır ve bir illetle genişletir, ama her biri farklı bir illet bulur; cevap, örneğin bir yumurtanın ikiye satılıp satılamayacağını belirler. Arâyâda da — ağaçtaki yaş hurmayı tahmini kuru hurmayla satmakta — ayrılırlar.",
+  "ar": "اتفقوا على الأصناف الستة واختلفوا في العلة، وفي العرايا."
  },
  "questions": [
   {
@@ -134,6 +134,117 @@
       "en": "The best-known report from Aḥmad, chosen by most of the school: weight with kind for gold and silver, measure with kind for the rest.",
       "tr": "Ahmed'den en meşhur rivayet ve mezhebin çoğunun tercihi: altın ve gümüşte cinsle tartı, diğerlerinde cinsle ölçü.",
       "ar": "الأشهر عن أحمد ومختار عامة الأصحاب: الوزن مع الجنس في النقدين، والكيل مع الجنس في الباقي."
+     }
+    }
+   }
+  },
+  {
+   "id": "araya",
+   "text": {
+    "en": "May fresh dates on the palm be sold for an estimated amount of dry dates (ʿarāyā)?",
+    "tr": "Ağaçtaki yaş hurma, tahmini miktarda kuru hurmayla satılabilir mi (arâyâ)?",
+    "ar": "هل يجوز بيع العرايا؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: this is the forbidden muzābana; the ʿariyya is a gift",
+      "tr": "hayır: bu yasak müzâbenedir; ariyye bir bağıştır",
+      "ar": "لا يجوز، والعرية عطية"
+     }
+    },
+    {
+     "id": "giver",
+     "label": {
+      "en": "only for the one who gave the palm's fruit, up to five wasqs",
+      "tr": "yalnız ağacın meyvesini bağışlayan için, beş veske kadar",
+      "ar": "رخص للمعري في خمسة أوسق فأقل"
+     }
+    },
+    {
+     "id": "below_five",
+     "label": {
+      "en": "yes, below five wasqs",
+      "tr": "evet, beş vesktan az olunca",
+      "ar": "يجوز فيما دون خمسة أوسق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 44,
+       "quote": "ولأنه باع مكيلا بمكيل من جنسه فلا تجوز بطريق الخرص كما إذا كانا موضوعين على الأرض، وكذا العنب بالزبيب على هذا. وقال الشافعي رحمه الله: يجوز فيما دون خمسة أوسق لأنه عليه الصلاة والسلام نهى عن المزابنة ورخص في العرايا , وهو أن يباع بخرصها تمرا فيما دون خمسة أوسق . قلنا: العرية: العطية لغة، وتأويله أن يبيع المعرى له ما على النخيل من المعري بتمر مجذوذ، وهو بيع مجازا لأنه لم يملكه فيكون برا مبتدأ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He has sold a measured thing for a measured thing of its kind, so it is not allowed by estimate, just as if both lay on the ground; grapes for raisins likewise. Al-Shāfiʿī said it is allowed below five wasqs, because the Prophet ﷺ forbade muzābana and licensed the ʿarāyā — selling it by its estimate in dry dates below five wasqs. We say: the ʿariyya is linguistically a gift; it means the one given the fruit sells what is on the palms back to the giver for cut dates — a sale only figuratively, since he did not own it, so it is a fresh act of kindness.",
+      "tr": "Ölçülen bir şeyi kendi cinsinden ölçülen bir şeyle satmıştır, bu yüzden tahminle caiz değildir, ikisi de yerde dursaydı olduğu gibi; üzüm-kuru üzüm de böyledir. Şâfiî, beş vesktan azda caizdir dedi, çünkü Peygamber ﷺ müzâbeneyi yasakladı ve arâyâya ruhsat verdi — onu beş vesktan azda tahminiyle kuru hurmaya satmak. Biz deriz ki: ariyye sözlükte bağıştır; anlamı, kendisine meyve bağışlananın ağaçtakini bağışlayana kesilmiş hurmayla satmasıdır — mecazen satıştır, çünkü ona mâlik olmamıştır; dolayısıyla yeni bir iyiliktir.",
+      "ar": "العرية العطية لغة، وهو بيع مجازا فيكون برا مبتدأ."
+     }
+    },
+    "maliki": {
+     "answer": "giver",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 160,
+       "quote": "ورخص لمعر أو قائم مقامه وإن باشتراء الثمرة فقط اشتراء ثمرة تيبس: كلوز لا كموز إن لفظ بالعربية وبدا صلاحها وكان بخرصها ونوعها يوفي عند الجذاد وفي الذمة وخمسة أوسق فأقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one who gave the fruit, or whoever stands in his place — even by buying the fruit alone — is licensed to buy fruit that dries, like almonds, not like bananas, if it is said in Arabic, its ripeness has appeared, and it is by its estimate and of its kind, owed at harvest, as a debt, and five wasqs or less.",
+      "tr": "Meyveyi bağışlayana ya da yerine geçene — yalnız meyveyi satın alarak bile — kuruyan meyveyi, badem gibi, muz gibi değil, Arapça söylenirse, olgunluğu belirmişse, tahminiyle ve kendi türünden, hasatta ödenecek şekilde, zimmette ve beş vesk ya da daha az olarak satın alma ruhsatı verilmiştir.",
+      "ar": "ورخص لمعر اشتراء ثمرة تيبس بخرصها في خمسة أوسق فأقل."
+     }
+    },
+    "shafii": {
+     "answer": "below_five",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 107,
+       "quote": "ولا الرطب على النخل بثمر وهو المزابنة ويرخص في العرايا وهو بيع الرطب على النخل بتمر في الأرض أو العنب في الشجر بزبيب فيما دون خمسة أوسق ولو زاد في صفقتين جاز ويشترط التقابض بتسليم الثمر كيلا والتخلية في النخل والأظهر أنه لا يجوز في سائر الثمار وأنه لا يختص بالفقراء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor (may) fresh dates on the palm (be sold) for dry dates — that is muzābana — but the ʿarāyā are licensed: selling fresh dates on the palm for dry dates on the ground, or grapes on the vine for raisins, below five wasqs; if more in two deals, it is allowed. Taking possession is required — the dry dates by measure, the palm by handing it over. The more evident view is that it is not allowed for other fruits, and that it is not limited to the poor.",
+      "tr": "Ağaçtaki yaş hurma da kuru hurmayla (satılamaz) — bu müzâbenedir — ama arâyâya ruhsat verilmiştir: ağaçtaki yaş hurmayı yerdeki kuru hurmayla ya da asmadaki üzümü kuru üzümle beş vesktan azda satmak; iki akitte fazlası caizdir. Kabz şarttır — kuru hurma ölçüyle, ağaç teslimle. En zahir görüş, diğer meyvelerde caiz olmadığı ve fakirlere özgü olmadığıdır.",
+      "ar": "ويرخص في العرايا فيما دون خمسة أوسق، ولا يختص بالفقراء."
+     }
+    },
+    "hanbali": {
+     "answer": "below_five",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 54,
+       "quote": "وقد نهى رسول الله صلى الله عليه وسلم عن المزابنة وهو شراء التمر بالتمر في رءوس النخل ورخص في بيع العرايا فيما دون خمسة أوسق أن تباع بخرصها يأكلها أهلها رطبا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Messenger of Allah ﷺ forbade muzābana — buying dates for dates on the palm-heads — and licensed the sale of ʿarāyā below five wasqs, sold by their estimate, for their owners to eat fresh.",
+      "tr": "Resûlullah ﷺ müzâbeneyi — ağaç başındaki hurmayı hurmayla satın almayı — yasakladı ve arâyâ satışına, beş vesktan azda, tahminleriyle satılıp sahiplerinin yaş olarak yemesi için ruhsat verdi.",
+      "ar": "ورخص في بيع العرايا فيما دون خمسة أوسق."
      }
     }
    }

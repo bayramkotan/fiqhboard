@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Is a body, garment and place free of impurity a condition of the prayer?",
-  "tr": "Bedenin, elbisenin ve namaz yerinin necasetten temiz olması namazın şartı mıdır?",
-  "ar": "هل طهارة البدن والثوب والمكان من النجاسة شرط للصلاة؟"
+  "en": "Conditions of the prayer: freedom from impurity, and praying inside the Kaʿba",
+  "tr": "Namazın şartları: necasetten temizlik ve Kâbe'nin içinde namaz",
+  "ar": "شروط الصلاة: الطهارة من النجاسة، والصلاة في الكعبة"
  },
  "lead": {
-  "en": "All four require the one who prays to remove impurity from body, clothing and place. Three make it a condition without which the prayer is void; the Mālikīs dispute whether it is obligatory or a sunna.",
-  "tr": "Dördü de namaz kılanın bedenden, elbiseden ve yerden necaseti gidermesini ister. Üçü bunu, olmadan namazın bâtıl olduğu bir şart sayar; Mâlikîler vacip mi sünnet mi olduğunda ihtilaf eder.",
-  "ar": "يطلب الأربعة إزالة النجاسة عن البدن والثوب والمكان، ويجعلها الثلاثة شرطًا، واختلف المالكية أهي واجبة أم سنة."
+  "en": "All four require the one who prays to remove impurity from body, clothing and place, and to face the qibla. They differ on whether freedom from impurity is a condition without which the prayer is void, and on whether an obligatory prayer is valid inside the Kaʿba.",
+  "tr": "Dördü de namaz kılandan bedeninden, elbisesinden ve yerinden necaseti gidermesini ve kıbleye dönmesini ister. Necasetten temizliğin, olmadan namazın bâtıl olacağı bir şart olup olmadığında ve Kâbe'nin içinde farz namazın sahih olup olmadığında ayrılırlar.",
+  "ar": "اتفقوا على إزالة النجاسة واستقبال القبلة، واختلفوا في كون الطهارة من النجس شرطا، وفي الفريضة في الكعبة."
  },
  "questions": [
   {
@@ -125,6 +125,112 @@
       "en": "The fourth condition, except an impurity that is pardoned, such as a little blood.",
       "tr": "Dördüncü şart; az kan gibi affedilen necaset hariç.",
       "ar": "الشرط الرابع، إلا المعفو عنه كيسير الدم."
+     }
+    }
+   }
+  },
+  {
+   "id": "kaba",
+   "text": {
+    "en": "Is an obligatory prayer valid inside the Kaʿba?",
+    "tr": "Kâbe'nin içinde farz namaz sahih midir?",
+    "ar": "هل تصح الفريضة في جوف الكعبة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "تصح"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:144"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 93,
+       "quote": "الصلاة في الكعبة جائزة فرضها ونفلها خلافا للشافعي رحمه الله فيهما ولمالك في الفرض لأنه صلى الله عليه وسلم صلى في جوف الكعبة يوم الفتح ولأنها صلاة استجمعت شرائطها لوجود استقبال القبلة لأن استيعابها ليس بشرط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Prayer inside the Kaʿba is allowed, obligatory and voluntary — against al-Shāfiʿī in both and Mālik in the obligatory — because the Prophet ﷺ prayed inside the Kaʿba on the day of the conquest, and because it is a prayer with all its conditions present: the qibla is faced, and facing all of it is not a condition.",
+      "tr": "Kâbe'nin içinde namaz, farzı da nafilesi de caizdir — ikisinde Şâfiî'ye, farzda Mâlik'e karşı — çünkü Peygamber ﷺ fetih günü Kâbe'nin içinde namaz kıldı; ayrıca şartları tamam bir namazdır: kıble karşılanmıştır, tamamını karşılamak şart değildir.",
+      "ar": "الصلاة في الكعبة جائزة فرضها ونفلها."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 31,
+       "quote": "وجازت سنة فيها وفي الحجر لأي جهة لا فرض فيعاد في الوقت وأول بالنسيان وبالإطلاق وبطل فرض على ظهرها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sunna prayer is allowed inside it and in the Ḥijr, facing any direction — not an obligatory one, which is repeated within its time; this was read as applying to one who forgot, and as general. An obligatory prayer on its roof is void.",
+      "tr": "İçinde ve Hicr'de, her yöne dönerek sünnet namaz caizdir — farz değil; o, vakti içinde iade edilir; bu, unutana dair ve genel olarak yorumlanmıştır. Damında farz namaz bâtıldır.",
+      "ar": "وجازت سنة فيها لا فرض فيعاد في الوقت."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 24,
+       "quote": "ومن صلى في الكعبة واستقبل جدارها أو بابها مردودا أو مفتوحا مع ارتفاع عتبته ثلثي ذراع أو على سطحها مستقبلا من بنائها ما سبق جاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever prays inside the Kaʿba facing its wall, or its door — shut, or open with a threshold two-thirds of a cubit high — or on its roof facing part of its structure as described, his prayer is allowed.",
+      "tr": "Kâbe'nin içinde duvarına ya da kapısına — kapalı ya da eşiği üçte iki zirâ yüksekliğinde açık — dönerek, ya da damında anlatılan şekilde yapısının bir kısmına dönerek kılanın namazı caizdir.",
+      "ar": "ومن صلى في الكعبة واستقبل جدارها جاز."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 299,
+       "quote": "(ولا تصح الفريضة في الكعبة) المشرفة (ولا على ظهرها) لقوله تعالى {وحيث ما كنتم فولوا وجوهكم شطره} [البقرة: 144] والشطر: الجهة ومن صلى فيها أو على سطحها غير مستقبل لجهتها، ولأنه يكون مستدبرا من الكعبة ما لو استقبله منها وهو خارجها صحت صلاته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An obligatory prayer is not valid inside the noble Kaʿba nor on its roof, by the verse \"wherever you are, turn your faces toward it\" — toward its direction; one who prays in it or on its roof is not facing its direction, and he has his back to a part of the Kaʿba which, had he faced it from outside, his prayer would have been valid.",
+      "tr": "Farz namaz şerefli Kâbe'nin içinde de damında da sahih değildir, \"nerede olursanız yüzlerinizi onun tarafına çevirin\" âyetiyle — yönüne; içinde ya da damında kılan onun yönüne dönmüş değildir ve Kâbe'nin, dışarıdan dönseydi namazı sahih olacak bir kısmını arkasına almıştır.",
+      "ar": "ولا تصح الفريضة في الكعبة ولا على ظهرها."
      }
     }
    }

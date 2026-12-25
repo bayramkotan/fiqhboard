@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Apostasy: the woman, and the estate",
-  "tr": "İrtidat: kadın ve mirası",
-  "ar": "الردة: المرتدة، ومال المرتد"
+  "en": "Apostasy: the woman, the estate, and the time to repent",
+  "tr": "İrtidat: kadın, terike ve tövbe süresi",
+  "ar": "الردة: المرأة، والمال، ومدة الاستتابة"
  },
  "lead": {
-  "en": "All four ask the apostate to repent before any punishment. They differ on whether a woman who leaves Islam is put to death like a man, and on what becomes of the wealth of one who dies an apostate.",
-  "tr": "Dördü de mürtedden cezadan önce tövbe ister. İslâm'dan dönen kadının erkek gibi öldürülüp öldürülmeyeceğinde ve mürted olarak ölenin malının ne olacağında ayrılırlar.",
-  "ar": "يستتيب الأربعة المرتد قبل العقوبة، ويختلفون في قتل المرتدة، وفي مال من مات مرتدًّا."
+  "en": "All four have the apostate called back to Islam before any punishment. They differ on whether a woman who leaves Islam is put to death like a man, on what becomes of the wealth of one who dies an apostate, and on how long he is given to repent.",
+  "tr": "Dördü de mürtedin cezadan önce İslâm'a çağrılmasını öngörür. İslâm'dan dönen kadının erkek gibi öldürülüp öldürülmeyeceğinde, mürted olarak ölenin malının ne olacağında ve tövbe için ne kadar süre verileceğinde ayrılırlar.",
+  "ar": "يدعى المرتد إلى الإسلام عند الأربعة، واختلفوا في قتل المرتدة، ومال المرتد، ومدة الاستتابة."
  },
  "questions": [
   {
@@ -229,6 +229,119 @@
       "en": "The apostate inherits from no one, and if he dies his wealth is fayʾ.",
       "tr": "Mürted kimseden miras almaz; ölürse malı fey'dir.",
       "ar": "المرتد لا يرث أحدًا وإن مات فماله فيء."
+     }
+    }
+   }
+  },
+  {
+   "id": "respite",
+   "text": {
+    "en": "How long is the apostate given to repent before the punishment?",
+    "tr": "Mürtede cezadan önce tövbe için ne kadar süre verilir?",
+    "ar": "كم يستتاب المرتد؟"
+   },
+   "answers": [
+    {
+     "id": "if_asked",
+     "label": {
+      "en": "no set respite is owed: three days if he asks for time",
+      "tr": "belirli bir süre borç değildir: isterse üç gün",
+      "ar": "لا يجب الإمهال، ويمهل ثلاثا إن استمهل"
+     }
+    },
+    {
+     "id": "three_days",
+     "label": {
+      "en": "three days",
+      "tr": "üç gün",
+      "ar": "ثلاثة أيام"
+     }
+    },
+    {
+     "id": "at_once",
+     "label": {
+      "en": "he is asked to repent on the spot",
+      "tr": "tövbeye hemen o anda çağrılır",
+      "ar": "يستتاب في الحال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:217"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "if_asked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 406,
+       "quote": "قال: ويحبس ثلاثة أيام فإن أسلم وإلا قتل وفي الجامع الصغير المرتد يعرض عليه الإسلام حرا كان أو عبدا فإن أبى قتل وتأويل الأول أنه يستمهل فيمهل ثلاثة أيام لأنها مدة ضربت لإبلاء الأعذار وعن أبي حنيفة وأبي يوسف رحمهما الله أنه يستحب أن يؤجله ثلاثة أيام طلب ذلك أو لم يطلب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is held three days: if he becomes Muslim, well; otherwise he is put to death. The Jāmiʿ al-Ṣaghīr has it that Islam is offered him and if he refuses he is put to death; the first is read as his asking for time, which is then given — three days, the term set for excuses; from Abū Ḥanīfa and Abū Yūsuf: it is recommended to give him three days whether he asks or not.",
+      "tr": "Üç gün hapsedilir: Müslüman olursa ne âlâ, yoksa öldürülür. el-Câmiu's-Sağîr'e göre ona İslâm arz edilir, reddederse öldürülür; birinci rivayet onun mühlet istemesine hamledilir, o zaman üç gün — özürler için konan süre — verilir; Ebû Hanîfe ve Ebû Yûsuf'tan: istesin istemesin ona üç gün mühlet vermek müstehaptır.",
+      "ar": "يحبس ثلاثة أيام، وتأويله أنه يستمهل فيمهل، ويستحب أن يؤجله ثلاثة أيام."
+     }
+    },
+    "maliki": {
+     "answer": "three_days",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 238,
+       "quote": "واستتيب ثلاثة أيام بلا جوع وعطش ومعاقبة وإن لم يتب فإن تاب وإلا: قتل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is asked to repent for three days, without hunger, thirst or punishment, even if he does not repent; if he repents, well; otherwise he is put to death.",
+      "tr": "Aç, susuz ve cezasız olarak üç gün tövbeye çağrılır, tövbe etmese de; tövbe ederse ne âlâ, yoksa öldürülür.",
+      "ar": "واستتيب ثلاثة أيام بلا جوع وعطش ومعاقبة فإن تاب وإلا قتل."
+     }
+    },
+    "shafii": {
+     "answer": "at_once",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 293,
+       "quote": "وتجب استتابة المرتد والمرتدة وفي قول تستحب وهي في الحال وفي قول ثلاثة أيام فإن أصرا قتلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Asking the apostate, man or woman, to repent is owed — another view: recommended — and it is on the spot; another view: three days. If they persist, they are put to death.",
+      "tr": "Mürtet erkek ve kadını tövbeye çağırmak vaciptir — bir görüşe göre müstehaptır — ve hemen o anda olur; bir görüşe göre üç gün. Israr ederlerse öldürülürler.",
+      "ar": "تجب استتابة المرتد وهي في الحال."
+     }
+    },
+    "hanbali": {
+     "answer": "three_days",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 138,
+       "quote": "ومن ارتد عن الإسلام من الرجال والنساء وجب قتله لقول رسول الله صلى الله عليه وسلم: من بدل دينه فاقتلوه 1 ولا يقتل حتى يستتاب ثلاثا فإن تاب وإلا قتل بالسيف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever leaves Islam, man or woman, must be put to death — by the hadith \"whoever changes his religion, kill him\" — but not until he has been asked to repent for three days; if he repents, well; otherwise he is put to death by the sword.",
+      "tr": "İslâm'dan dönen, erkek ya da kadın, öldürülmelidir — \"dinini değiştireni öldürün\" hadisiyle — ama üç gün tövbeye çağrılmadan öldürülmez; tövbe ederse ne âlâ, yoksa kılıçla öldürülür.",
+      "ar": "لا يقتل حتى يستتاب ثلاثا."
      }
     }
    }

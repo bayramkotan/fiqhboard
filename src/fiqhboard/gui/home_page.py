@@ -2,6 +2,7 @@
 schools give the same answer, and which school stands alone how often."""
 
 from PySide6.QtCore import Qt, Signal
+from PySide6.QtGui import QFontMetrics
 from PySide6.QtWidgets import QFrame, QGridLayout, QHBoxLayout, QPushButton, QScrollArea, QVBoxLayout, QWidget
 
 from fiqhboard.core import stats
@@ -92,16 +93,19 @@ class HomePage(QWidget):
         totals = stats.totals(data)
         tiles = QHBoxLayout()
         tiles.setSpacing(12)
-        for value, text in ((totals["topics"], t("topics")), (totals["questions"], t("questions")),
-                            (totals["agree"], t("the four agree")), (totals["positions"], t("positions")),
-                            (totals["other_views"], t("other views")), (totals["checked"], t("checked to the page"))):
+        figures = ((totals["topics"], t("topics")), (totals["questions"], t("questions")),
+                   (totals["agree"], t("the four agree")), (totals["positions"], t("positions")),
+                   (totals["other_views"], t("other views")), (totals["checked"], t("checked to the page")))
+        for value, text in figures:
             tile = QFrame()
             tile.setObjectName("Tile")
             tb = QVBoxLayout(tile)
             tb.setContentsMargins(16, 10, 16, 12)
             tb.setSpacing(0)
             tb.addWidget(label(str(value), "TileValue"))
-            tb.addWidget(label(text.upper() if not i18n.rtl() else text, "TileLabel"))
+            tb.addWidget(label(text.upper() if not i18n.rtl() else text, "TileLabel", wrap=True))
+            # The label wraps, so six tiles share the row however narrow the window: unwrapped, the sixth ran
+            # past the window's edge.
             tiles.addWidget(tile, 1)
         box.addSpacing(6)
         box.addLayout(tiles)
@@ -125,8 +129,15 @@ class HomePage(QWidget):
             title.setStyleSheet(f"QLabel#CardTitle {{ {content_css(lang, 12.5, bold=True)} }}")
             head.addWidget(title, 1)
             if lang != "ar":
-                head.addWidget(arabic(pick(topic.title, "ar"), 15, color=theme.current().gold), 0,
-                               Qt.AlignmentFlag.AlignTop)
+                # The Arabic title wraps and keeps to a share of the card: a long one would otherwise widen the
+                # card, and with it the whole page, past the window's edge.
+                ar = arabic(pick(topic.title, "ar"), 15, color=theme.current().gold)
+                ar.setWordWrap(True)
+                ar.setAlignment(Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignTop)
+                natural = QFontMetrics(theme.arabic_font(15)).horizontalAdvance(ar.text()) + 12
+                ar.setMinimumWidth(min(natural, 250))
+                ar.setMaximumWidth(300)
+                head.addWidget(ar, 0, Qt.AlignmentFlag.AlignTop)
             cb.addLayout(head)
             c = counts[topic.id]
             cb.addWidget(SplitBar(c.agree, c.questions))

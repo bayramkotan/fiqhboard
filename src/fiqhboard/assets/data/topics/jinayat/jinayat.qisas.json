@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Retaliation for deliberate killing: a dhimmī, a father, a heavy blow, and the expiation",
-  "tr": "Kasten öldürmede kısas: zimmî, baba, ağır darbe ve kefaret",
-  "ar": "القتل العمد: القصاص بالذمي، والوالد، والمثقل، والكفارة"
+  "en": "Retaliation for deliberate killing: a dhimmī, a slave, a father, a heavy blow, and the expiation",
+  "tr": "Kasten öldürmede kısas: zimmî, köle, baba, ağır darbe ve kefaret",
+  "ar": "القصاص في القتل العمد: الذمي، والعبد، والأب، والمثقل، والكفارة"
  },
  "lead": {
-  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over a father who kills his child, over killing with a heavy blunt object, over whether a deliberate killing also brings the expiation, and over equality in religion: the Hanafis require retaliation for a dhimmī; the other three do not, citing \"a believer is not killed for an unbeliever\".",
-  "tr": "Dördü de kanı korunan birini kasten öldürene kısası gerekli görür. Çocuğunu öldüren babada, ağır ve kesici olmayan bir şeyle öldürmede, kasten öldürmenin kefaret de gerektirip gerektirmediğinde ve dinde denklikte ayrılırlar: Hanefîler zimmî için kısas gerektirir; diğer üçü \"mümin kâfir için öldürülmez\" hadisiyle gerektirmez.",
-  "ar": "يوجب الأربعة القصاص في قتل معصوم الدم عمدًا، واختلفوا في الوالد يقتل ولده، وفي القتل بالمثقل، وفي الكفارة في العمد، وفي التكافؤ في الدين."
+  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over equality — a Muslim who kills a dhimmī, a free man who kills a slave — over a father who kills his child, over killing with a heavy blunt object, and over whether a deliberate killing also brings the expiation.",
+  "tr": "Dördü de kanı korunan birini kasten öldürmede kısas öngörür. Denklikte — zimmî öldüren Müslüman, köle öldüren hür — çocuğunu öldüren babada, ağır künt bir cisimle öldürmede ve kasten öldürmenin kefaret de getirip getirmediğinde ayrılırlar.",
+  "ar": "يجب القصاص في قتل المعصوم عمدا، واختلفوا في قتل المسلم بالذمي والحر بالعبد، والأب بولده، والقتل بالمثقل، وكفارة العمد."
  },
  "questions": [
   {
@@ -448,6 +448,110 @@
       "en": "No expiation in a purely deliberate killing — by the sense of \"whoever kills a believer by mistake\" — whether it brings retaliation or not.",
       "tr": "Katıksız kasten öldürmede kefaret yoktur — \"kim bir mümini hataen öldürürse\" ayetinin mefhumuyla — kısas gerektirsin ya da gerektirmesin.",
       "ar": "لا كفارة في قتل عمد محض."
+     }
+    }
+   }
+  },
+  {
+   "id": "free_slave",
+   "text": {
+    "en": "Is a free man put to death for deliberately killing a slave?",
+    "tr": "Hür bir adam, bir köleyi kasten öldürdüğü için kısasen öldürülür mü?",
+    "ar": "هل يقتل الحر بالعبد؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:178"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 184,
+       "quote": "ويقتل الحر بالحر والحر بالعبد والمسلم بالذمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The free man is killed for the free, the free for the slave, and the Muslim for the one under protection.",
+      "tr": "Hür hür için, hür köle için ve Müslüman zimmî için öldürülür.",
+      "ar": "يقتل الحر بالحر والحر بالعبد."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 229,
+       "quote": "إن أتلف مكلف وإن رق غير حربي ولا زائد حرية أو إسلام حين القتل إلا لغيلة معصوما للتلف والإصابة بإيمان أو أمان كالقاتل من غير المستحق وأدب كمرتد وزان أحصن ويد سارق فالقود عينا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a legally responsible person — even a slave — who is not an enemy alien and does not exceed the victim in freedom or Islam at the time of the killing (except in a treacherous killing) destroys one protected by faith or safe-conduct, retaliation is owed.",
+      "tr": "Mükellef biri — köle de olsa — harbî değilse ve öldürme anında hürriyet ya da İslâm bakımından maktulden üstün değilse (gizlice pusu kurarak öldürme hariç), iman ya da emanla korunan birini öldürürse kısas gerekir.",
+      "ar": "إن أتلف مكلف غير زائد حرية أو إسلام حين القتل معصوما فالقود."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 271,
+       "quote": "ولا يقتل حر بمن فيه رق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A free man is not killed for one who is wholly or partly a slave.",
+      "tr": "Hür, tamamen ya da kısmen köle olan biri için öldürülmez.",
+      "ar": "لا يقتل حر بمن فيه رق."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 128,
+       "quote": "فيقتل الحر المسلم بالحر المسلم ذكرا كان أو أنثى ولا يقتل حر بعبد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The free Muslim is killed for the free Muslim, man or woman; a free man is not killed for a slave.",
+      "tr": "Hür Müslüman hür Müslüman için, erkek ya da kadın, öldürülür; hür köle için öldürülmez.",
+      "ar": "ولا يقتل حر بعبد."
      }
     }
    }

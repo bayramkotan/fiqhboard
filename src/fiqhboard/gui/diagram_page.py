@@ -138,13 +138,6 @@ class DiagramPage(QWidget):
         seg = Segments(options, self.school)
         seg.changed.connect(self._school)
         controls.addWidget(seg)
-        controls.addSpacing(14)
-        for kind in core.KINDS:
-            strong, soft = kind_color(kind)
-            chip = label(pick(core.KIND_WORDS[kind], lang))
-            chip.setStyleSheet(f"QLabel {{ background: {soft}; color: {strong}; border-radius: 7px; padding: 2px 8px; "
-                               f"{content_css(lang, 8.5, bold=True)} }}")
-            controls.addWidget(chip)
         controls.addStretch(1)
         for text, tip, slot in (("−", t("Zoom out (Ctrl + wheel)"), lambda: self.view.zoom(1 / 1.2)),
                                 ("+", t("Zoom in (Ctrl + wheel)"), lambda: self.view.zoom(1.2)),
@@ -161,6 +154,18 @@ class DiagramPage(QWidget):
         export.clicked.connect(self._export)
         controls.addWidget(export)
         self.head.addLayout(controls)
+        # The key to the colours has a row of its own: in the row of controls it made the page wider than a
+        # laptop screen, and the window could not be made narrower than that.
+        legend = QHBoxLayout()
+        legend.setSpacing(8)
+        for kind in core.KINDS:
+            strong, soft = kind_color(kind)
+            chip = label(pick(core.KIND_WORDS[kind], lang))
+            chip.setStyleSheet(f"QLabel {{ background: {soft}; color: {strong}; border-radius: 7px; padding: 2px 8px; "
+                               f"{content_css(lang, 8.5, bold=True)} }}")
+            legend.addWidget(chip)
+        legend.addStretch(1)
+        self.head.addLayout(legend)
         self.draw()
 
     # ---------------------------------------------------------------- export

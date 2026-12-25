@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The sacrifice of the Feast: owed or a sunna, until when, and sharing it",
-  "tr": "Bayram kurbanı: vacip mi sünnet mi, ne zamana kadar ve ortaklık",
-  "ar": "أضحية العيد: حكمها، وآخر وقتها، والاشتراك فيها"
+  "en": "The sacrifice of the Feast: owed or a sunna, until when, sharing it, and the sheep's age",
+  "tr": "Kurban: vacip mi sünnet mi, ne zamana kadar, ortaklık ve koyunun yaşı",
+  "ar": "الأضحية: حكمها، وآخر وقتها، والاشتراك، وسن الضأن"
  },
  "lead": {
-  "en": "All four agree that the sacrifice is slaughtered after the Feast prayer on the day of sacrifice. Abū Ḥanīfa alone makes it owed by the resident who can afford it; they also part over its last day, and over whether seven may share a camel or a cow.",
-  "tr": "Dördü de kurbanın bayram günü bayram namazından sonra kesildiğinde birleşir. Gücü yeten mukime vacip sayan yalnız Ebû Hanîfe'dir; son gününde ve yedi kişinin bir deve ya da sığırda ortak olup olamayacağında da ayrılırlar.",
-  "ar": "اتفقوا على أنها تذبح بعد صلاة العيد يوم النحر؛ وانفرد أبو حنيفة بإيجابها على المقيم الموسر، واختلفوا في آخر وقتها، وفي اشتراك سبعة في البدنة والبقرة."
+  "en": "All four agree that the sacrifice is slaughtered after the Feast prayer on the day of sacrifice, and that a young sheep (jadhaʿ) suffices where goats must be older. Abū Ḥanīfa alone makes it owed by the resident who can afford it; they also part over its last day, over whether seven may share a camel or a cow, and over how old that young sheep must be.",
+  "tr": "Dördü de kurbanın kurban günü bayram namazından sonra kesildiğinde ve keçide daha büyüğü gerekirken genç koyunun (cezaʿ) yettiğinde birleşir. Yalnız Ebû Hanîfe onu gücü yeten mukime vacip sayar; son gününde, yedi kişinin bir deve ya da sığırda ortak olup olamayacağında ve o genç koyunun kaç yaşında olacağında da ayrılırlar.",
+  "ar": "تذبح الأضحية بعد صلاة العيد، ويجزئ الجذع من الضأن، واختلفوا في وجوبها، وآخر وقتها، والاشتراك، وسن الجذع."
  },
  "questions": [
   {
@@ -333,6 +333,111 @@
       "en": "A sheep for one; a camel or a cow for seven.",
       "tr": "Koyun bir kişi için; deve ya da sığır yedi kişi için.",
       "ar": "تجزئ الشاة عن واحد والبدنة والبقرة عن سبعة."
+     }
+    }
+   }
+  },
+  {
+   "id": "sheep_age",
+   "text": {
+    "en": "How old must a sheep be to be sacrificed?",
+    "tr": "Kurbanlık koyun kaç yaşında olmalıdır?",
+    "ar": "ما سن الجذع من الضأن المجزئ في الأضحية؟"
+   },
+   "answers": [
+    {
+     "id": "six_months",
+     "label": {
+      "en": "six months",
+      "tr": "altı aylık",
+      "ar": "ستة أشهر"
+     }
+    },
+    {
+     "id": "one_year",
+     "label": {
+      "en": "a full year",
+      "tr": "bir yaşını doldurmuş",
+      "ar": "سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "six_months",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 359,
+       "quote": "قال: ويجزئ من ذلك كله الثني فصاعدا. إلا الضأن فإن الجذع منه يجزئ لقوله عليه الصلاة والسلام: ضحوا بالثنايا إلا أن يعسر على أحدكم فليذبح الجذع من الضأن . وقال عليه الصلاة والسلام: نعمت الأضحية الجذع من الضأن . قالوا: وهذا إذا كانت عظيمة بحيث لو خلطت بالثنيان يشتبه على الناظر من بعيد. والجذع من الضأن ما تمت له ستة أشهر في مذهب الفقهاء، وذكر الزعفراني أنه ابن سبعة أشهر. والثني منها ومن المعز سنة، ومن البقر ابن سنتين، ومن الإبل ابن خمس سنين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Of all of these a thanī or older suffices — except sheep, of which a jadhaʿ suffices, by the Prophet's ﷺ word \"sacrifice the thanīs, unless it is hard for one of you, then let him slaughter a jadhaʿ of sheep\" and \"how fine a sacrifice is the jadhaʿ of sheep\". They said: this is when it is large, so that mixed with the thanīs it would look like one from afar. The jadhaʿ of sheep has completed six months in the school of the jurists — al-Zaʿfarānī said seven; the thanī of sheep and goats is a year, of cattle two years, of camels five.",
+      "tr": "Bunların hepsinde senî ve üstü yeter — koyun hariç, onda cezaʿ yeter; Peygamber'in ﷺ \"senîleri kurban edin, biriniz için zor olursa koyunun cezaʿını kessin\" ve \"koyunun cezaʿı ne güzel kurbandır\" sözleriyle. Dediler ki: bu, senîlerle karıştırılınca uzaktan onlardan biri gibi görünecek kadar iri olduğunda geçerlidir. Koyunun cezaʿı fakihlerin mezhebinde altı ayını doldurmuş olandır — Zaferânî yedi ay dedi; koyun ve keçinin senîsi bir, sığırınki iki, devenin beş yaşındadır.",
+      "ar": "والجذع من الضأن ما تمت له ستة أشهر."
+     }
+    },
+    "maliki": {
+     "answer": "one_year",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 118,
+       "quote": "( بجذع ضأن ) متعلق بضحية إذ معناه التضحية أو خبر لمحذوف أي وهي بجذع ضأن ( وثني معز و ) ثني ( بقر وإبل ذي سنة ) راجع لجذع الضأن وثني المعز فلا بد من أن يوفى كل منهما سنة لكن يشترط في ثني المعز أن يدخل في الثانية دخولا بينا كشهر بخلاف الضأن فيكفي فيه مجرد الدخول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(It is) with a jadhaʿ of sheep and a thanī of goats, cattle and camels: \"of a year\" refers to the jadhaʿ of sheep and the thanī of goats, so each must complete a year — but the thanī of goats must enter its second year clearly, by about a month, whereas for sheep merely entering it suffices.",
+      "tr": "Koyunun cezaʿı ile ve keçi, sığır ve devenin senîsi ile (olur): \"bir yaşında\" sözü koyunun cezaʿına ve keçinin senîsine döner; her biri bir yılı doldurmalıdır — ama keçinin senîsi ikinci yılına bir ay kadar açıkça girmelidir, koyunda ise sadece girmesi yeter.",
+      "ar": "ذي سنة راجع لجذع الضأن وثني المعز فلا بد أن يوفى كل منهما سنة."
+     }
+    },
+    "shafii": {
+     "answer": "one_year",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 320,
+       "quote": "وشرط إبل أن يطعن في السنة السادسة وبقر ومعز في الثالث: ة وضأن في الثانية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition for camels is that they have entered their sixth year, for cattle and goats their third, and for sheep their second.",
+      "tr": "Şart: devenin altıncı, sığır ve keçinin üçüncü, koyunun ikinci yaşına girmiş olmasıdır.",
+      "ar": "وشرط ضأن أن يطعن في الثانية."
+     }
+    },
+    "hanbali": {
+     "answer": "six_months",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 531,
+       "quote": "(ولا يجزئ) في الأضحية وكذا دم تمتع ونحوه (إلا الجذع من الضأن وهو ما له ستة أشهر) ويدل لإجزائه: ما روت أم بلال بنت هلال عن أبيها أن رسول الله - صلى الله عليه وسلم - قال «يجزئ الجذع من الضأن أضحية» رواه ابن ماجه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nothing suffices in a sacrifice — and likewise the blood of tamattuʿ and the like — but a jadhaʿ of sheep, which is six months old (or older animals); its sufficiency is shown by the hadith of Umm Bilāl from her father that the Messenger of Allah ﷺ said \"a jadhaʿ of sheep suffices as a sacrifice\" (Ibn Mājah).",
+      "tr": "Kurbanda — temettu kanı ve benzerinde de — koyunun cezaʿından (ve daha büyüklerinden) başkası yetmez; o altı aylık olandır; yeterliliğine Ümmü Bilâl'in babasından rivayet ettiği, Resûlullah'ın ﷺ \"koyunun cezaʿı kurban olarak yeter\" hadisi delildir (İbn Mâce).",
+      "ar": "ولا يجزئ إلا الجذع من الضأن وهو ما له ستة أشهر."
      }
     }
    }

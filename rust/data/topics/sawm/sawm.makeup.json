@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Making up a fast, redeeming it, the traveller and the insane",
-  "tr": "Orucun kazası, fidyesi, yolcu ve deli",
-  "ar": "قضاء الصوم وفديته، والمسافر، والمجنون"
+  "en": "Making up and redeeming a fast, the traveller, the insane, the elderly, and six days of Shawwāl",
+  "tr": "Orucun kazası ve fidyesi, yolcu, deli, yaşlı ve Şevval'in altı günü",
+  "ar": "قضاء الصوم وفديته، والمسافر، والمجنون، والشيخ الكبير، وست شوال"
  },
  "lead": {
-  "en": "A day of Ramadan missed for a reason is made up. The four part over a broken voluntary fast, over the one who lets the make-up run into the next Ramadan, over the nursing mother, over whether fasting or breaking is better for a traveller, and over one who was insane for the whole month.",
-  "tr": "Özürle tutulamayan Ramazan günü kaza edilir. Dördü bozulan nafile oruçta, kazayı sonraki Ramazana bırakanda, emzikli annede, yolcu için oruç tutmanın mı yemenin mi efdal olduğunda ve bütün ay deli olanda ayrılırlar.",
-  "ar": "ما فات من رمضان بعذر يُقضى؛ واختلف الأربعة في قضاء التطوع، وفيمن أخر القضاء، وفي المرضع، وفي الأفضل للمسافر، وفيمن جن الشهر كله."
+  "en": "A day of Ramadan missed for a reason is made up. The four part over a broken voluntary fast, over the one who lets the make-up run into the next Ramadan, over the nursing mother, over whether fasting or breaking is better for a traveller, over one who was insane for the whole month, over the redemption owed by the very old, and over fasting six days of Shawwāl.",
+  "tr": "Bir özürle kaçırılan Ramazan günü kaza edilir. Dördü bozulan nafile oruçta, kazayı bir sonraki Ramazan'a bırakanda, emzikli kadında, yolcu için orucun mu iftarın mı daha iyi olduğunda, bütün ay deli olanda, çok yaşlının fidyesinde ve Şevval'de altı gün oruçta ayrılır.",
+  "ar": "يقضى ما أفطر لعذر، واختلفوا في قضاء النفل، وتأخير القضاء، والمرضع، والمسافر، والمجنون، وفدية الشيخ، وست شوال."
  },
  "questions": [
   {
@@ -556,6 +556,215 @@
       "en": "The sick man whom fasting harms and the traveller who may shorten: breaking the fast is better for them, they make it up, and if they fast it counts.",
       "tr": "Oruçtan zarar gören hasta ve namazı kısaltabilen yolcu: onlar için yemek efdaldir, kaza ederler; tutarlarsa geçerlidir.",
       "ar": "المسافر الذي له القصر فالفطر له أفضل وإن صام أجزأه."
+     }
+    }
+   }
+  },
+  {
+   "id": "elderly",
+   "text": {
+    "en": "Must the very old person who cannot fast feed a poor person for each day?",
+    "tr": "Oruç tutamayan çok yaşlı kişi her gün için bir fakiri doyurmak zorunda mıdır?",
+    "ar": "هل تجب الفدية على الشيخ العاجز عن الصوم؟"
+   },
+   "answers": [
+    {
+     "id": "required",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "تجب"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "it is only recommended",
+      "tr": "yalnız müstehaptır",
+      "ar": "تندب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:184"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "required",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 64,
+       "quote": "والشيخ الفاني الذي لا يقدر على الصيام يفطر ويطعم لكل يوم مسكينا كما يطعم في الكفارات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The very old man who cannot fast breaks it and feeds a poor person for each day, as he would feed in expiations.",
+      "tr": "Oruca gücü yetmeyen çok yaşlı kişi orucunu açar ve her gün için, kefaretlerde doyurduğu gibi bir fakiri doyurur.",
+      "ar": "والشيخ الفاني يفطر ويطعم لكل يوم مسكينا."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وندب إمساكه ليتحقق … وفدية لهرم أو عطش"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Recommended are: holding back on it until it is certain … and a redemption for the very old or for one with chronic thirst.",
+      "tr": "Müstehap olanlar: kesinleşene kadar o gün yemekten uzak durmak … ve çok yaşlı ya da sürekli susuzluk çeken için fidye.",
+      "ar": "وندب ... وفدية لهرم أو عطش."
+     }
+    },
+    "shafii": {
+     "answer": "required",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 78,
+       "quote": "والأظهر وجوب المد على من أفطر للكبر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The more evident view is that a mudd is owed by one who broke the fast because of old age.",
+      "tr": "En zahir görüş, yaşlılık yüzünden orucunu açanın bir müd vermesinin vacip olmasıdır.",
+      "ar": "والأظهر وجوب المد على من أفطر للكبر."
+     }
+    },
+    "hanbali": {
+     "answer": "required",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 309,
+       "quote": "(ومن عجز عن الصوم لكبر) وهو الهرم والهرمة (أو مرض لا يرجى برؤه أفطر) أي: له ذلك إجماعا (لعدم وجوبه) أي الصوم (عليه) ؛ لأنه عاجز عنه فلا يكلف به؛ لقوله تعالى {لا يكلف الله نفسا إلا وسعها} [البقرة: 286] . (وأطعم عن كل يوم مسكينا ما يجزئ في كفارة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever cannot fast because of old age, or an illness not expected to be cured, breaks the fast, since he does not owe it — \"Allah does not burden a soul beyond its capacity\" — and feeds a poor person for each day what would suffice in an expiation.",
+      "tr": "Yaşlılık ya da iyileşmesi umulmayan bir hastalık yüzünden oruç tutamayan orucunu açar, çünkü oruç ona farz değildir — \"Allah kimseye gücünün üstünde yük yüklemez\" — ve her gün için bir fakire kefarette yetecek kadar yedirir.",
+      "ar": "ومن عجز عن الصوم لكبر أفطر وأطعم عن كل يوم مسكينا."
+     }
+    }
+   }
+  },
+  {
+   "id": "shawwal",
+   "text": {
+    "en": "Is fasting six days of Shawwāl recommended?",
+    "tr": "Şevval'de altı gün oruç tutmak müstehap mıdır?",
+    "ar": "هل يستحب صوم ست من شوال؟"
+   },
+   "answers": [
+    {
+     "id": "recommended",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يستحب"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "no: it is disliked",
+      "tr": "hayır: mekruhtur",
+      "ar": "يكره"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 435,
+       "quote": "(وندب تفريق صوم الست من شوال) ولا يكره التتابع على المختار خلافا للثاني حاوي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Spreading out the fast of the six of Shawwāl is recommended, and fasting them in a row is not disliked, by the chosen view — against Abū Yūsuf.",
+      "tr": "Şevval'in altı gün orucunu ayrı ayrı tutmak müstehaptır; seçilen görüşe göre peş peşe tutmak mekruh değildir — Ebû Yûsuf'a karşı.",
+      "ar": "وندب تفريق صوم الست من شوال ولا يكره التتابع."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 61,
+       "quote": "وكره البيض: كستة من شوال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Disliked is (singling out) the white days, as are six days of Shawwāl.",
+      "tr": "Beyaz günleri (özel olarak) tutmak mekruhtur, Şevval'den altı gün de öyle.",
+      "ar": "وكره البيض كستة من شوال."
+     }
+    },
+    "shafii": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 79,
+       "quote": "يسن صوم الاثنين والخميس وعرفة وعاشوراء وتاسوعاء وأيام البيض وستة من شوال وتتابعها أفضل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fasting is recommended on Monday and Thursday, the day of ʿArafa, ʿĀshūrāʾ and Tāsūʿāʾ, the white days, and six days of Shawwāl — and fasting them in a row is better.",
+      "tr": "Pazartesi ve perşembe, Arafe, Âşûrâ ve Tâsûâ, beyaz günler ve Şevval'den altı gün oruç tutmak sünnettir — peş peşe tutmak daha faziletlidir.",
+      "ar": "يسن صوم ستة من شوال وتتابعها أفضل."
+     }
+    },
+    "hanbali": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 337,
+       "quote": "(و) يسن صوم (ستة أيام من شوال ولو متفرقة فمن صامها بعد أن صام رمضان فكأنما صام الدهر) فرضا كما في اللطائف؛ وذلك لما روى أبو أيوب قال: قال النبي - صلى الله عليه وسلم -: «من صام رمضان وأتبعه ستا من شوال فكأنما صام الدهر» رواه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fasting six days of Shawwāl is recommended, even spread out; whoever fasts them after Ramadan, it is as if he fasted all time — by Abū Ayyūb: the Prophet ﷺ said, \"whoever fasts Ramadan and follows it with six of Shawwāl, it is as if he fasted all time.\"",
+      "tr": "Şevval'den altı gün oruç tutmak, ayrı ayrı bile olsa sünnettir; onları Ramazan'dan sonra tutan bütün zamanı oruçlu geçirmiş gibidir — Ebû Eyyûb'dan: Peygamber ﷺ \"Ramazan'ı tutup ardından Şevval'den altı gün tutan, bütün zamanı oruçlu geçirmiş gibidir\" dedi.",
+      "ar": "ويسن صوم ستة أيام من شوال ولو متفرقة."
      }
     }
    }

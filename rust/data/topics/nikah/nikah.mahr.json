@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The dower (mahr): its least amount, and the parting gift (mutʿa)",
-  "tr": "Mehir: en az miktarı ve müt'a",
-  "ar": "الصداق: أقله، والمتعة"
+  "en": "The dower (mahr): its least amount, seclusion, and the parting gift (mutʿa)",
+  "tr": "Mehir: en azı, baş başa kalma ve müt'a",
+  "ar": "المهر: أقله، والخلوة، والمتعة"
  },
  "lead": {
-  "en": "All four make the dower the wife's right, allow a marriage in which none was named, and owe a parting gift to a woman divorced before consummation with no dower named. They differ on whether the dower has a lower limit, and on whether the gift is owed to a wife whose marriage was consummated.",
-  "tr": "Dördü de mehri kadının hakkı sayar, mehir belirtilmeden kıyılan nikâhı geçerli görür ve mehri belirlenmeden zifaftan önce boşanan kadına müt'a gerektirir. Mehrin alt sınırında ve zifafı olmuş kadına müt'anın vacip olup olmadığında ayrılırlar.",
-  "ar": "الصداق حق للمرأة ويصح النكاح بلا تسميته، وتجب المتعة للمفوضة المطلقة قبل الدخول؛ واختلفوا في حد أقل الصداق، وفي المتعة للمدخول بها."
+  "en": "All four make the dower the wife's right, allow a marriage in which none was named, and owe a parting gift to a woman divorced before consummation with no dower named. They differ on whether the dower has a lower limit, on whether being alone with her settles it in full, and on whether the gift is owed to a wife whose marriage was consummated.",
+  "tr": "Dördü de mehri kadının hakkı sayar, mehir belirlenmeyen nikâha izin verir ve mehir belirlenmeden zifaftan önce boşanan kadına müt'a borçlu görür. Mehrin bir alt sınırı olup olmadığında, baş başa kalmanın onu tamamen kesinleştirip kesinleştirmediğinde ve zifafa girilmiş kadına müt'a gerekip gerekmediğinde ayrılırlar.",
+  "ar": "المهر حق الزوجة، واختلفوا في أقله، وفي تقرره بالخلوة، وفي المتعة للمدخول بها."
  },
  "questions": [
   {
@@ -238,6 +238,116 @@
       "en": "The gift is recommended for every divorced woman other than her — the one whose dower was left unfixed and is still unfixed.",
       "tr": "Müt'a, o kadın — mehri belirlenmemiş ve hâlâ belirlenmemiş olan — dışındaki her boşanmış kadın için müstehaptır.",
       "ar": "وتستحب المتعة لكل مطلقة غير المفوضة التي لم يفرض لها."
+     }
+    }
+   }
+  },
+  {
+   "id": "seclusion",
+   "text": {
+    "en": "Does being alone with his wife, without intercourse, settle the full dower?",
+    "tr": "Kocanın, birleşme olmadan karısıyla baş başa kalması mehrin tamamını kesinleştirir mi?",
+    "ar": "هل تقرر الخلوة المهر كاملا؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: after seclusion a divorce no longer halves it",
+      "tr": "evet: baş başa kalmadan sonra boşama onu yarıya indirmez",
+      "ar": "نعم، تقرره الخلوة"
+     }
+    },
+    {
+     "id": "believed",
+     "label": {
+      "en": "no: intercourse settles it, but after their first seclusion her claim of it is believed",
+      "tr": "hayır: onu birleşme kesinleştirir, ama ilk baş başa kalmadan sonra kadının bunu iddiası kabul edilir",
+      "ar": "لا يتقرر إلا بالوطء، وتصدق في خلوة الاهتداء"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا تقرره الخلوة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 147,
+       "quote": "ومن سمى مهرا عشرة فما زاد فعليه المسمى إن دخل بها أو مات عنها وإن طلقها قبل الدخول والخلوة فلها نصف المسمى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever names a dower of ten or more owes what he named if he consummates the marriage or dies; if he divorces her before consummation and before seclusion, she has half of what was named.",
+      "tr": "On ya da daha fazla mehir belirleyen, zifafa girer ya da ölürse belirlediğini borçlanır; zifaftan ve baş başa kalmadan önce boşarsa kadına belirlenenin yarısı düşer.",
+      "ar": "وإن طلقها قبل الدخول والخلوة فلها نصف المسمى."
+     }
+    },
+    "maliki": {
+     "answer": "believed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 105,
+       "quote": "وتقرر بوطء وإن حرم وموت واحد وإقامة سنة وصدقت في خلوة الاهتداء وإن بمانع شرعي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is settled by intercourse, even if forbidden, by the death of either, and by staying a year; and she is believed (in claiming intercourse) in the seclusion of the wedding night, even with a legal impediment.",
+      "tr": "Haram olsa bile birleşmeyle, birinin ölümüyle ve bir yıl birlikte kalmakla kesinleşir; gerdek gecesi baş başa kalmada, şer'î bir engel olsa bile (birleşme iddiasında) kadın tasdik edilir.",
+      "ar": "وتقرر بوطء وموت وإقامة سنة، وصدقت في خلوة الاهتداء."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 219,
+       "quote": "ويستقر المهر بوطء وإن حرم كحائض وبموت أحدهما لا بخلوة في الجديد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The dower is settled by intercourse, even if forbidden, as with a menstruating wife, and by the death of either — not by seclusion, in the new school.",
+      "tr": "Mehir, hayızlı kadınla olduğu gibi haram olsa bile birleşmeyle ve birinin ölümüyle kesinleşir — yeni mezhebe göre baş başa kalmakla değil.",
+      "ar": "ويستقر المهر بوطء وبموت أحدهما لا بخلوة في الجديد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 98,
+       "quote": "ومتى دخل بها استقر المهر ولم يسقط بشيء وإن خلا بها بعد العقد وقال لم أطأها وصدقته استقر المهر ووجبت العدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Once he has consummated the marriage the dower is settled and nothing drops it. If he was alone with her after the contract and says he did not have intercourse, and she agrees, the dower is settled and the waiting period is owed.",
+      "tr": "Zifafa girince mehir kesinleşir ve hiçbir şeyle düşmez. Akitten sonra onunla baş başa kalır ve birleşmediğini söyler, kadın da onu doğrularsa, mehir kesinleşir ve iddet gerekir.",
+      "ar": "وإن خلا بها بعد العقد ... استقر المهر ووجبت العدة."
      }
     }
    }

@@ -1678,5 +1678,75 @@
    "en": "Those who accuse chaste women and then do not bring four witnesses — flog them eighty lashes.",
    "tr": "Namuslu kadınlara zina isnat edip sonra dört şahit getiremeyenlere seksen değnek vurun."
   }
+ },
+ {
+  "id": "quran:5:33",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Māʾida 5:33",
+   "tr": "Kur'ân, Mâide 5:33",
+   "ar": "المائدة ٥: ٣٣"
+  },
+  "ar": "إِنَّمَا جَزَاءُ الَّذِينَ يُحَارِبُونَ اللَّهَ وَرَسُولَهُ وَيَسْعَوْنَ فِي الْأَرْضِ فَسَادًا أَنْ يُقَتَّلُوا أَوْ يُصَلَّبُوا أَوْ تُقَطَّعَ أَيْدِيهِمْ وَأَرْجُلُهُمْ مِنْ خِلَافٍ أَوْ يُنْفَوْا مِنَ الْأَرْضِ",
+  "text": {
+   "en": "The recompense of those who wage war against Allah and His Messenger and strive to spread corruption in the land is only that they be killed, or crucified, or have their hands and feet cut off on opposite sides, or be banished from the land.",
+   "tr": "Allah ve Resulü ile savaşan ve yeryüzünde bozgunculuk için koşanların cezası ancak öldürülmeleri, ya da asılmaları, ya da ellerinin ve ayaklarının çaprazlama kesilmesi, ya da bulundukları yerden sürülmeleridir."
+  }
+ },
+ {
+  "id": "quran:65:1",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Ṭalāq 65:1",
+   "tr": "Kur'ân, Talâk 65:1",
+   "ar": "الطلاق ٦٥: ١"
+  },
+  "ar": "يَا أَيُّهَا النَّبِيُّ إِذَا طَلَّقْتُمُ النِّسَاءَ فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ وَأَحْصُوا الْعِدَّةَ",
+  "text": {
+   "en": "O Prophet, when you divorce women, divorce them at the start of their waiting period, and keep count of the waiting period.",
+   "tr": "Ey Peygamber, kadınları boşadığınızda iddetlerini gözeterek boşayın ve iddeti sayın."
+  }
+ },
+ {
+  "id": "quran:4:25",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Nisāʾ 4:25",
+   "tr": "Kur'ân, Nisâ 4:25",
+   "ar": "النساء ٤: ٢٥"
+  },
+  "ar": "وَمَنْ لَمْ يَسْتَطِعْ مِنْكُمْ طَوْلًا أَنْ يَنْكِحَ الْمُحْصَنَاتِ الْمُؤْمِنَاتِ فَمِنْ مَا مَلَكَتْ أَيْمَانُكُمْ مِنْ فَتَيَاتِكُمُ الْمُؤْمِنَاتِ",
+  "text": {
+   "en": "And whoever among you cannot afford to marry free believing women, then from the believing maids your right hands possess.",
+   "tr": "Sizden hür mümin kadınlarla evlenmeye gücü yetmeyen, elinizin altındaki mümin genç câriyelerden (alsın)."
+  }
+ },
+ {
+  "id": "quran:2:180",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:180",
+   "tr": "Kur'ân, Bakara 2:180",
+   "ar": "البقرة ٢: ١٨٠"
+  },
+  "ar": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ الْمَوْتُ إِنْ تَرَكَ خَيْرًا الْوَصِيَّةُ لِلْوَالِدَيْنِ وَالْأَقْرَبِينَ بِالْمَعْرُوفِ",
+  "text": {
+   "en": "Prescribed for you, when death approaches one of you and he leaves wealth, is a bequest to parents and near relatives, in fairness.",
+   "tr": "Birinize ölüm gelip çattığında, eğer bir mal bırakacaksa, anne babaya ve yakınlara uygun şekilde vasiyet etmesi size farz kılındı."
+  }
+ },
+ {
+  "id": "quran:2:144",
+  "kind": "quran",
+  "ref": {
+   "en": "Qur'an, al-Baqara 2:144",
+   "tr": "Kur'ân, Bakara 2:144",
+   "ar": "البقرة ٢: ١٤٤"
+  },
+  "ar": "وَحَيْثُ مَا كُنْتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ",
+  "text": {
+   "en": "And wherever you are, turn your faces toward it.",
+   "tr": "Nerede olursanız yüzlerinizi onun tarafına çevirin."
+  }
  }
 ]

@@ -287,7 +287,7 @@ class ScholarsPage(QWidget):
         views.changed.connect(self._mode)
         self.views = views
         controls.addWidget(views)
-        controls.addSpacing(12)
+        controls.addStretch(1)
         school = QComboBox()
         school.addItem(t("All schools"), "all")
         for sc in self.data.schools:
@@ -303,9 +303,14 @@ class ScholarsPage(QWidget):
         self.find.setMaximumWidth(240)
         self.find.setMinimumWidth(150)
         controls.addWidget(self.find)
+        self.head.addLayout(controls)
+        # A second row for the years and the zoom: all in one row, the page was wider than a laptop screen and
+        # the window could not be made narrower than that.
+        controls = QHBoxLayout()
+        controls.setSpacing(10)
         self.years = QWidget()
         yl = QHBoxLayout(self.years)
-        yl.setContentsMargins(8, 0, 0, 0)
+        yl.setContentsMargins(0, 0, 0, 0)
         yl.setSpacing(6)
         self.year_slider = QSlider(Qt.Orientation.Horizontal)
         self.year_slider.setRange(0, YEAR_TO + 5)           # the last step means every year

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "What may be eaten: sea creatures, horses, beasts of prey, the hyena, and the name of Allah at slaughter",
-  "tr": "Ne yenir: deniz hayvanları, at, yırtıcılar, sırtlan ve kesimde Allah'ın adı",
-  "ar": "ما يحل أكله: حيوان البحر، والخيل، والسباع، والضبع، والتسمية عند الذبح"
+  "en": "What may be eaten: sea creatures, horses, beasts of prey, the hyena, the fetus, animals fed on filth, and the name of Allah at slaughter",
+  "tr": "Ne yenir: deniz hayvanları, at, yırtıcılar, sırtlan, cenin, pislikle beslenen hayvan ve kesimde besmele",
+  "ar": "الأطعمة: حيوان البحر، والخيل، والسباع، والضبع، والجنين، والجلالة، والتسمية"
  },
  "lead": {
-  "en": "All four allow fish and forbid the domestic donkey. They differ over sea creatures other than fish, over horse meat, over fanged beasts of prey and the hyena, and over leaving out Allah's name at slaughter.",
-  "tr": "Dördü de balığı helâl, ehli eşeği haram sayar. Balık dışındaki deniz hayvanlarında, at etinde, azı dişli yırtıcılarda ve sırtlanda, kesimde besmeleyi terk etmede ayrılırlar.",
-  "ar": "يحل الأربعة السمك ويحرمون الحمار الأهلي، ويختلفون في حيوان البحر غير السمك، وفي الخيل، وفي ذوات الناب من السباع والضبع، وفي ترك التسمية."
+  "en": "All four allow fish and forbid the domestic donkey. They differ over sea creatures other than fish, over horse meat, over fanged beasts of prey and the hyena, over the fetus found dead in a slaughtered animal, over an animal that feeds on filth, and over leaving out Allah's name at slaughter.",
+  "tr": "Dördü de balığı helal, ehlî eşeği haram sayar. Balık dışındaki deniz hayvanlarında, at etinde, azı dişli yırtıcılarda ve sırtlanda, kesilen hayvanda ölü bulunan ceninde, pislikle beslenen hayvanda ve kesimde Allah'ın adını terk etmekte ayrılırlar.",
+  "ar": "اتفقوا على حل السمك وتحريم الحمار الأهلي، واختلفوا في حيوان البحر، والخيل، والسباع، والضبع، والجنين، والجلالة، والتسمية."
  },
  "questions": [
   {
@@ -558,6 +558,231 @@
       "en": "Horses and the hyena may be eaten: the Prophet ﷺ allowed horse meat and called the hyena game.",
       "tr": "At ve sırtlan yenebilir: Peygamber ﷺ at etine izin verdi ve sırtlanı av saydı.",
       "ar": "يباح أكل الخيل والضبع لأن النبي ﷺ سمى الضبع صيدًا."
+     }
+    }
+   }
+  },
+  {
+   "id": "fetus",
+   "text": {
+    "en": "If a slaughtered animal is found carrying a dead fetus, may the fetus be eaten?",
+    "tr": "Kesilen hayvanın karnında ölü bir yavru bulunursa yavru yenir mi?",
+    "ar": "هل يحل الجنين يوجد ميتا في بطن المذكاة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "haired",
+     "label": {
+      "en": "yes, if it is fully formed with hair",
+      "tr": "evet, tam oluşmuş ve tüylenmişse",
+      "ar": "نعم إن تم بشعر"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:6:121"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 206,
+       "quote": "ومن نحر ناقة أو ذبح بقرة أو شاة فوجد في بطنها جنينا ميتا لم يؤكل أشعر أو لم يشعر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever slaughters a camel, a cow or a sheep and finds a dead fetus in its belly does not eat it, whether it has grown hair or not.",
+      "tr": "Bir deveyi, sığırı ya da koyunu kesip karnında ölü yavru bulan, tüylenmiş olsun olmasın onu yemez.",
+      "ar": "فوجد في بطنها جنينا ميتا لم يؤكل أشعر أو لم يشعر."
+     }
+    },
+    "maliki": {
+     "answer": "haired",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 79,
+       "quote": "وذكاة الجنين بذكاة أمه إن تم بشعر وإن خرج حيا ذكي إلا أن يبادر فيفوت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fetus is slaughtered by its mother's slaughter if it is complete with hair; if it comes out alive it is slaughtered, unless it dies before he can.",
+      "tr": "Yavru tam oluşmuş ve tüylenmişse annesinin kesilmesiyle kesilmiş sayılır; diri çıkarsa kesilir, yetişemeden ölmedikçe.",
+      "ar": "ذكاة الجنين بذكاة أمه إن تم بشعر."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 323,
+       "quote": "ويحل جنين وجد ميتا في بطن مذكاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A fetus found dead in the belly of a properly slaughtered animal is lawful.",
+      "tr": "Usulüne göre kesilmiş hayvanın karnında ölü bulunan yavru helâldir.",
+      "ar": "يحل جنين وجد ميتا في بطن مذكاة."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 209,
+       "quote": "(وتحصل ذكاة جنين مأكول خرج من بطن أمه بعد ذبحها بذكاة أمه إذا خرج ميتا أو متحركا كحركة المذبوح) سواء (أشعر) أي نبت شعره (أو لم يشعر) روي عن علي وابن عمر لحديث جابر مرفوعا قال «ذكاة الجنين ذكاة أمه»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fetus of an animal that may be eaten, coming out after its mother is slaughtered, dead or moving like a slaughtered animal, is slaughtered by its mother's slaughter, haired or not — by the hadith: the slaughter of the fetus is the slaughter of its mother.",
+      "tr": "Yenen bir hayvanın yavrusu, annesi kesildikten sonra ölü ya da kesilmiş gibi kıpırdayarak çıkarsa, tüylü olsun olmasın, annesinin kesilmesiyle kesilmiş olur — hadis: Yavrunun kesimi annesinin kesimidir.",
+      "ar": "تحصل ذكاة جنين مأكول بذكاة أمه أشعر أو لم يشعر."
+     }
+    }
+   }
+  },
+  {
+   "id": "jallala",
+   "text": {
+    "en": "Is the meat of an animal that feeds on filth (jallāla) lawful?",
+    "tr": "Pislik yiyerek beslenen hayvanın (cellâle) eti helal midir?",
+    "ar": "ما حكم لحم الجلالة؟"
+   },
+   "answers": [
+    {
+     "id": "disliked",
+     "label": {
+      "en": "disliked until it is kept on clean feed",
+      "tr": "temiz yemle tutulana kadar mekruhtur",
+      "ar": "مكروه حتى تحبس"
+     }
+    },
+    {
+     "id": "lawful",
+     "label": {
+      "en": "lawful",
+      "tr": "helaldir",
+      "ar": "مباح"
+     }
+    },
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "forbidden until it is kept on clean feed",
+      "tr": "temiz yemle tutulana kadar haramdır",
+      "ar": "حرام حتى تحبس"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 340,
+       "quote": "(وكره لحم الأتان) أي الحمارة الأهلية خلافا لمالك (ولبنها و) لبن (الجلالة) التي تأكل العذرة (و) لبن (الرمكة) أي الفرس وبول الإبل، وأجازه أبو يوسف للتداوي (و) كره (لحمهما) أي لحم الجلالة والرمكة، وتحبس الجلالة حتى يذهب نتن لحمها. وقدر بثلاثة أيام لدجاجة وأربعة لشاة، وعشرة لإبل وبقر على الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Disliked are the meat of the domestic she-ass and its milk, the milk of the jallāla, which eats excrement, … and its meat; the jallāla is kept back until the stench leaves its meat — three days for a hen, four for a sheep, and ten for camels and cattle, by the more evident view.",
+      "tr": "Ehlî dişi eşeğin eti ve sütü, pislik yiyen cellâlenin sütü … ve eti mekruhtur; cellâle, etinin kokusu gidene kadar tutulur — tavuk için üç, koyun için dört, deve ve sığır için en zahir görüşe göre on gün.",
+      "ar": "وكره لبن الجلالة ولحمها، وتحبس حتى يذهب نتن لحمها."
+     }
+    },
+    "maliki": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "المباح طعام طاهر والبحري وإن ميتا وطير ولو جلالة وذا مخلب ونعم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Lawful is clean food, sea creatures even if dead, and birds — even one that feeds on filth, and one with talons — and livestock.",
+      "tr": "Helal olan: temiz yiyecek, ölü bile olsa deniz hayvanları, kuşlar — pislik yiyen ve pençeli olan bile — ve davarlar.",
+      "ar": "المباح طعام طاهر وطير ولو جلالة."
+     }
+    },
+    "shafii": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 323,
+       "quote": "وإذا ظهر تغير لحم جلالة حرم وقيل: يكره. قلت: الأصح يكره والله أعلم فإن علفت طاهر فطاب حل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When a change in the meat of a jallāla shows, it is forbidden; another view: disliked. (Al-Nawawī:) the more correct is that it is disliked. If it is fed clean fodder and its meat becomes good, it is lawful.",
+      "tr": "Cellâlenin etinde değişiklik belirince haram olur; bir görüşe göre mekruhtur. (Nevevî:) en doğrusu mekruh olmasıdır. Temiz yemle beslenip eti düzelirse helal olur.",
+      "ar": "وإذا ظهر تغير لحم جلالة حرم، قلت: الأصح يكره."
+     }
+    },
+    "hanbali": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 193,
+       "quote": "(فصل وتحرم الجلالة وهي التي أكثر علفها النجاسة ولبنها) لما روى ابن عمر قال: «نهى النبي - صلى الله عليه وسلم - عن أكل الجلالة وألبانها» رواه أحمد وأبو داود والترمذي قال حسن غريب. وفي رواية لأبي داود «نهى عن ركوب الجلالة» . وفي أخرى له «نهى عن ركوب جلالة الإبل» . وعن عمرو بن شعيب عن أبيه عن جده «أن النبي - صلى الله عليه وسلم - نهى عن لحوم الحمر الأهلية وعن ركوب الجلالة وأكل لحمها» رواه أحمد وأبو داود والنسائي (وبيضها) لأنه متولد من النجاسة. (ويكره ركوبها لأجل عرقها) لما سبق من الأخبار (حتى تحبس) الجلالة (ثلاثا) أي ثلاث ليال بأيامهن لأن ابن عمر كان إذا أراد أكلها يحبسها ثلاثا (وتطعم الطاهر وتمنع من النجاسة طائرا كانت أو بهيمة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The jallāla — an animal most of whose feed is filth — and its milk are forbidden: Ibn ʿUmar said the Prophet ﷺ forbade eating the jallāla and its milk … and its eggs, since they come from filth. Riding it is disliked because of its sweat, until it is kept three days and nights, fed clean food and kept from filth, bird or beast.",
+      "tr": "Cellâle — yemi çoğunlukla pislik olan hayvan — ve sütü haramdır: İbn Ömer, Peygamber'in ﷺ cellâleyi ve sütünü yemeyi yasakladığını söyledi … yumurtası da, çünkü pislikten oluşur. Teri yüzünden ona binmek mekruhtur; kuş da olsa hayvan da olsa üç gün üç gece tutulup temiz yemle beslenene ve pislikten uzak tutulana kadar.",
+      "ar": "وتحرم الجلالة وهي التي أكثر علفها النجاسة ولبنها."
      }
     }
    }

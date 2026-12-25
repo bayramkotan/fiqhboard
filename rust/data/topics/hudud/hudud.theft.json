@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Theft: the least amount, and paying for what was stolen",
-  "tr": "Hırsızlık: en az miktar ve çalınanın tazmini",
-  "ar": "السرقة: النصاب، وضمان المسروق"
+  "en": "Theft: the least amount, paying for what was stolen, the treasury, and spouses",
+  "tr": "Hırsızlık: en az miktar, çalınanın tazmini, hazine ve eşler",
+  "ar": "السرقة: النصاب، والضمان، وبيت المال، والزوجان"
  },
  "lead": {
-  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, and have him return the goods if they are still there. They differ on that minimum, and on whether he must also pay for goods that are gone.",
-  "tr": "Dördü de hırsızın elini ancak korunan yerden alınan ve belli bir alt sınıra ulaşan mal için keser ve mal duruyorsa geri verdirir. Bu alt sınırda ve telef olan malı ayrıca tazmin edip etmeyeceğinde ayrılırlar.",
-  "ar": "لا تقطع اليد إلا في نصاب من حرز، ويرد السارق العين إن كانت قائمة؛ واختلفوا في قدر النصاب، وفي ضمان التالف مع القطع."
+  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, and have him return the goods if they are still there. They differ on that minimum, on whether he must also pay for goods that are gone, and on theft from the public treasury and between husband and wife.",
+  "tr": "Dördü de hırsızın elini ancak korunan bir yerden alınan ve asgari miktara ulaşan bir şey için keser ve mal duruyorsa iade ettirir. O asgari miktarda, yok olan malı da tazmin edip etmeyeceğinde ve hazineden ve karı koca arasında hırsızlıkta ayrılırlar.",
+  "ar": "لا يقطع إلا في نصاب من حرز، واختلفوا في قدره، وفي ضمان التالف، والسرقة من بيت المال، وبين الزوجين."
  },
  "questions": [
   {
@@ -246,6 +246,232 @@
       "en": "The cutting and the liability come together on the thief, for they are two rights owed to two different claimants.",
       "tr": "Kesme ve tazmin hırsızda birleşir; çünkü ikisi iki ayrı hak sahibine vacip olan iki haktır.",
       "ar": "يجتمع القطع والضمان لأنهما حقان يجبان لمستحقين."
+     }
+    }
+   }
+  },
+  {
+   "id": "treasury",
+   "text": {
+    "en": "Is a Muslim's hand cut for stealing from the public treasury?",
+    "tr": "Bir Müslümanın eli devlet hazinesinden çaldığı için kesilir mi?",
+    "ar": "هل يقطع المسلم بالسرقة من بيت المال؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "beyond_share",
+     "label": {
+      "en": "yes, if he takes a minimum beyond his own right in it",
+      "tr": "evet, oradaki hakkının üstünde nisap miktarı alırsa",
+      "ar": "نعم إن سرق فوق حقه نصابا"
+     }
+    },
+    {
+     "id": "depends",
+     "label": {
+      "en": "not from a fund he has a right in; otherwise yes",
+      "tr": "hakkı bulunan bir fondan değil; değilse evet",
+      "ar": "لا إن كان له فيه حق وإلا قطع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:38"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 201,
+       "quote": "ولا يقطع السارق من بيت المال ولا من مال للسارق فيه شركة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The thief is not cut for stealing from the public treasury, nor from property he shares in.",
+      "tr": "Hırsız devlet hazinesinden ve ortak olduğu maldan çaldığı için kesilmez.",
+      "ar": "لا يقطع السارق من بيت المال."
+     }
+    },
+    "maliki": {
+     "answer": "beyond_share",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 243,
+       "quote": "تام الملك لا شبهة له فيه وإن من بيت المال أو الغنيمة أو مال شركة إن حجب عنه وسرق فوق حقه نصابا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Taken from someone with full ownership, in which the thief has no doubtful claim — even from the public treasury, the spoils or a partnership, if it was kept from him and he stole a minimum beyond his right.",
+      "tr": "Tam mülk sahibinden, hırsızın şüpheli hakkı bulunmayan bir maldan alınmışsa — devlet hazinesinden, ganimetten ya da ortaklık malından da olsa, kendisinden saklanmış ve hakkının üstünde nisap miktarı çalmışsa.",
+      "ar": "وإن من بيت المال إن حجب عنه وسرق فوق حقه نصابا."
+     }
+    },
+    "shafii": {
+     "answer": "depends",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 299,
+       "quote": "ومن سرق مال بيت مال إن فرز لطائفة ليس هو منهم قطع وإلا فالأصح أنه إن كان له حق في المسروق كمال مصالح وكصدقة وهو فقير فلا وإلا قطع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever steals from the public treasury: if it was set apart for a group he is not of, he is cut; otherwise, in the soundest view, if he has a right in what he took — like public-interest funds, or alms when he is poor — no; otherwise he is cut.",
+      "tr": "Devlet hazinesinden çalan: mal, mensubu olmadığı bir grup için ayrılmışsa kesilir; değilse, en sahih görüşe göre aldığında hakkı varsa — kamu yararı malı ya da fakirken sadaka gibi — kesilmez; yoksa kesilir.",
+      "ar": "من سرق مال بيت مال إن كان له حق في المسروق فلا وإلا قطع."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 141,
+       "quote": "(ولا) يقطع (مسلم بسرقته من بيت المال) لقول عمر وابن مسعود: من سرق من بيت المال فلا ما من أحد إلا وله في هذا المال حق وروى سعيد عن علي ليس على من سرق من بيت المال قطع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A Muslim is not cut for stealing from the public treasury — by the words of ʿUmar and Ibn Masʿūd: there is no one who has not a right in this wealth; and ʿAlī: there is no cutting for one who steals from the treasury.",
+      "tr": "Müslüman devlet hazinesinden çaldığı için kesilmez — Ömer ve İbn Mes'ûd'un sözüyle: Bu malda hakkı olmayan kimse yoktur; ve Ali: Hazineden çalana kesme yoktur.",
+      "ar": "لا يقطع مسلم بسرقته من بيت المال."
+     }
+    }
+   }
+  },
+  {
+   "id": "spouses",
+   "text": {
+    "en": "Is a husband or wife cut for stealing from the other?",
+    "tr": "Karı ya da koca diğerinden çaldığı için kesilir mi?",
+    "ar": "هل يقطع أحد الزوجين بالسرقة من الآخر؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, even from what was locked away",
+      "tr": "hayır, kilitli tutulandan bile",
+      "ar": "لا ولو من محرز عنه"
+     }
+    },
+    {
+     "id": "locked",
+     "label": {
+      "en": "yes, from what was kept locked from him",
+      "tr": "evet, kendisinden kilitli tutulandan",
+      "ar": "نعم فيما حجر عنه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:38"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 201,
+       "quote": "ومن سرق من أبويه أو ولده أو ذي رحم محرم منه لم يقطع وكذلك إذا سرق أحد الزوجين من الآخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever steals from his parents, his child or a close relative he may not marry is not cut; and so when one spouse steals from the other.",
+      "tr": "Anne babasından, çocuğundan ya da evlenmesi haram olan bir yakınından çalan kesilmez; eşlerden biri diğerinden çaldığında da böyledir.",
+      "ar": "إذا سرق أحد الزوجين من الآخر لم يقطع."
+     }
+    },
+    "maliki": {
+     "answer": "locked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 243,
+       "quote": "أو ساحة دار لأجنبي إن حجر عليه كالسفينة أو خان للأثقال أو زوج فيما حجر عنه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among places of safekeeping: the courtyard of a house, for a stranger, if it is closed to him … or a spouse, in what was kept locked from him.",
+      "tr": "Koruma yerlerinden: bir evin avlusu, yabancı için, ona kapalıysa … ya da eş için, ondan kilitli tutulan şeyde.",
+      "ar": "أو زوج فيما حجر عنه."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 299,
+       "quote": "فلا قطع بسرقة مال أصل وفرع وسيد والأظهر قطع أحد زوجين بالآخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No cutting for stealing from a parent, a child or one's master; the more evident view is that one spouse is cut for stealing from the other.",
+      "tr": "Usulden, fürudan ya da efendiden çalmaya kesme yoktur; daha açık görüşe göre eşlerden biri diğerinden çaldığı için kesilir.",
+      "ar": "الأظهر قطع أحد زوجين بالآخر."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 142,
+       "quote": "(ولا يقطع أحد الزوجين بسرقته من مال الآخر ولو من محرز عنه) رواه سعيد عن عمر بإسناد جيد ولأن كلا منهما يرث صاحبه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Neither spouse is cut for stealing from the other, even from what was locked away from him — reported from ʿUmar — and because each inherits from the other.",
+      "tr": "Eşlerden hiçbiri diğerinin malından, kendisinden kilitli tutulandan bile, çaldığı için kesilmez — Ömer'den rivayet edildi — ve her biri diğerine vâris olduğu için.",
+      "ar": "لا يقطع أحد الزوجين بسرقته من مال الآخر ولو من محرز عنه."
      }
     }
    }

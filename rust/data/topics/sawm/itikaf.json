@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Staying in the mosque for worship: whether a fast is needed, and where a woman stays",
-  "tr": "İbadet için mescidde kalmak: oruç gerekir mi, kadın nerede itikâfa girer",
-  "ar": "لزوم المسجد للعبادة: هل يشترط الصوم، وأين تعتكف المرأة"
+  "en": "Staying in the mosque for worship: the fast, which mosque, and where a woman stays",
+  "tr": "İtikâf: oruç, hangi mescit ve kadının yeri",
+  "ar": "الاعتكاف: الصوم، والمسجد، واعتكاف المرأة"
  },
  "lead": {
-  "en": "All four count iʿtikāf a sunna, owed only by a vow, and agree that intimacy breaks it. They part over whether it needs a fast and whether a woman may keep it in the prayer corner of her house.",
-  "tr": "Dördü itikâfı sünnet sayar, yalnız adakla borç olur; cinsel temasın onu bozduğunda birleşirler. Oruç gerektirip gerektirmediğinde ve kadının evindeki namaz köşesinde itikâfa girip giremeyeceğinde ayrılırlar.",
-  "ar": "يعدّ الأربعة الاعتكاف سنة لا يجب إلا بالنذر، ويتفقون على أن الجماع يفسده، ويختلفون في اشتراط الصوم له وفي اعتكاف المرأة في مسجد بيتها."
+  "en": "All four count iʿtikāf a sunna, owed only by a vow, and agree that intimacy breaks it. They part over whether it needs a fast, over which mosque a man may keep it in, and over whether a woman may keep it in the prayer corner of her house.",
+  "tr": "Dördü de itikâfı sünnet sayar, yalnız adakla vacip olur ve cinsel ilişkinin onu bozduğunda birleşir. Oruç gerekip gerekmediğinde, erkeğin hangi mescitte itikâfa girebileceğinde ve kadının evinin namazgâhında itikâfa girip giremeyeceğinde ayrılırlar.",
+  "ar": "الاعتكاف سنة لا يجب إلا بالنذر ويبطله الوطء، واختلفوا في اشتراط الصوم، وفي المسجد، واعتكاف المرأة في بيتها."
  },
  "questions": [
   {
@@ -245,6 +245,111 @@
       "en": "In any mosque but the one of her house.",
       "tr": "Evinin mescidi dışında her mescidde.",
       "ar": "في كل مسجد غير مسجد بيتها."
+     }
+    }
+   }
+  },
+  {
+   "id": "mosque",
+   "text": {
+    "en": "In which mosque may a man make iʿtikāf?",
+    "tr": "Erkek hangi mescitte itikâfa girebilir?",
+    "ar": "في أي مسجد يصح اعتكاف الرجل؟"
+   },
+   "answers": [
+    {
+     "id": "jamaa",
+     "label": {
+      "en": "only a mosque where the congregation is held",
+      "tr": "yalnız cemaatle namaz kılınan mescitte",
+      "ar": "في مسجد جماعة"
+     }
+    },
+    {
+     "id": "any",
+     "label": {
+      "en": "any mosque",
+      "tr": "her mescitte",
+      "ar": "في كل مسجد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:2:187"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "jamaa",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 129,
+       "quote": "ثم الاعتكاف لا يصح إلا في مسجد الجماعة لقول حذيفة رضي الله عنه لا اعتكاف الا في مسجد جماعة وعن أبي حنيفة رحمه الله أنه لا يصح إلا في مسجد يصلى فيه الصلوات الخمس لأنه عبادة إنتظار الصلاة فيختص بمكان تؤدى فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Iʿtikāf is valid only in a mosque of congregation, by the word of Ḥudhayfa: \"no iʿtikāf except in a mosque of congregation\". From Abū Ḥanīfa: only in a mosque where the five prayers are prayed, since it is a worship of waiting for the prayer, so it belongs to the place where the prayer is performed.",
+      "tr": "İtikâf yalnız cemaat mescidinde sahihtir, Huzeyfe'nin \"cemaat mescidi dışında itikâf yoktur\" sözüyle. Ebû Hanîfe'den: yalnız beş vakit namazın kılındığı mescitte, çünkü o namazı bekleme ibadetidir, bu yüzden namazın kılındığı yere özgüdür.",
+      "ar": "الاعتكاف لا يصح إلا في مسجد الجماعة."
+     }
+    },
+    "maliki": {
+     "answer": "any",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 64,
+       "quote": "وصحته لمسلم مميز بمطلق صوم ولو نذرا ومسجد إلا لمن فرضه الجمعة وتجب به فالجامع مما تصح فيه الجمعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid for a discerning Muslim, with any fast, even a vowed one, and in a mosque — except for one on whom the Friday prayer is due and falls within it: then the congregational mosque where Friday is valid.",
+      "tr": "Temyiz gücü olan Müslüman için, adak orucu bile olsa herhangi bir oruçla ve bir mescitte sahihtir — Cuma kendisine farz olup itikâf süresine denk gelen hariç: o zaman Cumanın kılındığı câmi.",
+      "ar": "وصحته بمطلق صوم ومسجد، إلا لمن فرضه الجمعة وتجب به فالجامع."
+     }
+    },
+    "shafii": {
+     "answer": "any",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 80,
+       "quote": "وإنما يصح الاعتكاف في المسجد والجامع أولى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Iʿtikāf is valid only in a mosque, and the Friday mosque is better.",
+      "tr": "İtikâf yalnız mescitte sahihtir, câmi daha evlâdır.",
+      "ar": "إنما يصح الاعتكاف في المسجد والجامع أولى."
+     }
+    },
+    "hanbali": {
+     "answer": "jamaa",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 43,
+       "quote": "ويصح من المرأة في كل مسجد غير مسجد بيتها ولا يصح من الرجل إلا في مسجد تقام فيه الجماعة واعتكافه في مسجد تقام فيه الجمعة أفضل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a woman it is valid in every mosque other than the prayer place of her house; for a man it is valid only in a mosque where the congregation is held, and his iʿtikāf in a mosque where Friday is held is better.",
+      "tr": "Kadın için evinin namazgâhı dışında her mescitte sahihtir; erkek için yalnız cemaatle namaz kılınan mescitte sahihtir, Cuma kılınan mescitte itikâfı daha faziletlidir.",
+      "ar": "لا يصح من الرجل إلا في مسجد تقام فيه الجماعة."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Paying zakat, and the alms of breaking the fast",
-  "tr": "Zekâtın ödenmesi ve fıtır sadakası",
-  "ar": "إخراج الزكاة وزكاة الفطر"
+  "en": "Paying zakat: its value, its recipients, paying early, and the alms of breaking the fast",
+  "tr": "Zekâtın ödenmesi: değeri, alanları, erken ödeme ve fıtır sadakası",
+  "ar": "إخراج الزكاة: القيمة، والأصناف، والتعجيل، وزكاة الفطر"
  },
  "lead": {
-  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over how much wheat makes the alms of the Fiṭr, who pays it for a wife, and the moment it falls due.",
-  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa verildiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın yerine değerinin verilmesinde, her sınıfa pay düşmesinin gerekip gerekmediğinde, fıtır sadakasında buğdayın miktarında, zevcenin sadakasını kimin vereceğinde ve ne zaman vacip olduğunda ayrılırlar.",
-  "ar": "اتفق الأربعة على أن الزكاة للأصناف الثمانية، وأن زكاة الفطر تجب عن النفس ومن يمونه آخر رمضان؛ واختلفوا في إخراج القيمة، وفي استيعاب الأصناف، وفي قدر البر في الفطرة، وفي فطرة الزوجة، وفي وقت وجوبها."
+  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over paying before the year is out, over how much wheat makes the alms of the Fiṭr, who pays it for a wife or a non-Muslim slave, and the moment it falls due.",
+  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa gittiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın kendisi yerine değerini ödemekte, her sınıfa pay verilip verilmeyeceğinde, yıl dolmadan ödemekte, fıtır sadakasının ne kadar buğday olduğunda, eş ve gayrimüslim köle için onu kimin ödeyeceğinde ve vaktinin ne zaman girdiğinde ayrılırlar.",
+  "ar": "اتفقوا على مصارف الزكاة الثمانية وعلى وجوب الفطرة عن النفس ومن يمونه، واختلفوا في القيمة، وتعميم الأصناف، والتعجيل، وقدر البر، وفطرة الزوجة والعبد الكافر، ووقت الوجوب."
  },
  "questions": [
   {
@@ -550,6 +550,215 @@
       "en": "Its obligation comes at sunset on the night of the Feast.",
       "tr": "Vücubu bayram gecesi güneş batınca gelir.",
       "ar": "تجب عند غروب الشمس من ليلة الفطر."
+     }
+    }
+   }
+  },
+  {
+   "id": "advance",
+   "text": {
+    "en": "May zakat be paid before the year is complete?",
+    "tr": "Zekât yıl dolmadan önce verilebilir mi?",
+    "ar": "هل يجوز تعجيل الزكاة قبل الحول؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, once the nisab is owned",
+      "tr": "evet, nisaba sahip olunduktan sonra",
+      "ar": "نعم إذا ملك النصاب"
+     }
+    },
+    {
+     "id": "month",
+     "label": {
+      "en": "only by about a month",
+      "tr": "yalnız bir ay kadar önce",
+      "ar": "بنحو شهر فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:9:60"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 55,
+       "quote": "فإن قدم الزكاة على الحول وهو مالك للنصاب جاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he pays zakat before the year while owning the nisab, it is allowed.",
+      "tr": "Nisaba sahipken zekâtı yıldan önce verirse caizdir.",
+      "ar": "إن قدم الزكاة على الحول وهو مالك للنصاب جاز."
+     }
+    },
+    "maliki": {
+     "answer": "month",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "لا إن أكره أو نقلت لمثلهم أو قدمت بكشهر في عين وماشية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It does not fail to count if he was compelled, or it was carried to others like them, or it was paid about a month early, on coin and livestock.",
+      "tr": "Zorlanmışsa, benzerlerine nakledilmişse ya da para ve hayvanda bir ay kadar önce verilmişse geçersiz olmaz.",
+      "ar": "لا إن قدمت بكشهر في عين وماشية."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 73,
+       "quote": "فصل لا يصح تعجيل الزكاة على مالك النصاب ويجوز قبل الحول ولا تعجيل لعامين في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Zakat cannot be paid early before the nisab is owned, but may be paid before the year; not for two years, in the soundest view.",
+      "tr": "Zekât nisaba sahip olmadan önce erken verilemez, ama yıldan önce verilebilir; en sahih görüşe göre iki yıllık verilemez.",
+      "ar": "لا يصح تعجيل الزكاة على ملك النصاب ويجوز قبل الحول."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 265,
+       "quote": "(فصل ويجوز تعجيل الزكاة) لحديث علي «أن العباس سأل النبي - صلى الله عليه وسلم - في تعجيل صدقته قبل أن تحل، فرخص له في ذلك»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Paying zakat early is allowed — by the hadith of ʿAlī that al-ʿAbbās asked the Prophet ﷺ about paying his alms before they fell due, and he allowed it.",
+      "tr": "Zekâtı erken vermek caizdir — Hz. Ali'nin, Abbas'ın sadakasını vakti gelmeden vermeyi Peygamber'e ﷺ sorduğu ve onun izin verdiği hadisiyle.",
+      "ar": "يجوز تعجيل الزكاة لحديث العباس."
+     }
+    }
+   }
+  },
+  {
+   "id": "fitr_nonmuslim",
+   "text": {
+    "en": "Does a Muslim pay the fiṭr alms for his non-Muslim slave?",
+    "tr": "Müslüman, gayrimüslim kölesi için fıtır sadakası verir mi?",
+    "ar": "هل يؤدي المسلم الفطرة عن عبده الكافر؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: only for Muslims he supports",
+      "tr": "hayır: yalnız geçindirdiği Müslümanlar için",
+      "ar": "لا، إنما عمن يمونه من المسلمين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 114,
+       "quote": "ويؤدي المسلم الفطر عبده الكافر لإطلاق ما روينا ولقوله عليه الصلاة والسلام في حديث ابن عباس رضي الله عنهما أدوا عن كل حر وعبد يهودي أو نصراني أو مجوسي الحديث ولأن السبب قد تحقق والمولى من أهله وفيه خلاف الشافعي رحمه الله لأن الوجوب عنده على العبد وهو ليس من أهله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim pays the fiṭr for his non-Muslim slave, by the unrestricted wording already quoted and the Prophet's ﷺ word in the hadith of Ibn ʿAbbās, \"pay for every free man and slave, Jew, Christian or Magian\"; the cause is present and the master is fit for it. Al-Shāfiʿī differs, since for him the duty falls on the slave, who is not fit for it.",
+      "tr": "Müslüman gayrimüslim kölesinin fıtrını verir; daha önce rivayet edilen mutlak ifade ve İbn Abbâs hadisindeki Peygamber'in ﷺ \"her hür ve köle için verin, Yahudi, Hristiyan ya da Mecûsî\" sözüyle; sebep gerçekleşmiştir ve efendi ehildir. Şâfiî buna muhaliftir, çünkü ona göre vücûb kölenin üzerinedir ve köle ehil değildir.",
+      "ar": "ويؤدي المسلم الفطرة عن عبده الكافر."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 60,
+       "quote": "وعن كل مسلم يمونه بقرابة أو زوجية وإن لأب وخادمها أو رق لو مكاتبا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(He pays it) for every Muslim he supports through kinship or marriage — even for a father, and her servant — or through slavery, even a slave contracted for freedom.",
+      "tr": "Akrabalık ya da evlilikle geçindirdiği her Müslüman için — baba için bile, kadının hizmetçisi için de — ya da kölelikle, mükâteb olsa bile, (verir).",
+      "ar": "وعن كل مسلم يمونه بقرابة أو زوجية أو رق."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 70,
+       "quote": "ومن لزمه فطرته لزمه فطرة من تلزمه نفقته لكن لا يلزم المسلم فطرة العبد والقريب والزوجة الكفار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever owes his own fiṭr owes the fiṭr of those whose maintenance he owes — but a Muslim does not owe the fiṭr of a non-Muslim slave, relative or wife.",
+      "tr": "Kendi fıtrı kendisine düşen, nafakası kendisine düşenlerin fıtrını da verir — ama Müslüman, gayrimüslim kölenin, akrabanın ve eşin fıtrını vermez.",
+      "ar": "لا يلزم المسلم فطرة العبد والقريب والزوجة الكفار."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 248,
+       "quote": "(ويلزم المسلم فطرة من يمونه من المسلمين من الزوجات والإماء والأقارب والموالي) ، فلا تلزمه فطرة من يمونه من الكفار، لأنها طهرة للمخرج عنه ولا يطهره إلا الإسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim owes the fiṭr of the Muslims he supports — wives, slave women, relatives and freed slaves; he does not owe it for non-Muslims he supports, because it purifies the one paid for, and only Islam purifies him.",
+      "tr": "Müslüman, geçindirdiği Müslümanların — eşler, câriyeler, akrabalar ve azatlılar — fıtrını verir; geçindirdiği gayrimüslimler için vermez, çünkü fıtır kendisi için verileni temizler ve onu ancak İslâm temizler.",
+      "ar": "ويلزم المسلم فطرة من يمونه من المسلمين، فلا تلزمه فطرة من يمونه من الكفار."
      }
     }
    }

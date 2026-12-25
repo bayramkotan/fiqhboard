@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Ẓihār: intimacy during the two months' fast",
-  "tr": "Zıhâr: iki aylık oruç sırasında yakınlık",
-  "ar": "الظهار: الوطء في أثناء صوم الشهرين"
+  "en": "Ẓihār: intimacy during the two months' fast, and the slave freed",
+  "tr": "Zıhâr: iki aylık oruç sırasında birliktelik ve azat edilen köle",
+  "ar": "الظهار: الوطء في أثناء الصيام، ورقبة الكفارة"
  },
  "lead": {
-  "en": "A husband who likens his wife to his mother must expiate before touching her: freeing a slave, or failing that two consecutive months of fasting. The schools differ when he is intimate with her during those months — at night, when the fast itself is not broken.",
-  "tr": "Karısını annesine benzeten koca, ona dokunmadan önce kefaret öder: köle azat etmek, bulamazsa iki ay art arda oruç. Bu aylarda, orucun bozulmadığı gece vakti onunla yakınlık kurarsa mezhepler ayrılır.",
-  "ar": "على المظاهر الكفارة قبل المسيس: عتق رقبة، فإن لم يجد فصيام شهرين متتابعين. واختلفوا إن وطئها ليلًا في أثناء الشهرين."
+  "en": "A husband who likens his wife to his mother must expiate before touching her: freeing a slave, or failing that two consecutive months of fasting. The schools differ on whether the slave must be a believer, and on intimacy during those months — at night, when the fast itself is not broken.",
+  "tr": "Karısını annesine benzeten koca, ona dokunmadan önce kefaret ödemelidir: köle azat etmek, bulamazsa iki ay peş peşe oruç. Mezhepler kölenin mümin olması gerekip gerekmediğinde ve o aylarda — orucun bozulmadığı gece — birliktelikte ayrılır.",
+  "ar": "يكفر المظاهر قبل المسيس، واختلفوا في اشتراط إيمان الرقبة، وفي الوطء ليلا في أثناء الصيام."
  },
  "questions": [
   {
@@ -126,6 +126,111 @@
       "en": "Intimacy with her by night or day, even forgetting or with an excuse that allows breaking the fast, cuts the run.",
       "tr": "Onunla gece ya da gündüz, unutarak ya da orucu bozmayı mubah kılan bir özürle bile birlikte olmak diziyi keser.",
       "ar": "إن أصاب المظاهر منها ليلًا أو نهارًا ولو ناسيًا انقطع."
+     }
+    }
+   }
+  },
+  {
+   "id": "believing_slave",
+   "text": {
+    "en": "Must the slave freed in expiation be a believer?",
+    "tr": "Kefarette azat edilen kölenin mümin olması gerekir mi?",
+    "ar": "هل يشترط الإيمان في رقبة الكفارة؟"
+   },
+   "answers": [
+    {
+     "id": "any",
+     "label": {
+      "en": "no: a non-Muslim slave also suffices",
+      "tr": "hayır: gayrimüslim köle de yeter",
+      "ar": "لا، تجزئ الكافرة"
+     }
+    },
+    {
+     "id": "believer",
+     "label": {
+      "en": "yes: only a believing slave",
+      "tr": "evet: yalnız mümin köle",
+      "ar": "نعم، لا تجزئ إلا مؤمنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:92"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "any",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 165,
+       "quote": "وكفارة الظهار: عتق رقبة فإن لم يجد فصيام شهرين متتابعين فإن لم يستطع فإطعام مسكينا كل ذلك قبل المسيس ويجزئ في ذلك عتق الرقبة الكافرة والمسلمة والذكر والأنثى والصغير والكبير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The expiation of ẓihār is freeing a slave; if he cannot find one, fasting two consecutive months; if he cannot, feeding sixty poor — all before touching her. Freeing a non-Muslim or a Muslim slave suffices, male or female, young or old.",
+      "tr": "Zıhâr kefareti köle azat etmektir; bulamazsa iki ay peş peşe oruç; gücü yetmezse altmış fakiri doyurmak — hepsi temastan önce. Gayrimüslim ya da Müslüman köle azat etmek yeter, erkek ya da kadın, küçük ya da büyük.",
+      "ar": "ويجزئ في ذلك عتق الرقبة الكافرة والمسلمة."
+     }
+    },
+    "maliki": {
+     "answer": "believer",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 126,
+       "quote": "وهي إعتاق رقبة لا جنين وعتق بعد وضعه ومنقطع خبره مؤمنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is freeing a slave — not a fetus, nor one freed after birth, nor one whose news has been cut off — a believing one.",
+      "tr": "Bir köle azat etmektir — cenin değil, doğumdan sonra azat edilen değil, haberi kesilen değil — mümin bir köle.",
+      "ar": "وهي إعتاق رقبة مؤمنة."
+     }
+    },
+    "shafii": {
+     "answer": "believer",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 247,
+       "quote": "وخصال كفارة الظهار عتق رقبة مؤمنة بلا عيب يخل بالعمل والكسب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The options of the ẓihār expiation: freeing a believing slave, free of any defect that impairs work and earning.",
+      "tr": "Zıhâr kefaretinin seçenekleri: çalışmaya ve kazanca engel bir kusuru olmayan mümin bir köle azat etmek.",
+      "ar": "خصال كفارة الظهار عتق رقبة مؤمنة."
+     }
+    },
+    "hanbali": {
+     "answer": "believer",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 379,
+       "quote": "(فصل ولا يجزي في جميع الكفارات وفي نذر العتق المطلق إلا عتق رقبة مؤمنة) حكاه ابن المنذر إجماعا في كفارة القتل لقوله تعالى {ومن قتل مؤمنا خطأ فتحرير رقبة مؤمنة} [النساء: 92] وما عدا كفارة القتل، فبالقياس عليها لقوله - صلى الله عليه وسلم - «أعتقها فإنها مؤمنة» رواه مسلم من حديث معاوية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In none of the expiations, nor in an unrestricted vow to free a slave, does anything suffice but freeing a believing slave — for the expiation of killing by the verse \"whoever kills a believer by mistake, then freeing a believing slave\", and the others by analogy with it, and by the Prophet's ﷺ word \"free her, for she is a believer\" (Muslim, from Muʿāwiya).",
+      "tr": "Hiçbir kefarette ve mutlak köle azat etme adağında mümin bir köle azat etmekten başkası yetmez — öldürme kefaretinde \"kim bir mümini yanlışlıkla öldürürse mümin bir köle azat etmesi gerekir\" âyetiyle, diğerlerinde ona kıyasla ve Peygamber'in ﷺ \"onu azat et, o mümindir\" sözüyle (Müslim, Muâviye'den).",
+      "ar": "لا يجزي في جميع الكفارات إلا عتق رقبة مؤمنة."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who may lead: a boy, a woman leading women, and an imam praying a voluntary prayer",
-  "tr": "Kim imam olabilir: çocuk, kadınlara imamlık eden kadın ve nafile kılan imam",
-  "ar": "الإمامة: الصبي، وإمامة المرأة للنساء، واقتداء المفترض بالمتنفل"
+  "en": "Who may lead: a boy, a woman leading women, an imam praying a voluntary prayer, and a seated imam",
+  "tr": "Kim imam olabilir: çocuk, kadınlara imamlık eden kadın, nafile kılan imam ve oturarak kıldıran imam",
+  "ar": "الإمامة: الصبي، وإمامة المرأة للنساء، واقتداء المفترض بالمتنفل، والإمام القاعد"
  },
  "lead": {
-  "en": "All four let the one who knows most of the Qurʾān and the Sunna lead, and none lets a woman lead men. They differ on a discerning boy leading adult men in an obligatory prayer, on a woman leading other women, and on following an imam whose prayer is voluntary.",
-  "tr": "Dördü de Kur'an'ı ve Sünnet'i en iyi bileni imam yapar ve hiçbiri kadının erkeklere imamlığını kabul etmez. Mümeyyiz çocuğun farzda yetişkin erkeklere imamlığında, kadının kadınlara imamlığında ve nafile kılan imama uymakta ayrılırlar.",
-  "ar": "يقدم الأربعة الأقرأ والأعلم بالسنة، ولا يجيزون إمامة المرأة للرجال، واختلفوا في إمامة الصبي المميز في الفرض، وإمامة المرأة للنساء، واقتداء المفترض بالمتنفل."
+  "en": "All four let the one who knows most of the Qurʾān and the Sunna lead, and none lets a woman lead men. They differ on a discerning boy leading adult men in an obligatory prayer, on a woman leading other women, on following an imam whose prayer is voluntary, and on following an imam who prays seated from illness.",
+  "tr": "Dördü de Kur'an'ı ve Sünnet'i en iyi bileni imam yapar, hiçbiri kadının erkeklere imamlığına izin vermez. Temyiz çağındaki çocuğun farzda yetişkinlere imamlığında, kadının kadınlara imamlığında, namazı nafile olan imama uymakta ve hastalıktan oturarak kıldıran imama uymakta ayrılırlar.",
+  "ar": "يقدم الأقرأ والأعلم بالسنة، ولا تؤم المرأة الرجال، واختلفوا في إمامة الصبي، والمرأة للنساء، والمفترض خلف المتنفل، والقائم خلف القاعد."
  },
  "questions": [
   {
@@ -337,6 +337,117 @@
       "en": "A woman does not validly lead men — nor one with incontinence, nor one who cannot recite the Fātiḥa — except their like.",
       "tr": "Kadının erkeklere imamlığı geçerli değildir — idrar kaçıranın ve Fâtiha'yı düzgün okuyamayanın da — ancak kendileri gibilere geçerlidir.",
       "ar": "لا تصح إمامة المرأة بالرجال إلا بمثلهم."
+     }
+    }
+   }
+  },
+  {
+   "id": "seated_imam",
+   "text": {
+    "en": "May a worshipper who can stand follow an imam praying seated from illness?",
+    "tr": "Ayakta durabilen kişi hastalıktan oturarak kıldıran imama uyabilir mi?",
+    "ar": "هل يصح اقتداء القائم بالإمام القاعد؟"
+   },
+   "answers": [
+    {
+     "id": "stand",
+     "label": {
+      "en": "yes: the follower prays standing",
+      "tr": "evet: uyan ayakta kılar",
+      "ar": "يصح ويصلي قائما"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no: only one seated may follow him",
+      "tr": "hayır: ona yalnız oturan uyabilir",
+      "ar": "لا يصح إلا لمثله"
+     }
+    },
+    {
+     "id": "sit",
+     "label": {
+      "en": "behind the regular imam whose illness is expected to pass, the followers sit",
+      "tr": "iyileşmesi umulan mahalle imamının arkasında cemaat oturur",
+      "ar": "يصلون وراء إمام الحي جلوسا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "stand",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 30,
+       "quote": "ويصلي القائم خلف القاعد ولا يصلي الذي يركع ويسجد خلف الموميء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One standing may pray behind one sitting; one who bows and prostrates does not pray behind one who only gestures.",
+      "tr": "Ayakta olan oturanın arkasında kılabilir; rükû ve secde eden, sadece işaretle kılanın arkasında kılmaz.",
+      "ar": "ويصلي القائم خلف القاعد."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 40,
+       "quote": "وبطلت باقتداء بمن بان كافرا أو امرأة أو خنثى مشكلا أو مجنونا أو فاسقا بجارحة أو مأموما أو محدثا إن تعمد أو علم مؤتمه وبعاجز عن ركن أو علم إلا كالقاعد بمثله فجائز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prayer is void by following one who turns out to be a non-Muslim, a woman … or by following one unable to perform a pillar — except, for example, a seated man with one like him: that is allowed.",
+      "tr": "Gayrimüslim, kadın … olduğu anlaşılana uymakla ya da bir rüknü yapamayana uymakla namaz bâtıl olur — örneğin oturanın kendisi gibisine uyması hariç: o caizdir.",
+      "ar": "وبطلت باقتداء بعاجز عن ركن إلا كالقاعد بمثله."
+     }
+    },
+    "shafii": {
+     "answer": "stand",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 288,
+       "quote": "(وتصح) القدوة (للمتوضئ بالمتيمم) الذي لا يلزمه قضاء لكمال صلاته (و) للمتوضئ (بماسح الخف وللقائم بالقاعد، والمضطجع) ، والمستلقي ولو موميا ولأحدهم بالآخر لذلك وللاتباع في الثاني قبل موته - صلى الله عليه وسلم - بيوم أو يومين وهو ناسخ لخبر «وإذا صلى جالسا فصلوا جلوسا أجمعون» وزعم أنه لا يلزم من نسخ وجوب القعود وجوب القيام يرد بأن القيام هو الأصل، وإنما وجب القعود لمتابعة الإمام فحين إذ نسخ ذلك زال اعتبار المتابعة فلزم وجوب القيام؛ لأنه الأصل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Following is valid for one with ablution behind one with tayammum, behind one who wipes his khuffs, and for one standing behind one sitting or lying — by the Prophet's ﷺ practice a day or two before his death, which abrogates the report \"if he prays sitting, pray sitting all of you\"; standing is the base, and sitting was required only to follow the imam, so when that was abrogated, standing became required.",
+      "tr": "Abdestlinin teyemmümlüye, mest üzerine meshedene, ayaktakinin oturana ve yatana uyması sahihtir — Peygamber'in ﷺ vefatından bir iki gün önceki uygulamasıyla; bu, \"oturarak kılarsa hep birlikte oturarak kılın\" haberini nesheder; asıl olan ayakta durmaktır, oturmak yalnız imama uymak için gerekmişti, o neshedilince ayakta durmak gerekli oldu.",
+      "ar": "وتصح القدوة للقائم بالقاعد، وهو ناسخ لخبر إذا صلى جالسا فصلوا جلوسا."
+     }
+    },
+    "hanbali": {
+     "answer": "sit",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 29,
+       "quote": "ولا تصح خلف تارك ركن إلا إمام الحي إذا صلى جالسا لمرض يرجى برؤه فإنهم يصلون وراءه جلوسا إلا أن يبتدئها قائما ثم يعتل فيجلس فإنهم يأتمون وراءه قياما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Prayer behind one who omits a pillar is not valid, except the regular imam of the quarter when he prays seated from an illness expected to pass: they pray behind him seated — unless he began standing and then fell ill and sat, in which case they follow him standing.",
+      "tr": "Bir rüknü terk edenin arkasında namaz sahih değildir; iyileşmesi umulan bir hastalıktan oturarak kıldıran mahalle imamı hariç: onun arkasında oturarak kılarlar — ayakta başlayıp sonra hastalanarak oturmuşsa ona ayakta uyarlar.",
+      "ar": "إلا إمام الحي إذا صلى جالسا لمرض يرجى برؤه فإنهم يصلون وراءه جلوسا."
      }
     }
    }

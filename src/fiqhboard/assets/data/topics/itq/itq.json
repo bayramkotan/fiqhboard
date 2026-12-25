@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Freeing slaves: a relative freed by ownership",
-  "tr": "Köle azadı: mülk ile azat olan akraba",
-  "ar": "العتق: من يعتق بالملك من الأقارب"
+  "en": "Freeing slaves: a relative freed by ownership, and selling the mudabbar",
+  "tr": "Köle azadı: mülkiyetle azat olan akraba ve müdebberin satışı",
+  "ar": "العتق: عتق القريب بالملك وبيع المدبر"
  },
  "lead": {
-  "en": "The books count freeing a slave among the best of deeds, and all four make some relatives free the moment a person comes to own them. They differ on which relatives.",
-  "tr": "Kitaplar köle azadını en faziletli işlerden sayar; dördü de bazı akrabaları, kişi onlara sahip olduğu anda hür kabul eder. Hangi akrabalar olduğunda ayrılırlar.",
-  "ar": "يعدّ الأربعة العتق من أفضل القربات، ويعتق بعض الأقارب بمجرد الملك عندهم جميعًا، واختلفوا في من هم."
+  "en": "The books count freeing a slave among the best of deeds, and all four make some relatives free the moment a person comes to own them. They differ on which relatives, and on whether a slave promised freedom at his master's death may still be sold.",
+  "tr": "Kitaplar köle azat etmeyi en faziletli amellerden sayar; dördü de bazı akrabaların, kişi onlara mâlik olduğu anda hür olduğunu kabul eder. Hangi akrabalar olduğunda ve efendisinin ölümüyle hür olacağı söylenen kölenin hâlâ satılıp satılamayacağında ayrılırlar.",
+  "ar": "يعد العتق من أفضل القرب، ويعتق بعض الأقارب بالملك عند الأربعة، واختلفوا في أيهم، وفي جواز بيع المدبر."
  },
  "questions": [
   {
@@ -133,6 +133,108 @@
       "en": "Whoever comes to own a relative he may never marry, that relative is freed upon him.",
       "tr": "Ebediyen evlenemeyeceği bir akrabaya sahip olan kimse için o akraba azat olur.",
       "ar": "من ملك ذا رحم محرم عتق عليه."
+     }
+    }
+   }
+  },
+  {
+   "id": "mudabbar_sale",
+   "text": {
+    "en": "May a master sell a slave he has promised freedom at his death (mudabbar)?",
+    "tr": "Efendi, ölümünden sonra hür olacağını söylediği köleyi (müdebber) satabilir mi?",
+    "ar": "هل يجوز بيع المدبر؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: he may not sell or give him away",
+      "tr": "hayır: onu satamaz ve hibe edemez",
+      "ar": "لا يجوز بيعه ولا هبته"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يجوز بيعه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 177,
+       "quote": "إذا قال المولى لمملوكه: إذا مت فأنت حر أو أنت حر عن دبر مني أو أمن مدبر أو قد دبرتك فقد صار مدبرا لا يجوز بيعه ولا هبته وللمولى أن يستخدمه ويؤاجره وإن كانت أمة وطئها وله أن يزوجه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the master says to his slave \"when I die you are free\", \"you are free after me\", \"you are mudabbar\" or \"I have made you mudabbar\", he becomes mudabbar: he may not be sold or given away; the master may use his service and hire him out, have relations with her if she is a slave woman, and marry him off.",
+      "tr": "Efendi kölesine \"ölünce hürsün\", \"benden sonra hürsün\", \"müdebbersin\" ya da \"seni müdebber yaptım\" derse köle müdebber olur: satılamaz ve hibe edilemez; efendi onu hizmetinde kullanabilir ve kiraya verebilir, câriye ise onunla birlikte olabilir ve onu evlendirebilir.",
+      "ar": "فقد صار مدبرا لا يجوز بيعه ولا هبته."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 250,
+       "quote": "وللسيد نزع ماله إن لم يمرض ورهنه وكتابته لا إخراجه بغير حرية وفسخ بيعه إن لم يعتق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The master may take his property while not ill, pledge him and contract his freedom by instalments, but not remove him from his ownership other than by freeing him; his sale is annulled unless he has been freed.",
+      "tr": "Efendi, hasta değilken onun malını alabilir, onu rehin verebilir ve mükâtebe yapabilir, ama hürriyet dışında mülkünden çıkaramaz; azat edilmediyse satışı feshedilir.",
+      "ar": "لا إخراجه بغير حرية، وفسخ بيعه إن لم يعتق."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 363,
+       "quote": "وله بيع المدبر والتدبير تعليق عتق بصفة وفي قول وصية فلو باعه ثم ملكه لم يعد التدبير على المذهب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He may sell the mudabbar. Tadbīr is freedom tied to a condition; one opinion: it is a bequest. If he sells him and later owns him again, the tadbīr does not return, by the school's view.",
+      "tr": "Müdebberi satabilir. Tedbîr, azadı bir şarta bağlamaktır; bir kavle göre vasiyettir. Onu satıp sonra yeniden mâlik olursa, mezhebe göre tedbîr geri dönmez.",
+      "ar": "وله بيع المدبر."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 85,
+       "quote": "وإذا قال لعبده أنت حر بعد موتي أو قد دبرتك أو أنت مدبرا صار مدبرا يعتق بموت سيده إن حمله الثلث ولا يعتق ما زاد إلا بإجازة الورثة ولسيده بيعه وهبته ووطء الجارية ومتى ملكه بعد عاد تدبيره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he says to his slave \"you are free after my death\" or \"I have made you mudabbar\", he becomes mudabbar, freed at his master's death if the third covers him — beyond that only with the heirs' consent. His master may sell him, give him away, and have relations with her if a slave woman; and if he owns him again later, the tadbīr returns.",
+      "tr": "Kölesine \"ölümümden sonra hürsün\" ya da \"seni müdebber yaptım\" derse müdebber olur; üçte bir onu karşılarsa efendisinin ölümüyle azat olur — fazlası ancak mirasçıların izniyle. Efendisi onu satabilir, hibe edebilir, câriye ise onunla birlikte olabilir; sonra yeniden mâlik olursa tedbîr geri döner.",
+      "ar": "ولسيده بيعه وهبته."
      }
     }
    }

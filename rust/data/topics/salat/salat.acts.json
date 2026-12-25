@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "What the prayer stands on: the two tashahhuds, blessing the Prophet ﷺ, the salām, stillness, and the qunūt at dawn",
-  "tr": "Namazın dayandığı şeyler: iki teşehhüd, Peygamber'e ﷺ salavat, selâm, tumaʾnîne ve sabah kunutu",
-  "ar": "أركان الصلاة وواجباتها: التشهدان، والصلاة على النبي ﷺ، والسلام، والطمأنينة، والقنوت في الصبح"
+  "en": "What the prayer stands on: the opening supplication, the two tashahhuds and how one sits, blessing the Prophet ﷺ, the salām, stillness, and the qunūt at dawn",
+  "tr": "Namazın dayandığı şeyler: açılış duası, iki teşehhüd ve oturuş, Peygamber'e ﷺ salavat, selâm, tumaʾnîne ve sabah kunutu",
+  "ar": "أفعال الصلاة: الاستفتاح، والتشهدان وهيئة الجلوس، والصلاة على النبي ﷺ، والسلام، والطمأنينة، والقنوت"
  },
  "lead": {
-  "en": "A pillar left out undoes the prayer; a sunna does not; and for the Hanafis and Hanbalis an owed act (wājib) left out by forgetting is made good by prostration. The schools draw these lines differently for the first and last tashahhud, the end of the prayer and stillness, and differ on the qunūt in the dawn prayer.",
-  "tr": "Terk edilen rükün namazı bozar, sünnet bozmaz; Hanefî ve Hanbelîlere göre unutularak terk edilen vacip secdeyle telafi edilir. Mezhepler bu sınırları ilk ve son teşehhüdde, namazın sonunda ve tumaʾnînede farklı çizer; sabah namazındaki kunutta da ayrılırlar.",
-  "ar": "ترك الركن يبطل الصلاة دون السنة، والواجب عند الحنفية والحنابلة يجبر بالسجود إن ترك سهوا، وتختلف المذاهب في التشهد الأول والأخير وآخر الصلاة والطمأنينة، وفي القنوت في الصبح."
+  "en": "A pillar left out undoes the prayer; a sunna does not; and for the Hanafis and Hanbalis an owed act (wājib) left out by forgetting is made good by prostration. The schools draw these lines differently for the first and last tashahhud, the end of the prayer and stillness, and differ on the opening supplication, on how one sits for the final tashahhud, and on the qunūt in the dawn prayer.",
+  "tr": "Terk edilen rükün namazı bozar; sünnet bozmaz; Hanefî ve Hanbelîlere göre unutularak terk edilen vacip secdeyle telafi edilir. Mezhepler bu çizgileri ilk ve son teşehhüd, namazın bitişi ve tumaʾnîne için farklı çizer; açılış duasında, son teşehhüdde nasıl oturulacağında ve sabah namazındaki kunutta da ayrılırlar.",
+  "ar": "اختلفوا في التشهدين، والسلام، والطمأنينة، والاستفتاح، وهيئة الجلوس الأخير، والقنوت في الصبح."
  },
  "questions": [
   {
@@ -650,6 +650,226 @@
       "en": "Its owed acts are seven — among them the first tashahhud and its sitting: left out deliberately the prayer is void, left out by forgetting he prostrates for them.",
       "tr": "Vacipleri yedidir — aralarında ilk teşehhüd ve oturuşu: kasten terk edilirse namaz bâtıl olur, unutularak terk edilirse onlar için secde eder.",
       "ar": "وواجباتها سبعة منها التشهد الأول والجلوس له، فإن تركها عمدا بطلت وسهوا سجد لها."
+     }
+    }
+   }
+  },
+  {
+   "id": "opening_dua",
+   "text": {
+    "en": "Is an opening supplication said before the Fātiḥa in an obligatory prayer?",
+    "tr": "Farz namazda Fâtiha'dan önce açılış duası okunur mu?",
+    "ar": "هل يستفتح المصلي بدعاء قبل الفاتحة في الفرض؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: it is part of the sunna of prayer",
+      "tr": "evet: namazın sünnetlerindendir",
+      "ar": "نعم، يسن الاستفتاح"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "no: supplicating before the recitation is disliked in an obligatory prayer",
+      "tr": "hayır: farzda kıraatten önce dua mekruhtur",
+      "ar": "يكره الدعاء قبل القراءة في الفرض"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 27,
+       "quote": "ثم يقول: سبحانك اللهم وبحمدك وتبارك اسمك وتعلى جدك ولا إله غيرك ويستعيذ بالله من الشيطان الرجيم ويقرأ بسم الله الرحمن الرحيم ويسر بهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he says: \"Glory be to You, O Allah, and with Your praise; blessed is Your name, exalted Your majesty, and there is no god but You\"; he seeks refuge with Allah from the accursed Satan, recites bismillāh, and says both quietly.",
+      "tr": "Sonra der ki: \"Allah'ım, Seni hamdinle tesbih ederim; adın mübarek, şanın yücedir, Senden başka ilah yoktur\"; kovulmuş şeytandan Allah'a sığınır, besmele çeker ve ikisini gizli söyler.",
+      "ar": "ثم يقول سبحانك اللهم وبحمدك ... ويستعيذ."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "ولا بسملة فيه وجازت كتعوذ بنفل. مكروهات الصلاة وكرها بفرض: كدعاء قبل قراءة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no basmala in it, and it — like seeking refuge — is allowed in a voluntary prayer. Among the disliked things of prayer, the two are disliked in an obligatory prayer, as is supplicating before the recitation.",
+      "tr": "Onda besmele yoktur; o da istiâze gibi nafilede caizdir. Namazın mekruhlarından: ikisi farzda mekruhtur, kıraatten önce dua etmek gibi.",
+      "ar": "وكرها بفرض كدعاء قبل قراءة."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 26,
+       "quote": "ويسن بعد التحرم دعاء الافتتاح ثم التعوذ ويسرهما ويتعوذ في كل ركعة على المذهب والأولى آكد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After the opening takbīr the opening supplication is recommended, then seeking refuge, both said quietly; he seeks refuge in every rakʿa, by the school's view, and in the first it is more emphatic.",
+      "tr": "İftitah tekbirinden sonra açılış duası, sonra istiâze sünnettir, ikisi de gizli; mezhebe göre her rekâtta istiâze eder, birincisinde daha kuvvetlidir.",
+      "ar": "يسن بعد التحرم دعاء الافتتاح ثم التعوذ."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 24,
+       "quote": "ثم يقول سبحانك اللهم وبحمدك وتبارك اسمك وتعالى جدك ولا إله غيرك ثم يقول أعوذ بالله من الشيطان الرجيم ثم يقول بسم الله الرحمن الرحيم ولا يجهر بشيء من ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then he says: \"Glory be to You, O Allah, and with Your praise; blessed is Your name, exalted Your majesty, and there is no god but You\"; then \"I seek refuge with Allah from the accursed Satan\"; then bismillāh — and he says none of it aloud.",
+      "tr": "Sonra der ki: \"Allah'ım, Seni hamdinle tesbih ederim; adın mübarek, şanın yücedir, Senden başka ilah yoktur\"; sonra \"kovulmuş şeytandan Allah'a sığınırım\"; sonra besmele — hiçbirini sesli söylemez.",
+      "ar": "ثم يقول سبحانك اللهم وبحمدك ... ولا يجهر بشيء من ذلك."
+     }
+    }
+   }
+  },
+  {
+   "id": "sitting",
+   "text": {
+    "en": "How does one sit for the final tashahhud?",
+    "tr": "Son teşehhüdde nasıl oturulur?",
+    "ar": "كيف يجلس في التشهد الأخير؟"
+   },
+   "answers": [
+    {
+     "id": "iftirash",
+     "label": {
+      "en": "on the left foot, as in the first sitting",
+      "tr": "ilk oturuştaki gibi sol ayağın üzerine",
+      "ar": "يفترش كما في الأول"
+     }
+    },
+    {
+     "id": "tawarruk_all",
+     "label": {
+      "en": "with the left hip on the ground, in every sitting",
+      "tr": "her oturuşta sol kalça yere değerek",
+      "ar": "بإفضاء الورك في الجلوس كله"
+     }
+    },
+    {
+     "id": "tawarruk_last",
+     "label": {
+      "en": "with the left hip on the ground in any sitting the salām follows",
+      "tr": "selamın ardından geldiği her oturuşta sol kalça yere değerek",
+      "ar": "يتورك في كل تشهد يعقبه سلام"
+     }
+    },
+    {
+     "id": "tawarruk_second",
+     "label": {
+      "en": "with the left hip on the ground, only in the second of two tashahhuds",
+      "tr": "sol kalça yere değerek, yalnız iki teşehhüdün ikincisinde",
+      "ar": "لا يتورك إلا في الأخير من تشهدين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "iftirash",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 28,
+       "quote": "افترش رجله اليسرى فجلس عليها ونصب اليمنى نصبا ووجه أصابعه نحو القبله ووضع يديه على فخذيه وبسط أصابعة وتشهد … فإذا جلس في آخر الصلاة جلس كما في الأولى وتشهد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He lays his left foot flat and sits on it, sets the right one upright with its toes toward the qibla, places his hands on his thighs, spreads his fingers and recites the tashahhud … When he sits at the end of the prayer he sits as in the first, and recites the tashahhud.",
+      "tr": "Sol ayağını yere yayıp üzerine oturur, sağını parmakları kıbleye dönük dikerek, ellerini uyluklarına koyar, parmaklarını açar ve teşehhüd okur … Namazın sonunda oturunca ilkindeki gibi oturur ve teşehhüd okur.",
+      "ar": "افترش رجله اليسرى فجلس عليها، فإذا جلس في آخر الصلاة جلس كما في الأولى."
+     }
+    },
+    "maliki": {
+     "answer": "tawarruk_all",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "والجلوس كله بإفضاء اليسرى للأرض واليمنى عليها وإبهامها للأرض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every sitting is with the left side pressed to the ground and the right foot over it, its big toe to the ground.",
+      "tr": "Bütün oturuşlar, sol taraf yere yaslanarak ve sağ ayak onun üzerinde, başparmağı yere değecek şekilde olur.",
+      "ar": "والجلوس كله بإفضاء اليسرى للأرض واليمنى عليها."
+     }
+    },
+    "shafii": {
+     "answer": "tawarruk_last",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 28,
+       "quote": "فالتشهد وقعوده إن عقبهما سلام ركنان وإلا فسنتان وكيف قعد جاز ويسن في الأول افتراش فيجلس على كعب يسراه وينصب يمناه ويضع أطراف أصابعه للقبلة وفي الآخر التورك وهو كالافتراش لكن يخرج يسراه من جهة يمينه ويلصق وركه بالأرض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The tashahhud and its sitting are pillars if the salām follows them, otherwise sunnas; however he sits is allowed. In the first, iftirāsh is recommended — sitting on the heel of the left foot with the right set upright, toes toward the qibla — and in the last, tawarruk: like iftirāsh, but he brings the left foot out on his right side and puts his hip on the ground.",
+      "tr": "Teşehhüd ve oturuşu, ardından selam geliyorsa rükündür, yoksa sünnettir; nasıl oturursa caizdir. İlkinde iftirâş sünnettir — sol ayağın topuğu üzerine oturup sağı parmakları kıbleye dönük dikmek — sonuncusunda teverrük: iftirâş gibi, ama sol ayağı sağ tarafından çıkarıp kalçasını yere koyar.",
+      "ar": "يسن في الأول افتراش وفي الآخر التورك."
+     }
+    },
+    "hanbali": {
+     "answer": "tawarruk_second",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 25,
+       "quote": "فإذا جلس للتشهد الأخير تورك فنصب رجله اليمنى وفرش اليسرى وأخرجها عن يمينه ولا يتورك إلا في صلاة فيها تشهدان في الأخير منهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When he sits for the final tashahhud he sits in tawarruk: he sets the right foot upright, lays the left flat and brings it out on his right — and he does tawarruk only in a prayer with two tashahhuds, in the last of them.",
+      "tr": "Son teşehhüd için oturunca teverrük eder: sağ ayağını diker, solunu yayar ve sağ tarafından çıkarır — teverrükü yalnız iki teşehhüdü olan namazda, sonuncusunda yapar.",
+      "ar": "ولا يتورك إلا في صلاة فيها تشهدان في الأخير منهما."
      }
     }
    }

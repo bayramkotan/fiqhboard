@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Oaths: the false oath about the past, and expiating before breaking",
-  "tr": "Yeminler: geçmişe dair yalan yemin ve bozmadan önce kefaret",
-  "ar": "الأيمان: اليمين الغموس، وتقديم الكفارة على الحنث"
+  "en": "Oaths: the false oath about the past, expiating before breaking, and feeding the poor",
+  "tr": "Yeminler: geçmişe dair yalan yemin, bozmadan önce kefaret ve fakir doyurma",
+  "ar": "الأيمان: الغموس، والتكفير قبل الحنث، والإطعام"
  },
  "lead": {
-  "en": "A binding oath about the future is expiated when broken, by all four. They differ over the deliberately false oath about the past (al-ghamūs) and over paying the expiation before the oath is broken.",
-  "tr": "Gelecek hakkında bağlanan yemin bozulunca dördüne göre de kefaret gerekir. Geçmişe dair kasıtlı yalan yeminde (gamûs) ve kefaretin yemin bozulmadan önce ödenmesinde ayrılırlar.",
-  "ar": "يكفر الأربعة اليمين المنعقدة على المستقبل إذا حنث فيها، ويختلفون في الغموس، وفي تقديم الكفارة على الحنث."
+  "en": "A binding oath about the future is expiated when broken, by all four. They differ over the deliberately false oath about the past (al-ghamūs), over paying the expiation before the oath is broken, and over how much wheat each poor person is given.",
+  "tr": "Geleceğe dair bağlayıcı yemin bozulunca dördüne göre de kefaret gerekir. Geçmişe dair kasten yalan yeminde (gamûs), yemin bozulmadan önce kefaret ödemekte ve her fakire ne kadar buğday verileceğinde ayrılırlar.",
+  "ar": "تكفر اليمين المنعقدة بالحنث عند الأربعة، واختلفوا في الغموس، والتكفير قبل الحنث، وقدر الإطعام."
  },
  "questions": [
   {
@@ -238,6 +238,116 @@
       "en": "If he wishes he expiates before breaking, which releases the oath; reported from ʿUmar, his son, Ibn ʿAbbās and Salmān.",
       "tr": "Dilerse bozmadan önce kefaret öder, bu yemini çözer; Ömer, oğlu, İbn Abbâs ve Selmân'dan rivayet edilmiştir.",
       "ar": "إن شاء كفر قبل الحنث فتكون محللة لليمين."
+     }
+    }
+   }
+  },
+  {
+   "id": "feeding",
+   "text": {
+    "en": "In feeding the poor for an expiation, how much wheat does each poor person receive?",
+    "tr": "Kefarette fakirleri doyururken her fakire ne kadar buğday verilir?",
+    "ar": "كم يعطى كل مسكين من البر في إطعام الكفارة؟"
+   },
+   "answers": [
+    {
+     "id": "half_saa",
+     "label": {
+      "en": "half a ṣāʿ",
+      "tr": "yarım sâ'",
+      "ar": "نصف صاع"
+     }
+    },
+    {
+     "id": "mudd",
+     "label": {
+      "en": "one mudd",
+      "tr": "bir müd",
+      "ar": "مد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:5:89"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "half_saa",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 210,
+       "quote": "وإن شاء أطعم عشرة مساكين كالإطعام في كفارة الظهار"
+      },
+      {
+       "work": "quduri",
+       "page": 166,
+       "quote": "أطعم ستين مسكينا كل مسكين نصف صاع من بر أو صاعا من تمر أو شعير أو قيمة تلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For an oath he may feed ten poor people as in the expiation of ẓihār — and there each poor person has half a ṣāʿ of wheat, or a ṣāʿ of dates or barley, or the value of that.",
+      "tr": "Yemin için on fakiri zıhâr kefaretindeki gibi doyurur — orada her fakire yarım sâ' buğday ya da bir sâ' hurma veya arpa, ya da bunların değeri verilir.",
+      "ar": "أطعم كل مسكين نصف صاع من بر أو صاعا من تمر أو شعير."
+     }
+    },
+    "maliki": {
+     "answer": "mudd",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 82,
+       "quote": "إطعام عشرة مساكين: لكل مد وندب بغير المدينة: زيادة ثلثه أو نصفه أو رطلان خبزا بأدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Feeding ten poor people, a mudd each; outside Medina it is recommended to add a third or a half, or two raṭls of bread with something to eat it with.",
+      "tr": "On fakiri doyurmak, her birine bir müd; Medine dışında üçte bir ya da yarısını eklemek veya katıkla iki ratl ekmek vermek menduptur.",
+      "ar": "إطعام عشرة مساكين لكل مد."
+     }
+    },
+    "shafii": {
+     "answer": "mudd",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 327,
+       "quote": "فصل يتخير في كفارة اليمين بين عتق كالظهار وإطعام عشرة مساكين كل مسكين مدحب من غالب قوت بلده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In the expiation of an oath he chooses between freeing a slave, as in ẓihār, and feeding ten poor people a mudd of grain each from the usual staple of his town.",
+      "tr": "Yemin kefaretinde, zıhârdaki gibi köle azadı ile on fakiri, her birine beldesinin yaygın gıdasından bir müd tahıl vererek doyurmak arasında seçer.",
+      "ar": "إطعام عشرة مساكين كل مسكين مد حب من غالب قوت بلده."
+     }
+    },
+    "hanbali": {
+     "answer": "mudd",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 387,
+       "quote": "(ولا يجزئ من البر أقل من مد)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Less than a mudd of wheat does not suffice.",
+      "tr": "Buğdaydan bir müdden azı yetmez.",
+      "ar": "لا يجزئ من البر أقل من مد."
      }
     }
    }

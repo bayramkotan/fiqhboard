@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "When a sale binds: the session, the unseen, the option, and possession",
-  "tr": "Satış ne zaman bağlar: meclis, görülmeyen mal, muhayyerlik ve teslim",
-  "ar": "لزوم البيع: المجلس، والغائب، والخيار، والقبض"
+  "en": "When a sale binds: wording, the session, the unseen, the option, and possession",
+  "tr": "Satış ne zaman bağlar: sîga, meclis, görülmeyen mal, muhayyerlik ve kabz",
+  "ar": "لزوم البيع: الصيغة، والمجلس، وبيع الغائب، والخيار، والقبض"
  },
  "lead": {
-  "en": "All four make a sale by offer and acceptance. They differ on whether the two may still withdraw while they have not parted, on selling a thing the buyer has not seen, on a sale made without the owner's leave, on how long a stipulated option may last, and on what may be resold before the buyer takes possession.",
-  "tr": "Dördü de satışı icap ve kabulle kurar. Taraflar ayrılmadıkça hâlâ vazgeçebilir mi, alıcının görmediği bir şey satılabilir mi, sahibinin izni olmadan yapılan satış, şart muhayyerliğinin ne kadar sürebileceği ve teslim alınmadan neyin yeniden satılabileceği konularında ayrılırlar.",
-  "ar": "يتفق الأربعة على انعقاد البيع بالإيجاب والقبول، ويختلفون في خيار المجلس، وفي بيع الغائب، وفي بيع الفضولي، وفي مدة خيار الشرط، وفي بيع المبيع قبل قبضه."
+  "en": "All four make a sale by offer and acceptance. They differ on whether handing over goods and price without words is enough, on whether the two may still withdraw while they have not parted, on selling a thing the buyer has not seen, on a sale made without the owner's leave, on how long a stipulated option may last, and on what may be resold before the buyer takes possession.",
+  "tr": "Dördü de satışı icap ve kabulle kurar. Sözsüz karşılıklı vermenin yetip yetmediğinde, ayrılmadıkça tarafların cayıp cayamayacağında, alıcının görmediği şeyi satmakta, sahibinin izni olmadan yapılan satışta, şart muhayyerliğinin süresinde ve kabzdan önce neyin yeniden satılabileceğinde ayrılırlar.",
+  "ar": "ينعقد البيع بالإيجاب والقبول، واختلفوا في المعاطاة، وخيار المجلس، وبيع الغائب، وبيع الفضولي، ومدة الخيار، والبيع قبل القبض."
  },
  "questions": [
   {
@@ -567,6 +567,113 @@
       "en": "What is bought by measure, weight, count or length is owned by the contract, but may not be sold, leased, given or pledged until it is received.",
       "tr": "Ölçü, tartı, sayı ya da uzunlukla alınan şey akitle mülk olur, ama teslim alınmadan satılamaz, kiraya verilemez, hibe ya da rehin edilemez.",
       "ar": "من اشترى بكيل أو وزن أو عد أو ذرع لم يصح تصرفه فيه حتى يقبضه."
+     }
+    }
+   }
+  },
+  {
+   "id": "muatat",
+   "text": {
+    "en": "Is a sale concluded by handing over goods and price without words?",
+    "tr": "Söz söylemeden malı ve bedeli karşılıklı vermekle satış kurulur mu?",
+    "ar": "هل ينعقد البيع بالمعاطاة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, in cheap and costly things alike",
+      "tr": "evet, ucuz ve değerli şeylerde aynı şekilde",
+      "ar": "نعم في القليل والكثير"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: it needs an offer and acceptance in words",
+      "tr": "hayır: sözlü icap ve kabul gerekir",
+      "ar": "لا، لا بد من الصيغة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:29"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 23,
+       "quote": "والمعنى هو المعتبر في هذه العقود، ولهذا ينعقد بالتعاطي في النفيس والخسيس هو الصحيح لتحقق المراضاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The meaning is what counts in these contracts; hence a sale is concluded by handing over, in costly and cheap things alike — this is the correct view — because mutual consent is realised.",
+      "tr": "Bu akitlerde itibar mânâyadır; bu yüzden satış, değerli ve değersiz şeylerde karşılıklı vermekle kurulur — doğru olan budur — çünkü karşılıklı rıza gerçekleşmiştir.",
+      "ar": "ينعقد بالتعاطي في النفيس والخسيس هو الصحيح."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 143,
+       "quote": "ينعقد البيع بما يدل على الرضا وإن بمعاطاة وببعني فيقول: بعت وبابتعت أو بعتك ويرضى الآخر فيهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sale is concluded by whatever shows consent, even by handing over, and by \"sell me\" answered with \"I have sold\", and by \"I have bought\" or \"I have sold you\" when the other is content.",
+      "tr": "Satış rızayı gösteren her şeyle kurulur, karşılıklı vermekle bile; \"bana sat\" deyip \"sattım\" cevabıyla, ve diğeri razı olduğunda \"satın aldım\" ya da \"sana sattım\" ile.",
+      "ar": "ينعقد البيع بما يدل على الرضا وإن بمعاطاة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 216,
+       "quote": "(الإيجاب) من البائع ولو هزلا، وهو صريحا ما دل على التمليك دلالة قوية مما اشتهر وتكرر على ألسنة حملة الشرع وستأتي الكناية لقوله تعالى {إلا أن تكون تجارة عن تراض منكم} [النساء: 29] مع الحديث الصحيح «إنما البيع عن تراض» ، وهو خفي فأنيط بظاهر هو الصيغة فلا ينعقد بالمعاطاة. وهي أن يتراضيا بثمن ولو مع السكوت منهما واختار المصنف كجمع انعقاده بها في كل ما يعده الناس بها بيعا وآخرون في محقر كرغيف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The offer from the seller is required … by the verse \"unless it be trade by mutual consent\" and the sound hadith \"sale is only by mutual consent\"; consent is hidden, so it is tied to something outward, the wording — so a sale is not concluded by handing over, which is agreeing on a price even in silence. The author (al-Nawawī), with a group, chose that it is concluded by it in whatever people count as a sale by it, and others in trivial things like a loaf.",
+      "tr": "Satıcıdan icap gerekir … \"ancak karşılıklı rızaya dayanan ticaret\" âyeti ve \"satış ancak karşılıklı rızayladır\" sahih hadisiyle; rıza gizlidir, bu yüzden açık bir şeye — sîgaya — bağlanmıştır; dolayısıyla satış muâtâtla, yani sessizce bile olsa bir bedel üzerinde anlaşmakla kurulmaz. Musannif (Nevevî) bir grupla birlikte, insanların onunla satış saydığı her şeyde onunla kurulacağını seçmiştir, başkaları da ekmek gibi önemsiz şeylerde.",
+      "ar": "فلا ينعقد بالمعاطاة، واختار المصنف انعقاده بها فيما يعده الناس بيعا."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 148,
+       "quote": "(و) الصورة (الثانية) لعقد البيع (الدلالة الحالية وهي المعاطاة تصح) فينعقد البيع بها (في القليل والكثير) نص عليه وجزم به أكثر الأصحاب، لعموم الأدلة ولم ينقل عن النبي - صلى الله عليه وسلم - ولا أحد من أصحابه استعمال إيجاب وقبول في بيعهم ولو استعمل لنقل نقلا شائعا، ولبينه - صلى الله عليه وسلم - ولم يخف حكمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second form of the sale contract is the indication of circumstance, which is handing over: it is valid in little and much — as stated in the text and affirmed by most of the school — by the generality of the evidence; no offer and acceptance in words is transmitted from the Prophet ﷺ or any of his Companions in their sales, and had they used them it would have been widely transmitted.",
+      "tr": "Satış akdinin ikinci şekli hâlin delâletidir, yani muâtât: azda da çokta da sahihtir — nassla ve mezhep âlimlerinin çoğunun kesin ifadesiyle — delillerin umumuyla; Peygamber'den ﷺ ve ashabından hiçbirinden satışlarında sözlü icap ve kabul kullanıldığı nakledilmemiştir, kullanılsaydı yaygın şekilde nakledilirdi.",
+      "ar": "الدلالة الحالية وهي المعاطاة تصح في القليل والكثير."
      }
     }
    }

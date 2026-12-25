@@ -1,0 +1,246 @@
+{
+ "id": "talaq.sunna",
+ "path": {
+  "en": [
+   "Divorce",
+   "Sunna and innovated divorce"
+  ],
+  "tr": [
+   "Talâk",
+   "Sünnî ve bid'î talâk"
+  ],
+  "ar": [
+   "الطلاق",
+   "طلاق السنة والبدعة"
+  ]
+ },
+ "title": {
+  "en": "Sunna and innovated divorce: three at once, and divorce in menstruation",
+  "tr": "Sünnî ve bid'î talâk: üçü birden ve hayızda boşama",
+  "ar": "طلاق السنة والبدعة: جمع الثلاث والطلاق في الحيض"
+ },
+ "lead": {
+  "en": "All four hold that a divorce given in menstruation takes effect. They differ on whether giving three divorces at once is a sin, and on whether a husband who divorced during menstruation must take his wife back.",
+  "tr": "Dördü de hayızda verilen talâkın geçerli olduğunda birleşir. Üç talâkı birden vermenin günah olup olmadığında ve hayızda boşayan kocanın karısına dönmesinin gerekip gerekmediğinde ayrılırlar.",
+  "ar": "يقع الطلاق في الحيض عند الأربعة، واختلفوا في تحريم جمع الثلاث، وفي وجوب الرجعة على من طلق في الحيض."
+ },
+ "questions": [
+  {
+   "id": "triple",
+   "text": {
+    "en": "Is it a sin to pronounce three divorces at once?",
+    "tr": "Üç talâkı bir arada vermek günah mıdır?",
+    "ar": "هل يحرم جمع الطلقات الثلاث؟"
+   },
+   "answers": [
+    {
+     "id": "sinful",
+     "label": {
+      "en": "yes: it is an innovation and he sins, though it takes effect",
+      "tr": "evet: bid'attır ve günah işler, ama talâk geçerlidir",
+      "ar": "يحرم ويقع"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is an innovation and disliked",
+      "tr": "bid'attır ve mekruhtur",
+      "ar": "بدعي مكروه"
+     }
+    },
+    {
+     "id": "allowed",
+     "label": {
+      "en": "no: joining them is not forbidden",
+      "tr": "hayır: birleştirmek haram değildir",
+      "ar": "لا يحرم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:65:1"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "sinful",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 154,
+       "quote": "وطلاق البدعة: إن يطلقها ثلاثا بكلمة واحدة أو ثلاثا في طهر واحد فإذا فعل ذلك وقع الطلاق وبانت منه وكان عاصيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The innovated divorce is to divorce her three times in one word, or three times in one clean period. If he does that, the divorce takes effect, she is separated from him, and he has sinned.",
+      "tr": "Bid'î talâk, karısını tek sözle üç kez ya da tek temizlik döneminde üç kez boşamaktır. Bunu yaparsa talâk geçerli olur, kadın ondan ayrılır ve koca günahkâr olur.",
+      "ar": "طلاق البدعة أن يطلقها ثلاثا بكلمة واحدة، فإذا فعل وقع وكان عاصيا."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 114,
+       "quote": "طلاق السنة: واحدة بطهر لم يمس فيه بلا عدة وإلا فبدعي وكره في غير الحيض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sunna divorce is one divorce, in a clean period in which he has not touched her, not during a waiting period; anything else is innovated, and it is disliked when not in menstruation.",
+      "tr": "Sünnî talâk, kadına dokunmadığı bir temizlik döneminde, iddet içinde olmaksızın tek talâktır; bunun dışındaki bid'îdir ve hayız dışında mekruhtur.",
+      "ar": "طلاق السنة واحدة بطهر لم يمس فيه، وإلا فبدعي، وكره في غير الحيض."
+     }
+    },
+    "shafii": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 236,
+       "quote": "ولا يحرم جمع الطلقات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Joining the divorces together is not forbidden.",
+      "tr": "Talâkları bir araya getirmek haram değildir.",
+      "ar": "لا يحرم جمع الطلقات."
+     }
+    },
+    "hanbali": {
+     "answer": "sinful",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 240,
+       "quote": "(وإن طلقها) أي طلق رجل زوجته (ثلاثا بكلمة) حرمت نصا ووقعت ويروى ذلك عن عمر وعلي وابن مسعود وابن عباس وابن عمر وعن مالك بن الحارث قال جاء رجل إلى ابن عباس فقال إن عمي طلق امرأته ثلاثا فقال إن عمك عصى الله وأطاع الشيطان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a man divorces his wife three times in one word, it is forbidden by the text of Aḥmad, and it takes effect; this is reported from ʿUmar, ʿAlī, Ibn Masʿūd, Ibn ʿAbbās and Ibn ʿUmar. A man told Ibn ʿAbbās his uncle had divorced his wife three times; he said: your uncle disobeyed Allah and obeyed Satan.",
+      "tr": "Bir adam karısını tek sözle üç kez boşarsa bu, Ahmed'in nassıyla haramdır ve geçerli olur; bu Ömer, Ali, İbn Mes'ûd, İbn Abbâs ve İbn Ömer'den rivayet edilir. Bir adam İbn Abbâs'a amcasının karısını üç kez boşadığını söyledi; o da: amcan Allah'a isyan etti ve şeytana uydu, dedi.",
+      "ar": "إن طلقها ثلاثا بكلمة حرمت نصا ووقعت."
+     }
+    }
+   }
+  },
+  {
+   "id": "menses_return",
+   "text": {
+    "en": "If he divorced her during menstruation, must he take her back?",
+    "tr": "Hayız hâlinde boşadıysa, ona geri dönmesi gerekir mi?",
+    "ar": "من طلق في الحيض هل تجب عليه الرجعة؟"
+   },
+   "answers": [
+    {
+     "id": "required",
+     "label": {
+      "en": "yes: taking her back is required",
+      "tr": "evet: geri dönmesi gerekir",
+      "ar": "تجب الرجعة"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "it is recommended",
+      "tr": "müstehaptır",
+      "ar": "تسن الرجعة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "required",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 223,
+       "quote": "ويستحب له أن يراجعها لقوله عليه الصلاة والسلام لعمر مر ابنك فليراجعها وقد طلقها في حالة الحيض وهذا يفيد الوقوع والحث على الرجعة ثم الاستحباب قول بعض المشايخ والأصح أنه واجب عملا بحقيقة الأمر ورفعا للمعصية بالقدر الممكن برفع أثره وهو العدة ودفعا لضرر تطويل العدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is recommended that he take her back, because the Prophet ﷺ said to ʿUmar, \"order your son to take her back\" when he had divorced her in menstruation. Some masters say it is recommended; the more correct is that it is required, acting on the literal command, removing the sin as far as possible by removing its effect, the waiting period, and preventing the harm of a longer waiting period.",
+      "tr": "Ona geri dönmesi müstehaptır, çünkü Peygamber ﷺ, oğlu karısını hayızlıyken boşayınca Ömer'e \"oğluna söyle, ona dönsün\" dedi. Bazı meşâyih müstehap der; daha doğrusu vacip olmasıdır: emrin hakikatiyle amel ederek, günahı etkisini — iddeti — kaldırarak mümkün olduğunca gidererek ve iddetin uzaması zararını önleyerek.",
+      "ar": "الاستحباب قول بعض المشايخ، والأصح أنه واجب عملا بحقيقة الأمر."
+     }
+    },
+    "maliki": {
+     "answer": "required",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 114,
+       "quote": "ومنع فيه ووقع وأجبر على الرجعة ولو لمعتادة الدم لما يضاف في للأول على الأرجح والأحسن عدمه لآخر العدة وإن أبى: هدد ثم سجن ثم ضرب بمجلس وإلا ارتجع الحاكم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Divorce in menstruation is forbidden, it takes effect, and he is compelled to take her back; if he refuses he is threatened, then jailed, then beaten in one sitting, and failing that the judge takes her back for him.",
+      "tr": "Hayızda talâk yasaktır, geçerli olur ve koca geri dönmeye zorlanır; reddederse tehdit edilir, sonra hapsedilir, sonra bir oturumda dövülür, yine olmazsa hâkim onun yerine ric'at eder.",
+      "ar": "ومنع فيه ووقع وأجبر على الرجعة، فإن أبى هدد ثم سجن ثم ضرب وإلا ارتجع الحاكم."
+     }
+    },
+    "shafii": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 236,
+       "quote": "ومن طلق بديعا سن له الرجعة ثم إن شاء طلق بعد طهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever divorces in an innovated way is recommended to take her back; then, if he wishes, he divorces after a clean period.",
+      "tr": "Bid'î şekilde boşayana ric'at sünnettir; sonra dilerse temizlikten sonra boşar.",
+      "ar": "من طلق بدعيا سن له الرجعة."
+     }
+    },
+    "hanbali": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 240,
+       "quote": "(وتسن رجعتها) أي رجعة المطلقة زمن البدعة (إن كان) الطلاق (رجعيا فإذا راجعها وجب إمساكها حتى تطهر) فإذا طهرت سن أن يمسكها حتى تحيض حيضة أخرى فإذا طلقها في هذا الطهر قبل أن يمسها فهو طلاق سنة لحديث ابن عمر السابق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Taking back the wife divorced in the innovated time is recommended, if the divorce is revocable. Once he takes her back he must keep her until she is clean; then it is recommended he keep her until she menstruates again, and if he divorces her in that clean period before touching her, it is a sunna divorce, by the hadith of Ibn ʿUmar.",
+      "tr": "Bid'at zamanında boşanan kadına dönmek, talâk ric'î ise sünnettir. Dönünce temizlenene kadar onu tutması gerekir; sonra bir daha hayız görene kadar tutması sünnettir, o temizlikte dokunmadan boşarsa İbn Ömer hadisiyle sünnî talâk olur.",
+      "ar": "وتسن رجعتها إن كان رجعيا."
+     }
+    }
+   }
+  }
+ ]
+}

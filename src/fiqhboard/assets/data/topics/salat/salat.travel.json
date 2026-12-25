@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The traveller's prayer: distance, shortening, joining, and a sinful journey",
-  "tr": "Yolcu namazı: mesafe, kısaltma, birleştirme ve günah yolculuğu",
-  "ar": "صلاة المسافر: المسافة، والقصر، والجمع، وسفر المعصية"
+  "en": "The traveller's prayer: distance, shortening, joining, a sinful journey, and how long a stay",
+  "tr": "Yolcu namazı: mesafe, kısaltma, cem, günah yolculuğu ve ne kadar kalış",
+  "ar": "صلاة المسافر: المسافة، والقصر، والجمع، وسفر المعصية، ومدة الإقامة"
  },
  "lead": {
-  "en": "All four let the traveller shorten the four-unit prayers. They differ on the distance, on whether shortening is a duty or a choice, on joining two prayers in one time, and on whether a journey made for a sin carries the allowance.",
-  "tr": "Dördü de yolcunun dört rekâtlı namazları kısaltmasına izin verir. Mesafede, kısaltmanın vacip mi tercih mi olduğunda, iki namazı bir vakitte birleştirmede ve günah için yapılan yolculuğun ruhsat getirip getirmediğinde ayrılırlar.",
-  "ar": "يقصر المسافر الرباعية عند الأربعة، ويختلفون في المسافة، وفي كون القصر عزيمة أو رخصة، وفي الجمع، وفي ترخص العاصي بسفره."
+  "en": "All four let the traveller shorten the four-unit prayers. They differ on the distance, on whether shortening is a duty or a choice, on joining two prayers in one time, on whether a journey made for a sin carries the allowance, and on how long an intended stay ends it.",
+  "tr": "Dördü de yolcunun dört rekâtlı namazları kısaltmasına izin verir. Mesafede, kısaltmanın vazife mi tercih mi olduğunda, iki namazı bir vakitte cem etmekte, günah için yapılan yolculuğun ruhsat taşıyıp taşımadığında ve niyet edilen ne kadar kalışın ruhsatı bitirdiğinde ayrılırlar.",
+  "ar": "يقصر المسافر الرباعية عند الأربعة، واختلفوا في المسافة، وفي وجوب القصر، وفي الجمع، وفي سفر المعصية، وفي مدة الإقامة القاطعة للقصر."
  },
  "questions": [
   {
@@ -442,6 +442,118 @@
       "en": "If his journey is sixteen parasangs — two days' moderate travel — and lawful, he may shorten the four-rakʿa prayers only.",
       "tr": "Yolculuğu on altı fersah — iki günlük orta yol — ve mubahsa, yalnız dört rekâtlı namazları kısaltabilir.",
       "ar": "إذا كانت مسافة سفره ستة عشر فرسخًا وكان مباحًا فله القصر."
+     }
+    }
+   }
+  },
+  {
+   "id": "stay",
+   "text": {
+    "en": "How long a stay, once intended, ends the traveller's shortening?",
+    "tr": "Ne kadar kalmaya niyet etmek yolcunun namazı kısaltmasını bitirir?",
+    "ar": "ما مدة الإقامة التي ينقطع بنيتها السفر؟"
+   },
+   "answers": [
+    {
+     "id": "fifteen_days",
+     "label": {
+      "en": "fifteen days or more",
+      "tr": "on beş gün ya da daha fazla",
+      "ar": "خمسة عشر يوما فصاعدا"
+     }
+    },
+    {
+     "id": "four_days",
+     "label": {
+      "en": "four days",
+      "tr": "dört gün",
+      "ar": "أربعة أيام"
+     }
+    },
+    {
+     "id": "over_21_prayers",
+     "label": {
+      "en": "more than twenty-one prayers",
+      "tr": "yirmi bir namazdan fazla",
+      "ar": "أكثر من إحدى وعشرين صلاة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [
+    "quran:4:101"
+   ],
+   "positions": {
+    "hanafi": {
+     "answer": "fifteen_days",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 38,
+       "quote": "ولا يزال على حكم السفر حتى ينوي الإقامة في بلد خمسة عشر يوما فصاعدا فيلزمه الإتمام وإن نوى الإقامة أقل من ذلك لم يتم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He remains a traveller until he intends to stay in a town fifteen days or more; then he must pray in full, and if he intends less he does not.",
+      "tr": "Bir beldede on beş gün ya da daha fazla kalmaya niyet edinceye kadar yolcu hükmündedir; o zaman tam kılar, daha azına niyet ederse tam kılmaz.",
+      "ar": "لا يزال على حكم السفر حتى ينوي الإقامة في بلد خمسة عشر يوما فصاعدا."
+     }
+    },
+    "maliki": {
+     "answer": "four_days",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 43,
+       "quote": "ونية إقامه أربعة أيام صحاح ولو بخلاله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Shortening is cut off by intending to stay four full days, even if the intention comes during the journey.",
+      "tr": "Kısaltmayı dört tam gün kalmaya niyet kesir; niyet yolculuk sırasında gelse de.",
+      "ar": "ونية إقامة أربعة أيام صحاح ولو بخلاله."
+     }
+    },
+    "shafii": {
+     "answer": "four_days",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 44,
+       "quote": "ولو نوى إقامة أربعة أيام بموضع انقطع سفره بوصوله ولا يحسب منها يوما دخوله وخروجه على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he intends to stay four days in a place, his journey ends when he arrives — the days of arriving and leaving not counted, in the sound view.",
+      "tr": "Bir yerde dört gün kalmaya niyet ederse, oraya varınca yolculuğu biter — sahih görüşe göre varış ve ayrılış günleri sayılmaz.",
+      "ar": "لو نوى إقامة أربعة أيام بموضع انقطع سفره بوصوله."
+     }
+    },
+    "hanbali": {
+     "answer": "over_21_prayers",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 30,
+       "quote": "ومن نوى الإقامة أكثر من إحدى وعشرين صلاة أتم وإن لم يجمع على ذلك قصر أبدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever intends to stay for more than twenty-one prayers prays in full; if he has not resolved on it, he shortens indefinitely.",
+      "tr": "Yirmi bir namazdan fazla kalmaya niyet eden tam kılar; buna karar vermemişse süresiz kısaltır.",
+      "ar": "من نوى الإقامة أكثر من إحدى وعشرين صلاة أتم."
      }
     }
    }
