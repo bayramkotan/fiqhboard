@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books — fiqhboard</title>
+<meta name="description" content="The works the four schools' positions are quoted from — al-Qudūrī, al-Hidāya, Radd al-Muḥtār, Khalīl, al-Dardīr, al-Nawawī, al-Haytamī, Ibn Qudāma, al-Buhūtī, Ibn Rushd and al-Dhahabī — to read by chapter and page, as their editions print them.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script>try{var m=localStorage.getItem('fiqhboard.theme');if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
+</head>
+<body class="app">
+<header class="top">
+  <a class="brand" href="./"><img src="img/icon.png" alt="" width="30" height="30"><span>fiqhboard</span><span class="arabic wm-ar">فقه</span></a>
+  <nav>
+    <a href="compare.html" data-i="nav_compare">Compare online</a>
+    <a href="./#download" data-i="nav_download">Download</a>
+    <a href="https://github.com/kotan-tech/fiqhboard" data-i="nav_github">GitHub</a>
+  </nav>
+  <select class="lang" aria-label="Language"><option value="en">English</option></select>
+</header>
+<div class="workspace books">
+  <aside class="side">
+    <p class="group-head" data-i="bk_title">Books</p>
+    <nav class="shelf"></nav>
+    <p class="side-note" data-i="bk_lead"></p>
+  </aside>
+  <main class="reader" tabindex="-1">
+    <div class="reader-head">
+      <h1 class="arabic book-title" dir="rtl"></h1>
+      <input type="search" class="book-find" data-i-placeholder="bk_search" placeholder="Search in this book" disabled>
+    </div>
+    <p class="trail arabic" dir="rtl"></p>
+    <article class="page-text arabic" dir="rtl"><p class="empty" data-i="bk_choose">Choose a book.</p></article>
+    <div class="pager" hidden>
+      <button type="button" class="prev" data-i="bk_prev">Previous page</button>
+      <span class="where"><label><span data-i="bk_vol">Volume</span> <select class="vol"></select></label>
+        <input class="page-no" inputmode="numeric" data-i-placeholder="bk_page" placeholder="page" size="4"></span>
+      <button type="button" class="next" data-i="bk_next">Next page</button>
+    </div>
+  </main>
+  <aside class="contents"><nav class="toc" dir="rtl"></nav></aside>
+</div>
+<script src="i18n.js"></script>
+<script src="i18n-langs.js"></script>
+<script src="book.js"></script>
+</body>
+</html>

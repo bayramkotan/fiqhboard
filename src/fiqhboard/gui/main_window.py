@@ -34,6 +34,7 @@ from fiqhboard.core.data import pick
 from fiqhboard.core.i18n import N_, t
 from fiqhboard.gui import theme
 from fiqhboard.gui.bookmarks_page import BookmarksPage
+from fiqhboard.gui.books_page import BooksPage
 from fiqhboard.gui.diagram_page import DiagramPage
 from fiqhboard.gui.home_page import HomePage
 from fiqhboard.gui.reference_pages import GlossaryPage, SourcesPage
@@ -47,8 +48,9 @@ HOME = "https://github.com/bayramkotan/fiqhboard"
 ISNADY = "https://isnady.net"
 PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("diagrams", "🌳", N_("Diagrams")),
          ("schools", "🕌", N_("Schools")), ("scholars", "🕸️", N_("Scholars")), ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")),
+         ("books", "📜", N_("Books")),
          ("bookmarks", "⭐", N_("Saved"))]
-STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools", "scholars"]
+STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools", "scholars", "books"]
 CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
 THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
                "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
@@ -158,7 +160,7 @@ class MainWindow(QMainWindow):
             return page
         make = {"home": HomePage, "topics": TopicPage, "glossary": GlossaryPage, "sources": SourcesPage,
                 "bookmarks": BookmarksPage, "search": SearchPage, "diagrams": DiagramPage, "schools": SchoolsPage,
-                "scholars": ScholarsPage}[key]
+                "scholars": ScholarsPage, "books": BooksPage}[key]
         page = make(self.data, self.lang)
         self._pages[key] = page
         if key == "home":
@@ -169,14 +171,19 @@ class MainWindow(QMainWindow):
             page.selection_changed.connect(self._row_selected)
             page.open_term.connect(lambda term: self.navigate(("glossary", term)))
             page.bookmarks_changed.connect(self._bookmarks_changed)
+            page.open_book.connect(lambda w, v, p, q: self.navigate(("books", w, v or 0, p or 0, q or "")))
         elif key in ("sources", "bookmarks"):
             page.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
+            if key == "sources":
+                page.open_book.connect(lambda w, v, p, q: self.navigate(("books", w, v or 0, p or 0, q or "")))
             if key == "bookmarks":
                 page.changed.connect(self._bookmarks_changed)
         elif key in ("glossary", "schools"):
             page.open_term.connect(lambda term: self.navigate(("glossary", term)))
         elif key == "search":
             page.open_hit.connect(self._open_hit)
+        if key == "scholars":
+            page.open_book.connect(lambda w, v, p, q: self.navigate(("books", w, v or 0, p or 0, q or "")))
         index = STACK.index(key)
         current = self.stack.currentIndex()
         placeholder = self.stack.widget(index)
@@ -196,6 +203,7 @@ class MainWindow(QMainWindow):
     diagrams = property(lambda self: self._page("diagrams"))
     schools = property(lambda self: self._page("schools"))
     scholars = property(lambda self: self._page("scholars"))
+    books = property(lambda self: self._page("books"))
 
     def _top_bar(self) -> QFrame:
         bar = QFrame()
@@ -345,7 +353,7 @@ class MainWindow(QMainWindow):
     # ---------------------------------------------------------------- navigation
     def navigate(self, state: tuple, push: bool = True) -> None:
         """Show a state: ("home",) ("topic", id, question) ("glossary", term) ("sources",) ("bookmarks",)
-        ("search", query)."""
+        ("search", query) ("books", work, vol, page, quote)."""
         kind = state[0]
         self._restoring = True
         try:
@@ -369,6 +377,10 @@ class MainWindow(QMainWindow):
                 page = "bookmarks"
             elif kind == "diagrams":
                 page = "diagrams"
+            elif kind == "books":
+                if len(state) > 1 and state[1]:
+                    self.books.open_at(state[1], state[2] or None, state[3] or None, state[4] or None)
+                page = "books"
             else:
                 page = kind
         finally:

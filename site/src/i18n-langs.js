@@ -1176,3 +1176,65 @@ const HOME_STRINGS = {
   },
 };
 for (const [code, words] of Object.entries(HOME_STRINGS)) Object.assign(STRINGS[code] = STRINGS[code] || {}, words);
+
+// the books page (book.html) and its link in Compare online
+const BOOK_STRINGS = {
+  en: {
+    nav_books: "Books", bk_title: "Books", bk_lead: "The works the positions are quoted from, as their editions print them. A book is downloaded the first time it is opened, and kept in this browser.", bk_choose: "Choose a book.", bk_opening: "Opening the book…", bk_download: "Downloading the book: {size}", bk_failed: "The book could not be downloaded. Check the connection and try again.", bk_prev: "Previous page", bk_next: "Next page", bk_page: "page", bk_vol: "Volume", bk_search: "Search in this book", bk_none: "Not found in this book.", bk_places: "{n} places", bk_open: "Open in the book", bk_scholars: "The scholars", bk_comparative: "Comparative fiqh",
+  },
+  tr: {
+    nav_books: "Kitaplar", bk_title: "Kitaplar", bk_lead: "Görüşlerin alıntılandığı eserler, baskılarının bastığı gibi. Kitap ilk açıldığında indirilir ve bu tarayıcıda saklanır.", bk_choose: "Bir kitap seçin.", bk_opening: "Kitap açılıyor…", bk_download: "Kitap indiriliyor: {size}", bk_failed: "Kitap indirilemedi. Bağlantıyı kontrol edip yeniden deneyin.", bk_prev: "Önceki sayfa", bk_next: "Sonraki sayfa", bk_page: "sayfa", bk_vol: "Cilt", bk_search: "Bu kitapta ara", bk_none: "Bu kitapta bulunamadı.", bk_places: "{n} yer", bk_open: "Kitapta aç", bk_scholars: "Âlimler", bk_comparative: "Mukayeseli fıkıh",
+  },
+  ar: {
+    nav_books: "الكتب", bk_title: "الكتب", bk_lead: "المصادر التي نُقلت منها الأقوال كما طبعتها طبعاتها. يُنزَّل الكتاب أول مرة يُفتح فيها ويُحفظ في هذا المتصفح.", bk_choose: "اختر كتابًا.", bk_opening: "جارٍ فتح الكتاب…", bk_download: "جارٍ تنزيل الكتاب: {size}", bk_failed: "تعذّر تنزيل الكتاب. تحقّق من الاتصال وأعد المحاولة.", bk_prev: "الصفحة السابقة", bk_next: "الصفحة التالية", bk_page: "صفحة", bk_vol: "الجزء", bk_search: "ابحث في هذا الكتاب", bk_none: "لم يوجد في هذا الكتاب.", bk_places: "{n} موضعًا", bk_open: "افتحه في الكتاب", bk_scholars: "العلماء", bk_comparative: "الفقه المقارن",
+  },
+  fr: {
+    nav_books: "Livres", bk_title: "Livres", bk_lead: "Les ouvrages d'où les positions sont citées, tels que leurs éditions les impriment. Un livre est téléchargé à sa première ouverture et conservé dans ce navigateur.", bk_choose: "Choisissez un livre.", bk_opening: "Ouverture du livre…", bk_download: "Téléchargement du livre : {size}", bk_failed: "Le livre n'a pas pu être téléchargé. Vérifiez la connexion et réessayez.", bk_prev: "Page précédente", bk_next: "Page suivante", bk_page: "page", bk_vol: "Volume", bk_search: "Chercher dans ce livre", bk_none: "Introuvable dans ce livre.", bk_places: "{n} passages", bk_open: "Ouvrir dans le livre", bk_scholars: "Les savants", bk_comparative: "Fiqh comparé",
+  },
+  de: {
+    nav_books: "Bücher", bk_title: "Bücher", bk_lead: "Die Werke, aus denen die Positionen zitiert werden, wie ihre Ausgaben sie drucken. Ein Buch wird beim ersten Öffnen heruntergeladen und in diesem Browser behalten.", bk_choose: "Wählen Sie ein Buch.", bk_opening: "Das Buch wird geöffnet…", bk_download: "Das Buch wird heruntergeladen: {size}", bk_failed: "Das Buch konnte nicht heruntergeladen werden. Prüfen Sie die Verbindung und versuchen Sie es erneut.", bk_prev: "Vorige Seite", bk_next: "Nächste Seite", bk_page: "Seite", bk_vol: "Band", bk_search: "In diesem Buch suchen", bk_none: "In diesem Buch nicht gefunden.", bk_places: "{n} Stellen", bk_open: "Im Buch öffnen", bk_scholars: "Die Gelehrten", bk_comparative: "Vergleichender Fiqh",
+  },
+  es: {
+    nav_books: "Libros", bk_title: "Libros", bk_lead: "Las obras de las que se citan las posiciones, tal como las imprimen sus ediciones. Un libro se descarga la primera vez que se abre y se guarda en este navegador.", bk_choose: "Elija un libro.", bk_opening: "Abriendo el libro…", bk_download: "Descargando el libro: {size}", bk_failed: "No se pudo descargar el libro. Compruebe la conexión e inténtelo de nuevo.", bk_prev: "Página anterior", bk_next: "Página siguiente", bk_page: "página", bk_vol: "Volumen", bk_search: "Buscar en este libro", bk_none: "No se encontró en este libro.", bk_places: "{n} lugares", bk_open: "Abrir en el libro", bk_scholars: "Los sabios", bk_comparative: "Fiqh comparado",
+  },
+  id: {
+    nav_books: "Kitab", bk_title: "Kitab", bk_lead: "Karya-karya tempat pendapat dikutip, sebagaimana dicetak edisinya. Kitab diunduh saat pertama kali dibuka dan disimpan di peramban ini.", bk_choose: "Pilih sebuah kitab.", bk_opening: "Membuka kitab…", bk_download: "Mengunduh kitab: {size}", bk_failed: "Kitab tidak dapat diunduh. Periksa koneksi lalu coba lagi.", bk_prev: "Halaman sebelumnya", bk_next: "Halaman berikutnya", bk_page: "halaman", bk_vol: "Jilid", bk_search: "Cari dalam kitab ini", bk_none: "Tidak ditemukan dalam kitab ini.", bk_places: "{n} tempat", bk_open: "Buka di kitab", bk_scholars: "Para ulama", bk_comparative: "Fikih perbandingan",
+  },
+  ms: {
+    nav_books: "Kitab", bk_title: "Kitab", bk_lead: "Karya-karya yang pendapatnya dipetik, sebagaimana dicetak oleh edisinya. Kitab dimuat turun kali pertama dibuka dan disimpan dalam pelayar ini.", bk_choose: "Pilih sebuah kitab.", bk_opening: "Membuka kitab…", bk_download: "Memuat turun kitab: {size}", bk_failed: "Kitab tidak dapat dimuat turun. Semak sambungan dan cuba lagi.", bk_prev: "Halaman sebelumnya", bk_next: "Halaman seterusnya", bk_page: "halaman", bk_vol: "Jilid", bk_search: "Cari dalam kitab ini", bk_none: "Tiada dalam kitab ini.", bk_places: "{n} tempat", bk_open: "Buka dalam kitab", bk_scholars: "Para ulama", bk_comparative: "Fiqh perbandingan",
+  },
+  ru: {
+    nav_books: "Книги", bk_title: "Книги", bk_lead: "Труды, из которых цитируются позиции, так, как их печатают издания. Книга загружается при первом открытии и хранится в этом браузере.", bk_choose: "Выберите книгу.", bk_opening: "Книга открывается…", bk_download: "Загрузка книги: {size}", bk_failed: "Не удалось загрузить книгу. Проверьте соединение и попробуйте снова.", bk_prev: "Предыдущая страница", bk_next: "Следующая страница", bk_page: "страница", bk_vol: "Том", bk_search: "Поиск в этой книге", bk_none: "В этой книге не найдено.", bk_places: "мест: {n}", bk_open: "Открыть в книге", bk_scholars: "Учёные", bk_comparative: "Сравнительный фикх",
+  },
+  kk: {
+    nav_books: "Кітаптар", bk_title: "Кітаптар", bk_lead: "Көзқарастар дәйексөз алынған еңбектер, басылымдары басқандай. Кітап алғаш ашылғанда жүктеліп, осы браузерде сақталады.", bk_choose: "Кітапты таңдаңыз.", bk_opening: "Кітап ашылуда…", bk_download: "Кітап жүктелуде: {size}", bk_failed: "Кітапты жүктеу мүмкін болмады. Байланысты тексеріп, қайталаңыз.", bk_prev: "Алдыңғы бет", bk_next: "Келесі бет", bk_page: "бет", bk_vol: "Том", bk_search: "Осы кітаптан іздеу", bk_none: "Бұл кітаптан табылмады.", bk_places: "{n} жер", bk_open: "Кітапта ашу", bk_scholars: "Ғалымдар", bk_comparative: "Салыстырмалы фиқһ",
+  },
+  tt: {
+    nav_books: "Китаплар", bk_title: "Китаплар", bk_lead: "Карашлар китерелгән хезмәтләр, басмалары баскандагыча. Китап беренче ачылганда йөкләнә һәм бу браузерда саклана.", bk_choose: "Китап сайлагыз.", bk_opening: "Китап ачыла…", bk_download: "Китап йөкләнә: {size}", bk_failed: "Китапны йөкләп булмады. Элемтәне тикшереп, кабатлагыз.", bk_prev: "Алдагы бит", bk_next: "Киләсе бит", bk_page: "бит", bk_vol: "Том", bk_search: "Бу китаптан эзләү", bk_none: "Бу китапта табылмады.", bk_places: "{n} урын", bk_open: "Китапта ачу", bk_scholars: "Галимнәр", bk_comparative: "Чагыштырма фикъһ",
+  },
+  az: {
+    nav_books: "Kitablar", bk_title: "Kitablar", bk_lead: "Görüşlərin sitat gətirildiyi əsərlər, nəşrlərinin çap etdiyi kimi. Kitab ilk açılanda yüklənir və bu brauzerdə saxlanılır.", bk_choose: "Bir kitab seçin.", bk_opening: "Kitab açılır…", bk_download: "Kitab yüklənir: {size}", bk_failed: "Kitabı yükləmək mümkün olmadı. Bağlantını yoxlayıb yenidən cəhd edin.", bk_prev: "Əvvəlki səhifə", bk_next: "Növbəti səhifə", bk_page: "səhifə", bk_vol: "Cild", bk_search: "Bu kitabda axtar", bk_none: "Bu kitabda tapılmadı.", bk_places: "{n} yer", bk_open: "Kitabda aç", bk_scholars: "Alimlər", bk_comparative: "Müqayisəli fiqh",
+  },
+  uz: {
+    nav_books: "Kitoblar", bk_title: "Kitoblar", bk_lead: "Qarashlar iqtibos qilingan asarlar, nashrlari bosgandek. Kitob birinchi ochilganda yuklab olinadi va shu brauzerda saqlanadi.", bk_choose: "Kitob tanlang.", bk_opening: "Kitob ochilmoqda…", bk_download: "Kitob yuklanmoqda: {size}", bk_failed: "Kitobni yuklab bo‘lmadi. Aloqani tekshirib, qayta urinib ko‘ring.", bk_prev: "Oldingi sahifa", bk_next: "Keyingi sahifa", bk_page: "sahifa", bk_vol: "Jild", bk_search: "Shu kitobdan qidirish", bk_none: "Bu kitobda topilmadi.", bk_places: "{n} joy", bk_open: "Kitobda ochish", bk_scholars: "Olimlar", bk_comparative: "Qiyosiy fiqh",
+  },
+  bs: {
+    nav_books: "Knjige", bk_title: "Knjige", bk_lead: "Djela iz kojih su stavovi citirani, onako kako ih štampaju njihova izdanja. Knjiga se preuzima kad se prvi put otvori i čuva u ovom pregledniku.", bk_choose: "Odaberite knjigu.", bk_opening: "Knjiga se otvara…", bk_download: "Preuzimanje knjige: {size}", bk_failed: "Knjigu nije bilo moguće preuzeti. Provjerite vezu i pokušajte ponovo.", bk_prev: "Prethodna stranica", bk_next: "Sljedeća stranica", bk_page: "stranica", bk_vol: "Tom", bk_search: "Traži u ovoj knjizi", bk_none: "Nije pronađeno u ovoj knjizi.", bk_places: "{n} mjesta", bk_open: "Otvori u knjizi", bk_scholars: "Učenjaci", bk_comparative: "Uporedni fikh",
+  },
+  sq: {
+    nav_books: "Librat", bk_title: "Librat", bk_lead: "Veprat nga citohen qëndrimet, ashtu siç i shtypin botimet e tyre. Libri shkarkohet herën e parë që hapet dhe ruhet në këtë shfletues.", bk_choose: "Zgjidhni një libër.", bk_opening: "Libri po hapet…", bk_download: "Libri po shkarkohet: {size}", bk_failed: "Libri nuk u shkarkua dot. Kontrolloni lidhjen dhe provoni përsëri.", bk_prev: "Faqja e mëparshme", bk_next: "Faqja tjetër", bk_page: "faqe", bk_vol: "Vëllimi", bk_search: "Kërko në këtë libër", bk_none: "Nuk u gjet në këtë libër.", bk_places: "{n} vende", bk_open: "Hape në libër", bk_scholars: "Dijetarët", bk_comparative: "Fikhu krahasues",
+  },
+  fa: {
+    nav_books: "کتاب‌ها", bk_title: "کتاب‌ها", bk_lead: "آثاری که آرا از آن‌ها نقل شده، همان‌گونه که چاپ‌هایشان آورده‌اند. هر کتاب نخستین بار که گشوده شود دانلود و در این مرورگر نگه داشته می‌شود.", bk_choose: "کتابی برگزینید.", bk_opening: "در حال گشودن کتاب…", bk_download: "در حال دانلود کتاب: {size}", bk_failed: "دانلود کتاب ممکن نشد. اتصال را بررسی کنید و دوباره بکوشید.", bk_prev: "صفحهٔ قبل", bk_next: "صفحهٔ بعد", bk_page: "صفحه", bk_vol: "جلد", bk_search: "جست‌وجو در این کتاب", bk_none: "در این کتاب یافت نشد.", bk_places: "{n} جا", bk_open: "گشودن در کتاب", bk_scholars: "عالمان", bk_comparative: "فقه مقارن",
+  },
+  ur: {
+    nav_books: "کتابیں", bk_title: "کتابیں", bk_lead: "وہ تصانیف جن سے آرا نقل کی گئی ہیں، جیسے ان کے ایڈیشن چھاپتے ہیں۔ کتاب پہلی بار کھلنے پر ڈاؤن لوڈ ہو کر اس براؤزر میں محفوظ رہتی ہے۔", bk_choose: "کوئی کتاب منتخب کریں۔", bk_opening: "کتاب کھل رہی ہے…", bk_download: "کتاب ڈاؤن لوڈ ہو رہی ہے: {size}", bk_failed: "کتاب ڈاؤن لوڈ نہیں ہو سکی۔ کنکشن دیکھ کر دوبارہ کوشش کریں۔", bk_prev: "پچھلا صفحہ", bk_next: "اگلا صفحہ", bk_page: "صفحہ", bk_vol: "جلد", bk_search: "اس کتاب میں تلاش کریں", bk_none: "اس کتاب میں نہیں ملا۔", bk_places: "{n} مقامات", bk_open: "کتاب میں کھولیں", bk_scholars: "علما", bk_comparative: "تقابلی فقہ",
+  },
+  bn: {
+    nav_books: "গ্রন্থসমূহ", bk_title: "গ্রন্থসমূহ", bk_lead: "যেসব গ্রন্থ থেকে মতগুলো উদ্ধৃত, তাদের সংস্করণ যেভাবে ছেপেছে। প্রথমবার খোলার সময় গ্রন্থটি ডাউনলোড হয়ে এই ব্রাউজারে থেকে যায়।", bk_choose: "একটি গ্রন্থ বেছে নিন।", bk_opening: "গ্রন্থ খোলা হচ্ছে…", bk_download: "গ্রন্থ ডাউনলোড হচ্ছে: {size}", bk_failed: "গ্রন্থটি ডাউনলোড করা যায়নি। সংযোগ দেখে আবার চেষ্টা করুন।", bk_prev: "আগের পৃষ্ঠা", bk_next: "পরের পৃষ্ঠা", bk_page: "পৃষ্ঠা", bk_vol: "খণ্ড", bk_search: "এই গ্রন্থে খুঁজুন", bk_none: "এই গ্রন্থে পাওয়া যায়নি।", bk_places: "{n}টি স্থান", bk_open: "গ্রন্থে খুলুন", bk_scholars: "আলেমগণ", bk_comparative: "তুলনামূলক ফিকহ",
+  },
+  ta: {
+    nav_books: "நூல்கள்", bk_title: "நூல்கள்", bk_lead: "நிலைப்பாடுகள் மேற்கோள் காட்டப்படும் நூல்கள், அவற்றின் பதிப்புகள் அச்சிட்டவாறே. ஒரு நூல் முதல் முறை திறக்கப்படும்போது பதிவிறக்கப்பட்டு இந்த உலாவியில் வைக்கப்படும்.", bk_choose: "ஒரு நூலைத் தேர்ந்தெடுங்கள்.", bk_opening: "நூல் திறக்கப்படுகிறது…", bk_download: "நூல் பதிவிறக்கப்படுகிறது: {size}", bk_failed: "நூலைப் பதிவிறக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலுங்கள்.", bk_prev: "முந்தைய பக்கம்", bk_next: "அடுத்த பக்கம்", bk_page: "பக்கம்", bk_vol: "தொகுதி", bk_search: "இந்த நூலில் தேடு", bk_none: "இந்த நூலில் இல்லை.", bk_places: "{n} இடங்கள்", bk_open: "நூலில் திற", bk_scholars: "அறிஞர்கள்", bk_comparative: "ஒப்பீட்டு ஃபிக்ஹ்",
+  },
+};
+for (const [code, words] of Object.entries(BOOK_STRINGS)) Object.assign(STRINGS[code] = STRINGS[code] || {}, words);

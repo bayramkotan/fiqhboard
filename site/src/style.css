@@ -251,6 +251,47 @@ html[dir="rtl"] .mrow:hover .mq, html[dir="rtl"] .mrow.on .mq { box-shadow: inse
 .hits small { font-size: 0.95rem; }
 
 /* ------------------------------------------------------------------ smaller screens */
+/* the books: a shelf, the page, the contents */
+.workspace.books { grid-template-columns: 17rem minmax(0, 1fr) 19rem; }
+.shelf a { display: flex; flex-direction: column; gap: 0.1rem; color: #E4E9EF; text-decoration: none; padding: 0.45rem 0.6rem;
+           border-radius: 6px; font-size: 0.95rem; }
+.shelf a .arabic { font-size: 1.1rem; color: #C9D4E1; text-align: end; }
+.shelf a:hover { background: rgba(255, 255, 255, 0.06); }
+.shelf a.on { background: #22466F; }
+.reader { overflow-y: auto; padding: 1.4rem clamp(1rem, 4vw, 3.5rem) 2rem; display: flex; flex-direction: column; }
+.reader-head { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.book-title { font-size: 1.7rem; margin: 0; flex: 1; color: var(--ink); }
+.book-find { font: 400 0.95rem var(--sans); padding: 0.5rem 0.85rem; border-radius: 8px; border: 1px solid var(--rule);
+             background: var(--page); color: var(--ink); width: 15rem; }
+.trail { color: var(--muted); font-size: 1.05rem; margin: 0.4rem 0 0.8rem; min-height: 1.5em; }
+.page-text { flex: 1; font-size: 1.45rem; line-height: 2.05; max-width: 46rem; margin-inline: auto; width: 100%; color: var(--ink); }
+.page-text p { margin: 0 0 1rem; text-align: justify; }
+.page-text h3 { color: var(--lapis); font-size: 1.5rem; margin: 1.4rem 0 0.5rem; }
+.page-text mark { background: var(--gilt); color: inherit; border-radius: 3px; padding: 0 0.1em; }
+.page-text .folio { text-align: center; color: var(--muted); font: 400 0.95rem var(--sans); margin-top: 1.4rem; }
+.page-text .empty { font: 400 1.05rem var(--sans); color: var(--muted); text-align: center; margin-top: 4rem; }
+.page-text progress { display: block; width: min(24rem, 80%); margin: 1rem auto; accent-color: var(--gold); }
+.page-text .hit { font-size: 1.2rem; line-height: 1.8; margin: 0 0 0.9rem; }
+.page-text .hit a { font: 600 0.95rem var(--sans); color: var(--lapis); text-decoration: none; margin-inline-end: 0.4rem; }
+.page-text .hits-count { font: 400 0.95rem var(--sans); color: var(--muted); }
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem;
+         border-top: 1px solid var(--rule); margin-top: 1rem; font: 400 0.95rem var(--sans); }
+.pager button { font: 500 0.95rem var(--sans); padding: 0.45rem 0.9rem; border-radius: 7px; border: 1px solid var(--rule);
+                background: var(--page); color: var(--ink); cursor: pointer; }
+.pager button:disabled { opacity: 0.4; cursor: default; }
+.pager .where { display: flex; align-items: center; gap: 0.6rem; color: var(--muted); }
+.pager select, .pager input { font: 400 0.95rem var(--sans); padding: 0.3rem 0.5rem; border-radius: 6px; border: 1px solid var(--rule);
+                              background: var(--page); color: var(--ink); }
+.contents { overflow-y: auto; border-inline-start: 1px solid var(--rule); background: var(--page); padding: 1rem 0.6rem; }
+.toc a { display: block; color: var(--ink); text-decoration: none; font-family: var(--arabic); font-size: 1.12rem;
+         line-height: 1.5; padding: 0.25rem 0.5rem; border-radius: 6px; }
+.toc a:hover { background: var(--vellum); }
+.toc a.on { background: var(--lapis); color: var(--page); }
+.drawer .book-link { display: inline-block; font: 500 0.88rem var(--sans); color: var(--lapis); margin: 0.1rem 0 0.4rem; }
+@media (max-width: 1100px) { .workspace.books { grid-template-columns: 15rem minmax(0, 1fr); } .contents { display: none; } }
+@media (max-width: 860px) { .workspace.books { grid-template-columns: 1fr; } .workspace.books .side { max-height: 14rem; }
+  .reader-head { flex-direction: column; align-items: stretch; } .book-find { width: auto; } .book-title { font-size: 1.4rem; } }
+
 @media (max-width: 1100px) {
   .workspace { grid-template-columns: 14rem minmax(0, 1fr); }
   .drawer { grid-column: 1 / -1; border-inline-start: 0; border-top: 1px solid var(--rule); max-height: 45vh; }

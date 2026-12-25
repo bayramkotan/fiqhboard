@@ -173,3 +173,26 @@ def test_topic_filter_books_and_question_of_the_day(app, window):
     assert visible and set(visible) == {"Purity"}
     home.show_book("")
     assert all(not card.isHidden() for _k, card in home.cards)
+
+
+def test_books_page_opens_a_book_at_a_cited_page(app, window, tmp_path, monkeypatch):
+    import time
+
+    from test_core import _book_remote
+
+    _book_remote(tmp_path, monkeypatch)
+    window.navigate(("books", "test", 0, 2, "غسل الوجه واليدين"))
+    page = window.books
+    end = time.time() + 20
+    while (page.book is None or page.pending) and time.time() < end:
+        app.processEvents()
+        time.sleep(0.02)
+    assert page.book is not None and page.book.label(page.index) == "1/2"
+    assert page.mark and page.mark[0] == page.index
+    assert "غسل الوجه" in page.text.toPlainText()
+    page.go(page.index + 1)
+    assert page.where.text() and "ومسح الرأس" in page.text.toPlainText()
+    page.find.setText("النية")
+    page._search()
+    assert "1/3" in page.text.toPlainText()
+    assert window.stack.currentWidget() is page

@@ -104,6 +104,15 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("folder", nargs="?", help="manifest: the fiqhboard-data folder to write manifest.json into")
     p.add_argument("--force", action="store_true", help="download every file again")
     p.add_argument("--check", action="store_true", help="manifest: only say whether manifest.json is up to date")
+    p = sub.add_parser("book", help="the books themselves: list them, read a page, see the contents, search one")
+    p.add_argument("work", nargs="?", help="the work (quduri, hidaya, radd, khalil, …); without it: the list")
+    p.add_argument("page", nargs="?", help="the page to read: 16, or volume/page as 1/16")
+    p.add_argument("--toc", action="store_true", help="the headings, each with its volume/page")
+    p.add_argument("--search", metavar="WORDS", help="every page the words are on, harakat and alef forms ignored")
+    p.add_argument("--download", action="store_true", help="only download the book (and keep it)")
+    p.add_argument("--remove", action="store_true", help="delete the downloaded copy")
+    p.add_argument("--limit", type=_positive, default=50, help="--search: at most this many places (default 50)")
+    p.add_argument("--json", action="store_true", help="JSON instead of text")
     p = sub.add_parser("shortcut", help="put fiqhboard on the desktop and in the applications menu, with its icon")
     p.add_argument("--no-desktop", action="store_true", help="only the applications menu")
     p.add_argument("--no-menu", action="store_true", help="only the desktop")
@@ -532,6 +541,85 @@ def cmd_data(args) -> int:
     return 0
 
 
+def cmd_book(args) -> int:
+    from fiqhboard.core import books
+
+    entries = books.catalog()
+    if not entries:
+        print("the list of books could not be read: no network, and none kept yet", file=sys.stderr)
+        return 1
+    if not args.work:
+        rows = [{"work": e.id, "title": e.title_ar, "volumes": e.volumes, "size_mb": round(e.bytes / 1e6, 1),
+                 "downloaded": books.downloaded(e)} for e in entries.values()]
+        if args.json:
+            _dump(rows)
+        else:
+            for r in rows:
+                print(f"{'✓' if r['downloaded'] else ' '} {r['work']:<12} {r['size_mb']:>5} MB  {r['title']}")
+        return 0
+    entry = entries.get(args.work)
+    if entry is None:
+        print(f"no such book: {args.work} (fqb book lists them)", file=sys.stderr)
+        return 1
+    if args.remove:
+        books.remove(entry)
+        print(f"removed {books.path_of(entry)}")
+        return 0
+    if not books.downloaded(entry):
+        def step(done, total):
+            if sys.stderr.isatty():
+                print(f"\r  {done / 1e6:.1f}/{(total or entry.bytes) / 1e6:.1f} MB", end="", file=sys.stderr, flush=True)
+        try:
+            books.download(entry, step)
+        except OSError as e:
+            print(f"\ndownload failed: {e}", file=sys.stderr)
+            return 1
+        if sys.stderr.isatty():
+            print("\r", end="", file=sys.stderr)
+    if args.download:
+        print(f"{books.path_of(entry)}")
+        return 0
+    book = books.open_book(entry)
+    if args.toc:
+        rows = [{"level": h.level, "title": h.title, "page": book.label(h.page)} for h in book.toc]
+        if args.json:
+            _dump(rows)
+        else:
+            for r in rows:
+                print(f"{r['page']:>8}  {'  ' * (r['level'] - 1)}{r['title']}")
+        return 0
+    if args.search:
+        hits = book.search(args.search, limit=args.limit)
+        if args.json:
+            _dump([{"page": book.label(i), "text": text} for i, text in hits])
+        else:
+            for i, text in hits:
+                print(f"{book.label(i):>8}  …{text}…")
+            if not hits:
+                print("not found")
+        return 0 if hits else 1
+    vol, page = None, 1
+    if args.page:
+        a, _sep, b = args.page.partition("/")
+        try:
+            vol, page = (int(a), int(b)) if b else (None, int(a))
+        except ValueError:
+            print(f"not a page: {args.page} (16, or volume/page as 1/16)", file=sys.stderr)
+            return 1
+    index = book.find_page(vol, page)
+    if index is None:
+        print(f"no page {args.page} in {args.work}", file=sys.stderr)
+        return 1
+    if args.json:
+        _dump({"work": entry.id, "page": book.label(index),
+               "chapter": [h.title for h in book.chapter_of(index)], "text": book.page_text(index)})
+    else:
+        print(f"{entry.title_ar} · {book.label(index)} · " + " ‹ ".join(h.title for h in book.chapter_of(index)))
+        print()
+        print(book.page_text(index))
+    return 0
+
+
 def cmd_shortcut(args) -> int:
     from fiqhboard.core import shortcut
 
@@ -911,7 +999,7 @@ def cmd_update(args) -> int:
 COMMANDS = {"topics": cmd_topics, "topic": cmd_topic, "term": cmd_term, "sources": cmd_sources,
             "config": cmd_config, "validate": cmd_validate, "search": cmd_search, "stats": cmd_stats, "schools": cmd_schools, "scholar": cmd_scholar,
             "export": cmd_export, "bookmark": cmd_bookmark, "diagram": cmd_diagram, "db": cmd_db,
-            "doctor": cmd_doctor, "update": cmd_update, "shortcut": cmd_shortcut, "data": cmd_data}
+            "doctor": cmd_doctor, "update": cmd_update, "shortcut": cmd_shortcut, "data": cmd_data, "book": cmd_book}
 
 
 def main(argv=None) -> int:

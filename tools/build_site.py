@@ -40,6 +40,10 @@ def export(data) -> dict:
         quotes = [s["quote"] for s in p.sources if s.get("quote")]
         if quotes:
             out["q"] = quotes
+        # where each source is in its book, for "Open in the book": [work, volume (0: none), page]
+        loc = [[s["work"], s.get("vol") or 0, s["page"]] for s in p.sources if s.get("work") and s.get("page")]
+        if loc:
+            out["loc"] = loc
         eds = [data.works[s["work"]]["edition"] for s in p.sources
                if s.get("work") in data.works and data.works[s["work"]].get("edition")]
         if eds:
@@ -100,6 +104,16 @@ def main() -> None:
     manifest = sync.build_manifest(DATA_DIR, sync.REQUIRES)
     (OUT / "data" / sync.MANIFEST).write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n",
                                               encoding="utf-8")
+    # the books page: the works, by school, with their names; the texts themselves come from fiqhboard-data
+    shelf = [{"id": w["id"], "school": w.get("school") or "", "latin": f"{w['author']}, {w['title']}",
+              "ar": f"{w['title_ar']} — {w['author_ar']}", "edition": w.get("edition", "")} for w in data.works.values()]
+    if data.scholars and data.scholars.work:
+        w = data.scholars.work
+        shelf.append({"id": w["id"], "school": "scholars", "latin": f"{w['author']}, {w['title']}",
+                      "ar": f"{w['title_ar']} — {w['author_ar']}", "edition": w.get("edition", "")})
+    names = {sid: data.school(sid)["name"] for sid in ("hanafi", "maliki", "shafii", "hanbali")}
+    (OUT / "data" / "books.json").write_text(json.dumps({"schools": names, "works": shelf}, ensure_ascii=False),
+                                             encoding="utf-8")
     (OUT / "img").mkdir(exist_ok=True)
     for name in SHOTS:
         shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)

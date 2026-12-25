@@ -12,15 +12,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.15-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.16-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS%20(pip)-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.15-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.16-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <a href="https://crates.io/crates/fiqhboard">
-    <img src="https://img.shields.io/badge/crates.io-v0.0.15-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.16-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.15).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-two topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1251 of the 1252 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.16).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-two topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1251 of the 1252 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -88,6 +88,7 @@ Comparing the four schools usually means reading four books, each in its own voc
 | **Decision diagrams.** The prostration of forgetfulness as four trees, one per school, each asking in its own terms; the rulings coloured by what they ask for — before or after the salam, make it up, pray again. | **The same, in Arabic**: the trees grow from the right. Ctrl + wheel zooms, *Fit* shows the whole. |
 | ![The four schools: the imams and their years](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/schools.png) | ![The sources of law, in Turkish](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/usul-turkish.png) |
 | **The four schools.** Each imam with his full name, his city and years, the students who carried the school on and where it is followed today — the four on one line of hijri years. | **The sources of law**, school by school: *yes · in part · no*, and a note where a school qualifies its use. In Turkish here, Emerald theme. |
+| ![The books: al-Hidāya at the page a position cites, the passage marked](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/books.png) | ![Sources](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/sources.png) |
 | ![The prayer: standing and recitation](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-prayer.png) | ![Preferences](https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/preferences.png) |
 | **The prayer.** Whether al-Fātiḥa is a pillar, whether the follower recites it, the basmala, raising the hands, where they are held, āmīn — each school in its own terms. | **Preferences** (<kbd>Ctrl</kbd> <kbd>,</kbd>): the themes as pictures, the text and the Arabic sized apart, the languages, what the window opens on, the data folder. |
 | **Search** everything at once: questions, topics, terms, evidence, books. Arabic diacritics and letter forms are ignored (النية finds النِّيَّة), and so are case and accents (wajib finds wājib). | **Saved questions** with your own notes: the star on a row, or <kbd>Ctrl</kbd> <kbd>D</kbd>. |
@@ -100,6 +101,7 @@ Comparing the four schools usually means reading four books, each in its own voc
 - **Export** a topic or a question as PDF (Arabic joined and right to left, as on the screen), PNG, Markdown or HTML — each with the list of its sources.
 - **Terms explained where they are read** — hover over a school's term in a cell for its definition and what it means in that school.
 - **The glossary** — rulings, concepts, method and ranks (qiyās, istiḥsān, maṣlaḥa, ʿurf, istiṣḥāb, the schools' names for their relied-upon views…): each term's root, its general definition, its sense in each school, and the terms related to it. **The sources** — the works by school, with the author's death year, and every row that cites each work, one click away.
+- **The books** — the works themselves, as their editions print them: al-Qudūrī, al-Hidāya, Radd al-Muḥtār, Khalīl, al-Dardīr, al-Nawawī, al-Haytamī, Ibn Qudāma, al-Buhūtī, Ibn Rushd and al-Dhahabī's Siyar. Read a book by its chapters, volumes and pages, search inside it (harakat and letter forms ignored), or press **Open in the book** under a quoted passage to land on its page with the passage marked. A book is downloaded from fiqhboard-data the first time it is opened, checked against its SHA-256, and kept; the same reader is on [fiqhboard.com](https://fiqhboard.com/book.html).
 - **Back and forward** through everything visited (<kbd>Alt</kbd> <kbd>←</kbd> / <kbd>Alt</kbd> <kbd>→</kbd>), search with <kbd>Ctrl</kbd> <kbd>K</kbd>, the pages with <kbd>Ctrl</kbd> <kbd>1</kbd>–<kbd>7</kbd>, Preferences with <kbd>Ctrl</kbd> <kbd>,</kbd>, all shortcuts with <kbd>F1</kbd>. **Help → Check for updates** asks PyPI and npm and updates each copy where it is; **Help → Check the installation** shows every copy of fiqhboard on the computer (as `fqb doctor`).
 
 ## 🧩 How a row is built
@@ -184,6 +186,7 @@ Everything the window shows, the command line shows too — from the same core, 
 | `fqb bookmark add wudu.obligatory niyya --note "…"` | Saved questions: `list`, `add`, `remove`, `note`, `export FILE`, `import FILE` — the window's star |
 | `fqb validate [FOLDER]` | Check a data folder (without one: the data in use); exit code 1 on an error |
 | `fqb db build -o fiqhboard.db` | The data as one SQLite file with a full-text index (`info`, `search`) |
+| `fqb book` · `fqb book hidaya 1/16` · `fqb book minhaj --toc` · `fqb book radd --search "…"` | The books: the list, a page, the headings, every page a phrase is on (each downloaded the first time) |
 | `fqb data` · `fqb data update` | Which data is in use, and download the newest from fiqhboard-data (the window does it once a day) |
 | `fqb config data.folder ~/fiqhboard-data` | Read the data from another folder (`default` for the downloaded data) |
 | `fqb config view.ui_language tr` | Show or change a setting (`view.theme`, `view.text_scale`, `view.arabic_scale`, `view.start`, `view.ui_language`, `content.language`, `data.folder`) |

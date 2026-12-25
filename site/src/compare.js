@@ -140,7 +140,8 @@ function drawDrawer() {
         term ? [el("dt", {}, t("cmp_term")), el("dd", {}, el("span", { class: "arabic" }, term.ar), " ", term.latin)] : null,
         el("dt", {}, t("cmp_basis")), el("dd", {}, (DATA.bases[p.b] || {}).latin || p.b, " ", el("span", { class: "arabic" }, (DATA.bases[p.b] || {}).ar || "")),
         el("dt", {}, t("cmp_source")), el("dd", {}, el("span", { title: (p.ed || []).join("\n") }, p.src), " ", el("span", { class: "status" }, p.st === "reviewed" ? t("cmp_reviewed") : t("cmp_draft"))),
-        (p.q || []).map((text) => el("dd", { class: "passage-row" }, el("p", { class: "arabic passage", dir: "rtl" }, text))),
+        (p.q || []).map((text, i) => el("dd", { class: "passage-row" }, el("p", { class: "arabic passage", dir: "rtl" }, text),
+          p.loc && p.loc[i] ? el("a", { class: "book-link", href: bookHref(p.loc[i], text) }, t("bk_open") + " ↗") : null)),
         p.n ? [el("dt", {}, t("cmp_note")), el("dd", {}, pick(p.n))] : null));
   };
   drawer.replaceChildren(
@@ -155,6 +156,12 @@ function drawDrawer() {
         el("p", { class: "arabic quote" }, e.ar),
         LANG !== "ar" && e.text && e.text[LANG] ? el("p", {}, e.text[LANG]) : null,
         el("cite", {}, pick(e.ref))))) : null);
+}
+
+/** The page of the book a passage is on, the passage's first words carried along to be marked there. */
+function bookHref([work, vol, page], quote) {
+  const words = (quote || "").split("…")[0].trim().split(/\s+/).slice(0, 8).join(" ");
+  return `book.html#${work}/${vol || 0}/${page}` + (words ? `/${encodeURIComponent(words)}` : "");
 }
 
 function draw() {

@@ -479,3 +479,79 @@ def test_settings_are_read_again_only_when_changed(tmp_path, monkeypatch):
     data["view.theme"] = "slate"
     path.write_text(json.dumps(data) + "   ", encoding="utf-8")   # another size: another process wrote it
     assert config.get("view.theme") == "slate"
+
+
+BOOK = """######OpenITI#
+
+#META# الكتاب: كتاب تجربة
+#META#Header#End#
+
+### | كتاب الطهارة
+# الطهارة شرط للصلاة ms001 والماء
+~~طهور في نفسه مطهر لغيره.
+
+PageV01P001
+
+### || باب الوضوء
+# فرض الوضوء غسل الوجه واليدين | PageV01P002 | ومسح الرأس وغسل الرجلين.
+# <span class="matn">والنِّيَّةُ سنة</span> عندنا.
+
+PageV01P003
+"""
+
+
+def _book_remote(tmp_path, monkeypatch):
+    import hashlib
+    import json
+
+    remote = tmp_path / "remote"
+    (remote / "sources" / "test").mkdir(parents=True)
+    (remote / "sources" / "test" / "Test.Book-ara1").write_text(BOOK, encoding="utf-8")
+    body = BOOK.encode("utf-8")
+    (remote / "sources" / "sources.json").write_text(json.dumps({"release": "v1", "works": {"test": {
+        "version": "Test.Book-ara1", "sha256": hashlib.sha256(body).hexdigest(), "bytes": len(body),
+        "title": "كتاب تجربة", "volumes": "1", "openiti": "", "release": "v1"}}}), encoding="utf-8")
+    monkeypatch.setenv("FIQHBOARD_DATA_URL", remote.as_uri() + "/")
+    return remote
+
+
+def test_books_are_downloaded_checked_paged_and_searched(tmp_path, monkeypatch):
+    from fiqhboard.core import books
+
+    remote = _book_remote(tmp_path, monkeypatch)
+    entries = books.catalog()
+    entry = entries["test"]
+    assert not books.downloaded(entry)
+    seen = []
+    books.download(entry, lambda done, total: seen.append(done))
+    assert books.downloaded(entry) and seen[-1] == len(BOOK.encode("utf-8"))
+    book = books.open_book(entry)
+    assert [book.label(i) for i in range(len(book.pages))] == ["1/1", "1/2", "1/3"]
+    assert [(h.level, h.title, h.page) for h in book.toc] == [(1, "كتاب الطهارة", 0), (2, "باب الوضوء", 1)]
+    assert book.page_blocks(0) == [("heading", "كتاب الطهارة"),
+                                   ("para", "الطهارة شرط للصلاة والماء طهور في نفسه مطهر لغيره.")]
+    assert book.page_text(1).endswith("غسل الوجه واليدين")            # the bars of an inline break are gone
+    assert book.page_text(2).startswith("ومسح الرأس") and "<span" not in book.page_text(2)
+    assert [h.title for h in book.chapter_of(2)] == ["كتاب الطهارة", "باب الوضوء"]
+    assert books.open_book(entry).pages == book.pages                  # the second time, from the index
+    # harakat, alef forms and spacing do not matter; a passage may run over onto the next page
+    assert book.search("النية سنة")[0][0] == 2
+    page, start, end = book.locate("غسل الوجه واليدين … ومسح الرأس", near=1)
+    assert page == 1 and book.page_text(1)[start:end] == "غسل الوجه واليدين"
+    assert book.locate("واليدين ومسح الرأس")[0] == 1
+    assert book.locate("لا يوجد هذا") is None
+    # a text that does not match its checksum is refused, and nothing is kept
+    books.remove(entry)
+    (remote / "sources" / "test" / "Test.Book-ara1").write_text(BOOK + "x", encoding="utf-8")
+    with pytest.raises(OSError):
+        books.download(entry)
+    assert not books.downloaded(entry)
+
+
+def test_book_command_line(tmp_path, monkeypatch, capsys):
+    _book_remote(tmp_path, monkeypatch)
+    assert cli.main(["book"]) == 0 and "test" in capsys.readouterr().out
+    assert cli.main(["book", "test", "2"]) == 0 and "غسل الوجه" in capsys.readouterr().out
+    assert cli.main(["book", "test", "--toc"]) == 0 and "باب الوضوء" in capsys.readouterr().out
+    assert cli.main(["book", "test", "--search", "النية"]) == 0 and "1/3" in capsys.readouterr().out
+    assert cli.main(["book", "test", "9"]) == 1

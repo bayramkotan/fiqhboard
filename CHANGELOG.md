@@ -2,6 +2,16 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.16] — 2026-12-26
+
+- **The books, to read in the application and on fiqhboard.com.** A new Books page holds the eleven works the positions are quoted from and al-Dhahabī's *Siyar*, as their editions print them (OpenITI's texts, kept in fiqhboard-data):
+  - a shelf by school; the contents of the open book, following the page being read; the page itself in Amiri, right to left, with its volume and page; previous and next page, a volume list and a page box;
+  - **search inside the book**, harakat, alef forms, tatweel and punctuation ignored; each place a link to its page;
+  - **Open in the book** under every quoted passage — in the evidence drawer, on the Scholars page and in Compare online — opens the book at the cited page with the passage marked, even where it runs over onto the next page; **Read the book** on the Sources page opens a work from its start.
+  - A book is downloaded the first time it is opened (in a thread, with its progress), checked against its SHA-256 in fiqhboard-data's sources.json, and kept in the data folder with a small index of its pages and headings, so the next opening needs no network. If the mirror cannot give it, OpenITI's own release is asked.
+  - `fqb book` lists the books; `fqb book hidaya 1/16` prints a page, `--toc` the headings, `--search` every page a phrase is on, `--download` and `--remove` manage the kept copy.
+  - On fiqhboard.com, book.html reads the same texts from the fiqhboard-data mirror, checks them and keeps them in the browser; Compare online links each passage to its page there.
+
 ## [0.0.15] — 2026-12-25
 
 - **A question of the day**, the same in the desktop app, on the phone and on fiqhboard.com: a different question every day, walking through every question of every topic, with the four answers and a way into the matrix and its sources. On the site it is the first button of "Try a question", with a link to Compare online.

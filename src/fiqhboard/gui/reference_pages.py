@@ -14,6 +14,7 @@ from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, d
 class _Page(QWidget):
     language_requested = Signal(str)        # kept for the main window's wiring; the sidebar changes the language
     open_question = Signal(str, str)        # topic, question
+    open_book = Signal(str, int, int, str)  # work, volume, page, quote (the Sources page: a work from its start)
 
     def title(self) -> tuple[str, str]:
         return "", ""
@@ -236,6 +237,11 @@ class SourcesPage(_Page):
                                       died=w["died"]), "CardText"))
                 row.addStretch(1)
                 row.addWidget(arabic(f"{w['title_ar']} — {w['author_ar']}", 12.5, color=theme.current().ink))
+                read = QPushButton(t("Read the book ↗"))
+                read.setObjectName("Link")
+                read.setCursor(Qt.CursorShape.PointingHandCursor)
+                read.clicked.connect(lambda _c=False, wid=w["id"]: self.open_book.emit(wid, 0, 0, ""))
+                row.addWidget(read)
                 box.addLayout(row)
                 if w.get("edition"):
                     edition = arabic(w["edition"], 10.5, color=theme.current().muted)

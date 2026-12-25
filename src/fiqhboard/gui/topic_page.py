@@ -211,6 +211,7 @@ class Drawer(QScrollArea):
     """The evidence drawer: each school's position with its note, basis, source and other views; then the
     evidence and the terms the row uses."""
 
+    open_book = Signal(str, int, int, str)       # work, volume (0: none), page, the quoted passage
     open_term = Signal(str)
     star_toggled = Signal(str, bool)
 
@@ -358,6 +359,17 @@ class Drawer(QScrollArea):
         for s in p.sources:
             if s.get("quote"):
                 box.addWidget(self._passage(s["quote"]))
+            if s.get("work") and s.get("page"):
+                go = QPushButton(t("Open in the book ↗"))
+                go.setObjectName("Link")
+                go.setCursor(Qt.CursorShape.PointingHandCursor)
+                go.setToolTip(t("The page this passage is on, in the book itself"))
+                go.clicked.connect(lambda _c=False, s=s: self.open_book.emit(s["work"], s.get("vol") or 0, s["page"],
+                                                                              s.get("quote") or ""))
+                row = QHBoxLayout()
+                row.addStretch(1)
+                row.addWidget(go)
+                box.addLayout(row)
         return card
 
     @staticmethod
@@ -408,6 +420,7 @@ class Drawer(QScrollArea):
 
 class TopicPage(QWidget):
     language_requested = Signal(str)
+    open_book = Signal(str, int, int, str)
     selection_changed = Signal(str, str)        # topic, question ("" when none)
     open_term = Signal(str)
     bookmarks_changed = Signal()
@@ -439,6 +452,7 @@ class TopicPage(QWidget):
         self.scroll.setWidget(self.body)
         self.drawer = Drawer()
         self.drawer.open_term.connect(self.open_term.emit)
+        self.drawer.open_book.connect(self.open_book.emit)
         self.drawer.star_toggled.connect(self._star)
         split.addWidget(self.scroll)
         split.addWidget(self.drawer)

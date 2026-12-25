@@ -213,6 +213,7 @@ class ScholarsPage(QWidget):
     """The Scholars page (Ctrl+8)."""
 
     language_requested = Signal(str)
+    open_book = Signal(str, int, int, str)          # work, volume, page, the quoted passage
 
     def __init__(self, data: Data, lang: str) -> None:
         super().__init__()
@@ -1088,7 +1089,17 @@ class ScholarsPage(QWidget):
         v.addWidget(words)
         where = label(self._where(src), "DrawerMuted")
         where.setToolTip(self.s.work.get("edition", ""))
-        v.addWidget(where)
+        foot = QHBoxLayout()
+        foot.addWidget(where, 1)
+        if src.get("page") and self.s.work.get("id"):
+            go = QPushButton(t("Open in the book ↗"))
+            go.setObjectName("Link")
+            go.setCursor(Qt.CursorShape.PointingHandCursor)
+            go.setToolTip(t("The page this passage is on, in the book itself"))
+            go.clicked.connect(lambda _c=False, s=src: self.open_book.emit(self.s.work["id"], s.get("vol") or 0,
+                                                                            s["page"], s.get("quote") or ""))
+            foot.addWidget(go)
+        v.addLayout(foot)
         return frame
 
     def _ego(self, pid: str) -> QWidget:
