@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The funeral: the Fātiḥa, the mosque, one who is absent, the martyr, and the grave",
-  "tr": "Cenaze: Fâtiha, mescit, gâib, şehit ve kabir",
-  "ar": "الجنائز: الفاتحة، والمسجد، والغائب، والشهيد، والقبر"
+  "en": "The funeral: the Fātiḥa, the mosque, one who is absent, the martyr, where the imam stands, and the grave",
+  "tr": "Cenaze: Fâtiha, mescit, gaip, şehit, imamın durduğu yer ve kabir",
+  "ar": "الجنازة: الفاتحة، والمسجد، والغائب، والشهيد، وموقف الإمام، والقبر"
  },
  "lead": {
-  "en": "All four pray over the dead with four takbīrs and leave the martyr of the battlefield unwashed. They differ on whether the Fātiḥa is part of the prayer, on holding it inside a mosque, on praying over someone who died in another town, on praying over the martyr, and on whether the grave is humped or flat.",
-  "tr": "Dördü de ölüye dört tekbirle namaz kılar ve savaş meydanının şehidini yıkamaz. Fâtiha'nın namazın parçası olup olmadığında, mescitte kılmakta, başka şehirde ölene namaz kılmakta, şehide namaz kılmakta ve kabrin tümsek mi düz mü olacağında ayrılırlar.",
-  "ar": "يصلى على الميت بأربع تكبيرات، واختلفوا في الفاتحة، والصلاة في المسجد، وعلى الغائب، وعلى الشهيد، وتسنيم القبر."
+  "en": "All four pray over the dead with four takbīrs and leave the martyr of the battlefield unwashed. They differ on whether the Fātiḥa is part of the prayer, on holding it inside a mosque, on praying over someone who died in another town, on praying over the martyr, on where the imam stands by a man and by a woman, and on whether the grave is humped or flat.",
+  "tr": "Dördü de ölüye dört tekbirle namaz kılar ve savaş meydanındaki şehidi yıkamaz. Fâtiha'nın namazın parçası olup olmadığında, mescitte kılınmasında, başka şehirde ölene namazda, şehide namazda, imamın erkeğin ve kadının neresinde durduğunda ve kabrin hörgüçlü mü düz mü olduğunda ayrılırlar.",
+  "ar": "يصلى على الميت بأربع تكبيرات ولا يغسل الشهيد، واختلفوا في الفاتحة، والصلاة في المسجد، وعلى الغائب، وعلى الشهيد، وموقف الإمام من الرجل والمرأة، وتسنيم القبر."
  },
  "questions": [
   {
@@ -548,6 +548,126 @@
       "en": "Humping the grave is better than flattening it, by Sufyān al-Tammār: \"I saw the grave of the Prophet ﷺ humped\" (al-Bukhārī), and likewise from al-Ḥasan; and because flattening is more like the buildings of the people of this world.",
       "tr": "Kabri tümsek yapmak düzlemekten daha faziletlidir; Süfyân et-Temmâr: \"Peygamber'in ﷺ kabrini tümsek gördüm\" (Buhârî), Hasan'dan da benzeri; ayrıca düzlemek dünya ehlinin binalarına daha çok benzer.",
       "ar": "وتسنيمه أفضل من تسطيحه."
+     }
+    }
+   }
+  },
+  {
+   "id": "imam_stand",
+   "text": {
+    "en": "Where does the imam stand by the dead in the funeral prayer?",
+    "tr": "Cenaze namazında imam ölünün neresinde durur?",
+    "ar": "أين يقف الإمام من الميت في صلاة الجنازة؟"
+   },
+   "answers": [
+    {
+     "id": "chest",
+     "label": {
+      "en": "at the chest, for a man and a woman alike",
+      "tr": "erkek ve kadın için aynı: göğsün hizasında",
+      "ar": "بحذاء الصدر من الرجل والمرأة"
+     }
+    },
+    {
+     "id": "middle_shoulders",
+     "label": {
+      "en": "at the middle of a man, and at the shoulders of a woman",
+      "tr": "erkeğin ortasında, kadının omuzlarında",
+      "ar": "بوسط الرجل ومنكبي المرأة"
+     }
+    },
+    {
+     "id": "head_hips",
+     "label": {
+      "en": "at the head of a man, and at the hips of a woman",
+      "tr": "erkeğin başında, kadının kalçalarında",
+      "ar": "عند رأس الرجل وعجز المرأة"
+     }
+    },
+    {
+     "id": "chest_middle",
+     "label": {
+      "en": "at the chest of a man, and at the middle of a woman",
+      "tr": "erkeğin göğsünde, kadının ortasında",
+      "ar": "عند صدر الرجل ووسط المرأة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "chest",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 90,
+       "quote": "ويقوم الذي يصلي على الرجل والمرأة بحذاء الصدر لأنه موضع القلب وفيه نور الإيمان فيكون القيام عنده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one praying over a man or a woman stands level with the chest, because it is the place of the heart, in which is the light of faith, so standing there is (fitting).",
+      "tr": "Erkeğe ya da kadına namaz kıldıran göğsün hizasında durur, çünkü orası kalbin yeridir ve imanın nuru oradadır; bu yüzden orada durulur.",
+      "ar": "ويقوم الذي يصلي على الرجل والمرأة بحذاء الصدر."
+     }
+    },
+    "maliki": {
+     "answer": "middle_shoulders",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 50,
+       "quote": "ووقوف إمام بالوسط ومنكبي المرأة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among its recommended acts:) the imam standing at the middle (of a man), and at the shoulders of a woman.",
+      "tr": "(Menduplarından:) imamın (erkeğin) ortasında ve kadının omuzlarında durması.",
+      "ar": "ووقوف إمام بالوسط ومنكبي المرأة."
+     }
+    },
+    "shafii": {
+     "answer": "head_hips",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "ويقف عند رأس الرجل وعجزها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He stands at the head of a man and at her hips.",
+      "tr": "Erkeğin başında, kadının kalçalarında durur.",
+      "ar": "ويقف عند رأس الرجل وعجزها."
+     }
+    },
+    "hanbali": {
+     "answer": "chest_middle",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 111,
+       "quote": "(ويسن أن يقوم إمام عند صدر رجل) روي عن ابن مسعود قال في المقنع وغيره: عند رأسه للخبر وهو قريب من الأول لقرب أحدهما من الآخر فالواقف عند أحدهما واقف عند الآخر (ووسط امرأة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is a sunna for the imam to stand at the chest of a man — reported from Ibn Masʿūd; al-Muqniʿ and others say at his head, by the report, which is close to the first, since the one is near the other — and at the middle of a woman.",
+      "tr": "İmamın erkeğin göğsünde durması sünnettir — İbn Mes'ûd'dan rivayet edilir; el-Mukni' ve başkaları rivayete dayanarak başında der, bu birinciye yakındır, çünkü biri ötekine yakındır — kadının da ortasında.",
+      "ar": "ويسن أن يقوم إمام عند صدر رجل ووسط امرأة."
      }
     }
    }

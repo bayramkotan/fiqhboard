@@ -338,5 +338,8 @@
  "Stop": "Anhalten",
  "All years": "Alle Jahre",
  "Up to {y} AH ({c} CE)": "Bis {y} n. H. ({c} n. Chr.)",
- "Creating the shortcut…": "Verknüpfung wird erstellt…"
+ "Creating the shortcut…": "Verknüpfung wird erstellt…",
+ "Filter topics…": "Themen filtern…",
+ "Question of the day": "Frage des Tages",
+ "Open with the sources": "Mit den Quellen öffnen"
 }

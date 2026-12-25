@@ -2,6 +2,21 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.15] — 2026-12-25
+
+- **A question of the day**, the same in the desktop app, on the phone and on fiqhboard.com: a different question every day, walking through every question of every topic, with the four answers and a way into the matrix and its sources. On the site it is the first button of "Try a question", with a link to Compare online.
+- **Finding a topic among ninety**:
+  - **Desktop**: the topics in the sidebar are grouped by book (Purity, Prayer, Zakat, …), each closed to its name and count but the one being read, with a filter above them that searches titles, paths and questions. On the start page, a chip for each book shows only its topics.
+  - **Phone**: a row of book chips and a filter at the head of the topics list.
+  - **fiqhboard.com**: in Compare online each book folds to its name and count; the one being read stays open.
+- **One more topic, 17 more questions**, every position quoted from the school's own text with volume and page:
+  - **New topic**: the sunnas of wuḍūʾ — whether wiping the ears is a sunna or obligatory, whether they take fresh water, and whether the head is wiped once or three times.
+  - **Prayer**: whether the takbīrs of moving and the glorification in bowing and prostration are obligatory; whether the hands, knees and feet must touch the ground in prostration; praying behind an openly sinful imam; who comes first to lead; where the imam stands in the funeral prayer.
+  - **Zakat**: carrying zakat to another town. **Sacrifice**: when its time begins on the day of sacrifice.
+  - **Marriage and divorce**: exchange marriage (shighār); when the wife of a missing man may remarry. **Gifts**: the life-gift (ʿumrā). **Inheritance**: whether the father's mother inherits while the father is alive.
+  - **Crimes and punishments**: whether retaliation is only by the sword; a third theft. **War and peace**: the amount of the jizya.
+- The titles and leads of twelve topics now name every difference they hold, in English, Turkish and Arabic; the oaths topic and the vows topic now sit in one book, "Oaths and vows". 92 topics, 313 questions, 1252 positions — 1251 checked against the text.
+
 ## [0.0.14] — 2026-12-25
 
 - **The desktop window opens much faster.** Each page is now made the first time it is shown, not all nine at start (making the window took about 1.8 s here, now about 0.4 s); the settings file is read once and kept until it changes, instead of being opened hundreds of times at start — on Windows every opening is also checked by the virus scanner.

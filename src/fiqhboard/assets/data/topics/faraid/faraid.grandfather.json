@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "When the father has died before the deceased: does the father's father shut out the full and paternal brothers?",
-  "tr": "Baba ölenden önce vefat etmişse: babanın babası öz ve baba bir kardeşleri mirastan düşürür mü?",
-  "ar": "الجد أبو الأب مع الإخوة الأشقاء أو لأب: أيحجبهم أم يقاسمهم؟"
+  "en": "The grandparents: the father's father with the brothers, and the father's mother with the father",
+  "tr": "Dede ve nine: babanın babası kardeşlerle, babanın annesi babayla",
+  "ar": "الجد والجدة: الجد مع الإخوة، وأم الأب مع الأب"
  },
  "lead": {
-  "en": "Three of the schools let the grandfather share with the brothers, taking whichever is more for him; Abū Ḥanīfa alone puts him in the father's place, while his two companions sided with the others.",
-  "tr": "Üç mezhep dedeyi kardeşlerle paylaştırır ve onun için hangisi fazlaysa onu verir; dedeyi baba yerine koyan yalnız Ebû Hanîfe'dir, iki talebesi ise diğerlerinin tarafındadır.",
-  "ar": "يقاسم الجدُّ الإخوةَ عند الثلاثة وله الأحظ، وانفرد أبو حنيفة بتنزيله منزلة الأب، ووافق صاحباه الجمهور."
+  "en": "Three of the schools let the grandfather share with the full and paternal brothers, taking whichever is more for him; Abū Ḥanīfa alone puts him in the father's place, while his two companions sided with the others. Three hold that the father shuts out his own mother; the Hanbalis alone let her inherit while her son is alive.",
+  "tr": "Üç mezhep dedeyi öz ve baba bir kardeşlerle paylaştırır ve onun için hangisi fazlaysa onu verir; onu babanın yerine koyan yalnız Ebû Hanîfe'dir, iki talebesi ise diğerlerinin yanında yer aldı. Üç mezhep babanın kendi annesini düşürdüğünü söyler; oğlu hayattayken onu mirasçı kılan yalnız Hanbelîlerdir.",
+  "ar": "يقاسم الجد الإخوة عند ثلاثة وانفرد أبو حنيفة بحجبهم به، ويحجب الأب أمه عند ثلاثة وانفرد الحنابلة بتوريثها مع ابنها."
  },
  "questions": [
   {
@@ -125,6 +125,110 @@
       "en": "Like the father in every case but this fourth one: with brothers he takes the better of sharing as a brother or a third of the whole.",
       "tr": "Her hâlde baba gibidir, bu dördüncü hâl hariç: kardeşlerle birlikte kardeş gibi paylaşmak ile malın üçte birinden iyisini alır.",
       "ar": "كالأب إلا في حال رابع: مع الإخوة له الأحظ من المقاسمة أو ثلث المال."
+     }
+    }
+   }
+  },
+  {
+   "id": "grandmother_father",
+   "text": {
+    "en": "Does the father's mother inherit while the father is alive?",
+    "tr": "Babanın annesi, baba hayattayken mirasçı olur mu?",
+    "ar": "هل ترث أم الأب مع وجود الأب؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: the father excludes his own mother",
+      "tr": "hayır: baba kendi annesini düşürür",
+      "ar": "لا، الأب يحجب أمه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: she inherits while her son is alive",
+      "tr": "evet: oğlu hayattayken de mirasçı olur",
+      "ar": "نعم ترث وابنها حي"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 782,
+       "quote": "(و) تسقط (الجدات مطلقا) أبويات أم أميات (بالأم والأبويات بالأب)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grandmothers are excluded altogether — those on the father's side and those on the mother's — by the mother, and those on the father's side by the father.",
+      "tr": "Nineler — baba tarafından da anne tarafından da — anneyle tamamen düşer; baba tarafından olanlar babayla düşer.",
+      "ar": "وتسقط الجدات مطلقا أبويات أم أميات بالأم والأبويات بالأب."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 260,
+       "quote": "والجدة فأكثر وأسقطها الأم مطلقا والأب: الجدة من قبله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The sixth goes to) the grandmother, one or more; the mother excludes her in every case, and the father excludes the grandmother on his side.",
+      "tr": "(Altıda bir) bir ya da daha fazla nineye (verilir); anne onu her durumda düşürür, baba da kendi tarafındaki nineyi.",
+      "ar": "والجدة فأكثر وأسقطها الأم مطلقا والأب الجدة من قبله."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 183,
+       "quote": "والجد كالأب إلا أن الأب يسقط الإخوة والأخوات والجد يقاسمهم إن كانوا لأبوين أو لأب والأب يسقط أم نفسه ولا يسقطها الجد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grandfather is like the father, except that the father excludes the brothers and sisters while the grandfather shares with them if they are full or paternal; and the father excludes his own mother, while the grandfather does not exclude her.",
+      "tr": "Dede baba gibidir; ancak baba erkek ve kız kardeşleri düşürür, dede ise öz ya da baba bir iseler onlarla paylaşır; baba kendi annesini düşürür, dede onu düşürmez.",
+      "ar": "والأب يسقط أم نفسه ولا يسقطها الجد."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 419,
+       "quote": "(وترث الجدة) أم الأب. (و) ترث (أم الجد وابنهما حي سواء كان أبا أو جدا) فلا يحجب الأب أم نفسه ولا أم أبيه وكذلك الجد لا يحجب أمه (كما لو كان عما) روي عن ابن عمر وابن مسعود وأبي موسى وعمران بن حصين وأبي الطفيل - رضي الله تعالى عنهم - لما روى ابن مسعود «أول جدة أطعمها رسول الله - صلى الله عليه وسلم - السدس أم أب مع أبيها وابنها حي» أخرجه الترمذي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The grandmother — the father's mother — inherits, and so does the grandfather's mother, while their son is alive, whether he is the father or the grandfather: the father does not exclude his own mother or his father's mother, nor does the grandfather exclude his mother, just as if he were an uncle. This is reported from Ibn ʿUmar, Ibn Masʿūd, Abū Mūsā, ʿImrān b. Ḥuṣayn and Abu l-Ṭufayl, by Ibn Masʿūd's report: \"the first grandmother the Messenger of Allah ﷺ gave the sixth was a father's mother, with her son alive\" (al-Tirmidhī).",
+      "tr": "Nine — babanın annesi — ve dedenin annesi, oğulları hayattayken, baba da dede de olsa, mirasçı olur: baba kendi annesini ve babasının annesini düşürmez, dede de annesini düşürmez, amca olsaydı nasıl düşürmezse. Bu, İbn Ömer, İbn Mes'ûd, Ebû Mûsâ, İmrân b. Husayn ve Ebu't-Tufeyl'den rivayet edilir; İbn Mes'ûd'un \"Resûlullah'ın ﷺ altıda bir verdiği ilk nine, oğlu hayattayken bir babanın annesiydi\" rivayeti sebebiyle (Tirmizî).",
+      "ar": "وترث الجدة أم الأب وأم الجد وابنهما حي."
      }
     }
    }

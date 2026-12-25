@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Paying zakat: its value, its recipients, paying early, and the alms of breaking the fast",
-  "tr": "Zekâtın ödenmesi: değeri, alanları, erken ödeme ve fıtır sadakası",
-  "ar": "إخراج الزكاة: القيمة، والأصناف، والتعجيل، وزكاة الفطر"
+  "en": "Paying zakat: its value, its recipients, paying early, carrying it elsewhere, and the alms of breaking the fast",
+  "tr": "Zekâtın ödenmesi: değeri, alanları, erken ödeme, başka yere götürme ve fıtır sadakası",
+  "ar": "إخراج الزكاة: القيمة، والأصناف، والتعجيل، والنقل، وزكاة الفطر"
  },
  "lead": {
-  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over paying before the year is out, over how much wheat makes the alms of the Fiṭr, who pays it for a wife or a non-Muslim slave, whether it may go to a poor dhimmī, and the moment it falls due.",
-  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa gittiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın kendisi yerine değerini ödemekte, her sınıfa pay verilip verilmeyeceğinde, yıl dolmadan ödemekte, fıtır sadakasının ne kadar buğday olduğunda, eş ve gayrimüslim köle için onu kimin ödeyeceğinde, fakir bir zimmîye verilip verilemeyeceğinde ve vaktinin ne zaman girdiğinde ayrılırlar.",
-  "ar": "اتفقوا على مصارف الزكاة الثمانية وعلى وجوب الفطرة عن النفس ومن يمونه، واختلفوا في القيمة، وتعميم الأصناف، والتعجيل، وقدر البر، وفطرة الزوجة والعبد الكافر، ودفعها إلى الذمي، ووقت الوجوب."
+  "en": "The four agree that zakat goes to the eight kinds named in the Qur'an, and that the alms of the Fiṭr are due for oneself and one's dependants at the end of Ramadan. They part over paying the value instead of the thing itself, over whether every kind must receive a share, over paying before the year is out, over carrying it to another town, over how much wheat makes the alms of the Fiṭr, who pays it for a wife or a non-Muslim slave, whether it may go to a poor dhimmī, and the moment it falls due.",
+  "tr": "Dördü de zekâtın Kur'an'da sayılan sekiz sınıfa gittiğinde ve fıtır sadakasının Ramazan sonunda kişinin kendisi ve bakmakla yükümlü olduğu kimseler için gerektiğinde birleşir. Malın kendisi yerine değerini ödemekte, her sınıfa pay verilip verilmeyeceğinde, yıl dolmadan ödemekte, başka şehre götürmekte, fıtır sadakasının ne kadar buğday olduğunda, eş ve gayrimüslim köle için onu kimin ödeyeceğinde, fakir bir zimmîye verilip verilemeyeceğinde ve vaktinin ne zaman girdiğinde ayrılırlar.",
+  "ar": "اتفقوا على مصارف الزكاة الثمانية وعلى وجوب الفطرة عن النفس ومن يمونه، واختلفوا في القيمة، وتعميم الأصناف، والتعجيل، ونقل الزكاة، وقدر البر، وفطرة الزوجة والعبد الكافر، ودفعها إلى الذمي، ووقت الوجوب."
  },
  "questions": [
   {
@@ -863,6 +863,132 @@
       "en": "Zakat may not be given to an unbeliever — the hadith of Muʿādh states it, and it is a help owed by the Muslim, so not owed to the unbeliever, like maintenance — unless his heart is to be won … even if it is the alms of breaking the fast: it is not given to an unbeliever, like zakat on wealth.",
       "tr": "Zekât kâfire verilemez — Muâz hadisi bunu açıkça söyler; ayrıca Müslümana farz bir yardımlaşmadır, nafaka gibi kâfire farz olmaz — kalbi kazanılacak biri değilse … fıtır sadakası olsa bile: mal zekâtı gibi kâfire verilmez.",
       "ar": "ولو كانت زكاة فطر فلا تدفع إلى كافر."
+     }
+    }
+   }
+  },
+  {
+   "id": "moving",
+   "text": {
+    "en": "May zakat be carried from the place where it fell due to another town?",
+    "tr": "Zekât, vacip olduğu yerden başka bir şehre götürülebilir mi?",
+    "ar": "هل يجوز نقل الزكاة من بلدها إلى بلد آخر؟"
+   },
+   "answers": [
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is disliked, unless to one's relatives or to people in greater need",
+      "tr": "mekruhtur; akrabaya ya da daha muhtaç olanlara götürmek hariç",
+      "ar": "يكره إلا إلى قرابته أو قوم أحوج"
+     }
+    },
+    {
+     "id": "needier",
+     "label": {
+      "en": "it must be given where it fell due or nearby, unless others are in greater need, then most of it goes to them",
+      "tr": "vacip olduğu yerde ya da yakınında verilmelidir; başkaları daha muhtaçsa çoğu onlara gider",
+      "ar": "تفرق بموضع الوجوب أو قربه إلا لأعدم فأكثرها له"
+     }
+    },
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "it is not allowed",
+      "tr": "caiz değildir",
+      "ar": "يمنع نقلها"
+     }
+    },
+    {
+     "id": "forbidden_counts",
+     "label": {
+      "en": "not to a distance at which the prayer is shortened; but if one does, it counts",
+      "tr": "namazın kısaltıldığı mesafeye caiz değildir; ama yapılırsa geçerli olur",
+      "ar": "لا يجوز إلى مسافة القصر فإن فعل أجزأه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 112,
+       "quote": "قال: ويكره نقل الزكاة من بلد إلى بلد وإنما يفرق صدقة كل فريق فيهم لما روينا من حديث معاذ رضي الله تعالى عنه وفيه رعاية حق الجوار إلا أن ينقلها الإنسان إلى قرابته أو إلى قوم هم أحوج من أهل بلده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Carrying zakat from one town to another is disliked; the alms of each group are distributed among them, by the hadith of Muʿādh we reported, and in that is regard for the right of neighbours — unless a person carries it to his relatives or to people in greater need than those of his town.",
+      "tr": "Zekâtı bir şehirden başka bir şehre götürmek mekruhtur; her topluluğun sadakası kendi içinde dağıtılır, rivayet ettiğimiz Muâz hadisi sebebiyle; bunda komşuluk hakkını gözetmek vardır — ancak kişi onu akrabalarına ya da kendi şehrinin halkından daha muhtaç olanlara götürürse başka.",
+      "ar": "ويكره نقل الزكاة من بلد إلى بلد … إلا أن ينقلها الإنسان إلى قرابته أو إلى قوم هم أحوج من أهل بلده."
+     }
+    },
+    "maliki": {
+     "answer": "needier",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 59,
+       "quote": "ووجب نيتها وتفرقتها بموضع الوجوب أو قربه إلا لإعدم فأكثرها له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its intention is obligatory, and distributing it at the place where it fell due or near it — unless (others are) in greater need, then most of it goes to them.",
+      "tr": "Niyeti ve vacip olduğu yerde ya da yakınında dağıtılması vaciptir — (başkaları) daha muhtaç değilse; öyleyse çoğu onlara gider.",
+      "ar": "ووجب نيتها وتفرقتها بموضع الوجوب أو قربه إلا لأعدم فأكثرها له."
+     }
+    },
+    "shafii": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 203,
+       "quote": "والأظهر منع نقل الزكاة ولو عدم الأصناف في البلد وجب النقل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By the more evident view, carrying zakat (elsewhere) is not allowed; if none of the categories are in the town, carrying it is obligatory.",
+      "tr": "En zahir görüşe göre zekâtı (başka yere) götürmek caiz değildir; şehirde sınıflardan hiçbiri yoksa götürmek vaciptir.",
+      "ar": "والأظهر منع نقل الزكاة."
+     }
+    },
+    "hanbali": {
+     "answer": "forbidden_counts",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 263,
+       "quote": "(ولا يجوز نقلها) أي الزكاة (عن بلدها إلى ما تقصر فيه الصلاة ولو) كان النقل (لرحم وشدة حاجة أو لاستيعاب الأصناف)"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 264,
+       "quote": "(فإن خالف وفعل) أي نقل الزكاة إلى بلد تقصر فيه الصلاة (أجزأه) المنقول"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is not allowed to carry it from its town to a place at which the prayer is shortened, even for a relative, for great need, or to reach every category … If he goes against this and carries it to such a town, what he carried counts.",
+      "tr": "Onu kendi şehrinden namazın kısaltıldığı bir yere götürmek caiz değildir, akraba için, büyük ihtiyaç için ya da bütün sınıflara ulaştırmak için bile … Buna aykırı davranıp onu öyle bir şehre götürürse, götürdüğü geçerli olur.",
+      "ar": "ولا يجوز نقلها عن بلدها إلى ما تقصر فيه الصلاة … فإن خالف وفعل أجزأه."
      }
     }
    }

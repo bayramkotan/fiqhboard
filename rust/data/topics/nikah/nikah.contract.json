@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Contracting a marriage: the guardian, the witnesses, the words, the bride's consent, defects, the marriage that makes lawful, and the wedding feast",
-  "tr": "Nikâh akdi: veli, şahitler, sözler, gelinin rızası, kusurlar, hülle ve düğün yemeği",
-  "ar": "عقد النكاح: الولي، والشهود، والصيغة، والإجبار، والعيوب، والتحليل، والوليمة"
+  "en": "Contracting a marriage: the guardian, the witnesses, consent, and what makes it void",
+  "tr": "Nikâh akdi: veli, şahitler, rıza ve onu geçersiz kılan şeyler",
+  "ar": "عقد النكاح: الولي، والشهود، والرضا، وما يفسده"
  },
  "lead": {
-  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation; only the Hanafis forbid a father to marry off his adult virgin daughter against her will, deny annulment for madness, leprosy or vitiligo, contract marriage with words of gift, hold valid a marriage made to return a thrice-divorced woman to her first husband, and make answering a wedding-feast invitation a sunna rather than a duty.",
-  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Yalnız Ebû Hanîfe ergin kadının kendi nikâhını kıymasına izin verir; yalnız Mâlik şahitliği zifaftan önceye bırakır; yalnız Hanefîler babanın ergin bakire kızını rızası olmadan evlendirmesini yasaklar, delilik, cüzzam ya da alaca sebebiyle feshi kabul etmez, hibe sözleriyle nikâh kıyar, üç talâkla boşanmış kadını ilk kocasına döndürmek için yapılan nikâhı geçerli sayar ve düğün davetine icabeti vazife değil sünnet sayar.",
-  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول وعلى استئذان الثيب، وانفرد الحنفية بمسائل منها أن إجابة دعوة الوليمة سنة."
+  "en": "All four hold that a marriage is made by an offer and an acceptance and that a previously married woman is not married without her consent. Abū Ḥanīfa alone lets an adult woman contract her own marriage; Mālik alone has the witnessing done before consummation; only the Hanafis forbid a father to marry off his adult virgin daughter against her will, deny annulment for madness, leprosy or vitiligo, contract marriage with words of gift, hold valid a marriage made to return a thrice-divorced woman to her first husband, hold valid an exchange marriage with a fair dowry for each wife, and make answering a wedding-feast invitation a sunna rather than a duty.",
+  "tr": "Dördü de nikâhın icap ve kabulle kurulduğunda ve daha önce evlenmiş kadının rızası olmadan evlendirilemeyeceğinde birleşir. Yalnız Ebû Hanîfe ergin kadının kendi nikâhını kıymasına izin verir; yalnız Mâlik şahitliği zifaftan önceye bırakır; yalnız Hanefîler babanın ergin bakire kızını rızası olmadan evlendirmesini yasaklar, delilik, cüzzam ya da alaca sebebiyle feshi kabul etmez, hibe sözleriyle nikâh kıyar, üç talâkla boşanmış kadını ilk kocasına döndürmek için yapılan nikâhı geçerli sayar, değişim nikâhını her kadına mehr-i misille geçerli sayar ve düğün davetine icabeti vazife değil sünnet sayar.",
+  "ar": "اتفقوا على انعقاد النكاح بالإيجاب والقبول وعلى استئذان الثيب، وانفرد الحنفية بمسائل منها تصحيح نكاح الشغار بمهر المثل وأن إجابة دعوة الوليمة سنة."
  },
  "questions": [
   {
@@ -751,6 +751,110 @@
       "en": "The wedding feast is recommended — the Prophet ﷺ said to ʿAbd al-Raḥmān ibn ʿAwf when he told him he had married: \"may Allah bless you; give a feast, even with one sheep\" — and answering it is owed, by his word: \"whoever does not answer has disobeyed Allah and His Messenger\".",
       "tr": "Düğün yemeği müstehaptır — Peygamber ﷺ evlendiğini haber veren Abdurrahman b. Avf'a \"Allah mübarek kılsın; bir koyunla da olsa ziyafet ver\" dedi — ona icabet vaciptir; \"icabet etmeyen Allah'a ve Resûlüne isyan etmiştir\" sözüyle.",
       "ar": "والإجابة إليها واجبة."
+     }
+    }
+   }
+  },
+  {
+   "id": "shighar",
+   "text": {
+    "en": "Exchange marriage (shighār): each man marries his daughter to the other, the one marriage being the dowry of the other — is the marriage valid?",
+    "tr": "Değişim nikâhı (şiğâr): her biri kızını ötekine, bir nikâh ötekinin mehri olmak üzere verir — nikâh geçerli midir?",
+    "ar": "نكاح الشغار: هل يصح؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes: both contracts stand, and each wife has a fair dowry",
+      "tr": "evet: iki akit de geçerlidir, her kadına mehr-i misil vardır",
+      "ar": "يصح العقدان ولكل واحدة مهر مثلها"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no: it is void and annulled",
+      "tr": "hayır: bâtıldır ve feshedilir",
+      "ar": "لا يصح ويفسخ"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 201,
+       "quote": "وإذا زوج الرجل بنته على أن يزوجه الآخر بنته أو أخته ليكون أحد العقدين عوضا عن الآخر فالعقدان جائزان ولكل واحدة منهما مهر مثلها وقال الشافعي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a man marries his daughter to another on condition that the other marries him his daughter or sister, so that each contract is the price of the other, both contracts are valid and each woman has a fair dowry. (Al-Shāfiʿī said both contracts are void.)",
+      "tr": "Bir adam kızını, öteki de kendisine kızını ya da kız kardeşini vermek şartıyla, her akit ötekinin karşılığı olmak üzere evlendirirse, iki akit de geçerlidir ve her birine mehr-i misil vardır. (Şâfiî iki akdin de bâtıl olduğunu söyledi.)",
+      "ar": "فالعقدان جائزان ولكل واحدة منهما مهر مثلها."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 106,
+       "quote": "أو كزوجني أختك بمائة على أن أزوجك أختي بمائة وهو وجه الشغار وإن لم يسم فصريحه وفسخ فيه وإن في واحدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Or as \"marry me your sister for a hundred on condition that I marry you my sister for a hundred\": this is the shighār in its outward form; if no dowry is named, it is the shighār outright, and it is annulled, even if (unnamed) in one of the two.",
+      "tr": "Ya da \"kız kardeşini yüze bana ver, ben de kız kardeşimi yüze sana vereyim\" gibi: bu, şiğârın görünüşüdür; mehir belirtilmezse açık şiğârdır ve feshedilir, ikisinden yalnız birinde olsa bile.",
+      "ar": "وهو وجه الشغار وإن لم يسم فصريحه وفسخ فيه وإن في واحدة."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 205,
+       "quote": "ولا نكاح الشغار وهو زوجتكها على أن تزوجني بنتك وبضع كل واحدة صداق الأخرى فيقبل فإن لم يجعل البضع صداقا فالأصح الصحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor (is valid) the shighār marriage: \"I marry her to you on condition that you marry me your daughter, and the marriage-right of each is the dowry of the other\", and he accepts. If he did not make the marriage-right a dowry, the soundest view is that it is valid.",
+      "tr": "Şiğâr nikâhı da (geçerli) değildir: \"Onu sana, sen de bana kızını vermen şartıyla verdim; her birinin nikâh hakkı ötekinin mehridir\" der, o da kabul eder. Nikâh hakkını mehir yapmadıysa en sahih görüşe göre geçerlidir.",
+      "ar": "ولا نكاح الشغار وهو زوجتكها على أن تزوجني بنتك وبضع كل واحدة صداق الأخرى."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 93,
+       "quote": "(وهو أن يزوجه وليته على أن يزوجه الآخر وليته ولا مهر بينهما) أي (سكتا عنه أو شرطا نفيه ولو لم يقل وبضع كل واحدة منهما مهر الأخرى وكذا لو جعلا بضع كل واحدة ودراهم معلومة مهرا للأخرى) ولا تختلف الرواية عن أحمد أن نكاح الشغار فاسد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is that he marries his ward to another on condition that the other marries him his ward, with no dowry between them — whether they are silent about it or stipulate there is none — even if he does not say \"the marriage-right of each is the dowry of the other\"; and likewise if they make the marriage-right of each plus a known sum the dowry of the other. The report from Aḥmad does not vary that the shighār marriage is invalid.",
+      "tr": "Velisi olduğu kadını, öteki de kendisine velisi olduğu kadını vermek şartıyla, aralarında mehir olmadan — susmuş ya da mehrin olmamasını şart koşmuş olsunlar — \"her birinin nikâh hakkı ötekinin mehridir\" demese bile evlendirmesidir; her birinin nikâh hakkını ve belli bir miktar parayı ötekinin mehri yapmaları da böyledir. Ahmed'den rivayet şiğâr nikâhının fâsit olduğunda değişmez.",
+      "ar": "ولا تختلف الرواية عن أحمد أن نكاح الشغار فاسد."
      }
     }
    }

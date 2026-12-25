@@ -163,6 +163,7 @@ class MainWindow(QMainWindow):
         self._pages[key] = page
         if key == "home":
             page.open_topic.connect(lambda tid: self.navigate(("topic", tid, "")))
+            page.open_question.connect(lambda a, b: self.navigate(("topic", a, b)))
             page.search_requested.connect(self.run_search)
         elif key == "topics":
             page.selection_changed.connect(self._row_selected)
@@ -267,27 +268,43 @@ class MainWindow(QMainWindow):
 
         box.addSpacing(8)
         box.addWidget(label(t("TOPICS"), "SidebarHeading"))
+        self.tree_filter = QLineEdit()
+        self.tree_filter.setObjectName("TreeFilter")
+        self.tree_filter.setPlaceholderText(t("Filter topics…"))
+        self.tree_filter.setClearButtonEnabled(True)
+        self.tree_filter.textChanged.connect(self._filter_tree)
+        box.addWidget(self.tree_filter)
         self.tree = QTreeWidget()
         self.tree.setObjectName("Topics")
         self.tree.setHeaderHidden(True)
-        self.tree.setIndentation(14)
+        self.tree.setIndentation(10)
         self.tree.setRootIsDecorated(False)
         self.tree.setCursor(Qt.CursorShape.PointingHandCursor)
         self.tree.setStyleSheet("QTreeWidget#Topics { margin-left: 18px; margin-right: 12px; }")
-        parents: dict[tuple, QTreeWidgetItem] = {}
+        # One branch per book (Purity, Prayer, …), closed but for the one being read: with ninety topics an open
+        # tree was a long scroll. The topic's own sub-heading goes before its title.
+        books: dict[str, QTreeWidgetItem] = {}
         for topic in self.data.topics:
-            path = tuple(pick(topic.path, self.lang))
-            parent = parents.get(path)
+            path = pick(topic.path, self.lang) or [""]
+            parent = books.get(path[0])
             if parent is None:
-                parent = QTreeWidgetItem([" › ".join(path)])
+                parent = QTreeWidgetItem([path[0]])
                 parent.setFlags(Qt.ItemFlag.ItemIsEnabled)
+                parent.setData(0, Qt.ItemDataRole.UserRole + 1, path[0])
                 self.tree.addTopLevelItem(parent)
-                parents[path] = parent
-            child = QTreeWidgetItem([pick(topic.title, self.lang)])
+                books[path[0]] = parent
+            title = pick(topic.title, self.lang)
+            child = QTreeWidgetItem([title])
+            child.setToolTip(0, " › ".join(path) + "\n" + title)
             child.setData(0, Qt.ItemDataRole.UserRole, topic.id)
+            haystack = " ".join([title, pick(topic.title, "ar"), pick(topic.title, "en"), " ".join(path),
+                                 " ".join(pick(q.text, self.lang) for q in topic.questions)])
+            child.setData(0, Qt.ItemDataRole.UserRole + 2, haystack.casefold())
             parent.addChild(child)
-        self.tree.expandAll()
+        self._label_books()
         self.tree.itemClicked.connect(self._topic_clicked)
+        self.tree.itemExpanded.connect(lambda _i: self._label_books())
+        self.tree.itemCollapsed.connect(lambda _i: self._label_books())
         box.addWidget(self.tree, 1)
 
         for title, items, current, slot in (
@@ -433,6 +450,35 @@ class MainWindow(QMainWindow):
         topic_id = item.data(0, Qt.ItemDataRole.UserRole)
         if topic_id:
             self.navigate(("topic", topic_id, ""))
+        elif item.childCount():
+            item.setExpanded(not item.isExpanded())
+
+    def _label_books(self) -> None:
+        """Each book's line: an arrow that says open or closed, the name and how many topics it holds."""
+        rtl = i18n.rtl()
+        for i in range(self.tree.topLevelItemCount()):
+            parent = self.tree.topLevelItem(i)
+            shown = sum(not parent.child(j).isHidden() for j in range(parent.childCount()))
+            arrow = "▾" if parent.isExpanded() else ("◂" if rtl else "▸")
+            parent.setText(0, f"{arrow}  {parent.data(0, Qt.ItemDataRole.UserRole + 1)}  ·  {shown}")
+
+    def _filter_tree(self, text: str) -> None:
+        """Keep the topics whose title, path or questions hold the words typed; open every book that has one."""
+        words = text.casefold().split()
+        for i in range(self.tree.topLevelItemCount()):
+            parent = self.tree.topLevelItem(i)
+            any_shown = False
+            for j in range(parent.childCount()):
+                child = parent.child(j)
+                hay = child.data(0, Qt.ItemDataRole.UserRole + 2) or ""
+                show = all(w in hay for w in words)
+                child.setHidden(not show)
+                any_shown |= show
+            parent.setHidden(not any_shown)
+            parent.setExpanded(bool(words) and any_shown)
+        if not words:
+            self._sync_tree()
+        self._label_books()
 
     def _sync_tree(self) -> None:
         tp = self._pages.get("topics")
@@ -441,8 +487,12 @@ class MainWindow(QMainWindow):
             parent = self.tree.topLevelItem(i)
             for j in range(parent.childCount()):
                 child = parent.child(j)
-                child.setSelected(child.data(0, Qt.ItemDataRole.UserRole) == current
-                                  and tp is not None and self.stack.currentWidget() is tp)
+                here = (child.data(0, Qt.ItemDataRole.UserRole) == current
+                        and tp is not None and self.stack.currentWidget() is tp)
+                child.setSelected(here)
+                if here and not parent.isExpanded():
+                    parent.setExpanded(True)
+                    self.tree.scrollToItem(child)
 
     def show_page(self, key: str) -> None:
         """Kept for tools/make_screenshots.py: the page by its key."""

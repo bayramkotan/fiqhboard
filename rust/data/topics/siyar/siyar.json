@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who may be given protection for the jizya?",
-  "tr": "Kimlere cizye karşılığında zimmet verilir?",
-  "ar": "ممن تقبل الجزية؟"
+  "en": "The jizya: from whom it is accepted, and how much",
+  "tr": "Cizye: kimden kabul edilir ve ne kadardır",
+  "ar": "الجزية: ممن تقبل وكم هي"
  },
  "lead": {
-  "en": "All four accept the jizya from Jews, Christians and Magians. They differ on other non-Muslims.",
-  "tr": "Dördü de Yahudi, Hristiyan ve Mecûsîlerden cizye kabul eder. Diğer gayrimüslimlerde ayrılırlar.",
-  "ar": "تقبل الجزية من اليهود والنصارى والمجوس عند الأربعة، ويختلفون فيمن سواهم."
+  "en": "All four accept the jizya from Jews, Christians and Magians. They differ on other non-Muslims, and on the amount the imam imposes on those he has conquered: graded by wealth, four dinars, or at least one.",
+  "tr": "Dördü de cizyeyi Yahudilerden, Hristiyanlardan ve Mecûsîlerden kabul eder. Diğer gayrimüslimlerde ve imamın fethettiği kimselere koyduğu miktarda ayrılırlar: servete göre kademeli, dört dinar ya da en az bir dinar.",
+  "ar": "تقبل الجزية من اليهود والنصارى والمجوس، واختلفوا في غيرهم، وفي قدرها على من غلب عليهم الإمام."
  },
  "questions": [
   {
@@ -133,6 +133,116 @@
       "en": "Only from the people of the Book — Jews and Christians and those who follow their scriptures — and the Magians.",
       "tr": "Yalnız Kitap ehlinden — Yahudiler, Hristiyanlar ve onların kitaplarına uyanlar — ve Mecûsîlerden.",
       "ar": "لا تؤخذ إلا من أهل الكتاب والمجوس."
+     }
+    }
+   }
+  },
+  {
+   "id": "jizya_amount",
+   "text": {
+    "en": "How much is the jizya that the imam imposes on those he has conquered?",
+    "tr": "İmamın fethettiği kimselere koyduğu cizye ne kadardır?",
+    "ar": "كم الجزية التي يضعها الإمام على من غلب عليهم؟"
+   },
+   "answers": [
+    {
+     "id": "graded",
+     "label": {
+      "en": "forty-eight dirhams a year for the rich, twenty-four for the middling, twelve for the poor who can work",
+      "tr": "yılda zengine kırk sekiz, orta hallıya yirmi dört, çalışabilen fakire on iki dirhem",
+      "ar": "على الغني ثمانية وأربعون درهما وعلى المتوسط أربعة وعشرون وعلى الفقير اثنا عشر"
+     }
+    },
+    {
+     "id": "four_dinars",
+     "label": {
+      "en": "four dinars or forty dirhams a year; the poor man's is lessened to what he can bear, and it is not raised",
+      "tr": "yılda dört dinar ya da kırk dirhem; fakirinki gücüne göre azaltılır, artırılmaz",
+      "ar": "أربعة دنانير أو أربعون درهما وينقص الفقير بوسعه ولا يزاد"
+     }
+    },
+    {
+     "id": "least_dinar",
+     "label": {
+      "en": "at least one dinar a year; the imam should bargain for two from the middling and four from the rich",
+      "tr": "yılda en az bir dinar; imam orta hallıdan iki, zenginden dört dinar almak için pazarlık etmelidir",
+      "ar": "أقلها دينار ويستحب المماكسة حتى يأخذ من المتوسط دينارين ومن الغني أربعة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "graded",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 236,
+       "quote": "وجزية يبتدئ الإمام وضعها إذا غلب الكفار وأقرهم على أملاكهم فيضع على الغني الظاهر الغني في كل سنة ثمانية وأربعين درهما يأخذ منه في كل شهر أربعة دراهم وعلى المتوسط الحال أربعة وعشرين درهما في كل شهر درهمين وعلى الفقير المعتمل اثني عشر درهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A jizya that the imam imposes from the start, when he has overcome the unbelievers and left them their property: on the plainly rich, forty-eight dirhams each year, taking four dirhams from him each month; on the middling, twenty-four dirhams, two each month; on the poor man who can earn, twelve dirhams.",
+      "tr": "İmamın kâfirlere galip gelip mallarını ellerinde bıraktığında baştan koyduğu cizye: açıkça zengin olana her yıl kırk sekiz dirhem, her ay dört dirhem alınır; orta hallıya yirmi dört dirhem, her ay iki; kazanabilen fakire on iki dirhem.",
+      "ar": "فيضع على الغني الظاهر الغنى في كل سنة ثمانية وأربعين درهما … وعلى الفقير المعتمل اثني عشر درهما."
+     }
+    },
+    "maliki": {
+     "answer": "four_dinars",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 92,
+       "quote": "للعنوي: أربعة دنانير أو أربعون درهما في سنة والظاهر آخرها ونقص الفقير بوسعه ولا يزاد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For the one conquered by force: four dinars or forty dirhams a year — the apparent view is at its end; the poor man's is lessened to what he can bear, and it is not raised.",
+      "tr": "Zorla fethedilene: yılda dört dinar ya da kırk dirhem — zahir görüşe göre yılın sonunda; fakirinki gücüne göre azaltılır ve artırılmaz.",
+      "ar": "للعنوي أربعة دنانير أو أربعون درهما في سنة … ونقص الفقير بوسعه ولا يزاد."
+     }
+    },
+    "shafii": {
+     "answer": "least_dinar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 313,
+       "quote": "أقل الجزية دينار لكل سنة ويتسحب للإمام مماكسة حتى يأخذ من متوسط دينارين وغنى أربعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The least jizya is a dinar for each year; it is recommended for the imam to bargain until he takes two dinars from the middling and four from the rich.",
+      "tr": "Cizyenin en azı her yıl için bir dinardır; imamın orta hallıdan iki, zenginden dört dinar alıncaya kadar pazarlık etmesi müstehaptır.",
+      "ar": "أقل الجزية دينار لكل سنة."
+     }
+    },
+    "hanbali": {
+     "answer": "graded",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 145,
+       "quote": "وتؤخذ الجزية في رأس كل حول من الموسر ثمانية وأربعون درهما ومن المتوسط أربعة وعشرون درهما ومن دونه اثنا عشر درهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The jizya is taken at the head of each year: from the well-off forty-eight dirhams, from the middling twenty-four, and from those below that twelve.",
+      "tr": "Cizye her yılın başında alınır: varlıklıdan kırk sekiz dirhem, orta hallıdan yirmi dört, daha aşağısından on iki.",
+      "ar": "وتؤخذ الجزية … من الموسر ثمانية وأربعون درهما ومن المتوسط أربعة وعشرون ومن دونه اثنا عشر."
      }
     }
    }

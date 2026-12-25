@@ -662,6 +662,7 @@ Object.assign(STRINGS, {
 // The start page in the manner of isnady.net (2026-12-24): its new words, in every language of the site.
 const HOME_STRINGS = {
   en: {
+    demo_today: "Today",
     skip: "Skip to content", lang_bar: "Language of the site", nav_home: "Home", theme: "Light or dark", dl_for: "Download for",
     hero_free: "Free and open source. Portable: nothing to install.",
     fig_topics: "topics", fig_questions: "questions", fig_positions: "positions, each quoted from its book", fig_langs: "languages of the site",
@@ -688,6 +689,7 @@ const HOME_STRINGS = {
     a4: "The desktop app carries its data and works offline. Once a day it looks for newer data and downloads only what changed. Compare online needs a connection.",
   },
   tr: {
+    demo_today: "Bugünün",
     skip: "İçeriğe geç", lang_bar: "Sitenin dili", nav_home: "Ana sayfa", theme: "Açık ya da koyu", dl_for: "İndir:",
     hero_free: "Ücretsiz ve açık kaynak. Taşınabilir: kurulum yok.",
     fig_topics: "konu", fig_questions: "soru", fig_positions: "görüş, her biri kitabından aktarılmış", fig_langs: "site dili",
@@ -714,6 +716,7 @@ const HOME_STRINGS = {
     a4: "Masaüstü uygulaması verisini yanında taşır ve çevrimdışı çalışır. Günde bir kez yeni veriye bakar ve yalnız değişeni indirir. Çevrimiçi karşılaştırma bağlantı ister.",
   },
   ar: {
+    demo_today: "سؤال اليوم",
     skip: "انتقل إلى المحتوى", lang_bar: "لغة الموقع", nav_home: "الرئيسية", theme: "فاتح أو داكن", dl_for: "نزّل لـ",
     hero_free: "مجاني ومفتوح المصدر. محمول: لا يحتاج إلى تثبيت.",
     fig_topics: "موضوعًا", fig_questions: "مسألة", fig_positions: "قولًا، كلٌّ منقول من كتابه", fig_langs: "لغة للموقع",
@@ -740,6 +743,7 @@ const HOME_STRINGS = {
     a4: "تطبيق سطح المكتب يحمل بياناته ويعمل دون اتصال. ويبحث مرة في اليوم عن بيانات أحدث فينزّل ما تغيّر فقط. أما المقارنة على الشبكة فتحتاج إلى اتصال.",
   },
   fr: {
+    demo_today: "Du jour",
     skip: "Aller au contenu", lang_bar: "Langue du site", nav_home: "Accueil", theme: "Clair ou sombre", dl_for: "Télécharger pour",
     hero_free: "Gratuit et open source. Portable : rien à installer.",
     fig_topics: "sujets", fig_questions: "questions", fig_positions: "avis, chacun cité de son livre", fig_langs: "langues du site",
@@ -766,6 +770,7 @@ const HOME_STRINGS = {
     a4: "L'application de bureau emporte ses données et fonctionne hors ligne. Une fois par jour, elle cherche des données plus récentes et ne télécharge que ce qui a changé. La comparaison en ligne demande une connexion.",
   },
   de: {
+    demo_today: "Heute",
     skip: "Zum Inhalt", lang_bar: "Sprache der Seite", nav_home: "Start", theme: "Hell oder dunkel", dl_for: "Herunterladen für",
     hero_free: "Kostenlos und quelloffen. Portabel: keine Installation.",
     fig_topics: "Themen", fig_questions: "Fragen", fig_positions: "Positionen, jede aus ihrem Buch zitiert", fig_langs: "Sprachen der Seite",
@@ -792,6 +797,7 @@ const HOME_STRINGS = {
     a4: "Die Desktop-App trägt ihre Daten mit sich und arbeitet offline. Einmal am Tag sucht sie nach neueren Daten und lädt nur das Geänderte. Der Online-Vergleich braucht eine Verbindung.",
   },
   es: {
+    demo_today: "De hoy",
     skip: "Ir al contenido", lang_bar: "Idioma del sitio", nav_home: "Inicio", theme: "Claro u oscuro", dl_for: "Descargar para",
     hero_free: "Gratis y de código abierto. Portátil: nada que instalar.",
     fig_topics: "temas", fig_questions: "preguntas", fig_positions: "posiciones, cada una citada de su libro", fig_langs: "idiomas del sitio",
@@ -818,6 +824,7 @@ const HOME_STRINGS = {
     a4: "La aplicación de escritorio lleva sus datos y funciona sin conexión. Una vez al día busca datos más nuevos y descarga solo lo que cambió. La comparación en línea necesita conexión.",
   },
   id: {
+    demo_today: "Hari ini",
     skip: "Lompat ke isi", lang_bar: "Bahasa situs", nav_home: "Beranda", theme: "Terang atau gelap", dl_for: "Unduh untuk",
     hero_free: "Gratis dan sumber terbuka. Portabel: tanpa instalasi.",
     fig_topics: "topik", fig_questions: "pertanyaan", fig_positions: "pendapat, masing-masing dikutip dari kitabnya", fig_langs: "bahasa situs",
@@ -844,6 +851,7 @@ const HOME_STRINGS = {
     a4: "Aplikasi desktop membawa datanya dan berjalan luring. Sekali sehari ia mencari data yang lebih baru dan hanya mengunduh yang berubah. Perbandingan daring memerlukan koneksi.",
   },
   ms: {
+    demo_today: "Hari ini",
     skip: "Langkau ke kandungan", lang_bar: "Bahasa laman", nav_home: "Utama", theme: "Cerah atau gelap", dl_for: "Muat turun untuk",
     hero_free: "Percuma dan sumber terbuka. Mudah alih: tiada pemasangan.",
     fig_topics: "topik", fig_questions: "soalan", fig_positions: "pendapat, setiap satu dipetik daripada kitabnya", fig_langs: "bahasa laman",
@@ -870,6 +878,7 @@ const HOME_STRINGS = {
     a4: "Aplikasi desktop membawa datanya dan berfungsi luar talian. Sekali sehari ia mencari data yang lebih baharu dan memuat turun hanya yang berubah. Perbandingan dalam talian memerlukan sambungan.",
   },
   ru: {
+    demo_today: "Вопрос дня",
     skip: "К содержанию", lang_bar: "Язык сайта", nav_home: "Главная", theme: "Светлая или тёмная", dl_for: "Скачать для",
     hero_free: "Бесплатно и с открытым кодом. Портативно: ничего не нужно устанавливать.",
     fig_topics: "тем", fig_questions: "вопросов", fig_positions: "мнений, каждое с цитатой из своей книги", fig_langs: "языков сайта",
@@ -896,6 +905,7 @@ const HOME_STRINGS = {
     a4: "Настольное приложение несёт свои данные с собой и работает офлайн. Раз в день оно ищет новые данные и загружает только изменившееся. Для сравнения онлайн нужно подключение.",
   },
   kk: {
+    demo_today: "Бүгінгі",
     skip: "Мазмұнға өту", lang_bar: "Сайт тілі", nav_home: "Басты бет", theme: "Ашық не қараңғы", dl_for: "Жүктеу:",
     hero_free: "Тегін және ашық кодты. Тасымалы: орнатудың қажеті жоқ.",
     fig_topics: "тақырып", fig_questions: "сұрақ", fig_positions: "пікір, әрқайсысы өз кітабынан келтірілген", fig_langs: "сайт тілі",
@@ -922,6 +932,7 @@ const HOME_STRINGS = {
     a4: "Жұмыс үстелі қолданбасы деректерін өзімен бірге алып жүреді және желісіз жұмыс істейді. Күніне бір рет жаңа деректерді іздеп, тек өзгергенін жүктейді. Онлайн салыстыруға байланыс керек.",
   },
   tt: {
+    demo_today: "Бүгенге",
     skip: "Эчтәлеккә күчү", lang_bar: "Сайт теле", nav_home: "Баш бит", theme: "Якты яки караңгы", dl_for: "Йөкләү:",
     hero_free: "Бушлай һәм ачык чыганаклы. Күчмә: урнаштыру кирәкми.",
     fig_topics: "тема", fig_questions: "сорау", fig_positions: "фикер, һәрберсе үз китабыннан китерелгән", fig_langs: "сайт теле",
@@ -948,6 +959,7 @@ const HOME_STRINGS = {
     a4: "Өстәл кушымтасы үз мәгълүматын үзе белән йөртә һәм челтәрсез эшли. Көнгә бер тапкыр яңа мәгълүмат эзли һәм үзгәргәнен генә йөкли. Онлайн чагыштыру өчен бәйләнеш кирәк.",
   },
   az: {
+    demo_today: "Günün",
     skip: "Məzmuna keç", lang_bar: "Saytın dili", nav_home: "Ana səhifə", theme: "Açıq və ya tünd", dl_for: "Yüklə:",
     hero_free: "Pulsuz və açıq mənbəli. Daşınan: quraşdırma yoxdur.",
     fig_topics: "mövzu", fig_questions: "sual", fig_positions: "rəy, hər biri öz kitabından sitat", fig_langs: "saytın dili",
@@ -974,6 +986,7 @@ const HOME_STRINGS = {
     a4: "Masaüstü tətbiqi məlumatını özü ilə daşıyır və oflayn işləyir. Gündə bir dəfə yeni məlumat axtarır və yalnız dəyişəni yükləyir. Onlayn müqayisə üçün bağlantı lazımdır.",
   },
   uz: {
+    demo_today: "Kun savoli",
     skip: "Mazmunga oʻtish", lang_bar: "Sayt tili", nav_home: "Bosh sahifa", theme: "Yorugʻ yoki qorongʻi", dl_for: "Yuklab olish:",
     hero_free: "Bepul va ochiq manbali. Koʻchma: oʻrnatish shart emas.",
     fig_topics: "mavzu", fig_questions: "savol", fig_positions: "fikr, har biri oʻz kitobidan iqtibos", fig_langs: "sayt tili",
@@ -1000,6 +1013,7 @@ const HOME_STRINGS = {
     a4: "Ish stoli ilovasi maʼlumotlarini oʻzi bilan olib yuradi va oflayn ishlaydi. Kuniga bir marta yangi maʼlumot qidiradi va faqat oʻzgarganini yuklaydi. Onlayn solishtirish uchun ulanish kerak.",
   },
   bs: {
+    demo_today: "Današnje",
     skip: "Preskoči na sadržaj", lang_bar: "Jezik stranice", nav_home: "Početna", theme: "Svijetlo ili tamno", dl_for: "Preuzmi za",
     hero_free: "Besplatno i otvorenog koda. Prenosivo: ništa se ne instalira.",
     fig_topics: "tema", fig_questions: "pitanja", fig_positions: "mišljenja, svako citirano iz svoje knjige", fig_langs: "jezika stranice",
@@ -1026,6 +1040,7 @@ const HOME_STRINGS = {
     a4: "Desktop aplikacija nosi svoje podatke i radi bez mreže. Jednom dnevno traži novije podatke i preuzima samo ono što se promijenilo. Poređenje na mreži traži vezu.",
   },
   sq: {
+    demo_today: "E sotmja",
     skip: "Kalo te përmbajtja", lang_bar: "Gjuha e faqes", nav_home: "Kreu", theme: "E çelët apo e errët", dl_for: "Shkarko për",
     hero_free: "Falas dhe me burim të hapur. Portativ: asgjë për të instaluar.",
     fig_topics: "tema", fig_questions: "pyetje", fig_positions: "mendime, secili i cituar nga libri i vet", fig_langs: "gjuhë të faqes",
@@ -1052,6 +1067,7 @@ const HOME_STRINGS = {
     a4: "Aplikacioni për desktop i mban të dhënat me vete dhe punon jashtë linje. Një herë në ditë kërkon të dhëna më të reja dhe shkarkon vetëm atë që ka ndryshuar. Krahasimi në linjë kërkon lidhje.",
   },
   fa: {
+    demo_today: "پرسش روز",
     skip: "رفتن به محتوا", lang_bar: "زبان سایت", nav_home: "خانه", theme: "روشن یا تیره", dl_for: "دانلود برای",
     hero_free: "رایگان و متن‌باز. قابل حمل: نیازی به نصب ندارد.",
     fig_topics: "موضوع", fig_questions: "مسئله", fig_positions: "قول، هر یک نقل‌شده از کتابش", fig_langs: "زبان سایت",
@@ -1078,6 +1094,7 @@ const HOME_STRINGS = {
     a4: "برنامهٔ رومیزی داده‌هایش را با خود دارد و آفلاین کار می‌کند. روزی یک بار دنبال داده‌های تازه‌تر می‌گردد و فقط آنچه را تغییر کرده دانلود می‌کند. مقایسهٔ آنلاین به اتصال نیاز دارد.",
   },
   ur: {
+    demo_today: "آج کا سوال",
     skip: "مواد پر جائیں", lang_bar: "سائٹ کی زبان", nav_home: "صفحۂ اول", theme: "روشن یا تاریک", dl_for: "ڈاؤن لوڈ برائے",
     hero_free: "مفت اور اوپن سورس۔ پورٹیبل: کچھ انسٹال کرنے کی ضرورت نہیں۔",
     fig_topics: "موضوعات", fig_questions: "مسائل", fig_positions: "اقوال، ہر ایک اپنی کتاب سے منقول", fig_langs: "سائٹ کی زبانیں",
@@ -1104,6 +1121,7 @@ const HOME_STRINGS = {
     a4: "ڈیسک ٹاپ ایپ اپنا ڈیٹا ساتھ رکھتی ہے اور آف لائن چلتی ہے۔ دن میں ایک بار نئے ڈیٹا کی تلاش کرتی ہے اور صرف بدلی ہوئی چیز ڈاؤن لوڈ کرتی ہے۔ آن لائن موازنے کے لیے کنکشن درکار ہے۔",
   },
   bn: {
+    demo_today: "আজকের",
     skip: "বিষয়বস্তুতে যান", lang_bar: "সাইটের ভাষা", nav_home: "প্রথম পাতা", theme: "আলো বা অন্ধকার", dl_for: "ডাউনলোড করুন:",
     hero_free: "বিনামূল্যে ও ওপেন সোর্স। পোর্টেবল: কিছু ইনস্টল করতে হয় না।",
     fig_topics: "বিষয়", fig_questions: "প্রশ্ন", fig_positions: "মত, প্রতিটি নিজ গ্রন্থ থেকে উদ্ধৃত", fig_langs: "সাইটের ভাষা",
@@ -1130,6 +1148,7 @@ const HOME_STRINGS = {
     a4: "ডেস্কটপ অ্যাপ নিজের ডেটা সঙ্গে রাখে এবং অফলাইনে চলে। দিনে একবার নতুন ডেটা খোঁজে এবং শুধু যা বদলেছে তা ডাউনলোড করে। অনলাইনে তুলনার জন্য সংযোগ লাগে।",
   },
   ta: {
+    demo_today: "இன்றைய",
     skip: "உள்ளடக்கத்திற்குச் செல்", lang_bar: "தளத்தின் மொழி", nav_home: "முகப்பு", theme: "வெளிர் அல்லது இருள்", dl_for: "பதிவிறக்கம்:",
     hero_free: "இலவசம், திறந்த மூலம். எடுத்துச் செல்லக்கூடியது: நிறுவ வேண்டியதில்லை.",
     fig_topics: "தலைப்புகள்", fig_questions: "கேள்விகள்", fig_positions: "கருத்துகள், ஒவ்வொன்றும் தன் நூலிலிருந்து மேற்கோள்", fig_langs: "தள மொழிகள்",

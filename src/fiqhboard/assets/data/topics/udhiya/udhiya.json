@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "The sacrifice of the Feast: owed or a sunna, until when, sharing it, and the sheep's age",
-  "tr": "Kurban: vacip mi sünnet mi, ne zamana kadar, ortaklık ve koyunun yaşı",
-  "ar": "الأضحية: حكمها، وآخر وقتها، والاشتراك، وسن الضأن"
+  "en": "The sacrifice of the Feast: owed or a sunna, when it begins and ends, sharing it, and the sheep's age",
+  "tr": "Bayram kurbanı: vacip mi sünnet mi, ne zaman başlar ve biter, ortaklık ve koyunun yaşı",
+  "ar": "الأضحية: حكمها، وأول وقتها وآخره، والاشتراك فيها، وسن الجذع"
  },
  "lead": {
-  "en": "All four agree that the sacrifice is slaughtered after the Feast prayer on the day of sacrifice, and that a young sheep (jadhaʿ) suffices where goats must be older. Abū Ḥanīfa alone makes it owed by the resident who can afford it; they also part over its last day, over whether seven may share a camel or a cow, and over how old that young sheep must be.",
-  "tr": "Dördü de kurbanın kurban günü bayram namazından sonra kesildiğinde ve keçide daha büyüğü gerekirken genç koyunun (cezaʿ) yettiğinde birleşir. Yalnız Ebû Hanîfe onu gücü yeten mukime vacip sayar; son gününde, yedi kişinin bir deve ya da sığırda ortak olup olamayacağında ve o genç koyunun kaç yaşında olacağında da ayrılırlar.",
-  "ar": "تذبح الأضحية بعد صلاة العيد، ويجزئ الجذع من الضأن، واختلفوا في وجوبها، وآخر وقتها، والاشتراك، وسن الجذع."
+  "en": "All four agree that a young sheep (jadhaʿ) suffices where goats must be older. Abū Ḥanīfa alone makes the sacrifice owed by the resident who can afford it; they also part over when its time begins on the day of sacrifice — after the Feast prayer, after the imam's own sacrifice, or once the time of the prayer has passed — over its last day, over whether seven may share a camel or a cow, and over how old that young sheep must be.",
+  "tr": "Dördü de keçinin daha yaşlı olması gereken yerde genç bir koyunun (cezaʿ) yettiğinde birleşir. Kurbanı, gücü yeten mukime vacip sayan yalnız Ebû Hanîfe'dir; kurban günü vaktinin ne zaman başladığında — bayram namazından sonra mı, imamın kendi kurbanından sonra mı, yoksa namaz kadar vakit geçince mi — son gününde, yedi kişinin bir deve ya da sığıra ortak olup olamayacağında ve o genç koyunun kaç yaşında olması gerektiğinde de ayrılırlar.",
+  "ar": "يجزئ الجذع من الضأن عند الأربعة، وانفرد أبو حنيفة بإيجاب الأضحية، واختلفوا في أول وقتها بعد الصلاة أم بعد ذبح الإمام أم بمضي قدر الصلاة، وفي آخر أيامها، والاشتراك في البدنة والبقرة، وسن الجذع."
  },
  "questions": [
   {
@@ -438,6 +438,116 @@
       "en": "Nothing suffices in a sacrifice — and likewise the blood of tamattuʿ and the like — but a jadhaʿ of sheep, which is six months old (or older animals); its sufficiency is shown by the hadith of Umm Bilāl from her father that the Messenger of Allah ﷺ said \"a jadhaʿ of sheep suffices as a sacrifice\" (Ibn Mājah).",
       "tr": "Kurbanda — temettu kanı ve benzerinde de — koyunun cezaʿından (ve daha büyüklerinden) başkası yetmez; o altı aylık olandır; yeterliliğine Ümmü Bilâl'in babasından rivayet ettiği, Resûlullah'ın ﷺ \"koyunun cezaʿı kurban olarak yeter\" hadisi delildir (İbn Mâce).",
       "ar": "ولا يجزئ إلا الجذع من الضأن وهو ما له ستة أشهر."
+     }
+    }
+   }
+  },
+  {
+   "id": "first_time",
+   "text": {
+    "en": "When does the time of the sacrifice (uḍḥiya) begin on the day of sacrifice?",
+    "tr": "Kurban günü kurbanın vakti ne zaman başlar?",
+    "ar": "متى يدخل وقت الأضحية يوم النحر؟"
+   },
+   "answers": [
+    {
+     "id": "after_prayer",
+     "label": {
+      "en": "after the ʿīd prayer (for those where it is prayed)",
+      "tr": "bayram namazından sonra (kılındığı yerde)",
+      "ar": "بعد صلاة العيد"
+     }
+    },
+    {
+     "id": "after_imam",
+     "label": {
+      "en": "after the imam has slaughtered his",
+      "tr": "imam kendi kurbanını kestikten sonra",
+      "ar": "بعد ذبح الإمام"
+     }
+    },
+    {
+     "id": "time_passed",
+     "label": {
+      "en": "once, after sunrise, the time of two rakʿas and two short sermons has passed",
+      "tr": "güneş doğduktan sonra iki rekât ve iki kısa hutbe kadar vakit geçince",
+      "ar": "إذا مضى بعد طلوع الشمس قدر ركعتين وخطبتين خفيفتين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "after_prayer",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 208,
+       "quote": "ووقت الأضحية يدخل بطلوع الفجر من يوم النحر إلا أنه لا يجوز لأهل الأمصار الذبح حتى يصلي الإمام صلاة العيد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The time of the sacrifice begins at dawn on the day of sacrifice, except that the people of towns may not slaughter until the imam has prayed the ʿīd prayer.",
+      "tr": "Kurbanın vakti kurban günü fecrin doğuşuyla girer; ancak şehir halkı imam bayram namazını kılmadan kesemez.",
+      "ar": "ووقت الأضحية يدخل بطلوع الفجر من يوم النحر إلا أنه لا يجوز لأهل الأمصار الذبح حتى يصلي الإمام صلاة العيد."
+     }
+    },
+    "maliki": {
+     "answer": "after_imam",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "من ذبح الإمام لآخر الثالث - وهل هو العباسي أو إمام الصلاة؟ قولان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Its time is) from the imam's slaughter to the end of the third (day). Is he the ʿAbbāsid (ruler) or the imam of the prayer? Two views.",
+      "tr": "(Vakti) imamın kesmesinden üçüncü (günün) sonuna kadardır. Bu imam Abbâsî (yönetici) mi, namaz imamı mı? İki görüş.",
+      "ar": "من ذبح الإمام لآخر الثالث."
+     }
+    },
+    "shafii": {
+     "answer": "time_passed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 320,
+       "quote": "ويدخل وقتها إذا ارتفعت الشمس كرمح يوم النحر ثم مضى قدر ركعتين وخطبتين خفيفتين ويبقى حتى تغرب آخر التشريق. قلت: ارتفاع الشمس فضيلة والشرط طلوعها ثم مضى قدر الركعتين والخطبتين والله أعلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its time begins when the sun has risen a spear's length on the day of sacrifice and then the time of two rakʿas and two short sermons has passed, and it lasts until sunset on the last day of tashrīq. (Al-Nawawī:) I say: the sun's rising high is a merit; the condition is its rising, then the passing of the time of the two rakʿas and the two sermons.",
+      "tr": "Vakti kurban günü güneş bir mızrak boyu yükselip sonra iki rekât ve iki kısa hutbe kadar zaman geçince girer ve teşrîkin son günü güneş batana kadar sürer. (Nevevî:) Derim ki: güneşin yükselmesi faziletir; şart onun doğması, sonra iki rekât ve iki hutbe kadar zamanın geçmesidir.",
+      "ar": "ويدخل وقتها إذا ارتفعت الشمس كرمح يوم النحر ثم مضى قدر ركعتين وخطبتين خفيفتين."
+     }
+    },
+    "hanbali": {
+     "answer": "after_prayer",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "ووقت الذبح يوم العيد بعد صلاة العيد إلى آخر يومين من أيام التشريق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The time of slaughter is the day of ʿīd after the ʿīd prayer, to the end of two days of the days of tashrīq.",
+      "tr": "Kesim vakti bayram günü bayram namazından sonradır, teşrîk günlerinin iki gününün sonuna kadar.",
+      "ar": "ووقت الذبح يوم العيد بعد صلاة العيد."
      }
     }
    }

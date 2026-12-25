@@ -3,19 +3,29 @@ const DEMO = [["wudu.obligatory", "niyya"], ["salat.recitation", "fatiha"], ["sa
               ["wudu.nullifiers", "touch_private"], ["salat.recitation", "amin"]];
 let current = 0;
 
+/** The question of the day, as the desktop app and the phone pick it: the same all day, another the next. */
+function todayQuestion() {
+  const rows = [];
+  DATA.topics.forEach((tp) => tp.questions.forEach((q) => rows.push(q)));
+  if (!rows.length) return null;
+  const now = new Date();
+  const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+  return rows[(day * 97) % rows.length];
+}
+
 function demoQuestions() {
-  return DEMO.map(([t, q]) => {
+  return [todayQuestion()].concat(DEMO.map(([t, q]) => {
     const topic = DATA.topics.find((x) => x.id === t);
     return topic && topic.questions.find((x) => x.id === q);
-  }).filter(Boolean);
+  })).filter(Boolean);
 }
 
 function drawDemo() {
   const qs = demoQuestions();
   const picker = document.querySelector(".picker");
   picker.replaceChildren(el("span", { class: "picker-label" }, t("hero_pick")),
-    ...qs.map((q, i) => el("button", { role: "tab", "aria-selected": String(i === current),
-      onclick: () => { current = i; drawDemo(); } }, num(i + 1))));
+    ...qs.map((q, i) => el("button", { role: "tab", "aria-selected": String(i === current), class: i === 0 ? "today" : null,
+      onclick: () => { current = i; drawDemo(); } }, i === 0 ? t("demo_today") : num(i))));
   const q = qs[current];
   document.querySelector(".demo-question").textContent = pick(q.text);
   const colours = answerColours(q);
@@ -32,8 +42,10 @@ function drawDemo() {
   }));
   row.classList.remove("fresh"); void row.offsetWidth; row.classList.add("fresh");
   const lone = alone(q);
-  document.querySelector(".demo-state").textContent = q.agree ? t("cmp_agree")
-    : lone ? t("cmp_alone", { s: schoolName(lone) }) : t("cmp_differ");
+  const state = document.querySelector(".demo-state");
+  const tp = DATA.topics.find((x) => x.questions.includes(q));
+  state.replaceChildren(q.agree ? t("cmp_agree") : lone ? t("cmp_alone", { s: schoolName(lone) }) : t("cmp_differ"),
+    tp ? el("a", { class: "demo-open", href: `compare.html#topic/${tp.id}/${q.id}` }, t("hero_try") + " →") : null);
 }
 
 function drawSchools() {

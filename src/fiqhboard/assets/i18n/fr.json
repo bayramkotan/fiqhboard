@@ -338,5 +338,8 @@
  "Stop": "Arrêter",
  "All years": "Toutes les années",
  "Up to {y} AH ({c} CE)": "Jusqu'en {y} H ({c} apr. J.-C.)",
- "Creating the shortcut…": "Création du raccourci…"
+ "Creating the shortcut…": "Création du raccourci…",
+ "Filter topics…": "Filtrer les thèmes…",
+ "Question of the day": "Question du jour",
+ "Open with the sources": "Ouvrir avec les sources"
 }

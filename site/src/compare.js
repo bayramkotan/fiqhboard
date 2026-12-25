@@ -33,8 +33,14 @@ function drawSide() {
     const head = Array.isArray(tp.path[LANG]) ? tp.path[LANG][0] : (Array.isArray(tp.path.en) ? tp.path.en[0] : "");
     (groups[head] = groups[head] || []).push(tp);
   }
-  list.replaceChildren(...Object.entries(groups).map(([head, topics]) => el("div", { class: "group" },
-    el("p", { class: "group-head" }, head),
+  // Each book folds: the one being read stays open, the others close to their name and count.
+  const open = state.open || (state.open = new Set());
+  list.replaceChildren(...Object.entries(groups).map(([head, topics]) => el("div", {
+      class: "group" + (open.has(head) || topics.some((tp) => tp.id === topic().id) ? "" : " closed") },
+    el("button", { type: "button", class: "group-head", "aria-expanded": String(open.has(head) || topics.some((tp) => tp.id === topic().id)),
+      onclick: (e) => { const g = e.currentTarget.parentElement; const shut = g.classList.toggle("closed");
+        e.currentTarget.setAttribute("aria-expanded", String(!shut)); if (shut) open.delete(head); else open.add(head); } },
+      head, el("small", {}, num(topics.length))),
     ...topics.map((tp) => el("a", { href: `#topic/${tp.id}`, class: state.view === "topics" && tp.id === topic().id ? "on" : "",
       onclick: (e) => { e.preventDefault(); Object.assign(state, { view: "topics", topic: tp.id, question: null }); draw(); } },
       pick(tp.title), el("small", {}, num(tp.questions.length)))))));

@@ -338,5 +338,8 @@
  "Stop": "إيقاف",
  "All years": "كل السنين",
  "Up to {y} AH ({c} CE)": "حتى سنة {y} هـ ({c} م)",
- "Creating the shortcut…": "جارٍ إنشاء الاختصار…"
+ "Creating the shortcut…": "جارٍ إنشاء الاختصار…",
+ "Filter topics…": "تصفية الموضوعات…",
+ "Question of the day": "سؤال اليوم",
+ "Open with the sources": "افتحه مع المصادر"
 }

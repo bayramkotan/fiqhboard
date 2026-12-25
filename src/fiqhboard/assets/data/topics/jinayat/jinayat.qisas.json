@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Retaliation for deliberate killing: a dhimmī, a slave, a father, a heavy blow, and the expiation",
-  "tr": "Kasten öldürmede kısas: zimmî, köle, baba, ağır darbe ve kefaret",
-  "ar": "القصاص في القتل العمد: الذمي، والعبد، والأب، والمثقل، والكفارة"
+  "en": "Retaliation for deliberate killing: a dhimmī, a slave, a father, a heavy blow, the expiation, and how it is carried out",
+  "tr": "Kasten öldürmede kısas: zimmî, köle, baba, ağır darbe, kefaret ve nasıl infaz edildiği",
+  "ar": "القصاص في القتل العمد: الذمي، والعبد، والأب، والمثقل، والكفارة، وكيفية الاستيفاء"
  },
  "lead": {
-  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over equality — a Muslim who kills a dhimmī, a free man who kills a slave — over a father who kills his child, over killing with a heavy blunt object, and over whether a deliberate killing also brings the expiation.",
-  "tr": "Dördü de kanı korunan birini kasten öldürmede kısas öngörür. Denklikte — zimmî öldüren Müslüman, köle öldüren hür — çocuğunu öldüren babada, ağır künt bir cisimle öldürmede ve kasten öldürmenin kefaret de getirip getirmediğinde ayrılırlar.",
-  "ar": "يجب القصاص في قتل المعصوم عمدا، واختلفوا في قتل المسلم بالذمي والحر بالعبد، والأب بولده، والقتل بالمثقل، وكفارة العمد."
+  "en": "All four require retaliation for the deliberate killing of one whose blood is protected. They part over equality — a Muslim who kills a dhimmī, a free man who kills a slave — over a father who kills his child, over killing with a heavy blunt object, over whether a deliberate killing also brings the expiation, and over whether retaliation is only by the sword or in the way the killer killed.",
+  "tr": "Dördü de kanı korunan birini kasten öldürmede kısas gerektirir. Denklikte — zimmîyi öldüren Müslüman, köleyi öldüren hür — çocuğunu öldüren babada, ağır ve küt bir cisimle öldürmede, kasten öldürmenin de kefaret gerektirip gerektirmediğinde ve kısasın yalnız kılıçla mı yoksa katilin öldürdüğü şekilde mi alınacağında ayrılırlar.",
+  "ar": "يجب القصاص في قتل المعصوم عمدا، واختلفوا في قتل المسلم بالذمي والحر بالعبد، والأب بابنه، والقتل بالمثقل، وكفارة العمد، واستيفاء القصاص بالسيف أم بمثل ما قتل."
  },
  "questions": [
   {
@@ -552,6 +552,110 @@
       "en": "The free Muslim is killed for the free Muslim, man or woman; a free man is not killed for a slave.",
       "tr": "Hür Müslüman hür Müslüman için, erkek ya da kadın, öldürülür; hür köle için öldürülmez.",
       "ar": "ولا يقتل حر بعبد."
+     }
+    }
+   }
+  },
+  {
+   "id": "manner",
+   "text": {
+    "en": "Is retaliation for a life taken only with the sword, or in the way the killer killed?",
+    "tr": "Cana kısas yalnız kılıçla mı, yoksa katilin öldürdüğü şekilde mi alınır?",
+    "ar": "هل يستوفى القصاص بالسيف وحده أم بمثل ما قتل به؟"
+   },
+   "answers": [
+    {
+     "id": "sword",
+     "label": {
+      "en": "only with the sword",
+      "tr": "yalnız kılıçla",
+      "ar": "لا يستوفى إلا بالسيف"
+     }
+    },
+    {
+     "id": "like",
+     "label": {
+      "en": "he is killed in the way he killed (with exceptions), and may be given the sword",
+      "tr": "öldürdüğü şekilde öldürülür (istisnalarla), kılıç da seçilebilir",
+      "ar": "يقتل بما قتل إلا ما استثني، وله العدول إلى السيف"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sword",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 445,
+       "quote": "ولا يستوفى القصاص إلا بالسيف وقال الشافعي: يفعل به مثل ما فعل إن كان فعلا مشروعا، فإن مات وإلا تحز رقبته؛ لأن مبنى القصاص على المساواة ولنا قوله عليه الصلاة والسلام: لا قود إلا بالسيف والمراد به السلاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Retaliation is carried out only with the sword. Al-Shāfiʿī said: he is done what he did, if it was a lawful act; if he dies, (that is it,) otherwise his neck is cut, because retaliation rests on equality. We have his ﷺ words \"there is no retaliation except with the sword\" — meaning a weapon.",
+      "tr": "Kısas ancak kılıçla alınır. Şâfiî: meşru bir fiilse ona yaptığının aynısı yapılır; ölürse (tamam), ölmezse boynu vurulur, çünkü kısas eşitliğe dayanır, dedi. Bizim delilimiz Peygamber'in ﷺ \"kısas ancak kılıçladır\" sözüdür — silah kastedilir.",
+      "ar": "ولا يستوفى القصاص إلا بالسيف."
+     }
+    },
+    "maliki": {
+     "answer": "like",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 232,
+       "quote": "وقتل بما قتل ولو نارا إلا بخمر أو لواط وسحر وما يطول وهل والسم أو يجتهد في قدره؟ تأويلان فيغرق ويخنق ويحجر ويضرب بالعصا للموت: كذي عصوين ومكن مستحق من السيف مطلقا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is killed with what he killed with, even fire — except wine, sodomy and sorcery, and what is drawn out; is poison among these, or is its amount judged? Two readings. So he is drowned, strangled, stoned and beaten with a stick until he dies — as one beaten with two sticks; and the one owed (the retaliation) is let use the sword in every case.",
+      "tr": "Öldürdüğü şeyle öldürülür, ateş bile olsa — şarap, livâta ve sihir ile uzun süren şey hariç; zehir de bunlardan mı, yoksa miktarı mı takdir edilir? İki yorum. Böylece suda boğulur, boğazı sıkılır, taşlanır ve ölünceye kadar sopayla dövülür — iki sopayla dövülen gibi; kısas hakkı sahibine her durumda kılıç da imkânı verilir.",
+      "ar": "وقتل بما قتل ولو نارا … ومكن مستحق من السيف مطلقا."
+     }
+    },
+    "shafii": {
+     "answer": "like",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 277,
+       "quote": "ومن قتل بمحدد أو خنق أو تجويع ونحوه اقتص به أو بسحر فبسيف وكذا خمر ولواط في الأصح ولجوع كتجويعه فلم يمت زيد وفي قول السيف ومن عدل إلى سيف فله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever killed with an edged weapon, by strangling, starving or the like, retaliation is taken by the same; or by sorcery, then by the sword, and so too for wine and sodomy by the soundest view … and whoever turns to the sword may do so.",
+      "tr": "Keskin bir aletle, boğarak, aç bırakarak ya da benzeriyle öldürenden aynısıyla kısas alınır; sihirle öldürenden kılıçla, en sahih görüşe göre şarap ve livâtada da böyle … kılıca yönelen bunu yapabilir.",
+      "ar": "ومن قتل بمحدد أو خنق أو تجويع ونحوه اقتص به … ومن عدل إلى سيف فله."
+     }
+    },
+    "hanbali": {
+     "answer": "sword",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 538,
+       "quote": "(فصل ولا يجوز استيفاء القصاص في النفس إلا بالسيف في العنق سواء كان القتل به) أي السيف (أو بمحرم لعينه) أي ذاته (كسحر وتجريع خمر ولواط أو قتله بحجر وتغريق أو تحريق أو هدم) حائط عليه (أو حبس أو خنق أو قطع يده من مفصل أو غيره أو أوضحه أو قطع يديه ورجليه ثم عاد فضرب بعنقه قبل البرء أو أجافه) بأن جرحه جرحا وصل إلى جوفه فمات (أو أمه) أي جنى عليه آمة وهي ما تصل إلى جلدة الدماغ فمات (أو قطع يدا ناقصة الأصابع أو شلاء أو زائدة فمات) (أو) جنى (جناية غير ذلك) عليه (فمات) لعموم حديث النعمان بن بشير أن النبي - صلى الله عليه وسلم - قال «لا قود إلا بالسيف»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Retaliation for a life may be taken only with the sword, on the neck — whether the killing was with a sword, or with something forbidden in itself such as sorcery, making him drink wine or sodomy, or by a stone, drowning, burning, a collapsed wall, imprisonment, strangling, cutting limbs, … — by the general hadith of al-Nuʿmān b. Bashīr that the Prophet ﷺ said: \"there is no retaliation except with the sword\".",
+      "tr": "Cana kısas ancak kılıçla, boyna vurularak alınabilir — öldürme kılıçla, ya da sihir, şarap içirme, livâta gibi zatı haram bir şeyle, ya da taşla, boğarak, yakarak, üstüne duvar yıkarak, hapsederek, boğazını sıkarak, uzuvlarını keserek … olmuş olsun — Nu'mân b. Beşîr'in, Peygamber'in ﷺ \"kısas ancak kılıçladır\" dediği genel hadisi sebebiyle.",
+      "ar": "ولا يجوز استيفاء القصاص في النفس إلا بالسيف في العنق."
      }
     }
    }

@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "After a divorce: taking the wife back, the three periods, and a woman whose periods have stopped",
-  "tr": "Talâktan sonra: ric'at, üç kur' ve hayzı kesilen kadın",
-  "ar": "بعد الطلاق: الرجعة، والأقراء، ومن ارتفع حيضها"
+  "en": "After a divorce: taking the wife back, the three periods, periods that stop, and the wife of a missing man",
+  "tr": "Boşamadan sonra: karıya dönüş, üç dönem, kesilen âdet ve kayıp kişinin karısı",
+  "ar": "بعد الطلاق: الرجعة، والأقراء، وارتفاع الحيض، وامرأة المفقود"
  },
  "lead": {
-  "en": "All four let a husband take back his wife within her waiting period after a first or second divorce without her consent, and have a divorced woman who menstruates wait three qurūʾ. They part over whether intercourse alone takes her back, whether a qurʾ is a menstruation or a purity, and how a woman whose periods stopped for no known reason counts her waiting.",
-  "tr": "Dördü de birinci ya da ikinci talâktan sonra kocanın iddet içinde rızası olmadan karısına dönebileceğini ve hayız gören boşanmış kadının üç kur' bekleyeceğini kabul eder. Yalnız birleşmenin ric'at olup olmadığında, kur'un hayız mı temizlik mi olduğunda ve hayzı bilinmeyen bir sebeple kesilen kadının iddetini nasıl sayacağında ayrılırlar.",
-  "ar": "اتفقوا على الرجعة في العدة بعد الطلقة الأولى والثانية دون رضاها، وعلى أن ذات الحيض تعتد بثلاثة قروء؛ واختلفوا في الرجعة بالوطء، وفي القرء، وفي عدة من ارتفع حيضها لا تدري ما رفعه."
+  "en": "All four let a husband take back his wife within her waiting period after a first or second divorce without her consent, and have a divorced woman who menstruates wait three qurūʾ. They part over whether intercourse alone takes her back, whether a qurʾ is a menstruation or a purity, how a woman whose periods stopped for no known reason counts her waiting, and when the wife of a man gone missing may remarry.",
+  "tr": "Dördü de kocanın birinci ya da ikinci talâktan sonra iddet içinde karısına onun rızası olmadan dönebileceğinde ve âdet gören boşanmış kadının üç kurûʾ beklediğinde birleşir. Yalnız cinsel ilişkinin dönüş sayılıp sayılmadığında, kurʾun hayız mı temizlik mi olduğunda, âdeti bilinmeyen bir sebeple kesilen kadının iddetini nasıl saydığında ve kaybolan bir adamın karısının ne zaman evlenebileceğinde ayrılırlar.",
+  "ar": "تصح الرجعة في العدة من الطلاق الرجعي بغير رضاها، وتعتد ذات الأقراء بثلاثة، واختلفوا في الرجعة بالفعل، ومعنى القرء، ومن ارتفع حيضها، وامرأة المفقود."
  },
  "questions": [
   {
@@ -347,6 +347,125 @@
       "en": "Fifth among those in a waiting period: one whose periods have stopped, even after one or two, not knowing why — she counts a year: nine months for pregnancy and three for the waiting period.",
       "tr": "İddet bekleyenlerin beşincisi: bir ya da iki hayızdan sonra bile, sebebini bilmeden hayzı kesilen — bir yıl sayar: gebelik için dokuz ay, iddet için üç ay.",
       "ar": "من ارتفع حيضها لا تدري ما رفعه اعتدت سنة تسعة أشهر للحمل وثلاثة للعدة."
+     }
+    }
+   }
+  },
+  {
+   "id": "missing",
+   "text": {
+    "en": "The wife of a man who has gone missing, alive or dead no one knows: when may she remarry?",
+    "tr": "Kaybolan ve sağ mı ölü mü bilinmeyen bir adamın karısı ne zaman evlenebilir?",
+    "ar": "امرأة المفقود متى تتزوج؟"
+   },
+   "answers": [
+    {
+     "id": "judged_dead",
+     "label": {
+      "en": "not before he is judged dead by the passing of his lifespan; then she keeps the waiting period of death",
+      "tr": "ömrü geçip ölümüne hükmedilmeden önce değil; sonra vefat iddeti bekler",
+      "ar": "لا يفرق بينهما حتى يحكم بموته ثم تعتد للوفاة"
+     }
+    },
+    {
+     "id": "four",
+     "label": {
+      "en": "after four years set by the judge from when news of him fails, then the waiting period of death",
+      "tr": "haberinin kesilmesinden itibaren hâkimin verdiği dört yıldan sonra, sonra vefat iddeti",
+      "ar": "يؤجل أربع سنين ثم تعتد كالوفاة"
+     }
+    },
+    {
+     "id": "certain",
+     "label": {
+      "en": "not until his death or divorce is certain",
+      "tr": "ölümü ya da talâkı kesinleşmeden değil",
+      "ar": "حتى يتيقن موته أو طلاقه"
+     }
+    },
+    {
+     "id": "four_peril",
+     "label": {
+      "en": "if he went missing where people perish, after waiting four years and the waiting period of death; otherwise not until his death is certain",
+      "tr": "insanların helak olduğu bir yerde kaybolduysa dört yıl ve vefat iddeti bekledikten sonra; değilse ölümü kesinleşmeden değil",
+      "ar": "إن فقد في مهلكة تتربص أربع سنين ثم تعتد للوفاة وإلا لم تنكح حتى تتيقن موته"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "judged_dead",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 424,
+       "quote": "قال: ولا يفرق بينه وبين امرأته وقال مالك إذا مضى أربع سنين يفرق القاضي بينه وبين امرأته وتعتد عدة الوفاة ثم تتزوج من شاءت لأن عمر رضي الله عنه هكذا قضى في الذي استهواه الجن بالمدينة وكفى به إماما ولأنه منع حقها بالغيبة فيفرق القاضي بينهما بعد مضي مدة اعتبارا بالإيلاء والعنة وبعد هذا الاعتبار أخذ المقدار منهما الأربع من الإيلاء والسنين من العنة عملا بالشبهين ولنا قوله صلى الله عليه وسلم في امرأة المفقود: إنها امرأته حتى يأتيها البيان وقول علي رضي الله عنه فيها هي امرأة ابتليت فلتصبر حتى يستبين موت أو طلاق خرج بيانا للبيان المذكور في المرفوع ولأن النكاح عرف ثبوته والغيبة لا توجب الفرقة والموت في حيز الاحتمال فلا يزال النكاح بالشك وعمر رضي الله عنه رجع إلى قول علي رضي الله عنه ولا معتبر بالإيلاء لأنه كان طلاقا معجلا فاعتبر في الشرع مؤجلا فكان موجبا للفرقة ولا بالعنة لأن الغيبة تعقب العودة والعنة قلما تنحل بعد استمرارها سنة. قال: وإذا تم له مائة وعشرون سنة من يوم ولد حكمنا بموته قال رضي الله عنه: وهذه رواية الحسن عن أبي حنيفة وفي ظاهر المذهب يقدر بموت الأقران وفي المروي عن أبي يوسف بمائة سنة وقدره بعضهم بتسعين والأقيس أن لا يقدر بشيء والأرفق أن يقدر بتسعين وإذا حكم بموته اعتدت امرأته عدة الوفاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He is not separated from his wife. Mālik said that after four years the judge separates them, … We have his ﷺ words on the wife of the missing man, \"she is his wife until the clear news comes to her\", and ʿAlī's words: \"she is a woman tried; let her be patient until death or divorce is clear\" … When he reaches a hundred and twenty years from the day he was born, we judge him dead: this is al-Ḥasan's report from Abū Ḥanīfa; in the plain view of the school it is reckoned by the death of his peers, … and the gentlest is to reckon it at ninety. When he is judged dead, his wife keeps the waiting period of death.",
+      "tr": "Karısından ayrılmaz. Mâlik dört yıl geçince hâkimin onları ayıracağını söyledi … Bizim delilimiz Peygamber'in ﷺ kayıp kişinin karısı hakkında \"açık haber gelene kadar o onun karısıdır\" sözü ve Ali'nin \"o, imtihana uğramış bir kadındır; ölüm ya da talâk belli olana kadar sabretsin\" sözüdür … Doğduğu günden itibaren yüz yirmi yıla ulaşınca ölümüne hükmederiz: bu, Hasan'ın Ebû Hanîfe'den rivayetidir; mezhebin zahirinde akranlarının ölümüyle takdir edilir, … en kolayı doksanla takdir etmektir. Ölümüne hükmedilince karısı vefat iddeti bekler.",
+      "ar": "ولا يفرق بينه وبين امرأته … وإذا حكم بموته اعتدت امرأته عدة الوفاة."
+     }
+    },
+    "maliki": {
+     "answer": "four",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 131,
+       "quote": "ولزوجة المفقود الرفع للقاضي والوالي ووالي الماء وإلا فلجماعة المسلمين فيؤجل الحر أربع سنين إن دامت نفقتها والعبد نصفها من العجز عن خبره ثم اعتدت: كالوفاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The wife of the missing man may take her case to the judge, the governor or the official over water, otherwise to the body of the Muslims; and the free man is given four years — if her maintenance continues — and the slave half that, from when news of him cannot be had; then she keeps a waiting period like that of death.",
+      "tr": "Kayıp kişinin karısı davasını hâkime, valiye ya da su işleri amirine, yoksa Müslümanlar topluluğuna götürebilir; hür için dört yıl — nafakası devam ediyorsa — köle için yarısı süre verilir, haberinin alınamadığı andan itibaren; sonra vefat gibi iddet bekler.",
+      "ar": "ولزوجة المفقود الرفع للقاضي … فيؤجل الحر أربع سنين … ثم اعتدت كالوفاة."
+     }
+    },
+    "shafii": {
+     "answer": "certain",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 256,
+       "quote": "ومن غاب وانقطع خبره ليس لزوجته نكاح حتى يتيقن موته أو طلاقه وفي القديم تتربص أربع سنين ثم تعتد لوفاة وتنكح فلو حكم بالقديم قاض نقض على الجديد في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever is absent and news of him has stopped, his wife may not marry until his death or divorce is certain. In the old view she waits four years, then keeps the waiting period of death and marries; if a judge ruled by the old view, his ruling is overturned on the new view, by the soundest view.",
+      "tr": "Gaip olan ve haberi kesilen kişinin karısı, ölümü ya da talâkı kesinleşmedikçe evlenemez. Kadîm görüşte dört yıl bekler, sonra vefat iddeti bekleyip evlenir; bir hâkim kadîm görüşle hükmederse, en sahih görüşe göre cedîd görüşe göre hükmü bozulur.",
+      "ar": "ومن غاب وانقطع خبره ليس لزوجته نكاح حتى يتيقن موته أو طلاقه."
+     }
+    },
+    "hanbali": {
+     "answer": "four_peril",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 106,
+       "quote": "الثاني: امرأة المفقود الذي فقد في مهلكة أو من بين أهله فلم يعلم خبره وتتربص أربع سنين ثم تعتد للوفاة وإن فقد في غير هذا كالمسافر للتجارة ونحوها لم تنكح حتى تتيقن موته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second (case of waiting beyond the waiting period): the wife of a man missing in a place of peril, or from among his family, of whom no news is known: she waits four years, then keeps the waiting period of death. If he went missing otherwise — like one travelling for trade and the like — she does not marry until his death is certain.",
+      "tr": "İkinci (durum): helak yerinde ya da ailesinin arasından kaybolup haberi bilinmeyen adamın karısı: dört yıl bekler, sonra vefat iddeti bekler. Başka bir şekilde kaybolduysa — ticaret için yolculuk eden gibi — ölümü kesinleşmeden evlenmez.",
+      "ar": "امرأة المفقود الذي فقد في مهلكة … تتربص أربع سنين ثم تعتد للوفاة."
      }
     }
    }

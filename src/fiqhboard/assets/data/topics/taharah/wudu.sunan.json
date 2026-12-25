@@ -1,0 +1,351 @@
+{
+ "id": "wudu.sunan",
+ "path": {
+  "en": [
+   "Purity",
+   "Wudu"
+  ],
+  "tr": [
+   "Taharet",
+   "Abdest"
+  ],
+  "ar": [
+   "الطهارة",
+   "الوضوء"
+  ]
+ },
+ "title": {
+  "en": "The sunnas of wuḍūʾ: the ears, and wiping the head",
+  "tr": "Abdestin sünnetleri: kulaklar ve başın meshi",
+  "ar": "سنن الوضوء: الأذنان ومسح الرأس"
+ },
+ "lead": {
+  "en": "Beyond what is owed, wuḍūʾ has its sunnas. The schools differ on whether wiping the ears is one of them or obligatory, on whether the ears take fresh water, and on how many times the head is wiped.",
+  "tr": "Farzların ötesinde abdestin sünnetleri vardır. Mezhepler kulakları meshetmenin bunlardan biri mi yoksa vacip mi olduğunda, kulaklara yeni su alınıp alınmadığında ve başın kaç kez meshedildiğinde ayrılır.",
+  "ar": "للوضوء سنن، واختلفوا في مسح الأذنين أسنة هو أم واجب، وفي تجديد الماء لهما، وفي عدد مسح الرأس."
+ },
+ "questions": [
+  {
+   "id": "ears",
+   "text": {
+    "en": "Is wiping the ears a sunna of wuḍūʾ, or obligatory?",
+    "tr": "Kulakları meshetmek abdestin sünneti mi, farzı mı?",
+    "ar": "مسح الأذنين في الوضوء سنة أم واجب؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "a sunna",
+      "tr": "sünnettir",
+      "ar": "سنة"
+     }
+    },
+    {
+     "id": "obligatory",
+     "label": {
+      "en": "obligatory, since the ears are part of the head",
+      "tr": "vaciptir, çünkü kulaklar baştandır",
+      "ar": "واجب لأنهما من الرأس"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ومسح الأذنين وهو سنة بماء الرأس عندنا خلافا للشافعي رحمه الله تعالى لقوله عليه الصلاة والسلام: الأذنان من الرأس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping the ears is a sunna, done with the water of the head according to us — against al-Shāfiʿī — by the Prophet's ﷺ words \"the ears are part of the head\".",
+      "tr": "Kulakları meshetmek sünnettir; bize göre başın suyuyla yapılır — Şâfiî'ye karşı — Peygamber'in ﷺ \"kulaklar baştandır\" sözü sebebiyle.",
+      "ar": "ومسح الأذنين وهو سنة بماء الرأس عندنا."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "وسننه: غسل يديه أولا ثلاثا تعبدا بمطلق ونية ولو نظيفتين أو أحدث في أثنائه مفترقتين ومضمضة واستنشاق وبالغ مفطر وفعلهما بست أفضل وجازا أو إحداهما بغرفة واستنثار ومسح وجهي كل أذن وتجديد مائهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of wuḍūʾ: washing the hands first, three times; rinsing the mouth and the nose; and wiping both sides of each ear, with fresh water for them.",
+      "tr": "Abdestin sünnetlerinden: önce elleri üç kez yıkamak; ağzı ve burnu çalkalamak; her kulağın iki yüzünü, onlar için yeni su alarak meshetmek.",
+      "ar": "وسننه … ومسح وجهي كل أذن وتجديد مائهما."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وسننه السواك عرضا بكل خشن لا أصبعه في الأصح ويسن للصلاة وتغير الفم ولا يكره إلا للصائم بعد الزوال والتسمية أوله فإن ترك ففي أثنائه وغسل كفيه فإن لم يتيقن طهرهما كره غمسهما في الإناء قبل غسلهما والمضمضة والاستنشاق والأظهر أن فصلهما أفضل ثم الأصح يتمضمض بغرفة ثلاثا ثم يستنشق بأخرى ثلاثا ويبالغ فيهما غير الصائم. قلت: الأظهر تفضيل الجمع بثلاث غرف يتمضمض من كل ثم يستنشق والله أعلم وتثليث الغسل والمسح ويأخذ الشاك باليقين ومسح كل رأسه ثم أذنيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its (wuḍūʾ's) sunnas: the tooth-stick, … doing the washing and the wiping three times, … wiping the whole head, then the ears.",
+      "tr": "Abdestin sünnetleri: misvak, … yıkamayı ve meshi üçer kez yapmak, … bütün başı, sonra kulakları meshetmek.",
+      "ar": "وسننه السواك … ومسح كل رأسه ثم أذنيه."
+     }
+    },
+    "hanbali": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 100,
+       "quote": "(ويجب مسح أذنيه ظاهرهما وباطنهما، لأنهما من الرأس) لقوله - عليه السلام - «الأذنان من الرأس» رواه ابن ماجه من غير وجه (ويسن) مسحهما (بماء جديد بعد) مسح (رأسه) لما روى عبد الله بن زيد أنه «رأى رسول الله - صلى الله عليه وسلم - يتوضأ فأخذ لأذنيه ماء خلاف الذي لرأسه» رواه البيهقي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping the ears, outside and inside, is obligatory, because they are part of the head, by his ﷺ words \"the ears are part of the head\"; and it is a sunna to wipe them with fresh water after the head.",
+      "tr": "Kulakların dışını ve içini meshetmek vaciptir, çünkü onlar baştandır — Peygamber'in ﷺ \"kulaklar baştandır\" sözü sebebiyle; başın meshinden sonra onları yeni suyla meshetmek sünnettir.",
+      "ar": "ويجب مسح أذنيه ظاهرهما وباطنهما لأنهما من الرأس."
+     }
+    }
+   }
+  },
+  {
+   "id": "ears_water",
+   "text": {
+    "en": "Are the ears wiped with the water left from the head, or with fresh water?",
+    "tr": "Kulaklar başın suyuyla mı, yeni suyla mı meshedilir?",
+    "ar": "يمسح الأذنين بماء الرأس أم بماء جديد؟"
+   },
+   "answers": [
+    {
+     "id": "head_water",
+     "label": {
+      "en": "with the water of the head",
+      "tr": "başın suyuyla",
+      "ar": "بماء الرأس"
+     }
+    },
+    {
+     "id": "fresh",
+     "label": {
+      "en": "with fresh water, as a sunna",
+      "tr": "sünnet olarak yeni suyla",
+      "ar": "بماء جديد سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "head_water",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ومسح الأذنين وهو سنة بماء الرأس عندنا خلافا للشافعي رحمه الله تعالى لقوله عليه الصلاة والسلام: الأذنان من الرأس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wiping the ears is a sunna, with the water of the head according to us — against al-Shāfiʿī — by his ﷺ words \"the ears are part of the head\": what is meant is their ruling, not their make.",
+      "tr": "Kulakları meshetmek sünnettir; bize göre başın suyuyla — Şâfiî'ye karşı — Peygamber'in ﷺ \"kulaklar baştandır\" sözü sebebiyle: kastedilen yaratılış değil hükümdür.",
+      "ar": "ومسح الأذنين وهو سنة بماء الرأس عندنا خلافا للشافعي."
+     }
+    },
+    "maliki": {
+     "answer": "fresh",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 19,
+       "quote": "وسننه: غسل يديه أولا ثلاثا تعبدا بمطلق ونية ولو نظيفتين أو أحدث في أثنائه مفترقتين ومضمضة واستنشاق وبالغ مفطر وفعلهما بست أفضل وجازا أو إحداهما بغرفة واستنثار ومسح وجهي كل أذن وتجديد مائهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the sunnas of wuḍūʾ: wiping both sides of each ear, and renewing the water for them.",
+      "tr": "Abdestin sünnetlerinden: her kulağın iki yüzünü meshetmek ve onlar için suyu yenilemek.",
+      "ar": "ومسح وجهي كل أذن وتجديد مائهما."
+     }
+    },
+    "shafii": {
+     "answer": "fresh",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 1,
+       "page": 233,
+       "quote": "(ثم) مسح جميع (أذنيه) ظاهرهما وباطنهما بباطن أنملتي سبابتيه وإبهاميه بماء غير ماء الرأس ومسح صماخيهما بطرفي سبابتيه بماء جديد أيضا للاتباع في ذلك كله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then wiping the whole of the ears, outside and inside, … with water other than the water of the head, and the ear-holes with the tips of the forefingers with fresh water too — following the Prophet ﷺ in all of that.",
+      "tr": "Sonra kulakların tamamını, dışını ve içini … başın suyundan başka bir suyla, kulak deliklerini de işaret parmaklarının uçlarıyla yine yeni suyla meshetmek — bütün bunlarda Peygamber'e ﷺ uyarak.",
+      "ar": "ثم مسح جميع أذنيه … بماء غير ماء الرأس."
+     }
+    },
+    "hanbali": {
+     "answer": "fresh",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 100,
+       "quote": "(ويجب مسح أذنيه ظاهرهما وباطنهما، لأنهما من الرأس) لقوله - عليه السلام - «الأذنان من الرأس» رواه ابن ماجه من غير وجه (ويسن) مسحهما (بماء جديد بعد) مسح (رأسه) لما روى عبد الله بن زيد أنه «رأى رسول الله - صلى الله عليه وسلم - يتوضأ فأخذ لأذنيه ماء خلاف الذي لرأسه» رواه البيهقي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is a sunna to wipe them with fresh water after the head, by ʿAbd Allāh b. Zayd's report that he saw the Messenger of Allah ﷺ take for his ears water other than that for his head (al-Bayhaqī). (The wiping itself is obligatory here.)",
+      "tr": "Başın meshinden sonra onları yeni suyla meshetmek sünnettir; Abdullah b. Zeyd'in, Resûlullah'ın ﷺ kulakları için başı için aldığından başka su aldığını gördüğü rivayeti sebebiyle (Beyhakî). (Meshin kendisi burada vaciptir.)",
+      "ar": "ويسن مسحهما بماء جديد بعد رأسه."
+     }
+    }
+   }
+  },
+  {
+   "id": "head_thrice",
+   "text": {
+    "en": "Is the head wiped once, or three times?",
+    "tr": "Baş bir kez mi, üç kez mi meshedilir?",
+    "ar": "يمسح الرأس مرة أم ثلاثا؟"
+   },
+   "answers": [
+    {
+     "id": "once",
+     "label": {
+      "en": "once; repeating it is not a sunna",
+      "tr": "bir kez; tekrarlamak sünnet değildir",
+      "ar": "مرة ولا يسن تكراره"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "once; wiping more than once is disliked",
+      "tr": "bir kez; birden fazla meshetmek mekruhtur",
+      "ar": "مرة وتكره الزيادة"
+     }
+    },
+    {
+     "id": "thrice",
+     "label": {
+      "en": "three times is a sunna",
+      "tr": "üç kez sünnettir",
+      "ar": "يسن تثليثه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "once",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 16,
+       "quote": "ويستوعب رأسه بالمسح وهو سنة. وقال الشافعي رحمه الله تعالى: السنة التثليث بمياه مختلفة اعتبارا بالمغسول ولنا أن أنسا رضي الله عنه توضأ ثلاثا ثلاثا ومسح برأسه مرة واحدة وقال هذا وضوء رسول الله صلى الله عليه وسلم والذي يروى من التثليث محمول عليه بماء واحد وهو مشروع على ما روى الحسن عن أبي حنيفة رحمه الله تعالى ولأن المفروض هو المسح وبالتكرار يصير غسلا ولا يكون مسنونا فصار كمسح الخف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He wipes the whole head, which is a sunna. Al-Shāfiʿī said the sunna is three times with fresh water each time, on the model of what is washed; we have that Anas did wuḍūʾ three by three and wiped his head once, saying \"this is the wuḍūʾ of the Messenger of Allah ﷺ\". What is reported of three times means with one water, and that is allowed by al-Ḥasan's report from Abū Ḥanīfa; and what is owed is wiping, which repetition turns into washing, so it is not a sunna — like wiping the khuff.",
+      "tr": "Başın tamamını mesheder; bu sünnettir. Şâfiî, yıkanan uzuvlara kıyasla sünnetin her seferinde yeni suyla üç kez olduğunu söyledi; bizim delilimiz Enes'in abdesti üçer üçer alıp başını bir kez meshetmesi ve \"Resûlullah'ın ﷺ abdesti budur\" demesidir. Üç kez diye rivayet edilen tek suyla demektir; bu, Hasan'ın Ebû Hanîfe'den rivayetine göre meşrudur; farz olan meshtir, tekrar onu yıkamaya çevirir, bu yüzden sünnet olmaz — mest üzerine mesh gibi.",
+      "ar": "ومسح برأسه مرة واحدة … وبالتكرار يصير غسلا ولا يكون مسنونا."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 104,
+       "quote": "وأما مكروهاته فالإكثار من صب الماء وكثرة الكلام في غير ذكر الله والزيادة على الثلاثة في المغسول وعلى واحدة في الممسوح على الراجح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its (wuḍūʾ's) disliked acts: pouring much water, talking much other than remembrance of Allah, and going beyond three for what is washed, and beyond one for what is wiped, by the preponderant view.",
+      "tr": "Abdestin mekruhları: çok su dökmek, Allah'ın zikri dışında çok konuşmak, yıkanan uzuvlarda üçten, meshedilende — tercih edilen görüşe göre — birden fazlası.",
+      "ar": "وأما مكروهاته … والزيادة على الثلاثة في المغسول وعلى واحدة في الممسوح على الراجح."
+     }
+    },
+    "shafii": {
+     "answer": "thrice",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 13,
+       "quote": "وتثليث الغسل والمسح ويأخذ الشاك باليقين ومسح كل رأسه ثم أذنيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among its sunnas:) doing the washing and the wiping three times — the one in doubt goes by what is certain — and wiping the whole head, then the ears.",
+      "tr": "(Sünnetlerinden:) yıkamayı ve meshi üçer kez yapmak — şüphe eden kesin olana göre davranır — ve bütün başı, sonra kulakları meshetmek.",
+      "ar": "وتثليث الغسل والمسح."
+     }
+    },
+    "hanbali": {
+     "answer": "once",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 100,
+       "quote": "(ولا) يستحب (تكرار مسح رأس وأذن) قال الترمذي: والعمل عليه عند أكثر أهل العلم؛ لأن أكثر من وصف وضوء رسول الله - صلى الله عليه وسلم - ذكر أنه مسح الرأس واحدة وكذا قال أبو داود أحاديث عثمان الصحاح كلها تدل على أن مسح الرأس واحدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Repeating the wiping of the head and the ear is not recommended. Al-Tirmidhī said most of the scholars act on that, because most who described the wuḍūʾ of the Messenger of Allah ﷺ mention that he wiped the head once; Abū Dāwūd likewise said the sound hadiths of ʿUthmān all show the head is wiped once.",
+      "tr": "Başın ve kulağın meshini tekrarlamak müstehap değildir. Tirmizî ilim ehlinin çoğunun buna göre amel ettiğini söyledi, çünkü Resûlullah'ın ﷺ abdestini anlatanların çoğu başını bir kez meshettiğini zikreder; Ebû Dâvûd da Osman'ın sahih hadislerinin hepsinin başın bir kez meshedildiğini gösterdiğini söyledi.",
+      "ar": "ولا يستحب تكرار مسح رأس وأذن."
+     }
+    }
+   }
+  }
+ ]
+}

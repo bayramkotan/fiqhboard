@@ -338,5 +338,8 @@
  "Stop": "Остановить",
  "All years": "Все годы",
  "Up to {y} AH ({c} CE)": "До {y} г. х. ({c} н. э.)",
- "Creating the shortcut…": "Создаётся ярлык…"
+ "Creating the shortcut…": "Создаётся ярлык…",
+ "Filter topics…": "Фильтр тем…",
+ "Question of the day": "Вопрос дня",
+ "Open with the sources": "Открыть с источниками"
 }

@@ -146,3 +146,30 @@ def test_pages_are_made_when_first_shown(window):
     window.navigate(("scholars",))
     assert window.stack.currentWidget() is window.scholars
     assert window._pages["scholars"] is window.scholars
+
+
+def test_topic_filter_books_and_question_of_the_day(app, window):
+    import datetime
+
+    from fiqhboard.gui.home_page import question_of_the_day
+
+    tree = window.tree
+    books = [tree.topLevelItem(i) for i in range(tree.topLevelItemCount())]
+    assert len(books) < len({t.path["en"][1] for t in window.data.topics})      # one branch per book
+    window.tree_filter.setText("leather socks")
+    shown = [b.child(j).data(0, 0x0100) for b in books for j in range(b.childCount())
+             if not b.isHidden() and not b.child(j).isHidden()]
+    assert shown and "khuff.wiping" in shown and len(shown) < 5
+    window.tree_filter.setText("")
+    assert all(not b.isHidden() for b in books)
+
+    topic, question = question_of_the_day(window.data, datetime.date(2026, 12, 25))
+    assert question in topic.questions
+    assert question_of_the_day(window.data, datetime.date(2026, 12, 25))[1] is question
+    assert question_of_the_day(window.data, datetime.date(2026, 12, 26))[1] is not question
+    home = window.home
+    home.show_book("Purity")
+    visible = [key for key, card in home.cards if not card.isHidden()]
+    assert visible and set(visible) == {"Purity"}
+    home.show_book("")
+    assert all(not card.isHidden() for _k, card in home.cards)

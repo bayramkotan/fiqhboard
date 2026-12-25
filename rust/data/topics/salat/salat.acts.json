@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "What the prayer stands on: the opening supplication, the two tashahhuds and how one sits, blessing the Prophet ﷺ, the salām, stillness, and the qunūt at dawn",
-  "tr": "Namazın dayandığı şeyler: açılış duası, iki teşehhüd ve oturuş, Peygamber'e ﷺ salavat, selâm, tumaʾnîne ve sabah kunutu",
-  "ar": "أفعال الصلاة: الاستفتاح، والتشهدان وهيئة الجلوس، والصلاة على النبي ﷺ، والسلام، والطمأنينة، والقنوت"
+  "en": "What the prayer stands on: its pillars, owed acts and sunnas",
+  "tr": "Namaz neyin üzerine kurulur: rükünleri, vacipleri ve sünnetleri",
+  "ar": "أركان الصلاة وواجباتها وسننها"
  },
  "lead": {
-  "en": "A pillar left out undoes the prayer; a sunna does not; and for the Hanafis and Hanbalis an owed act (wājib) left out by forgetting is made good by prostration. The schools draw these lines differently for the first and last tashahhud, the end of the prayer and stillness, and differ on the opening supplication, on how one sits for the final tashahhud, and on the qunūt in the dawn prayer.",
-  "tr": "Terk edilen rükün namazı bozar; sünnet bozmaz; Hanefî ve Hanbelîlere göre unutularak terk edilen vacip secdeyle telafi edilir. Mezhepler bu çizgileri ilk ve son teşehhüd, namazın bitişi ve tumaʾnîne için farklı çizer; açılış duasında, son teşehhüdde nasıl oturulacağında ve sabah namazındaki kunutta da ayrılırlar.",
-  "ar": "اختلفوا في التشهدين، والسلام، والطمأنينة، والاستفتاح، وهيئة الجلوس الأخير، والقنوت في الصبح."
+  "en": "A pillar left out undoes the prayer; a sunna does not; and for the Hanafis and Hanbalis an owed act (wājib) left out by forgetting is made good by prostration. The schools draw these lines differently for the first and last tashahhud, the end of the prayer, stillness, the takbīrs of moving and the glorification in bowing and prostration — which the Hanbalis alone make obligatory — and the limbs that must touch the ground in prostration; they also differ on the opening supplication, on how one sits for the final tashahhud, and on the qunūt in the dawn prayer.",
+  "tr": "Terk edilen rükün namazı bozar; sünnet bozmaz; Hanefî ve Hanbelîlere göre unutarak terk edilen vacip secdeyle telafi edilir. Mezhepler bu sınırları ilk ve son teşehhüdde, namazın bitişinde, tumaʾnînede, geçiş tekbirleri ile rükû ve secdedeki tesbihte — bunları yalnız Hanbelîler vacip sayar — ve secdede yere değmesi gereken uzuvlarda farklı çizer; açılış duasında, son teşehhüdde oturuş şeklinde ve sabah namazında kunutta da ayrılırlar.",
+  "ar": "الركن تبطل الصلاة بتركه والسنة لا، والواجب عند الحنفية والحنابلة يجبر بالسجود؛ واختلفوا في التشهدين، والسلام، والطمأنينة، وتكبيرات الانتقال والتسبيح وقد انفرد الحنابلة بإيجابها، والأعضاء التي يجب السجود عليها، والاستفتاح، وهيئة الجلوس الأخير، والقنوت في الصبح."
  },
  "questions": [
   {
@@ -870,6 +870,220 @@
       "en": "When he sits for the final tashahhud he sits in tawarruk: he sets the right foot upright, lays the left flat and brings it out on his right — and he does tawarruk only in a prayer with two tashahhuds, in the last of them.",
       "tr": "Son teşehhüd için oturunca teverrük eder: sağ ayağını diker, solunu yayar ve sağ tarafından çıkarır — teverrükü yalnız iki teşehhüdü olan namazda, sonuncusunda yapar.",
       "ar": "ولا يتورك إلا في صلاة فيها تشهدان في الأخير منهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "transition_dhikr",
+   "text": {
+    "en": "Are the takbīrs of moving and the glorification (\"subḥāna rabbiya l-ʿaẓīm\") in bowing and prostration obligatory?",
+    "tr": "Geçiş tekbirleri ve rükû ile secdedeki tesbih (\"sübhâne rabbiye'l-azîm\") vacip midir?",
+    "ar": "هل تكبيرات الانتقال وتسبيح الركوع والسجود واجبة؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no: they are sunnas or recommended acts",
+      "tr": "hayır: sünnet ya da mendup fiillerdir",
+      "ar": "لا، هي سنن أو مندوبات"
+     }
+    },
+    {
+     "id": "obligatory",
+     "label": {
+      "en": "yes: obligatory — the prayer is void if one is left on purpose, and a prostration of forgetfulness mends one left by forgetfulness",
+      "tr": "evet: vaciptir — biri kasten terk edilirse namaz bâtıl olur, unutarak terk edileni sehiv secdesi telafi eder",
+      "ar": "نعم واجبة، تبطل بتركها عمدا ويجبرها سجود السهو"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 470,
+       "quote": "لا تجب المتابعة في السنن فعلا وكذا تركا فلا يتابعه في ترك رفع اليدين في التحريمة والثناء وتكبير الركوع والسجود والتسبيح فيهما والتسميع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Following (the imam) is not owed in the sunnas, in doing or in leaving them: one does not follow him in leaving out raising the hands at the opening, the praise, the takbīr of bowing and of prostration, the glorification in them, and the \"samiʿa llāhu\".",
+      "tr": "Sünnetlerde (imama) uymak, yapmakta da terk etmekte de gerekmez: iftitahta elleri kaldırmayı, senayı, rükû ve secde tekbirini, onlardaki tesbihi ve \"semiallâhu\"yu terk etmesinde ona uyulmaz.",
+      "ar": "لا تجب المتابعة في السنن … وتكبير الركوع والسجود والتسبيح فيهما."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "وسننها: سورة بعد الفاتحة في الأولى والثانية وقيام لها وجهر أقله أن يسمع نفسه ومن يليه وسر بمحلهما وكل تكبيرة إلا الإحرام … كرفع يديه مع إحرامه حين شروعه وتطويل قراءة بصبح والظهر تليها وتقصيرها بمغرب وعصر كتوسط بعشاء وثانية عن أولى وجلوس أول وقول مقتد وفذ ربنا ولك الحمد وتسبيح بركوع وسجود"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its (the prayer's) sunnas: a sūra after the Fātiḥa in the first and second rakʿa, standing for it, reciting aloud and quietly in their places, and every takbīr except the opening one. Among its recommended acts: raising the hands with the opening, … and glorification in bowing and prostration.",
+      "tr": "Namazın sünnetleri: birinci ve ikinci rekâtta Fâtiha'dan sonra bir sûre, onun için kıyam, yerinde sesli ve gizli okumak ve iftitah tekbiri dışında her tekbir. Menduplarından: iftitahla elleri kaldırmak, … rükû ve secdede tesbih.",
+      "ar": "وسننها … وكل تكبيرة إلا الإحرام … وتسبيح بركوع وسجود."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 26,
+       "quote": "الخامس: الركوع وأقله أن ينحني قدر بلوغ راحتيه ركبتيه بطمأنينة بحيث ينفصل رفعه عن هويه ولا يقصد به غيره فلو هوى لتلاوة فجعله ركوعا لم يكف وأكمله تسوية ظهره وعنقه ونصب ساقيه وأخذ ركبتيه بيديه وتفرقة أصابعه للقبلة ويكبر في ابتداء هويه ويرفع يديه كإحرامه ويقول سبحان ربي العظيم ثلاثا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fifth (pillar) is bowing. Its least is to bend until the palms reach the knees, with stillness, the rising separate from the going down, and meaning nothing else by it … Its fullest form: the back and neck level, … he says the takbīr as he begins to go down, raises his hands as at the opening, and says \"subḥāna rabbiya l-ʿaẓīm\" three times.",
+      "tr": "Beşinci (rükün) rükûdur. En azı, avuçlar dizlere ulaşacak kadar, tumaʾnîneyle, kalkışı inişinden ayrılacak biçimde ve onunla başka bir şey kastetmeden eğilmektir … En kâmil hâli: sırt ve boyun düz, … inişe başlarken tekbir alır, iftitahtaki gibi ellerini kaldırır ve üç kez \"sübhâne rabbiye'l-azîm\" der.",
+      "ar": "الخامس الركوع وأقله أن ينحني … وأكمله … ويكبر … ويقول سبحان ربي العظيم ثلاثا."
+     }
+    },
+    "hanbali": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 389,
+       "quote": "واجباتها التي تبطل بتركها عمدا وتسقط سهوا أو جهلا نصا) خرج به الشروط والأركان (ولا تبطل) الصلاة (به) أي بتركها سهوا أو جهلا (ويجبره) أي تركها لذلك (السجود) أي سجود السهو (ثمانية) خبر: واجباتها والموصول نعت، وجعله خبرا يؤدي إلى التعريف بالحكم. فيلزمه الدور أحدها: (التكبير) للانتقال (في محله)"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 390,
+       "quote": "(و) الرابع (تسبيح) (ركوع و) الخامس تسبيح (سجود"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its obligatory acts, which void it when left on purpose and fall by forgetfulness or ignorance — by the text — and whose omission the prostration of forgetfulness mends, are eight: the first is the takbīr of moving, in its place; … the fourth, the glorification of bowing, and the fifth, the glorification of prostration.",
+      "tr": "Kasten terk edilince namazı bozan, unutarak ya da bilmeyerek düşen — nassla — ve terkini sehiv secdesinin telafi ettiği vacipleri sekizdir: birincisi yerinde geçiş tekbiri; … dördüncüsü rükû tesbihi, beşincisi secde tesbihi.",
+      "ar": "واجباتها التي تبطل بتركها عمدا وتسقط سهوا … ثمانية أحدها التكبير للانتقال … والرابع تسبيح ركوع والخامس تسبيح سجود."
+     }
+    }
+   }
+  },
+  {
+   "id": "seven_limbs",
+   "text": {
+    "en": "In prostration, must the hands, knees and feet touch the ground, or only the forehead?",
+    "tr": "Secdede eller, dizler ve ayaklar da yere değmeli midir, yoksa yalnız alın mı?",
+    "ar": "هل يجب في السجود وضع اليدين والركبتين والقدمين أم الجبهة فقط؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "only the forehead is owed; placing the hands, knees and feet is a sunna",
+      "tr": "yalnız alın farzdır; elleri, dizleri ve ayakları koymak sünnettir",
+      "ar": "الواجب الجبهة ووضع اليدين والركبتين والقدمين سنة"
+     }
+    },
+    {
+     "id": "obligatory",
+     "label": {
+      "en": "all seven limbs are owed",
+      "tr": "yedi uzvun hepsi farzdır",
+      "ar": "يجب السجود على الأعضاء السبعة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 51,
+       "quote": "ووضع اليدين والركبتين سنة عندنا لتحقق السجود بدونهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Placing the hands and the knees is a sunna with us, because prostration is achieved without them.",
+      "tr": "Elleri ve dizleri koymak bize göre sünnettir, çünkü secde onlarsız da gerçekleşir.",
+      "ar": "ووضع اليدين والركبتين سنة عندنا لتحقق السجود بدونهما."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "وسجود على جبهته وأعاد لترك أنفه بوقت وسن على أطراف قدميه وركبتيه كيديه على الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among the obligatory acts:) prostration on the forehead — and one who leaves out the nose repeats (the prayer) within its time; and it is a sunna (to prostrate) on the tips of the feet and on the knees, as on the hands, by the soundest view.",
+      "tr": "(Farzlardan:) alın üzerine secde — burnu terk eden (namazı) vakti içinde iade eder; ayak parmaklarının uçları ve dizler üzerine (secde) — eller gibi, en sahih görüşe göre — sünnettir.",
+      "ar": "وسجود على جبهته … وسن على أطراف قدميه وركبتيه كيديه على الأصح."
+     }
+    },
+    "shafii": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 27,
+       "quote": "السابع: السجود وأقله مباشرة بعض جبهته مصلاه فإن سجد على متصل به جاز إن لم يتحرك بحركته ولا يجب وضع يديه وركبتيه وقدميه في الأظهر. قلت: الأظهر وجوبه والله أعلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The seventh (pillar) is prostration; its least is part of the forehead touching the place of prayer … Placing the hands, knees and feet is not obligatory by the more evident view. (Al-Nawawī:) I say: the more evident is that it is obligatory.",
+      "tr": "Yedinci (rükün) secdedir; en azı alnın bir kısmının namaz yerine değmesidir … En zahir görüşe göre elleri, dizleri ve ayakları koymak vacip değildir. (Nevevî:) Derim ki: en zahir olan onun vacip olmasıdır.",
+      "ar": "ولا يجب وضع يديه وركبتيه وقدميه في الأظهر. قلت: الأظهر وجوبه."
+     }
+    },
+    "hanbali": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 351,
+       "quote": "(والسجود بالمصلي على هذه الأعضاء) السبعة: الجبهة، واليدين، والركبتين، والقدمين (مع الأنف: ركن مع القدرة)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Prostration on these seven limbs — the forehead, the hands, the knees and the feet — together with the nose, is a pillar for one who is able.",
+      "tr": "Bu yedi uzuv — alın, eller, dizler ve ayaklar — burunla birlikte üzerine secde, gücü yetene rükündür.",
+      "ar": "والسجود على هذه الأعضاء السبعة مع الأنف ركن مع القدرة."
      }
     }
    }

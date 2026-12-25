@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Gifts: taking possession, and taking back",
-  "tr": "Hibe: kabz ve geri alma",
-  "ar": "الهبة: القبض والرجوع"
+  "en": "Gifts: taking possession, taking back, and the life-gift",
+  "tr": "Hibeler: teslim alma, geri alma ve ömürlük bağış",
+  "ar": "الهبة: القبض، والرجوع، والعمرى"
  },
  "lead": {
-  "en": "A gift is made by offer and acceptance. The schools differ on whether, before the recipient takes it, the giver can be made to hand it over, and on whether the giver may take it back afterwards.",
-  "tr": "Hibe icap ve kabulle yapılır. Mezhepler, alan kişi teslim almadan önce bağışlayanın teslime zorlanıp zorlanamayacağında ve bağışlayanın sonradan geri alıp alamayacağında ayrılır.",
-  "ar": "تنعقد الهبة بالإيجاب والقبول، واختلفوا في إجبار الواهب على الإقباض، وفي الرجوع."
+  "en": "A gift is made by offer and acceptance. The schools differ on whether, before the recipient takes it, the giver can be made to hand it over, on whether the giver may take it back afterwards, and on a gift \"for your life\": the Malikis alone have it return to the giver.",
+  "tr": "Hibe icap ve kabulle yapılır. Mezhepler, alan teslim almadan önce verenin teslime zorlanıp zorlanamayacağında, verenin sonradan geri alıp alamayacağında ve \"ömrün boyunca\" yapılan bağışta ayrılır: onun verene döndüğünü söyleyen yalnız Mâlikîlerdir.",
+  "ar": "تنعقد الهبة بالإيجاب والقبول، واختلفوا في القبض، والرجوع، والعمرى وقد انفرد المالكية برجوعها إلى المعمر."
  },
  "questions": [
   {
@@ -228,6 +228,110 @@
       "en": "The gift becomes binding by taking it with the giver's leave, and not before.",
       "tr": "Hibe, hediye edenin izniyle teslim almakla bağlayıcı olur, ondan önce değil.",
       "ar": "تلزم الهبة بقبضها بإذن واهب لا قبله."
+     }
+    }
+   }
+  },
+  {
+   "id": "umra",
+   "text": {
+    "en": "A life-gift (ʿumrā): \"this house is yours for your life\" — does it pass to the receiver's heirs, or return to the giver?",
+    "tr": "Ömürlük bağış (umrâ): \"bu ev ömrün boyunca senindir\" — alanın mirasçılarına mı geçer, verene mi döner?",
+    "ar": "العمرى: هل تكون للمعمر ولورثته أم ترجع إلى المعمر؟"
+   },
+   "answers": [
+    {
+     "id": "heirs",
+     "label": {
+      "en": "it becomes his, and his heirs' after him; a condition of return is void",
+      "tr": "onun olur, ondan sonra mirasçılarının; geri dönme şartı geçersizdir",
+      "ar": "تكون للمعمر ولورثته ويبطل شرط الرجوع"
+     }
+    },
+    {
+     "id": "returns",
+     "label": {
+      "en": "only its use is given; it returns to the giver or his heir",
+      "tr": "yalnız kullanımı verilir; verene ya da mirasçısına döner",
+      "ar": "ترجع للمعمر أو وارثه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "heirs",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 228,
+       "quote": "قال: والعمرى جائزة للمعمر له حال حياته ولورثته من بعده لما روينا. ومعناه أن يجعل داره له عمره. وإذا مات ترد عليه فيصح التمليك، ويبطل الشرط لما روينا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The life-gift is valid for the one given it during his life and for his heirs after him, by what we reported. It means that he makes his house his for his lifetime, and that when he dies it returns to him; the transfer of ownership is valid and the condition void, by what we reported.",
+      "tr": "Ömürlük bağış, verilen kişi için hayatında ve ondan sonra mirasçıları için geçerlidir, rivayet ettiğimiz hadis sebebiyle. Anlamı, evini ömrü boyunca ona vermesi ve ölünce kendisine dönmesidir; mülk devri geçerli, şart ise bâtıldır.",
+      "ar": "والعمرى جائزة للمعمر له حال حياته ولورثته من بعده … فيصح التمليك ويبطل الشرط."
+     }
+    },
+    "maliki": {
+     "answer": "returns",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 214,
+       "quote": "وجازت العمرى كأعمرتك أو وارثك ورجعت للمعمر أو وارثه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The life-gift is allowed — as \"I give you (it) for your life\", or \"…your heir\" — and it returns to the giver or his heir.",
+      "tr": "Ömürlük bağış caizdir — \"onu sana ömrün boyunca verdim\" ya da \"…mirasçına\" gibi — ve verene ya da mirasçısına döner.",
+      "ar": "وجازت العمرى كأعمرتك أو وارثك ورجعت للمعمر أو وارثه."
+     }
+    },
+    "shafii": {
+     "answer": "heirs",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 171,
+       "quote": "ولو قال أعمرتك هذه الدار فإذا مت فهي لورثتك فهي هبة ولو اقتصر على أعمرتك فكذا في الجديد ولو قال فإذا مت عادت إلي فكذا في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he said \"I give you this house for your life, and when you die it is your heirs'\", it is a gift; if he said only \"I give it you for your life\", the same in the new view; and if he said \"when you die it returns to me\", the same by the soundest view.",
+      "tr": "\"Bu evi sana ömrün boyunca verdim; ölünce mirasçılarınındır\" derse bu bir hibedir; yalnız \"ömrün boyunca verdim\" derse cedîd görüşte yine öyledir; \"ölünce bana döner\" derse en sahih görüşe göre yine öyledir.",
+      "ar": "ولو قال أعمرتك هذه الدار فإذا مت فهي لورثتك فهي هبة … ولو قال فإذا مت عادت إلي فكذا في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "heirs",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 307,
+       "quote": "(فتصح) الهبة في جميع ما تقدم وهي أمثلة العمرى (وتكون) العين الموهوبة (للمعمر بفتح الميم) وللمرقب بفتح القاف ولورثته من بعده (إن كانوا) كتصريحه بأن يقول هي لك ولعقبك من بعدك (فإن لم يكن له) أي: الموهوب له. (ورثة فلبيت المال) كسائر الأموال المتخلفة لقوله - صلى الله عليه وسلم - : «أمسكوا عليكم أموالكم ولا تفسدوها فإنه من أعمر عمرى فهي للذي أعمرها حيا وميتا ولعقبه» أخرجه مسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The gift is valid in all these (forms) — examples of the life-gift — and the thing given is the receiver's and his heirs' after him, if there are any, as though he had said \"it is yours and your descendants' after you\"; if he has no heirs, it goes to the public treasury, like other property left, by his ﷺ words: \"Keep your property and do not waste it, for whoever gives a life-gift, it belongs to the one given it, living and dead, and to his descendants\" (Muslim).",
+      "tr": "Bütün bu (şekillerde) — ömürlük bağışın örnekleri — hibe geçerlidir; verilen şey alanın ve, varsa, ondan sonra mirasçılarının olur, sanki \"senin ve senden sonra neslinin\" demiş gibi; mirasçısı yoksa, bırakılan diğer mallar gibi hazineye gider; Peygamber'in ﷺ \"Mallarınızı tutun ve onları ziyan etmeyin; kim ömürlük bağış yaparsa o, verilen kişinin, diri iken de ölü iken de, ve neslinindir\" sözü sebebiyle (Müslim).",
+      "ar": "فتصح الهبة … وتكون للمعمر ولورثته من بعده."
      }
     }
    }

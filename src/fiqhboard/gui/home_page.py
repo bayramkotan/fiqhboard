@@ -1,9 +1,12 @@
 """The start page: what fiqhboard holds, the topics as cards, and two pictures of the comparison — how often two
 schools give the same answer, and which school stands alone how often."""
 
+import datetime
+
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtGui import QFontMetrics
-from PySide6.QtWidgets import QFrame, QGridLayout, QHBoxLayout, QPushButton, QScrollArea, QVBoxLayout, QWidget
+from PySide6.QtWidgets import (QButtonGroup, QFrame, QGridLayout, QHBoxLayout, QPushButton, QScrollArea, QVBoxLayout,
+                               QWidget)
 
 from fiqhboard.core import stats
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
@@ -11,7 +14,7 @@ from fiqhboard.core import i18n
 from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
 from fiqhboard.gui.charts import AgreementGrid, Bars, SplitBar
-from fiqhboard.gui.widgets import arabic, content_css, direction, label
+from fiqhboard.gui.widgets import FlowLayout, arabic, content_css, direction, label
 
 VERSE = "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ"
 EXAMPLES = ("niyya", "wājib", "النية", "khuff")
@@ -32,8 +35,19 @@ class Card(QFrame):
         super().mousePressEvent(event)
 
 
+def question_of_the_day(data: Data, day: datetime.date | None = None):
+    """One (topic, question) for the day: the same all day, a different one the next, walking every question."""
+    rows = [(topic, q) for topic in data.topics for q in topic.questions]
+    if not rows:
+        return None
+    day = day or datetime.date.today()
+    # A stride prime to most counts spreads neighbouring days across the books instead of walking one topic.
+    return rows[(day.toordinal() * 97) % len(rows)]
+
+
 class HomePage(QWidget):
     open_topic = Signal(str)
+    open_question = Signal(str, str)
     search_requested = Signal(str)
 
     def __init__(self, data: Data, lang: str) -> None:
@@ -110,13 +124,48 @@ class HomePage(QWidget):
         box.addSpacing(6)
         box.addLayout(tiles)
 
+        today = question_of_the_day(data)
+        if today is not None:
+            box.addSpacing(14)
+            box.addWidget(self._today(*today))
+
         box.addSpacing(14)
-        box.addWidget(label(t("Topics"), "Section"))
+        head = QHBoxLayout()
+        head.addWidget(label(t("Topics"), "Section"))
+        head.addStretch(1)
+        box.addLayout(head)
+        # One chip per book, and All: with ninety topics the grid is long, and a book is what one looks for.
+        chip_row = QWidget()
+        chip_row.setLayoutDirection(direction(lang))
+        chips = FlowLayout(chip_row, 6)
+        self.filters = QButtonGroup(self)
+        self.filters.setExclusive(True)
+        books: list[tuple[str, str]] = []
+        for topic in data.topics:
+            name = (pick(topic.path, lang) or [""])[0]
+            key = (topic.path.get("en") or [name])[0]
+            if all(key != k for k, _n in books):
+                books.append((key, name))
+        for key, name in [("", t("All"))] + books:
+            b = QPushButton(name)
+            b.setObjectName("Chip")
+            b.setCheckable(True)
+            b.setChecked(key == "")
+            b.setCursor(Qt.CursorShape.PointingHandCursor)
+            b.setProperty("book", key)
+            b.setStyleSheet(f"QPushButton#Chip {{ {content_css(lang, 9.5)} }}")
+            self.filters.addButton(b)
+            chips.addWidget(b)
+        box.addWidget(chip_row)
+        self.filters.buttonClicked.connect(lambda b: self.show_book(b.property("book")))
         grid = QGridLayout()
         grid.setSpacing(12)
+        self.grid = grid
+        self.cards: list[tuple[str, QFrame]] = []
         counts = {c.topic: c for c in stats.by_topic(data)}
         for i, topic in enumerate(data.topics):
             card = Card(topic.id)
+            self.cards.append(((topic.path.get("en") or [""])[0], card))
             card.clicked.connect(self.open_topic.emit)
             card.setLayoutDirection(direction(lang))
             cb = QVBoxLayout(card)
@@ -203,3 +252,68 @@ class HomePage(QWidget):
         box.addWidget(label(t("The agreement of the four schools is not ijmāʿ: fiqhboard shows ijmāʿ only where a "
                               "source claims it, and names that source."), "Hint", wrap=True))
         box.addStretch(1)
+
+    def show_book(self, book: str) -> None:
+        """Only the cards of one book (by its English name), or every card for ''; the grid closes up."""
+        while self.grid.count():
+            self.grid.takeAt(0)
+        shown = 0
+        for key, card in self.cards:
+            visible = not book or key == book
+            card.setVisible(visible)
+            if visible:
+                self.grid.addWidget(card, shown // 2, shown % 2)
+                shown += 1
+
+    def _today(self, topic, question) -> QFrame:
+        """The question of the day: its topic, the question, and the four answers, with a way into the matrix."""
+        lang, data = self.lang, self.data
+        frame = QFrame()
+        frame.setObjectName("Today")
+        frame.setLayoutDirection(direction(lang))
+        fb = QVBoxLayout(frame)
+        fb.setContentsMargins(22, 16, 22, 18)
+        fb.setSpacing(8)
+        top = QHBoxLayout()
+        top.addWidget(label(t("Question of the day"), "TodayKicker"))
+        top.addStretch(1)
+        path = label(" › ".join(pick(topic.path, lang)), "Hint")
+        top.addWidget(path)
+        fb.addLayout(top)
+        text = label(pick(question.text, lang), "TodayQuestion", wrap=True)
+        text.setStyleSheet(f"QLabel#TodayQuestion {{ {content_css(lang, 15, bold=True)} }}")
+        fb.addWidget(text)
+        if lang != "ar":
+            ar = arabic(pick(question.text, "ar"), 15, color=theme.current().gold)
+            ar.setWordWrap(True)
+            ar.setAlignment(Qt.AlignmentFlag.AlignRight)
+            fb.addWidget(ar)
+        row = QHBoxLayout()
+        row.setSpacing(10)
+        order = [a.id for a in question.answers]
+        for school in SCHOOL_IDS:
+            pos = question.positions.get(school)
+            cell = QVBoxLayout()
+            cell.setSpacing(3)
+            name = label(pick(data.school(school)["name"], lang), "TodaySchool")
+            cell.addWidget(name)
+            if pos is not None:
+                answer = question.answer(pos.answer)
+                index = order.index(pos.answer) if pos.answer in order else 0
+                strong, soft = (theme.scale_color(index) if question.ordered else theme.answer_color(index))
+                chip = label(pick(answer.label, lang) if answer else pos.answer, wrap=True)
+                chip.setStyleSheet(f"QLabel {{ background: {soft}; color: {strong}; border-radius: 8px; "
+                                   f"padding: 4px 10px; {content_css(lang, 9.5, bold=True)} }}")
+                cell.addWidget(chip)
+            cell.addStretch(1)
+            row.addLayout(cell, 1)
+        fb.addLayout(row)
+        go = QHBoxLayout()
+        go.addStretch(1)
+        open_it = QPushButton(t("Open with the sources"))
+        open_it.setObjectName("Primary")
+        open_it.setCursor(Qt.CursorShape.PointingHandCursor)
+        open_it.clicked.connect(lambda: self.open_question.emit(topic.id, question.id))
+        go.addWidget(open_it)
+        fb.addLayout(go)
+        return frame

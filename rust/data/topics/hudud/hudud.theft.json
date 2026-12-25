@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Theft: the least amount, paying for what was stolen, the treasury, spouses, and a free child",
-  "tr": "Hırsızlık: en az miktar, çalınanın tazmini, hazine, eşler ve hür çocuk",
-  "ar": "السرقة: النصاب، والضمان، وبيت المال، والزوجان، والصبي الحر"
+  "en": "Theft: the least amount, paying for what was stolen, the treasury, spouses, a free child, and a third theft",
+  "tr": "Hırsızlık: en az miktar, çalınanın tazmini, hazine, eşler, hür çocuk ve üçüncü hırsızlık",
+  "ar": "السرقة: النصاب، والضمان، وبيت المال، والزوجان، والصبي الحر، والسرقة الثالثة"
  },
  "lead": {
-  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, and have him return the goods if they are still there. They differ on that minimum, on whether he must also pay for goods that are gone, on theft from the public treasury and between husband and wife, and on stealing a free child.",
-  "tr": "Dördü de hırsızın elini ancak korunan bir yerden alınan ve asgari miktara ulaşan bir şey için keser ve mal duruyorsa iade ettirir. O asgari miktarda, yok olan malı da tazmin edip etmeyeceğinde, hazineden ve karı koca arasında hırsızlıkta ve hür bir çocuğu çalmakta ayrılırlar.",
-  "ar": "لا يقطع إلا في نصاب من حرز، واختلفوا في قدره، وضمان التالف، والسرقة من بيت المال، وبين الزوجين، وسرقة الصبي الحر."
+  "en": "All four cut the thief's hand only for an amount reaching a minimum taken from a place of safekeeping, cut the left foot for a second theft, and have him return the goods if they are still there. They differ on that minimum, on whether he must also pay for goods that are gone, on theft from the public treasury and between husband and wife, on stealing a free child, and on a third theft: the left hand, or prison until he repents.",
+  "tr": "Dördü de hırsızın elini ancak korunan bir yerden alınan ve asgari miktara ulaşan bir şey için keser, ikinci hırsızlıkta sol ayağı keser ve mal duruyorsa iade ettirir. O asgari miktarda, yok olan malı da tazmin edip etmeyeceğinde, hazineden ve karı koca arasında hırsızlıkta, hür bir çocuğu çalmakta ve üçüncü hırsızlıkta ayrılırlar: sol el mi, yoksa tövbe edene kadar hapis mi.",
+  "ar": "لا يقطع إلا في نصاب من حرز، وتقطع الرجل اليسرى في الثانية، واختلفوا في قدر النصاب، وضمان التالف، والسرقة من بيت المال وبين الزوجين، وسرقة الصبي الحر، والسرقة الثالثة."
  },
  "questions": [
   {
@@ -575,6 +575,109 @@
       "en": "There is no cutting for stealing a free person, even a child, since he is not property, like an adult; nor for the jewellery and clothes on the child, even if worth the minimum.",
       "tr": "Hür birini, çocuk bile olsa, çalmakta el kesme yoktur, çünkü o mal değildir, yetişkin gibi; çocuğun üzerindeki ziynet ve elbiseler asgari miktara ulaşsa bile yoktur.",
       "ar": "ولا يقطع بسرقة حر وإن كان صغيرا."
+     }
+    }
+   }
+  },
+  {
+   "id": "third",
+   "text": {
+    "en": "A thief whose right hand and left foot have been cut steals a third time: is more cut?",
+    "tr": "Sağ eli ve sol ayağı kesilmiş hırsız üçüncü kez çalarsa, başka bir uzvu kesilir mi?",
+    "ar": "إذا سرق ثالثا بعد قطع يده ورجله فهل يقطع؟"
+   },
+   "answers": [
+    {
+     "id": "prison",
+     "label": {
+      "en": "no: nothing more is cut; he is imprisoned until he repents",
+      "tr": "hayır: başka bir şey kesilmez; tövbe edene kadar hapsedilir",
+      "ar": "لا يقطع ويحبس حتى يتوب"
+     }
+    },
+    {
+     "id": "left_hand",
+     "label": {
+      "en": "yes: the left hand, then the right foot; after that he is punished at discretion",
+      "tr": "evet: sol eli, sonra sağ ayağı; ondan sonra ta'zîr edilir",
+      "ar": "تقطع يده اليسرى ثم رجله اليمنى ثم يعزر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "prison",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 202,
+       "quote": "فإن سرق ثانيا قطعت رجله اليسرى فإن سرق ثالثا لم يقطع وخلد في السجن حتى يتوب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he steals a second time, his left foot is cut; if he steals a third time, he is not cut, and is kept in prison until he repents.",
+      "tr": "İkinci kez çalarsa sol ayağı kesilir; üçüncü kez çalarsa kesilmez, tövbe edene kadar hapiste tutulur.",
+      "ar": "فإن سرق ثالثا لم يقطع وخلد في السجن حتى يتوب."
+     }
+    },
+    "maliki": {
+     "answer": "left_hand",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 243,
+       "quote": "تقطع اليمنى وتحسم بالنار إلا لشلل أو نقص أكثر الأصابع فرجله اليسرى ومحي ليده اليسرى ثم يده ثم رجله ثم عزر وحبس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The right (hand) is cut and cauterised with fire — unless it is paralysed or lacks most fingers, then his left foot … then his (left) hand, then his (right) foot, then he is punished at discretion and imprisoned.",
+      "tr": "Sağ (el) kesilir ve ateşle dağlanır — felçli ya da parmaklarının çoğu eksikse sol ayağı … sonra (sol) eli, sonra (sağ) ayağı, sonra ta'zîr edilir ve hapsedilir.",
+      "ar": "تقطع اليمنى … ثم يده ثم رجله ثم عزر وحبس."
+     }
+    },
+    "shafii": {
+     "answer": "left_hand",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 301,
+       "quote": "وتقطع يمينه فإن سرق ثانيا بعد قطعها فرجله اليسرى وثالثا يده اليسرى ورابعا رجله اليمنى وبعد ذلك يعزر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "His right hand is cut; if he steals a second time after it was cut, his left foot; a third time, his left hand; a fourth, his right foot; and after that he is punished at discretion.",
+      "tr": "Sağ eli kesilir; kesildikten sonra ikinci kez çalarsa sol ayağı; üçüncü kez sol eli; dördüncü kez sağ ayağı; ondan sonra ta'zîr edilir.",
+      "ar": "وثالثا يده اليسرى ورابعا رجله اليمنى وبعد ذلك يعزر."
+     }
+    },
+    "hanbali": {
+     "answer": "prison",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 147,
+       "quote": "(فإن عاد) للسرقة (ثالثا بعد قطع يده ورجله حرم قطعه) رواه سعيد عن علي، ولأن قطع الكل يفوت منفعة الجنس فلم يشرع كالقتل. وروي أن عمر رجع إلى قول علي (وحبس حتى يتوب)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he steals a third time after his hand and foot were cut, cutting him is forbidden — reported by Saʿīd from ʿAlī — because cutting everything destroys the use of the whole kind, so it is not prescribed, like killing; it is reported that ʿUmar came round to ʿAlī's view. He is imprisoned until he repents.",
+      "tr": "El ve ayağı kesildikten sonra üçüncü kez çalarsa onu kesmek haramdır — Saîd'in Ali'den rivayeti — çünkü hepsini kesmek o cins uzvun faydasını yok eder, öldürmek gibi meşru değildir; Ömer'in Ali'nin görüşüne döndüğü rivayet edilir. Tövbe edene kadar hapsedilir.",
+      "ar": "فإن عاد ثالثا بعد قطع يده ورجله حرم قطعه وحبس حتى يتوب."
      }
     }
    }

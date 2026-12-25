@@ -349,6 +349,19 @@ def stylesheet(t: Tokens) -> str:
     QFrame#TopicCard:hover {{ border-color: {t.gold}; }}
     QFrame#TopicCard QLabel {{ background: transparent; }}
     QLabel#CardPath {{ color: {t.muted}; font-size: {8 * s:.1f}pt; font-weight: 700; letter-spacing: 0.5px; }}
+    QFrame#Today {{ background: {t.surface}; border: 1px solid {t.border}; border-left: 4px solid {t.gold};
+                    border-radius: 14px; }}
+    QFrame#Today QLabel {{ background: transparent; }}
+    QLabel#TodayKicker {{ color: {t.gold}; font-size: {9 * s:.1f}pt; font-weight: 800; }}
+    QLabel#TodayQuestion {{ color: {t.ink}; }}
+    QLabel#TodaySchool {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; font-weight: 700; }}
+    QPushButton#Chip {{ background: transparent; color: {t.muted}; border: 1px solid {t.border}; border-radius: 13px;
+                        padding: 4px 12px; }}
+    QPushButton#Chip:hover {{ color: {t.lapis}; border-color: {t.lapis}; }}
+    QPushButton#Chip:checked {{ background: {t.lapis}; color: {on_lapis}; border-color: {t.lapis}; }}
+    QLineEdit#TreeFilter {{ background: transparent; color: {t.sidebar_ink}; border: 1px solid {t.sidebar_selected};
+                            border-radius: 9px; padding: 5px 10px; margin: 2px 12px 4px 18px; font-size: 8.5pt; }}
+    QLineEdit#TreeFilter:focus {{ border-color: {t.gold}; }}
 
     /* search results and saved questions */
     QFrame#Hit {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 12px; }}

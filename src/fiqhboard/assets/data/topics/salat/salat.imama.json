@@ -15,14 +15,14 @@
   ]
  },
  "title": {
-  "en": "Who may lead: a boy, a woman leading women, an imam praying a voluntary prayer, and a seated imam",
-  "tr": "Kim imam olabilir: çocuk, kadınlara imamlık eden kadın, nafile kılan imam ve oturarak kıldıran imam",
-  "ar": "الإمامة: الصبي، وإمامة المرأة للنساء، واقتداء المفترض بالمتنفل، والإمام القاعد"
+  "en": "Who may lead: who comes first, a sinner, a boy, a woman leading women, an imam praying a voluntary prayer, and a seated imam",
+  "tr": "Kim imam olabilir: kim öne geçer, fâsık, çocuk, kadının kadınlara imamlığı, nafile kılan imam ve oturan imam",
+  "ar": "الإمامة: الأولى بها، والفاسق، والصبي، وإمامة المرأة للنساء، والمفترض خلف المتنفل، والإمام القاعد"
  },
  "lead": {
-  "en": "All four let the one who knows most of the Qurʾān and the Sunna lead, and none lets a woman lead men. They differ on a discerning boy leading adult men in an obligatory prayer, on a woman leading other women, on following an imam whose prayer is voluntary, and on following an imam who prays seated from illness.",
-  "tr": "Dördü de Kur'an'ı ve Sünnet'i en iyi bileni imam yapar, hiçbiri kadının erkeklere imamlığına izin vermez. Temyiz çağındaki çocuğun farzda yetişkinlere imamlığında, kadının kadınlara imamlığında, namazı nafile olan imama uymakta ve hastalıktan oturarak kıldıran imama uymakta ayrılırlar.",
-  "ar": "يقدم الأقرأ والأعلم بالسنة، ولا تؤم المرأة الرجال، واختلفوا في إمامة الصبي، والمرأة للنساء، والمفترض خلف المتنفل، والقائم خلف القاعد."
+  "en": "None of the four lets a woman lead men. They differ on who comes first — the one who knows the law best or the best reciter — on praying behind an openly sinful imam, which the Hanbalis alone hold invalid, on a discerning boy leading adult men in an obligatory prayer, on a woman leading other women, on following an imam whose prayer is voluntary, and on following an imam who prays seated from illness.",
+  "tr": "Dördünden hiçbiri kadının erkeklere imam olmasına izin vermez. Kimin öne geçeceğinde — fıkhı en iyi bilen mi, en iyi okuyan mı — açıkça günah işleyen imamın arkasında namazda — bunu yalnız Hanbelîler geçersiz sayar — mümeyyiz çocuğun farzda yetişkin erkeklere imamlığında, kadının kadınlara imamlığında, nafile kılan imama uymakta ve hastalıktan oturarak kılan imama uymakta ayrılırlar.",
+  "ar": "لا تصح إمامة المرأة للرجال عند الأربعة، واختلفوا في الأولى بالإمامة الأفقه أم الأقرأ، وفي الصلاة خلف الفاسق وقد انفرد الحنابلة بإبطالها، وفي إمامة الصبي، وإمامة المرأة للنساء، والمفترض خلف المتنفل، والإمام القاعد."
  },
  "questions": [
   {
@@ -448,6 +448,213 @@
       "en": "Prayer behind one who omits a pillar is not valid, except the regular imam of the quarter when he prays seated from an illness expected to pass: they pray behind him seated — unless he began standing and then fell ill and sat, in which case they follow him standing.",
       "tr": "Bir rüknü terk edenin arkasında namaz sahih değildir; iyileşmesi umulan bir hastalıktan oturarak kıldıran mahalle imamı hariç: onun arkasında oturarak kılarlar — ayakta başlayıp sonra hastalanarak oturmuşsa ona ayakta uyarlar.",
       "ar": "إلا إمام الحي إذا صلى جالسا لمرض يرجى برؤه فإنهم يصلون وراءه جلوسا."
+     }
+    }
+   }
+  },
+  {
+   "id": "fasiq",
+   "text": {
+    "en": "Is a prayer valid behind an imam who is openly sinful (fāsiq)?",
+    "tr": "Açıkça günah işleyen (fâsık) bir imamın arkasında namaz sahih midir?",
+    "ar": "هل تصح الصلاة خلف الفاسق؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid, though another is better or his leading is disliked",
+      "tr": "sahihtir, ama başkası daha iyidir ya da imamlığı mekruhtur",
+      "ar": "تصح مع الكراهة أو كون غيره أولى"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "not valid",
+      "tr": "sahih değildir",
+      "ar": "لا تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "وأولى الناس بالإمامة أعلمهم بالسنة فإن تساووا فأقرهم فإن تساووا فأورعهم فإن تساووا فأسنهم ويكره تقديم العبد والأعرابي والفاسق والأعمى وولد الزنا فإن تقدموا جاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Putting forward a slave, a bedouin, a sinner, a blind man or one born of fornication is disliked; if they lead, it is valid.",
+      "tr": "Köleyi, bedeviyi, fâsıkı, âmâyı ve zina çocuğunu öne geçirmek mekruhtur; öne geçerlerse caizdir.",
+      "ar": "ويكره تقديم العبد والأعرابي والفاسق … فإن تقدموا جاز."
+     }
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 326,
+       "quote": "( أو ) بان ( فاسقا بجارحة ) كزان وشارب خمر وعاق لوالديه ونحو ذلك لأن شرطه العدالة والمعتمد أنه لا تشترط عدالته فتصح إمامة الفاسق بالجارحة ما لم يتعلق فسقه بالصلاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Khalīl lists among invalid leading:) or he turns out to be a sinner in his limbs — such as a fornicator, a wine-drinker or one disobedient to his parents — because uprightness is its condition. (Al-Dardīr:) the relied-upon view is that his uprightness is not a condition, so the leading of one sinful in his limbs is valid, as long as his sin has nothing to do with the prayer.",
+      "tr": "(Halîl geçersiz imamlık arasında sayar:) ya da uzuvlarıyla günah işleyen biri çıkarsa — zâni, içki içen ya da anne babasına âsi gibi — çünkü şartı adalettir. (Derdîr:) dayanılan görüş adaletin şart olmadığıdır; günahı namazla ilgili olmadıkça uzuvlarıyla günah işleyenin imamlığı sahihtir.",
+      "ar": "والمعتمد أنه لا تشترط عدالته فتصح إمامة الفاسق بالجارحة ما لم يتعلق فسقه بالصلاة."
+     }
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 40,
+       "quote": "والعدل أولى من الفاسق والأصح أن الأفقه أولى من الأقرإ والأورع ويقدم الأفقه والأقرأ على الأسن النسيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The upright man is more entitled (to lead) than the sinner; and by the soundest view the one with more understanding of the law is more entitled than the better reciter and the more scrupulous.",
+      "tr": "Adil kişi (imamlığa) fâsıktan daha layıktır; en sahih görüşe göre fıkıhça daha bilgili olan, daha iyi okuyandan ve daha takvalı olandan daha layıktır.",
+      "ar": "والعدل أولى من الفاسق."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 474,
+       "quote": "(ولا تصح إمامة فاسق بفعل) كزان وسارق وشارب خمر ونمام ونحوه (أو اعتقاد) كخارجي ورافضي (ولو كان مستورا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The leading of one sinful by deed — such as a fornicator, a thief, a wine-drinker, a slanderer and the like — or by belief — such as a Khārijī or a Rāfiḍī — is not valid, even if his sin is hidden.",
+      "tr": "Fiiliyle fâsık olanın — zâni, hırsız, içki içen, koğuculuk yapan ve benzeri — ya da inancıyla fâsık olanın — Hâricî ya da Râfizî gibi — imamlığı, günahı gizli olsa bile sahih değildir.",
+      "ar": "ولا تصح إمامة فاسق بفعل أو اعتقاد ولو كان مستورا."
+     }
+    }
+   }
+  },
+  {
+   "id": "precedence",
+   "text": {
+    "en": "Who is most entitled to lead the prayer: the one with most knowledge of the law, or the best reciter?",
+    "tr": "Namazı kıldırmaya en layık kimdir: dini hükümleri en iyi bilen mi, en iyi okuyan mı?",
+    "ar": "من الأولى بالإمامة: الأعلم أم الأقرأ؟"
+   },
+   "answers": [
+    {
+     "id": "knowledge",
+     "label": {
+      "en": "the one with most knowledge (of the Sunna or of the law) before the better reciter",
+      "tr": "daha iyi okuyandan önce (sünneti ya da fıkhı) en iyi bilen",
+      "ar": "الأعلم أو الأفقه مقدم على الأقرأ"
+     }
+    },
+    {
+     "id": "recitation",
+     "label": {
+      "en": "the best reciter first",
+      "tr": "önce en iyi okuyan",
+      "ar": "الأقرأ مقدم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "knowledge",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 29,
+       "quote": "وأولى الناس بالإمامة أعلمهم بالسنة فإن تساووا فأقرهم فإن تساووا فأورعهم فإن تساووا فأسنهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The most entitled to lead is the one who knows the Sunna best; if they are equal, the best reciter; if equal, the most scrupulous; if equal, the eldest.",
+      "tr": "İmamlığa en layık olan sünneti en iyi bilendir; eşitlerse en iyi okuyan; eşitlerse en takvalı; eşitlerse en yaşlı.",
+      "ar": "وأولى الناس بالإمامة أعلمهم بالسنة فإن تساووا فأقرؤهم."
+     }
+    },
+    "maliki": {
+     "answer": "knowledge",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 41,
+       "quote": "وندب تقديم سلطان ثم رب منزل والمستأجر على المالك: وإن عبدا كامرأة واستخلفت ثم زائد فقه ثم حديث ثم قراءة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is recommended to put forward the ruler, then the master of the house — the tenant before the owner — even if a slave, …, then the one with more understanding of the law, then of hadith, then of recitation.",
+      "tr": "Önce sultanı, sonra ev sahibini — kiracıyı mal sahibinden önce — köle bile olsa öne geçirmek menduptur, …, sonra fıkhı daha fazla olanı, sonra hadisi, sonra kıraati.",
+      "ar": "وندب تقديم سلطان ثم رب منزل … ثم زائد فقه ثم حديث ثم قراءة."
+     }
+    },
+    "shafii": {
+     "answer": "knowledge",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 40,
+       "quote": "والعدل أولى من الفاسق والأصح أن الأفقه أولى من الأقرإ والأورع ويقدم الأفقه والأقرأ على الأسن النسيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By the soundest view the one with more understanding of the law is more entitled than the better reciter and the more scrupulous; and the one with more understanding and the better reciter go before the older and the one of noble descent.",
+      "tr": "En sahih görüşe göre fıkıhça daha bilgili olan, daha iyi okuyandan ve daha takvalı olandan daha layıktır; fıkıhça bilgili olan ve iyi okuyan, yaşlıdan ve soylu olandan önce gelir.",
+      "ar": "والأصح أن الأفقه أولى من الأقرأ والأورع."
+     }
+    },
+    "hanbali": {
+     "answer": "recitation",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 471,
+       "quote": "(الأولى بالإمامة الأجود قراءة الأفقه) لحديث أبي سعيد الخدري قال قال النبي - صلى الله عليه وسلم - «إذا كانوا ثلاثة فليؤمهم أحدهم وأحقه بالإمامة أقرؤهم»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The most entitled to lead is the best reciter who has understanding of the law, by the hadith of Abū Saʿīd al-Khudrī that the Prophet ﷺ said: \"When they are three, let one of them lead them, and the most entitled to lead is the best reciter.\"",
+      "tr": "İmamlığa en layık olan, fıkıh bilen en iyi okuyandır; Ebû Saîd el-Hudrî'nin Peygamber'in ﷺ \"Üç kişi olduklarında biri onlara imam olsun; imamlığa en layık olan en iyi okuyandır\" dediği hadisi sebebiyle.",
+      "ar": "الأولى بالإمامة الأجود قراءة الأفقه."
      }
     }
    }

@@ -338,5 +338,8 @@
  "Stop": "থামান",
  "All years": "সব বছর",
  "Up to {y} AH ({c} CE)": "{y} হি. পর্যন্ত ({c} খ্রি.)",
- "Creating the shortcut…": "শর্টকাট তৈরি হচ্ছে…"
+ "Creating the shortcut…": "শর্টকাট তৈরি হচ্ছে…",
+ "Filter topics…": "বিষয় ছাঁকুন…",
+ "Question of the day": "আজকের প্রশ্ন",
+ "Open with the sources": "উৎসসহ খুলুন"
 }
