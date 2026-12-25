@@ -70,17 +70,21 @@ def export(data) -> dict:
 
 
 def stamp(html: str) -> str:
-    """Give each script and stylesheet a ?v=<hash of its content>, so a browser never pairs a new page with an old cached file."""
+    """Give each script, stylesheet and icon a ?v=<hash of its content>, so a browser never pairs a new page with an old
+    cached file — nor keeps showing the old icon after a new one is uploaded under the same name."""
     def tag(m: re.Match) -> str:
         f = OUT / m.group(2)
         return m.group(0) if not f.is_file() else f'{m.group(1)}="{m.group(2)}?v={hashlib.md5(f.read_bytes()).hexdigest()[:10]}"'
-    return re.sub(r'(src|href)="([\w./-]+\.(?:js|css))"', tag, html)
+    return re.sub(r'(src|href)="([\w./-]+\.(?:js|css|png|ico))"', tag, html)
 
 
 def main() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT)
+    (OUT / "img").mkdir(exist_ok=True)
+    shutil.copyfile(ROOT / "packaging" / "fiqhboard.png", OUT / "img" / "icon.png")
+    shutil.copyfile(ROOT / "packaging" / "fiqhboard.ico", OUT / "favicon.ico")
     for page in OUT.rglob("*.html"):
         page.write_text(stamp(page.read_text(encoding="utf-8").replace("{{VERSION}}", __version__)), encoding="utf-8")
     data = load()
@@ -99,8 +103,6 @@ def main() -> None:
     (OUT / "img").mkdir(exist_ok=True)
     for name in SHOTS:
         shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)
-    shutil.copyfile(ROOT / "packaging" / "fiqhboard.png", OUT / "img" / "icon.png")
-    shutil.copyfile(ROOT / "packaging" / "fiqhboard.ico", OUT / "favicon.ico")
     (OUT / "fonts").mkdir(exist_ok=True)
     for name in ("Amiri-Regular.ttf", "Amiri-Bold.ttf", "OFL.txt"):
         shutil.copyfile(ROOT / "src" / "fiqhboard" / "assets" / "fonts" / name, OUT / "fonts" / name)
