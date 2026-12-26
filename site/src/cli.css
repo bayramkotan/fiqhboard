@@ -121,3 +121,13 @@ html[dir="rtl"] .cmd-summary, html[dir="rtl"] .cmd-desc { direction: ltr; text-a
   .examples .copy { grid-row: auto; grid-column: 1; justify-self: start; }
 }
 .cli-page [hidden] { display: none !important; }
+
+/* the four places fqb comes from: each registry with what it installs (as isnady.net's command-line page gives them) */
+.cli-pkgs { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-width: 420px; }
+.cli-pkgs a { display: flex; flex-direction: column; gap: 2px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px;
+  color: var(--ink); text-decoration: none; transition: border-color .15s; }
+.cli-pkgs a:hover, .cli-pkgs a:focus-visible { border-color: var(--gold); }
+.cli-pkgs b { font: 600 .95rem var(--ui); }
+.cli-pkgs b::after { content: " ↗"; color: var(--muted); font-weight: 400; }
+.cli-pkgs span { color: var(--muted); font-size: .82rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cli-pkgs code { font: 500 .8rem var(--mono); color: var(--ink); }
