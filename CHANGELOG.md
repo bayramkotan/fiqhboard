@@ -2,6 +2,17 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.18] — 2026-12-26
+
+- **Two new topics and 9 more questions**, every position quoted from the school's own text with volume and page:
+  - **The state of iḥrām** (new): may a man in iḥrām cover his face; must leather socks worn for want of sandals be cut below the ankles (the Hanbalis alone forbid cutting them).
+  - **The prayer of the sick** (new): lying on the back or on the side; one who cannot even gesture with his head — the prayer put off (Hanafi) or prayed with the eyes and the heart.
+  - **The obligatory bath**: whether a convert who is not junub must bathe; whether one in janāba may pass through a mosque.
+  - **The Hajj rites**: stoning the pillars before noon on the last day of tashrīq (Abū Ḥanīfa's juristic preference).
+  - **Conditions of the prayer**: praying on usurped land (void for the Hanbalis).
+  - **What breaks the fast**: whether a willing wife owes her own expiation for intercourse in Ramaḍān.
+  - 98 topics, 333 questions, 1332 positions (1331 checked against the text).
+
 ## [0.0.17] — 2026-12-26
 
 - **A much fuller command line — 31 commands, every one with its examples.**

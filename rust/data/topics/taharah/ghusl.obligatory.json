@@ -505,6 +505,214 @@
      }
     }
    }
+  },
+  {
+   "id": "convert",
+   "text": {
+    "en": "Must a non-Muslim who accepts Islam take a full bath (ghusl), if he is not in a state of janāba?",
+    "tr": "Müslüman olan gayrimüslim, cünüp değilse gusül abdesti almak zorunda mıdır?",
+    "ar": "هل يجب الغسل على الكافر إذا أسلم وليس جنبا؟"
+   },
+   "answers": [
+    {
+     "id": "recommended",
+     "label": {
+      "en": "no; it is recommended",
+      "tr": "hayır; müstehaptır",
+      "ar": "لا، يندب له"
+     }
+    },
+    {
+     "id": "obligatory",
+     "label": {
+      "en": "yes, it is obligatory",
+      "tr": "evet, farzdır",
+      "ar": "نعم يجب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 168,
+       "quote": "(وإلا) بأن أسلم طاهرا أو بلغ بالسن (فمندوب)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Otherwise — if he accepts Islam pure, or comes of age by years — it (the bath) is recommended. Ibn ʿĀbidīn: “pure” means free of janāba, menstruation and childbirth bleeding.",
+      "tr": "Aksi hâlde — temiz olarak Müslüman olursa ya da yaşla buluğa ererse — (gusül) mendûbdur. İbn Âbidîn: “temiz”, cünüplük, hayız ve nifastan temiz demektir.",
+      "ar": "وإلا بأن أسلم طاهرا أو بلغ بالسن فمندوب."
+     }
+    },
+    "maliki": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "ويجب غسل كافر بعد الشهادة بما ذكر وصح قبلها وقد أجمع على الإسلام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A non-Muslim's bath after the testimony of faith is obligatory, for what has been mentioned (janāba and the like); it is valid before it, once he has resolved on Islam.",
+      "tr": "Gayrimüslimin şehadetten sonra, anılan (cünüplük vb.) sebeplerle guslü farzdır; İslam'a karar vermişse ondan önce de geçerlidir.",
+      "ar": "ويجب غسل كافر بعد الشهادة بما ذكر وصح قبلها وقد أجمع على الإسلام."
+     }
+    },
+    "shafii": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 48,
+       "quote": "ومن المسنون غسل العيد والكسوف والاستسقاء ولغاسل الميت والمجنون والمغمى عليه إذا أفاقا والكافر إذا أسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among the recommended baths are those of the ʿĪd, the eclipse, the prayer for rain, for one who has washed the dead, for the insane and the fainted when they recover, and for the non-Muslim when he accepts Islam.",
+      "tr": "Sünnet olan gusüller arasında bayram, küsûf, yağmur duası, ölü yıkayan, iyileşen deli ve baygın ile Müslüman olan gayrimüslimin guslü vardır.",
+      "ar": "ومن المسنون غسل العيد والكسوف والاستسقاء ولغاسل الميت والمجنون والمغمى عليه إذا أفاقا والكافر إذا أسلم."
+     }
+    },
+    "hanbali": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 145,
+       "quote": "الثالث) من موجبات الغسل (إسلام الكافر، ولو مرتدا أو مميزا) لما روى أبو هريرة أن ثمامة بن أثال أسلم فقال النبي - صلى الله عليه وسلم -: «اذهبوا به إلى حائط بني فلان فمروه أن يغتسل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The third of what makes the bath obligatory is a non-Muslim's accepting Islam — even an apostate, even a discerning child — for when Thumāma ibn Uthāl accepted Islam the Prophet ﷺ said: “Take him to the garden of Banū so-and-so and tell him to bathe.”",
+      "tr": "Guslü farz kılanların üçüncüsü gayrimüslimin Müslüman olmasıdır — mürted de olsa, mümeyyiz çocuk da olsa — çünkü Sumâme b. Usâl Müslüman olunca Peygamber ﷺ “Onu falan oğullarının bahçesine götürün ve yıkanmasını söyleyin” buyurdu.",
+      "ar": "الثالث من موجبات الغسل إسلام الكافر ولو مرتدا أو مميزا لما روى أبو هريرة أن ثمامة بن أثال أسلم فقال النبي ﷺ اذهبوا به إلى حائط بني فلان فمروه أن يغتسل."
+     }
+    }
+   }
+  },
+  {
+   "id": "mosque_passing",
+   "text": {
+    "en": "May one in a state of janāba pass through a mosque without staying?",
+    "tr": "Cünüp olan, durmadan bir mescidin içinden geçebilir mi?",
+    "ar": "هل يجوز للجنب عبور المسجد من غير لبث؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; he may not enter it even to pass through",
+      "tr": "hayır; geçmek için bile giremez",
+      "ar": "لا يدخله ولو مجتازا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, he may pass through; staying is what is forbidden",
+      "tr": "evet, geçebilir; haram olan durmaktır",
+      "ar": "نعم يعبره، ويحرم اللبث"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 33,
+       "quote": "ولا تدخل المسجد وكذا الجنب لقوله عليه الصلاة والسلام فإني لا أحل المسجد لحائض ولا جنب وهو بإطلاقه حجة على الشافعي رحمه الله في إباحة الدخول على وجه العبور والمرور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "She (the menstruating woman) does not enter the mosque, nor does one in janāba, by his saying ﷺ: “I do not make the mosque lawful for a menstruating woman or one in janāba” — whose generality is a proof against al-Shāfiʿī in allowing entry to pass through.",
+      "tr": "(Hayızlı kadın) mescide girmez, cünüp de girmez; Peygamber ﷺ'in “Mescidi hayızlıya ve cünübe helâl kılmıyorum” sözü sebebiyle — bunun mutlaklığı, geçmek için girmeyi mubah gören Şâfiî aleyhine delildir.",
+      "ar": "ولا تدخل المسجد وكذا الجنب لقوله عليه الصلاة والسلام فإني لا أحل المسجد لحائض ولا جنب وهو بإطلاقه حجة على الشافعي في إباحة الدخول على وجه العبور والمرور."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 23,
+       "quote": "وتمنع الجنابة موانع الأصغر والقراءة إلا كآية لتعوذ ونحوه ودخول مسجد ولو مجتازا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Janāba forbids what the minor impurity forbids, and recitation — except a verse or so for seeking refuge and the like — and entering a mosque, even passing through.",
+      "tr": "Cünüplük, küçük hadesin yasakladıklarını, Kur'an okumayı — sığınma vb. için bir âyet kadarı hariç — ve geçerek bile olsa mescide girmeyi yasaklar.",
+      "ar": "وتمنع الجنابة موانع الأصغر والقراءة إلا كآية لتعوذ ونحوه ودخول مسجد ولو مجتازا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 14,
+       "quote": "ويحرم بها ما حرم بالحدث والمكث بالمسجد لا عبوره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By it (janāba) is forbidden what is forbidden by the minor impurity, and staying in the mosque — not passing through it.",
+      "tr": "Onunla (cünüplükle) küçük hadesle haram olan ve mescitte durmak haram olur — içinden geçmek değil.",
+      "ar": "ويحرم بها ما حرم بالحدث والمكث بالمسجد لا عبوره."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 148,
+       "quote": "(ولجنب) ونحوه (عبور مسجد ولو لغير حاجة) لقوله تعالى {ولا جنبا إلا عابري سبيل} [النساء: 43] وهو الطريق. وروى سعيد بن منصور عن جابر قال: كان أحدنا يمر في المسجد جنبا مجتازا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One in janāba and the like may pass through a mosque, even without need, by His saying: “nor in janāba, except passing on the way” — and Jābir said: one of us would pass through the mosque in janāba.",
+      "tr": "Cünüp ve benzeri, ihtiyaç olmasa bile mescitten geçebilir; Allah'ın “cünüp iken de — yoldan geçenler hariç” sözü sebebiyle — Câbir de: bizden biri cünüp olarak mescitten geçerdi, dedi.",
+      "ar": "ولجنب ونحوه عبور مسجد ولو لغير حاجة لقوله تعالى ولا جنبا إلا عابري سبيل … كان أحدنا يمر في المسجد جنبا مجتازا."
+     }
+    }
+   }
   }
  ]
 }

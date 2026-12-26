@@ -690,6 +690,116 @@
      }
     }
    }
+  },
+  {
+   "id": "last_day_morning",
+   "text": {
+    "en": "One who stays on at Minā for the last day of tashrīq: may he stone the three pillars that morning, before noon?",
+    "tr": "Teşrikin son gününe Mina'da kalan, o sabah öğleden önce üç cemreyi taşlayabilir mi?",
+    "ar": "من تأخر إلى اليوم الرابع: هل يجزئه رمي الجمار الثلاث قبل الزوال؟"
+   },
+   "answers": [
+    {
+     "id": "allowed",
+     "label": {
+      "en": "yes; on that day only, stoning after dawn and before noon is valid",
+      "tr": "evet; yalnız o gün, fecirden sonra ve öğleden önce taşlamak geçerlidir",
+      "ar": "نعم يجزئه في هذا اليوم بعد طلوع الفجر قبل الزوال"
+     }
+    },
+    {
+     "id": "after_noon",
+     "label": {
+      "en": "no; on every day of tashrīq the stoning begins at noon",
+      "tr": "hayır; teşrik günlerinin her birinde taşlama öğleyin başlar",
+      "ar": "لا، رمي أيام التشريق كلها بعد الزوال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 146,
+       "quote": "وإن قدم الرمي في هذا اليوم يعني اليوم الرابع قبل الزوال بعد طلوع الفجر جاز عند أبي حنيفة رحمه الله وهذا استحسان وقالا لا يجوز اعتبارا بسائر الأيام وإنما التفاوت في رخصة النفر فإذا لم يترخص التحق بها ومذهبه مروي عن ابن عباس رضي الله عنهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he brings the stoning forward on this day — the fourth day — before noon and after dawn, it is valid according to Abū Ḥanīfa, by juristic preference (istiḥsān); the two said it is not, by analogy with the other days … His view is related from Ibn ʿAbbās.",
+      "tr": "Bu günde — yani dördüncü günde — taşlamayı fecirden sonra öğleden önceye alırsa, Ebû Hanîfe'ye göre istihsanen caizdir; ikisi diğer günlere kıyasla caiz değildir dediler … Onun görüşü İbn Abbâs'tan rivayet edilmiştir.",
+      "ar": "وإن قدم الرمي في هذا اليوم يعني اليوم الرابع قبل الزوال بعد طلوع الفجر جاز عند أبي حنيفة وهذا استحسان وقالا لا يجوز اعتبارا بسائر الأيام … ومذهبه مروي عن ابن عباس."
+     }
+    },
+    "maliki": {
+     "answer": "after_noon",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 71,
+       "quote": "ورمي كل يوم الثلاث وختم بالعقبة من الزوال للغروب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "And the stoning, each day, of the three — ending with al-ʿAqaba — from noon until sunset.",
+      "tr": "Ve her gün üç (cemrenin) — Akabe ile bitirerek — öğleden güneş batana kadar taşlanması.",
+      "ar": "ورمي كل يوم الثلاث وختم بالعقبة من الزوال للغروب."
+     }
+    },
+    "shafii": {
+     "answer": "after_noon",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 90,
+       "quote": "ويدخل رمي التشريق بزوال الشمس ويخرج بغروبها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The stoning of tashrīq begins when the sun passes the meridian and ends at its setting.",
+      "tr": "Teşrik taşlaması güneşin zevaliyle başlar ve batmasıyla çıkar.",
+      "ar": "ويدخل رمي التشريق بزوال الشمس ويخرج بغروبها."
+     }
+    },
+    "hanbali": {
+     "answer": "after_noon",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 508,
+       "quote": "(ويرمي الجمرات بها في أيام التشريق) وهي أيام منى الثلاثة التي تلي يوم النحر (كل يوم بعد الزوال)"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 508,
+       "quote": "وإن رمى غيرهم) أي: غير السقاة والرعاة (قبل الزوال) أو ليلا (لم يجزئه) الرمي (فيعيده)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He stones the pillars at Minā on the days of tashrīq — each day after noon … If anyone other than the water-carriers and herdsmen stones before noon, or by night, it does not count, and he repeats it.",
+      "tr": "Teşrik günlerinde Mina'da cemreleri her gün öğleden sonra taşlar … Su taşıyıcılar ve çobanlar dışında biri öğleden önce ya da gece taşlarsa geçerli olmaz ve tekrarlar.",
+      "ar": "ويرمي الجمرات بها في أيام التشريق كل يوم بعد الزوال … وإن رمى غيرهم قبل الزوال أو ليلا لم يجزئه فيعيده."
+     }
+    }
+   }
   }
  ]
 }

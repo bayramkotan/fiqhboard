@@ -1,0 +1,238 @@
+{
+ "id": "salat.sick",
+ "path": {
+  "en": [
+   "Prayer",
+   "The prayer of the sick"
+  ],
+  "tr": [
+   "Namaz",
+   "Hastanın namazı"
+  ],
+  "ar": [
+   "الصلاة",
+   "صلاة المريض"
+  ]
+ },
+ "title": {
+  "en": "The prayer of the sick: lying on the back or the side, and one who cannot gesture with his head",
+  "tr": "Hastanın namazı: sırtüstü ya da yan yatarak, ve başıyla îmâ edemeyen",
+  "ar": "صلاة المريض: الاستلقاء أو الجنب، والعاجز عن الإيماء برأسه"
+ },
+ "lead": {
+  "en": "One who cannot stand prays sitting, and one who cannot sit prays lying, gesturing for bowing and prostration — on this the four agree. They differ on whether lying on the back or on the side is first, and on one who cannot even gesture with his head: for the Hanafis the prayer is put off; for the others he prays with his eyes and his heart.",
+  "tr": "Ayakta duramayan oturarak, oturamayan yatarak kılar; rükû ve secde için îmâ eder — dördü bunda birleşir. Sırtüstü mü yan yatarak mı önce geleceğinde ve başıyla bile îmâ edemeyen kişide ayrılırlar: Hanefîlere göre namaz ertelenir; diğerlerine göre gözü ve kalbiyle kılar.",
+  "ar": "من عجز عن القيام صلى قاعدا، ومن عجز عن القعود صلى مضطجعا يومئ، واختلفوا في تقديم الاستلقاء أو الجنب، وفيمن عجز عن الإيماء برأسه: تؤخر عنه عند الحنفية، ويومئ بطرفه وقلبه عند غيرهم."
+ },
+ "questions": [
+  {
+   "id": "lying",
+   "text": {
+    "en": "A sick person who can neither stand nor sit: does he pray lying on his back, or on his side?",
+    "tr": "Ne ayakta ne oturarak kılabilen hasta, sırtüstü mü yoksa yan yatarak mı kılar?",
+    "ar": "المريض العاجز عن القيام والقعود: يصلي مستلقيا أم على جنبه؟"
+   },
+   "answers": [
+    {
+     "id": "back",
+     "label": {
+      "en": "on his back, feet towards the qibla — that is better; on his side is also valid",
+      "tr": "sırtüstü, ayakları kıbleye doğru — daha iyisi budur; yan yatarak da geçerlidir",
+      "ar": "مستلقيا رجلاه إلى القبلة وهو الأولى، ويجوز على جنبه"
+     }
+    },
+    {
+     "id": "side",
+     "label": {
+      "en": "on his (right) side facing the qibla; on his back only if he cannot",
+      "tr": "kıbleye dönük (sağ) yanı üzerine; ancak yapamazsa sırtüstü",
+      "ar": "على جنبه الأيمن مستقبلا، فإن عجز فمستلقيا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "back",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 77,
+       "quote": "قال: وإن استلقى على جنبه ووجهه إلى القبلة فأومأجاز لما روينا من قبل إلا أن الأولى هي الأولى عندنا خلافا للشافعي رضي الله عنه لأن إشارة المستلقي تقع إلى هواء الكعبة وإشارة المضطجع على جنبه إلى جانب قدميه وبه تتأدى الصلاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he lies on his side with his face to the qibla and gestures, it is valid … but the first (on his back) is the better with us, against al-Shāfiʿī, since the gesture of one lying on his back points to the space of the Kaʿba, while that of one on his side points to the side of his feet.",
+      "tr": "Yan yatıp yüzü kıbleye dönük olarak îmâ ile kılarsa caizdir … ama bize göre birincisi (sırtüstü) daha iyidir, Şâfiî'ye karşı; çünkü sırtüstü yatanın işareti Kâbe'nin havasına, yan yatanınki ise ayaklarının tarafına yönelir.",
+      "ar": "وإن استلقى على جنبه ووجهه إلى القبلة فأومأ جاز … إلا أن الأولى هي الأولى عندنا خلافا للشافعي لأن إشارة المستلقي تقع إلى هواء الكعبة."
+     }
+    },
+    "maliki": {
+     "answer": "side",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 34,
+       "quote": "ثم ندب على أيمن ثم أيسر ثم ظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then (when he cannot sit) it is recommended (to pray) on the right side, then the left, then the back.",
+      "tr": "Sonra (oturamazsa) sağ yan üzerine, sonra sol, sonra sırtüstü (kılmak) mendûbdur.",
+      "ar": "ثم ندب على أيمن ثم أيسر ثم ظهر."
+     }
+    },
+    "shafii": {
+     "answer": "side",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 25,
+       "quote": "فإن عجز عن القعود صلى لجنبه الأيمن فإن عجز فمستلقيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot sit, he prays on his right side; if he cannot, lying on his back.",
+      "tr": "Oturamazsa sağ yanı üzerine kılar; onu da yapamazsa sırtüstü.",
+      "ar": "فإن عجز عن القعود صلى لجنبه الأيمن فإن عجز فمستلقيا."
+     }
+    },
+    "hanbali": {
+     "answer": "side",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 498,
+       "quote": "(ف) إنه يصلي (على جنب) لما تقدم في حديث عمران. (و) الصلاة على الجنب (الأيمن أفضل) من الصلاة على الجنب الأيسر لحديث عمران مرفوعا «يصلي المريض قائما فإن لم يستطع صلى قاعدا فإن لم يستطع أن يسجد أومأ وجعل سجوده أخفض من ركوعه فإن لم يستطع أن يصلي قاعدا صلى على جنبه الأيمن مستقبل القبلة فإن لم يستطع صلى مستلقيا رجلاه مما يلي القبلة» رواه الدارقطني فإن صلى على الأيسر فظاهر كلام جماعة جوازه لظاهر خبر عمران ولأن المقصود استقبال القبلة وهو حاصل وقال الآمدي: يكره مع قدرته على الأيمن. (ويصح) أن يصلي (على ظهره ورجلاه إلى القبلة مع القدرة) على الصلاة (على جنبه) ؛ لأنه نوع استقبال ولهذا يوجه الميت كذلك عند الموت (مع الكراهة) للاختلاف، في صحة صلاته إذن (فإن تعذر) عليه أن يصلي على جنبه (تعين الظهر)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He prays on his side — and the right side is better … It is valid on his back with his feet to the qibla while able to lie on his side, with dislike, because of the disagreement over its validity; if he cannot lie on his side, the back is the only way.",
+      "tr": "Yan yatarak kılar — sağ yan daha iyidir … Yan yatabilecekken ayakları kıbleye doğru sırtüstü kılmak, geçerliliğindeki ihtilaf sebebiyle mekruh olarak geçerlidir; yan yatamazsa sırtüstü tek yoldur.",
+      "ar": "فإنه يصلي على جنب … والصلاة على الجنب الأيمن أفضل … ويصح أن يصلي على ظهره ورجلاه إلى القبلة مع القدرة على جنبه مع الكراهة … فإن تعذر عليه أن يصلي على جنبه تعين الظهر."
+     }
+    }
+   }
+  },
+  {
+   "id": "eyes",
+   "text": {
+    "en": "A sick person who cannot even gesture with his head: does he pray with his eyes, or by intention, or is the prayer put off?",
+    "tr": "Başıyla bile îmâ edemeyen hasta gözleriyle ya da niyetle mi kılar, yoksa namaz ertelenir mi?",
+    "ar": "المريض إذا عجز عن الإيماء برأسه: هل يومئ بطرفه وبقلبه أم تؤخر عنه الصلاة؟"
+   },
+   "answers": [
+    {
+     "id": "postponed",
+     "label": {
+      "en": "the prayer is put off (not dropped); he does not gesture with his eyes or heart",
+      "tr": "namaz ertelenir (düşmez); gözleriyle ya da kalbiyle îmâ etmez",
+      "ar": "تؤخر عنه ولا يومئ بعينيه ولا بقلبه"
+     }
+    },
+    {
+     "id": "eyes",
+     "label": {
+      "en": "he still prays — gesturing with his eyes, and by intention in his heart",
+      "tr": "yine de kılar — gözleriyle îmâ ederek ve kalbinde niyetle",
+      "ar": "يصلي بطرفه ويجري الأفعال على قلبه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "postponed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 77,
+       "quote": "فإن لم يستطع الإيماء برأسه أخرت الصلاة عنه ولا يومئ بعينيه ولا بقلبه ولا بحاجبيه خلافا لزفر رحمه الله لما روينا من قبل ولأن نصب الأبدال بالرأي ممتنع ولا قياس على الرأس لأنه يتأدى به ركن الصلاة دون العين وأختيها وقوله أخرت عنه إشارة إلى أنه لا تسقط الصلاة عنه وإن كان العجز أكثر من يوم وليلة إذا كان مفيقا هو الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot gesture with his head, the prayer is put off for him; he does not gesture with his eyes, his heart or his eyebrows — against Zufar — for setting up substitutes by opinion is barred … “Put off” shows that it does not drop from him, even if the incapacity lasts more than a day and a night, while he is conscious: that is the sound view.",
+      "tr": "Başıyla îmâ edemezse namaz ondan ertelenir; gözleriyle, kalbiyle ya da kaşlarıyla îmâ etmez — Züfer'e karşı — çünkü görüşle bedel koymak yasaktır … “Ertelenir” sözü, aciz bir gün bir geceden uzun sürse bile, aklı başındayken namazın ondan düşmediğini gösterir: sahih olan budur.",
+      "ar": "فإن لم يستطع الإيماء برأسه أخرت الصلاة عنه ولا يومئ بعينيه ولا بقلبه ولا بحاجبيه خلافا لزفر … إشارة إلى أنه لا تسقط الصلاة عنه وإن كان العجز أكثر من يوم وليلة إذا كان مفيقا هو الصحيح."
+     }
+    },
+    "maliki": {
+     "answer": "eyes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 34,
+       "quote": "وإن لم يقدر إلا على نية أو مع إبيماه بطرف فقال المازري وغيره لا نص ومقتضى المذهب الوجوب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he can manage only intention, or that with a gesture of the eye — al-Māzarī and others said there is no text, and what the school entails is that (the prayer) is obligatory.",
+      "tr": "Yalnız niyete ya da onunla birlikte gözle îmâya gücü yeterse — Mâzerî ve başkaları açık nas olmadığını söyledi; mezhebin gereği ise (namazın) farz olmasıdır.",
+      "ar": "وإن لم يقدر إلا على نية أو مع إيماء بطرف فقال المازري وغيره لا نص ومقتضى المذهب الوجوب."
+     }
+    },
+    "shafii": {
+     "answer": "eyes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 26,
+       "quote": "فإن عجز أومأ بأجفانه ولا يجب هنا على الأوجه إيماء أخفض للسجود بخلافه فيما مر لظهور التمييز بينهما في الإيماء بالرأس دون الطرف فإن عجز كأن أكره على ترك كل ما ذكر في الوقت أجرى الأفعال على قلبه كالأقوال إذا اعتقل لسانه وجوبا في الواجبة وندبا في المندوبة ولا إعادة ولا تسقط عنه الصلاة ما دام عقله ثابتا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot (gesture with his head), he gestures with his eyelids … if he cannot, he passes the acts over his heart, as with the words when his tongue is tied — obligatorily in an obligatory prayer — with no repeating; the prayer does not drop from him as long as his mind is sound.",
+      "tr": "(Başıyla îmâ) edemezse göz kapaklarıyla îmâ eder … onu da yapamazsa, dili tutulduğunda sözlerde olduğu gibi fiilleri kalbinden geçirir — farz namazda farz olarak — iade yoktur; aklı yerinde oldukça namaz ondan düşmez.",
+      "ar": "فإن عجز أومأ بأجفانه … فإن عجز … أجرى الأفعال على قلبه … ولا تسقط عنه الصلاة ما دام عقله ثابتا."
+     }
+    },
+    "hanbali": {
+     "answer": "eyes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 499,
+       "quote": "(فإن عجز) عن الإيماء برأسه لركوعه وسجوده (أومأ بطرفه) أي عينه (ونوى بقلبه) لما روى زكريا الساجي بإسناده عن جعفر بن محمد عن أبيه عن علي بن الحسين بن علي بن أبي طالب أنه - صلى الله عليه وسلم - قال «فإن لم يستطع أومأ بطرفه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he cannot gesture with his head for his bowing and prostration, he gestures with his eye and intends in his heart — by the report that the Prophet ﷺ said: “If he cannot, let him gesture with his eye.”",
+      "tr": "Rükû ve secdesi için başıyla îmâ edemezse gözüyle îmâ eder ve kalbiyle niyet eder — Peygamber ﷺ'in “Yapamazsa gözüyle îmâ etsin” buyurduğu rivayeti sebebiyle.",
+      "ar": "فإن عجز عن الإيماء برأسه لركوعه وسجوده أومأ بطرفه أي عينه ونوى بقلبه … فإن لم يستطع أومأ بطرفه."
+     }
+    }
+   }
+  }
+ ]
+}

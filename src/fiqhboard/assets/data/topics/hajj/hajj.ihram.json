@@ -1,0 +1,264 @@
+{
+ "id": "hajj.ihram",
+ "path": {
+  "en": [
+   "Hajj",
+   "The state of iḥrām"
+  ],
+  "tr": [
+   "Hac",
+   "İhram hâli"
+  ],
+  "ar": [
+   "الحج",
+   "الإحرام"
+  ]
+ },
+ "title": {
+  "en": "The state of iḥrām: a man covering his face, and leather socks for want of sandals",
+  "tr": "İhram hâli: erkeğin yüzünü örtmesi ve nalın yokken mest",
+  "ar": "الإحرام: تغطية الرجل وجهه، ولبس الخفين لمن لم يجد نعلين"
+ },
+ "lead": {
+  "en": "In iḥrām a man leaves his head uncovered and wears no sewn garment, and a woman leaves her face uncovered. The schools differ on whether a man must leave his face uncovered too, and on whether leather socks worn for want of sandals must be cut below the ankles — the Hanbalis alone forbid cutting them.",
+  "tr": "İhramda erkek başını açık bırakır ve dikişli giymez, kadın yüzünü açık bırakır. Erkeğin yüzünü de açık bırakması gerekip gerekmediğinde ve nalın yokken giyilen mestlerin topukların altından kesilip kesilmeyeceğinde ayrılırlar — kesmeyi yalnız Hanbelîler haram sayar.",
+  "ar": "يكشف المحرم الرجل رأسه ولا يلبس المخيط، وتكشف المرأة وجهها، واختلفوا في تغطية الرجل وجهه، وفي قطع الخفين لمن لم يجد نعلين وحرمه الحنابلة."
+ },
+ "questions": [
+  {
+   "id": "face",
+   "text": {
+    "en": "May a man in iḥrām cover his face?",
+    "tr": "İhramlı erkek yüzünü örtebilir mi?",
+    "ar": "هل يجوز للمحرم الرجل أن يغطي وجهه؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; like his head, his face stays uncovered",
+      "tr": "hayır; başı gibi yüzü de açık kalır",
+      "ar": "لا، يكشف وجهه كرأسه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; a man's iḥrām is in his head, a woman's in her face",
+      "tr": "evet; erkeğin ihramı başında, kadınınki yüzündedir",
+      "ar": "نعم، إحرام الرجل في رأسه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 136,
+       "quote": "قال: ولا يغطي وجهه ولا رأسه وقال الشافعي يجوز للرجل تغطية الوجه لقوله عليه السلام إحرام الرجل في رأسه وإحرام المرأة في وجهها . ولنا قوله عليه الصلاة والسلام لا تخمروا وجهه ولا رأسه فإنه يبعث يوم القيامة ملبيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not cover his face or his head. Al-Shāfiʿī said a man may cover his face, by the saying “a man's iḥrām is in his head and a woman's in her face”; ours is his saying ﷺ: “Do not cover his face or his head, for he will be raised on the Day of Resurrection saying the talbiya.”",
+      "tr": "Yüzünü ve başını örtmez. Şâfiî, “erkeğin ihramı başında, kadınınki yüzündedir” sözüyle erkeğin yüzünü örtebileceğini söyledi; bizimki Peygamber ﷺ'in “Yüzünü ve başını örtmeyin; o kıyamet günü telbiye ederek diriltilecektir” sözüdür.",
+      "ar": "ولا يغطي وجهه ولا رأسه وقال الشافعي يجوز للرجل تغطية الوجه … ولنا قوله عليه الصلاة والسلام لا تخمروا وجهه ولا رأسه فإنه يبعث يوم القيامة ملبيا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 72,
+       "quote": "وعلى الرجل محيط بعضو وإن بنسج أو زر أو عقد: كخاتم وقباء وإن لم يدخل كما وستر وجه أو رأس بما يعد ساترا كطين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Iḥrām forbids) the man a garment shaped around a limb … and covering the face or the head with anything that counts as a cover, even mud.",
+      "tr": "(İhram) erkeğe bir uzvu saran giysiyi … ve yüzü ya da başı örtü sayılan herhangi bir şeyle — çamurla bile — örtmeyi (haram kılar).",
+      "ar": "وعلى الرجل محيط بعضو … وستر وجه أو رأس بما يعد ساترا كطين."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 91,
+       "quote": "باب محرمات الإحرام أحدها: ستر بعض رأس الرجل بما يعد ساترا إلا لحاجة ولبس المخيط أو المنسوج أو المعقود في سائر بدنه إلا إذا لم يجد غيره ووجه المرأة كرأسه"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 162,
+       "quote": "بخلاف تغطية الوجه؛ لأن ساتره لا يحيط به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What iḥrām forbids — first: covering any part of a man's head with what counts as a cover, unless needed … and a woman's face is like his head. (Al-Haytamī:) unlike covering the face (for the man), since what covers it does not enclose it.",
+      "tr": "İhramın haram kıldıkları — birincisi: erkeğin başının herhangi bir kısmını örtü sayılan bir şeyle örtmek, ihtiyaç hariç … kadının yüzü de onun başı gibidir. (Heytemî:) (erkek için) yüzü örtmek ise böyle değildir, çünkü onu örten onu sarmaz.",
+      "ar": "باب محرمات الإحرام أحدها ستر بعض رأس الرجل بما يعد ساترا إلا لحاجة … ووجه المرأة كرأسه … بخلاف تغطية الوجه لأن ساتره لا يحيط به."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 425,
+       "quote": "(وكذا لو غطى) المحرم الذكر (وجهه) فيجوز روي عن عثمان وزيد بن ثابت وابن عباس وابن الزبير وغيرهم؛ ولأنه لم تتعلق به سنة التقصير من الرجل فلم تتعلق به حرمة التخمير كباقي بدنه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Likewise if the male muḥrim covers his face, it is allowed — reported from ʿUthmān, Zayd ibn Thābit, Ibn ʿAbbās, Ibn al-Zubayr and others; and since the sunna of shortening does not concern it for a man, the prohibition of covering does not concern it either, like the rest of his body.",
+      "tr": "Erkek muhrim yüzünü örterse de caizdir — Osman, Zeyd b. Sâbit, İbn Abbâs, İbnü'z-Zübeyr ve başkalarından rivayet edilmiştir; erkekte saç kısaltma sünneti ona ilişmediği için örtme yasağı da ilişmez, bedeninin geri kalanı gibi.",
+      "ar": "وكذا لو غطى المحرم الذكر وجهه فيجوز روي عن عثمان وزيد بن ثابت وابن عباس وابن الزبير وغيرهم."
+     }
+    }
+   }
+  },
+  {
+   "id": "khuff",
+   "text": {
+    "en": "A muḥrim who finds no sandals wears leather socks: must he cut them below the ankles?",
+    "tr": "Nalın bulamayan muhrim mest giyer: onları topukların altından kesmeli mi?",
+    "ar": "المحرم إذا لم يجد نعلين فلبس الخفين: هل يقطعهما أسفل من الكعبين؟"
+   },
+   "answers": [
+    {
+     "id": "cut",
+     "label": {
+      "en": "yes, he cuts them below the ankles",
+      "tr": "evet, topukların altından keser",
+      "ar": "نعم يقطعهما أسفل من الكعبين"
+     }
+    },
+    {
+     "id": "uncut",
+     "label": {
+      "en": "no; he wears them as they are, and cutting them is forbidden",
+      "tr": "hayır; olduğu gibi giyer, kesmek haramdır",
+      "ar": "لا، يلبسهما ويحرم قطعهما"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "cut",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 136,
+       "quote": "ولا خفين إلا أن لا يجد نعلين فيقطعهما أسفل من الكعبين لما روى أن النبي عليه الصلاة والسلام نهى أن يلبس المحرم هذه الأشياء وقال في آخره ولا خفين إلا أن لا يجد نعلين فليقطعهما أسفل من الكعبين والكعب هنا المفصل الذي في وسط القدم عند مقعد الشراك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(He does not wear) leather socks, unless he finds no sandals, and then he cuts them below the ankles — for the Prophet ﷺ forbade the muḥrim these things and said at the end: “nor leather socks, unless he finds no sandals; let him cut them below the ankles.” The “ankle” here is the joint in the middle of the foot where the strap is tied.",
+      "tr": "Mest (giymez), ancak nalın bulamazsa onları topukların altından keser — Peygamber ﷺ muhrime bunları yasakladı ve sonunda “mest de değil; nalın bulamazsa onları topukların altından kessin” dedi. Buradaki “topuk”, ayağın ortasında kayışın bağlandığı mafsaldır.",
+      "ar": "ولا خفين إلا أن لا يجد نعلين فيقطعهما أسفل من الكعبين … والكعب هنا المفصل الذي في وسط القدم عند مقعد الشراك."
+     }
+    },
+    "maliki": {
+     "answer": "cut",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 72,
+       "quote": "وجاز خف قطع أسفل من كعب لفقد نعل أو غلوه فاحشا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A leather sock cut below the ankle is allowed when sandals are lacking, or are exorbitantly dear.",
+      "tr": "Nalın bulunmadığında ya da fahiş pahalı olduğunda topuğun altından kesilmiş mest caizdir.",
+      "ar": "وجاز خف قطع أسفل من كعب لفقد نعل أو غلوه فاحشا."
+     }
+    },
+    "shafii": {
+     "answer": "cut",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 163,
+       "quote": "وأن له لبس الخف لفقد النعل لكن بشرط قطعه أسفل من الكعبين، وإن نقصت به قيمته للأمر بقطعه كذلك في حديث الشيخين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He may wear a leather sock for lack of sandals, but on condition of cutting it below the ankles, even if that lowers its value — for the command to cut it so in the hadith of the two Shaykhs.",
+      "tr": "Nalın bulunmadığında mest giyebilir, ama değeri düşse bile topukların altından kesmek şartıyla — iki Şeyh'in hadisinde böyle kesme emri bulunduğu için.",
+      "ar": "وأن له لبس الخف لفقد النعل لكن بشرط قطعه أسفل من الكعبين وإن نقصت به قيمته للأمر بقطعه كذلك في حديث الشيخين."
+     }
+    },
+    "hanbali": {
+     "answer": "uncut",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 426,
+       "quote": "(وإن عدم نعلين أو) وجدهما و (لم يمكن لبسهما) لضيق أو غيره (لبس خفين ونحوهما من ران وغيره) كسرموذة وزربول لحديث ابن عباس السابق (بلا فدية) لظاهر الخبر ولو وجبت لبينها؛ لأن تأخير البيان عن وقت الحاجة لا يجوز (ويحرم قطعهما)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he lacks sandals, or has them but cannot wear them, he wears leather socks and the like without any compensation; and cutting them is forbidden — by the hadith of Ibn ʿAbbās, which does not mention cutting, and ʿAlī's saying: cutting leather socks is ruin.",
+      "tr": "Nalını yoksa ya da var ama giyemiyorsa, mest ve benzerini fidyesiz giyer; onları kesmek haramdır — kesmeyi anmayan İbn Abbâs hadisi ve Ali'nin “mestleri kesmek israftır” sözü sebebiyle.",
+      "ar": "وإن عدم نعلين أو وجدهما ولم يمكن لبسهما لبس خفين ونحوهما بلا فدية ويحرم قطعهما."
+     },
+     "other_views": [
+      {
+       "answer": "cut",
+       "term": null,
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "kashshaf",
+         "vol": 2,
+         "page": 426,
+         "quote": "(وعنه يقطعهما) أي: الخفين ونحوهما (حتى يكونا أسفل من الكعبين وجوزه جمع قال الموفق وغيره والأولى قطعهما عملا بالحديث الصحيح)"
+        }
+       ],
+       "note": {
+        "en": "By another narration he cuts them below the ankles; al-Muwaffaq and others: cutting them is better, acting on the sound hadith.",
+        "tr": "Başka bir rivayete göre topukların altından keser; Muvaffak ve başkaları: sahih hadisle amel ederek kesmek daha iyidir.",
+        "ar": "وعنه يقطعهما حتى يكونا أسفل من الكعبين … والأولى قطعهما عملا بالحديث الصحيح."
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

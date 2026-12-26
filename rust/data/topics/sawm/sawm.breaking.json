@@ -666,6 +666,110 @@
      }
     }
    }
+  },
+  {
+   "id": "wife_expiation",
+   "text": {
+    "en": "A wife who willingly has intercourse by day in Ramaḍān: does she owe an expiation of her own?",
+    "tr": "Ramazan gündüzü isteyerek ilişkiye giren kadın, kendisi ayrı bir kefaret borçlanır mı?",
+    "ar": "المرأة المطاوعة في الجماع نهار رمضان: هل عليها كفارة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; the expiation is due from her as from him",
+      "tr": "evet; kefaret erkekten olduğu gibi ondan da gerekir",
+      "ar": "نعم تجب عليها كما تجب عليه"
+     }
+    },
+    {
+     "id": "husband_only",
+     "label": {
+      "en": "no; one expiation, owed by the husband",
+      "tr": "hayır; tek kefaret vardır, onu koca borçlanır",
+      "ar": "لا، الكفارة على الزوج وحده"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 122,
+       "quote": "ثم عندنا كما تجب الكفارة بالوقاع على الرجل تجب على المرأة وقال الشافعي رحمه الله في قول لا تجب عليها لأنها متعلقة بالجماع وهو فعله وإنما هي محل الفعل وفي قول تجب ويتحمل الرجل عنها اعتبارا بماء الاغتسال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "With us, as the expiation for intercourse is due from the man, it is due from the woman. Al-Shāfiʿī said in one view it is not due from her, since it attaches to intercourse, which is his act; and in another that it is due and the man bears it for her, like the water for the bath.",
+      "tr": "Bize göre kefaret cinsel ilişki sebebiyle erkeğe vacip olduğu gibi kadına da vaciptir. Şâfiî bir görüşünde, cinsel ilişkiye bağlı olduğu ve bu onun fiili olduğu için kadına vacip olmadığını; bir başkasında vacip olduğunu ve gusül suyu gibi erkeğin onun yerine üstlendiğini söyledi.",
+      "ar": "ثم عندنا كما تجب الكفارة بالوقاع على الرجل تجب على المرأة وقال الشافعي في قول لا تجب عليها … وفي قول تجب ويتحمل الرجل عنها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وكفر إن تعمد بلا تأويل قريب وجهل في رمضان فقط: جماعا … وعن أمة وطئها أو زوجة أكرهها نيابة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever breaks the fast deliberately — without a near interpretation or ignorance — in Ramaḍān only, by intercourse (or eating or drinking), expiates … and (the husband expiates) on behalf of a slave-woman he had intercourse with, or a wife he forced, as a substitute.",
+      "tr": "Ramazan'da — yakın bir te'vil ya da cehalet olmaksızın — kasten cinsel ilişkiyle (ya da yiyip içerek) orucunu bozan kefaret öder … (koca) ilişkiye girdiği câriyesi ya da zorladığı karısı için de, onun yerine (kefaret öder).",
+      "ar": "وكفر إن تعمد بلا تأويل قريب وجهل في رمضان فقط جماعا … وعن أمة وطئها أو زوجة أكرهها نيابة."
+     }
+    },
+    "shafii": {
+     "answer": "husband_only",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 78,
+       "quote": "والكفارة على الزوج عنه وفي قول عنه وعنها وفي قول عليها كفارة أخرى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The expiation is on the husband, for himself; by one view, for himself and for her; and by another, she owes a second expiation.",
+      "tr": "Kefaret kocanın üzerindedir, kendisi için; bir görüşe göre kendisi ve onun için; bir başkasına göre kadına ayrı bir kefaret düşer.",
+      "ar": "والكفارة على الزوج عنه وفي قول عنه وعنها وفي قول عليها كفارة أخرى."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 325,
+       "quote": "(وتلزمها الكفارة) إذا جومعت (مع عدم العذر) ؛ لأنها هتكت حرمة صوم رمضان بالجماع فلزمتها الكفارة كالرجل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The expiation is due from her if intercourse was had with her and she had no excuse, for she violated the sanctity of Ramaḍān's fast by intercourse, so the expiation is due from her as from the man. (It is not due from a woman with an excuse — asleep, forced, forgetful or unaware.)",
+      "tr": "Kendisiyle ilişkiye girildiğinde mazereti yoksa kefaret ona da gerekir, çünkü Ramazan orucunun hürmetini cinsel ilişkiyle çiğnemiştir; bu yüzden erkeğe olduğu gibi ona da kefaret gerekir. (Mazeretli kadına — uyuyan, zorlanan, unutan ya da bilmeyen — gerekmez.)",
+      "ar": "وتلزمها الكفارة إذا جومعت مع عدم العذر لأنها هتكت حرمة صوم رمضان بالجماع فلزمتها الكفارة كالرجل."
+     }
+    }
+   }
   }
  ]
 }

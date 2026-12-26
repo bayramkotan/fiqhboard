@@ -561,6 +561,112 @@
      }
     }
    }
+  },
+  {
+   "id": "usurped",
+   "text": {
+    "en": "Is a prayer valid on usurped land, knowingly?",
+    "tr": "Gasbedilmiş arazide, bilerek kılınan namaz geçerli midir?",
+    "ar": "هل تصح الصلاة في الأرض المغصوبة مع العلم؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes, it is valid, though disliked or sinful",
+      "tr": "evet, geçerlidir; mekruh ya da günah olsa da",
+      "ar": "تصح مع الكراهة أو الإثم"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no; it is not valid",
+      "tr": "hayır; geçerli değildir",
+      "ar": "لا تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 381,
+       "quote": "زاد في الكافي: ومرابط دواب وإصطبل وطاحون وكنيف وسطوحها ومسيل واد وأرض مغصوبة أو للغير لو مزروعة أو مكروبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among the places where prayer is disliked) al-Kāfī adds: stables, mills, privies and their roofs, a valley's watercourse, and usurped land, or another's land if it is sown or ploughed.",
+      "tr": "(Namazın mekruh olduğu yerler arasına) el-Kâfî şunları ekler: ahırlar, değirmen, helâ ve damları, vadi yatağı ve gasbedilmiş arazi ya da ekili veya sürülmüş başkasının arazisi.",
+      "ar": "زاد في الكافي ومرابط دواب وإصطبل وطاحون وكنيف وسطوحها ومسيل واد وأرض مغصوبة أو للغير لو مزروعة أو مكروبة."
+     }
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 3,
+       "page": 54,
+       "quote": "ومحل القاعدة ما لم يكن النهي لأمر خارج غير لازم فلا يقتضي الفساد كالصلاة بالأرض المغصوبة والوضوء بالماء المغصوب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Al-Dardīr:) The rule (that a prohibition voids the act) holds unless the prohibition is for an outside matter that is not inseparable; then it does not entail invalidity — like praying on usurped land and making wuḍūʾ with usurped water.",
+      "tr": "(Derdîr:) (Yasağın ameli bozduğu) kural, yasak ayrılabilir dış bir sebepten olmadıkça geçerlidir; öyleyse bozukluk gerektirmez — gasbedilmiş arazide namaz kılmak ve gasbedilmiş suyla abdest almak gibi.",
+      "ar": "ومحل القاعدة ما لم يكن النهي لأمر خارج غير لازم فلا يقتضي الفساد كالصلاة بالأرض المغصوبة والوضوء بالماء المغصوب."
+     }
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 168,
+       "quote": "بخلاف الأمكنة تصح في كلها ولو مغصوبا لأن النهي فيها كالحرير لأمر خارج ينفك عن العبادة فلم يقتض فسادها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Unlike disliked times) places: the prayer is valid in all of them, even a usurped one, for the prohibition there is, like silk, for an outside matter separable from the worship, so it does not make it invalid.",
+      "tr": "(Mekruh vakitlerin aksine) yerler: namaz hepsinde — gasbedilmiş olsa bile — geçerlidir, çünkü oradaki yasak, ipek gibi, ibadetten ayrılabilen dış bir sebepten dolayıdır; bu yüzden onu bozmaz.",
+      "ar": "بخلاف الأمكنة تصح في كلها ولو مغصوبا لأن النهي فيها كالحرير لأمر خارج ينفك عن العبادة فلم يقتض فسادها."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 269,
+       "quote": "ولأن قيامه وقعوده ولبثه فيه محرم منهي عنه فلم يقع عبادة كالصلاة في زمن الحيض وكالنجس، وكذا لو صلى في بقعة مغصوبة ولو منفعتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The prayer in a usurped garment is not valid, if he knows and remembers) because his standing, sitting and staying in it are forbidden, so they do not take place as worship — like praying in menstruation, or in impurity; and likewise if he prays on a usurped plot, even one whose use alone was usurped.",
+      "tr": "(Gasbedilmiş elbiseyle kılınan namaz, bilir ve hatırlarsa geçerli değildir) çünkü onda kıyamı, kuudu ve durması haram ve yasaktır; bu yüzden ibadet olarak gerçekleşmez — hayız hâlinde ya da necasetle namaz gibi; gasbedilmiş bir yerde — yalnız menfaati gasbedilmiş olsa bile — kılarsa da böyledir.",
+      "ar": "ولأن قيامه وقعوده ولبثه فيه محرم منهي عنه فلم يقع عبادة كالصلاة في زمن الحيض وكالنجس وكذا لو صلى في بقعة مغصوبة ولو منفعتها."
+     }
+    }
+   }
   }
  ]
 }

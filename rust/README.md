@@ -12,15 +12,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.17-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.18-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS%20(pip)-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.17-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.18-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <a href="https://crates.io/crates/fiqhboard">
-    <img src="https://img.shields.io/badge/crates.io-v0.0.17-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.18-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.17).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-six topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1295 of the 1296 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.18).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1331 of the 1332 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -844,22 +844,22 @@ Shafi'i  (150–204 AH)
   followed today in: Egypt, Yemen, East Africa, Southeast Asia, the Kurdish lands, Dagestan
 
 How often it gives the same answer as
-  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  83/324
-  Maliki      █████████████░░░░░░░░░░░░░░░░░  44%  142/324
-  Hanbali     ██████████████████░░░░░░░░░░░░  59%  190/324
+  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  86/333
+  Maliki      █████████████░░░░░░░░░░░░░░░░░  44%  147/333
+  Hanbali     ██████████████████░░░░░░░░░░░░  59%  195/333
 
 Its works quoted here
-  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  304 positions
-  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  23 positions
+  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  310 positions
+  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  27 positions
 
-Stands alone in 21 of 324 questions:  fqb alone shafii
+Stands alone in 22 of 333 questions:  fqb alone shafii
 Its own terms: al-aṣaḥḥ, farḍ, istiḥsān, qawl al-ṣaḥābī, sunna, wājib
 ```
 
 ```text
 $ fqb tree --book prayer
-Prayer  19 topics · 73 questions · the four agree in 0
-├─ Conditions of the prayer: impurity, covering, the Kaʿb… ░░░░░░░░░░░░  0/5  salat.conditions
+Prayer  20 topics · 76 questions · the four agree in 0
+├─ Conditions of the prayer: impurity, covering, the Kaʿb… ░░░░░░░░░░░░  0/6  salat.conditions
 ├─ The prayer times: the end of noon, the best time for d… ░░░░░░░░░░░░  0/3  salat.times
 ├─ The call to prayer and the iqāma                        ░░░░░░░░░░░░  0/3  salat.adhan
 ├─ Standing and recitation in the prayer: the takbīr, the… ░░░░░░░░░░░░  0/7  salat.recitation
@@ -891,22 +891,22 @@ Qur'an, al-Ma'ida 5:6  quran:5:6  14 question(s)
 $ fqb today --date 2027-01-01
 The question of 2027-01-01
 
-Divorce › Release for payment (khulʿ) › Release for payment (khulʿ): divorce or annulment?
-Does a khulʿ count as one of the three divorces?
-talaq.khul counts   they differ
+Prayer › The traveller › The traveller's prayer: distance, shortening, joining, a sinful journey, and how long a stay
+How long a stay, once intended, ends the traveller's shortening?
+salat.travel stay   they differ
 
-  Hanafi   yes; it is an irrevocable divorce                 al-muftā bihi
-  Maliki   yes; it is an irrevocable divorce                 al-mashhūr
-  Shafi'i  yes; it is an irrevocable divorce                 al-aṣaḥḥ
-  Hanbali  no, if made with the word khulʿ and no intention of divorce  al-madhhab
+  Hanafi   fifteen days or more            al-muftā bihi
+  Maliki   four days                       al-mashhūr
+  Shafi'i  four days                       al-aṣaḥḥ
+  Hanbali  more than twenty-one prayers    al-madhhab
 
-  Hanafi  yes; it is an irrevocable divorce
-    The khulʿ makes one irrevocable divorce, and she owes the payment.
-    al-Qudūrī, al-Mukhtaṣar, p. 163
-    « فإذ فعل ذلك وقع بالخلع تطليقة بائنة ولزمها المال »
+  Hanafi  fifteen days or more
+    He remains a traveller until he intends to stay in a town fifteen days or more; then he must
+    pray in full, and if he intends less he does not.
+    al-Qudūrī, al-Mukhtaṣar, p. 38
+    « ولا يزال على حكم السفر حتى ينوي الإقامة في بلد خمسة عشر يوما فصاعدا فيلزمه الإتمام وإن نوى الإقامة أقل من ذلك لم يتم »
 
-  Maliki  yes; it is an irrevocable divorce
-    Khulʿ is allowed, and it is divorce for a payment, without a judge.
+  Maliki  four days
 …
 ```
 
