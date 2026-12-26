@@ -388,3 +388,10 @@ html[dir="rtl"] .timeline .tick { transform: translateX(50%); }
   .foot-grid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .demo-row.fresh .cell { animation: none; } }
+
+/* 0.0.19: the account chip in the masthead (i18n.js) */
+.acc-chip-top { font: 600 .92rem var(--ui, system-ui); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+  color: var(--ink); text-decoration: none; white-space: nowrap; }
+.acc-chip-top:hover { border-color: var(--brand); }
+.acc-chip-top b { display: inline-block; min-width: 1.3em; padding: 0 .35em; margin-inline-start: .35em; border-radius: 999px;
+  background: #A47E24; color: #fff; font-size: .78rem; text-align: center; }

@@ -9,6 +9,11 @@ const CACHE = "fiqhboard-books-1";
 const $ = (s) => document.querySelector(s);
 
 let SHELF = [], NAMES = {}, SOURCES = null, BOOK = null, INDEX = 0, MARK = null, HITS = null;
+// 0.0.19: the translations made on the site (app/paragraphs.php): who is signed in, the language chosen, what each page has
+let ME = null, TR_LANG = "", TR_COUNTS = {};
+const TR_CACHE = new Map();
+const TR_RTL = ["ar", "fa", "ur", "ps", "ug", "sd", "he", "ku"];
+try { TR_LANG = localStorage.getItem("fiqhboard.trlang") || ""; } catch (e) { /* private window */ }
 
 function el(tag, attrs, ...kids) {
   const n = document.createElement(tag);
@@ -174,7 +179,7 @@ function go(index) {
   index = Math.max(0, Math.min(index, BOOK.pages.length - 1));
   INDEX = index; HITS = null;
   if (MARK && MARK[0] !== index) MARK = null;
-  let offset = 0;
+  let offset = 0, kids_n = 0;
   const kids = blocks(index).map(([kind, text]) => {
     let node;
     if (MARK) {
@@ -182,7 +187,7 @@ function go(index) {
       if (b > 0 && a < text.length) node = [text.slice(0, Math.max(0, a)), el("mark", {}, text.slice(Math.max(0, a), Math.min(text.length, b))), text.slice(Math.min(text.length, b))];
     }
     offset += text.length + 2;
-    return el(kind === "h" ? "h3" : "p", {}, node || text);
+    return el(kind === "h" ? "h3" : "p", { "data-n": kids_n++ }, node || text);
   });
   const [v, p] = BOOK.pages[index];
   kids.push(el("p", { class: "folio" }, `— ${num(v)}/${num(p)} —`));
@@ -200,6 +205,7 @@ function go(index) {
   const mk = $(".page-text mark");
   if (mk) mk.scrollIntoView({ block: "center" }); else $(".reader").scrollTop = 0;
   history.replaceState(null, "", `#${BOOK.id}/${v}/${p}`);
+  drawTranslations();
 }
 
 async function open(id, vol, page, words) {
@@ -223,6 +229,7 @@ async function open(id, vol, page, words) {
     $(".vol").disabled = volumes().length < 2;
     $(".pager").hidden = false; $(".book-find").disabled = false;
     drawToc();
+    loadCounts(id);
   }
   let index = page ? findPage(vol, page) : 0;
   if (index < 0) index = 0;
@@ -249,6 +256,141 @@ function search(query) {
     ...hits.map(([i, text]) => el("p", { class: "hit" }, el("a", { href: "#", onclick: (e) => { e.preventDefault(); MARK = locate(query, i); go(MARK ? MARK[0] : i); } }, label(i)), " …", text, "…")));
 }
 
+// ---------------------------------------------------------------- 0.0.19: the translations
+// Under each paragraph, in the language chosen: the approved translation with its translator and reviewer; one's own
+// waiting (or not accepted) one, seen by oneself alone; for the editors, the ones waiting, to approve or reject here.
+// A paragraph is named by its place on the page (data-n: the reader's own cut, as core/books.py) and by the first
+// sixteen hex digits of the SHA-256 of its folded letters, which tells when the Arabic under a translation changed.
+
+async function paraHash(text) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(squeeze(text)[0].trim()));
+  return [...new Uint8Array(d)].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function langName(code) { return (ME && ME.langs && ME.langs[code]) || code; }
+
+function drawTrBar() {
+  const bar = $(".tr-bar");
+  if (!ME) { bar.hidden = true; return; }
+  bar.hidden = false;
+  const all = Object.keys(ME.langs || {}).filter((c) => c !== "ar");
+  const first = [...new Set([...(ME.languages || []).filter((c) => c !== "ar"), ...Object.keys(TR_COUNTS).sort((a, b) => TR_COUNTS[b] - TR_COUNTS[a]), LANG])].filter((c) => all.includes(c));
+  const opt = (c) => el("option", { value: c, lang: c, selected: c === TR_LANG ? "" : null }, langName(c) + (TR_COUNTS[c] ? ` · ${num(TR_COUNTS[c])}` : ""));
+  $(".tr-lang").replaceChildren(el("option", { value: "" }, t("tr_none")), ...first.map(opt), el("option", { disabled: "" }, "──────"),
+    ...all.filter((c) => !first.includes(c)).map(opt));
+  $(".tr-lang").value = TR_LANG;
+}
+
+async function loadCounts(work) {
+  if (!ME) return;
+  try { const r = await fetch(`/api/tr/langs?work=${encodeURIComponent(work)}`); TR_COUNTS = r.ok ? (await r.json()).langs || {} : {}; } catch (e) { TR_COUNTS = {}; }
+  drawTrBar();
+}
+
+function pageKey() { const [v, p] = BOOK.pages[INDEX]; return [BOOK.id, v, p]; }
+
+async function pageItems(fresh) {
+  const [id, v, p] = pageKey(), key = `${id}/${v}/${p}`;
+  if (fresh) TR_CACHE.delete(key);
+  if (!TR_CACHE.has(key)) {
+    let items = [];
+    try {
+      const r = await fetch(`/api/tr/page?work=${encodeURIComponent(id)}&vol=${v}&page=${p}`, { credentials: "same-origin", cache: "no-store" });
+      if (r.ok) items = (await r.json()).items || [];
+    } catch (e) { /* offline: the Arabic alone */ }
+    TR_CACHE.set(key, items);
+  }
+  return TR_CACHE.get(key);
+}
+
+function post(path, fields) {
+  const f = new FormData();
+  for (const [k, v] of Object.entries({ token: ME.token, website_url: "", ...fields })) f.append(k, v);
+  return fetch(path, { method: "POST", body: f, credentials: "same-origin" })
+    .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok || j.error) throw new Error(j.error || j.message || r.status); return j; });
+}
+
+function trMeta(...bits) { return el("p", { class: "tr-meta" }, bits.filter(Boolean).join(" · ")); }
+
+async function drawTranslations() {
+  document.querySelectorAll(".page-text .tr").forEach((n) => n.remove());
+  if (!ME || !TR_LANG || !BOOK || HITS) return;
+  const at = INDEX, lang = TR_LANG, dir = TR_RTL.includes(lang) ? "rtl" : "ltr";
+  const items = (await pageItems()).filter((x) => x.lang === lang);
+  if (INDEX !== at || TR_LANG !== lang || HITS) return;
+  document.querySelectorAll(".page-text .tr").forEach((n) => n.remove());
+  const texts = blocks(INDEX);
+  for (const node of document.querySelectorAll(".page-text [data-n]")) {
+    const n = +node.dataset.n, here = items.filter((x) => x.para === n);
+    const approved = here.find((x) => x.status === "approved");
+    const own = here.find((x) => x.mine && x.status !== "approved");
+    const waiting = ME.can_review ? here.filter((x) => x.status === "pending" && !x.mine) : [];
+    const box = el("div", { class: "tr", lang, dir });
+    if (approved) {
+      box.append(el("p", { class: "tr-text" }, approved.text),
+        trMeta(t("tr_by", { name: approved.credit }), approved.reviewer && t("tr_reviewed", { name: approved.reviewer }),
+               approved.source === "pd" ? approved.source_note : ""));
+      paraHash(texts[n][1]).then((h) => { if (h !== approved.hash) box.append(el("p", { class: "tr-meta tr-warn" }, t("tr_changed"))); });
+    }
+    if (own) {
+      box.append(el("div", { class: `tr-own ${own.status}` }, el("p", { class: "tr-text" }, own.text),
+        trMeta(own.status === "rejected" ? t("tr_rejected") : t("tr_pending"), own.note)));
+    }
+    for (const w of waiting) {
+      const note = el("input", { class: "tr-note", maxlength: 1000, placeholder: "…" });
+      const act = (decision) => post("/api/tr/review", { id: w.id, decision, note: note.value }).then(() => pageItems(true)).then(drawTranslations)
+        .catch((e) => box.append(el("p", { class: "tr-meta tr-warn" }, t("tr_failed", { why: e.message }))));
+      box.append(el("div", { class: "tr-own pending tr-review" }, el("p", { class: "tr-text" }, w.text),
+        trMeta(t("tr_by", { name: w.credit }), t("tr_waiting"), w.source === "pd" ? w.source_note : ""),
+        el("div", { class: "tr-acts" }, note, el("button", { type: "button", class: "tr-btn", onclick: () => act("approve") }, t("tr_approve")),
+          el("button", { type: "button", class: "tr-btn quiet", onclick: () => act("reject") }, t("tr_reject")))));
+    }
+    const acts = el("div", { class: "tr-acts" });
+    if (!ME.signed_in) acts.append(el("a", { class: "tr-btn quiet", href: `/signin?next=${encodeURIComponent(location.pathname + location.hash)}` }, t("tr_signin")));
+    else if (!ME.verified) acts.append(el("a", { class: "tr-btn quiet", href: "/account" }, t("tr_verify")));
+    else acts.append(el("button", { type: "button", class: "tr-btn quiet", onclick: () => openEditor(box, n, (own || approved || {}).text || "", own) },
+      own || approved ? t("tr_edit") : t("tr_translate")));
+    box.append(acts);
+    if (!approved && !own && !waiting.length) box.classList.add("empty");
+    node.after(box);
+  }
+}
+
+function openEditor(box, n, text, own) {
+  const lang = TR_LANG, dir = TR_RTL.includes(lang) ? "rtl" : "ltr";
+  box.classList.remove("empty");
+  box.querySelectorAll(".tr-acts, .tr-edit").forEach((x) => x.remove());
+  const ta = el("textarea", { rows: 4, dir, lang, maxlength: 6000, "aria-label": t("tr_translate") });
+  ta.value = text;
+  const pd = own && own.source === "pd";
+  const note = el("input", { class: "tr-note", maxlength: 300, placeholder: t("tr_pd_ph"), value: pd ? own.source_note : "", hidden: pd ? null : "" });
+  const src = (v, label, on) => el("label", {}, el("input", { type: "radio", name: `tr-src-${n}`, value: v, checked: on ? "" : null,
+    onchange: () => { note.hidden = v !== "pd"; } }), " ", label);
+  const rights = el("input", { type: "checkbox" });
+  const err = el("p", { class: "tr-meta tr-warn", hidden: "" });
+  const send = el("button", { type: "submit", class: "tr-btn" }, t("tr_send"));
+  const form = el("form", { class: "tr-edit", dir: document.documentElement.dir }, ta,
+    el("div", { class: "tr-src" }, src("own", t("tr_own"), !pd), src("pd", t("tr_pd"), pd), note),
+    el("label", { class: "tr-rights" }, rights, " ", t("tr_rights")), err,
+    el("div", { class: "tr-acts" }, send, el("button", { type: "button", class: "tr-btn quiet", onclick: () => drawTranslations() }, t("tr_cancel"))));
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const [id, v, p] = pageKey(), arabic = blocks(INDEX)[n][1];
+    const source = form.querySelector(`input[name="tr-src-${n}"]:checked`).value;
+    if (!ta.value.trim()) { ta.focus(); return; }
+    if (!rights.checked) { rights.focus(); err.hidden = false; err.textContent = t("tr_rights"); return; }
+    send.disabled = true;
+    try {
+      await post("/api/tr/submit", { work: id, vol: v, page: p, para: n, hash: await paraHash(arabic), src: arabic.slice(0, 1200), lang,
+                                     text: ta.value, source, source_note: note.value, rights: "1" });
+      await pageItems(true);
+      drawTranslations();
+    } catch (x) { err.hidden = false; err.textContent = t("tr_failed", { why: x.message }); send.disabled = false; }
+  });
+  box.append(form);
+  ta.focus();
+}
+
 // ---------------------------------------------------------------- wiring
 function readHash() {
   const [id, vol, page, words] = decodeURIComponent(location.hash.slice(1)).split("/");
@@ -265,11 +407,17 @@ $(".page-no").addEventListener("keydown", (e) => {
 });
 $(".book-find").addEventListener("keydown", (e) => { if (e.key === "Enter") search(e.target.value); });
 document.addEventListener("keydown", (e) => {
-  if (!BOOK || HITS || /INPUT|SELECT/.test(document.activeElement.tagName)) return;
+  if (!BOOK || HITS || /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
   if (e.key === "ArrowLeft") { MARK = null; go(INDEX + 1); }          // the pages turn as an Arabic book's do
   if (e.key === "ArrowRight") { MARK = null; go(INDEX - 1); }
 });
 window.addEventListener("hashchange", readHash);
 
-wireLang(() => { drawShelf(BOOK && BOOK.id); });
+$(".tr-lang").addEventListener("change", (e) => {
+  TR_LANG = e.target.value;
+  try { localStorage.setItem("fiqhboard.trlang", TR_LANG); } catch (x) { /* private window */ }
+  drawTranslations();
+});
+wireLang(() => { drawShelf(BOOK && BOOK.id); drawTrBar(); drawTranslations(); });
+accountMe().then((me) => { ME = me; drawTrBar(); if (BOOK) { loadCounts(BOOK.id); drawTranslations(); } });
 fetch("data/books.json").then((r) => r.json()).then((s) => { SHELF = s.works; NAMES = s.schools; readHash(); });

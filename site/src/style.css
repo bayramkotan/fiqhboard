@@ -318,3 +318,47 @@ html[dir="rtl"] .mrow:hover .mq, html[dir="rtl"] .mrow.on .mq { box-shadow: inse
   .timeline .span b { font-size: 0.8rem; }
 }
 @media (prefers-reduced-motion: reduce) { .demo-row.fresh .cell { animation: none; } }
+
+/* ------------------------------------------------------------------ 0.0.19: the account chip, the translations */
+.acc-chip-top { font: 600 .92rem var(--sans); padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--rule);
+  color: var(--ink); text-decoration: none; white-space: nowrap; }
+.acc-chip-top:hover { border-color: var(--lapis); color: var(--lapis); }
+.acc-chip-top b { display: inline-block; min-width: 1.3em; padding: 0 .35em; margin-inline-start: .35em; border-radius: 999px;
+  background: var(--gold); color: #fff; font-size: .78rem; text-align: center; }
+.app .top .acc-chip-top { margin-inline-start: auto; }
+.tr-bar { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: .2rem 0 .6rem; font: 400 .95rem var(--sans); color: var(--muted); }
+.tr-bar label { display: flex; align-items: center; gap: .5rem; }
+.tr-lang { font: 500 .95rem var(--sans); color: var(--ink); background: var(--page); border: 1px solid var(--rule); border-radius: 6px; padding: .3rem .5rem; max-width: 16rem; }
+.tr-people { color: var(--lapis); text-decoration: none; }
+.tr-people:hover { text-decoration: underline; }
+/* a translation sits under its paragraph like a gloss in the margin: smaller, in the reader's script, with a gold thread */
+.page-text .tr { direction: ltr; text-align: start; font: 400 1.06rem/1.65 var(--serif); margin: -.35rem 0 1.3rem;
+  padding: .1rem 0 .1rem 1rem; border-inline-start: 2px solid var(--leaf); }
+.page-text .tr[dir="rtl"] { direction: rtl; font-family: var(--arabic), var(--serif); font-size: 1.2rem; }
+.page-text .tr p { text-align: start; margin: 0 0 .35rem; }
+.page-text .tr .tr-text { white-space: pre-line; }
+.page-text .tr .tr-meta { font: 400 .82rem var(--sans); color: var(--muted); margin: 0 0 .4rem; }
+.page-text .tr .tr-warn { color: #A35A06; }
+.page-text .tr-own { border-radius: 6px; padding: .45rem .7rem; margin: .3rem 0 .45rem; background: var(--vellum); }
+.page-text .tr-own.pending { outline: 1px dashed var(--leaf); }
+.page-text .tr-own.rejected { outline: 1px dashed #B3261E; }
+.page-text .tr.empty { border-color: transparent; height: 0; margin: 0; padding: 0; position: relative; }
+.page-text .tr.empty .tr-acts { position: absolute; top: -1.05rem; inset-inline-start: 0; }
+.page-text .tr.empty .tr-btn { opacity: .0; transition: opacity .15s; }
+.page-text [data-n]:hover + .tr.empty .tr-btn, .page-text .tr.empty:hover .tr-btn, .page-text .tr.empty .tr-btn:focus-visible { opacity: 1; }
+@media (hover: none) { .page-text .tr.empty .tr-btn { opacity: .75; } }
+.tr-acts { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.tr-btn { font: 600 .82rem var(--sans); padding: .28rem .75rem; border-radius: 999px; border: 1px solid var(--lapis); background: var(--lapis);
+  color: #fff; cursor: pointer; text-decoration: none; }
+.tr-btn.quiet { background: transparent; color: var(--lapis); border-color: var(--rule); }
+.tr-btn.quiet:hover { border-color: var(--lapis); }
+.tr-btn:disabled { opacity: .5; cursor: progress; }
+.tr-note { font: 400 .88rem var(--sans); padding: .3rem .5rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--page); color: var(--ink); min-width: 12rem; }
+.tr-edit { display: grid; gap: .55rem; margin: .4rem 0 .6rem; font: 400 .92rem var(--sans); color: var(--ink); }
+.tr-edit textarea { width: 100%; font: 400 1.05rem/1.6 var(--serif); padding: .6rem .7rem; border: 1px solid var(--rule); border-radius: 8px;
+  background: var(--page); color: var(--ink); resize: vertical; min-height: 7rem; }
+.tr-edit textarea[dir="rtl"] { font-family: var(--arabic), var(--serif); font-size: 1.2rem; }
+.tr-edit textarea:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.tr-src { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: center; }
+.tr-rights { display: flex; gap: .5rem; align-items: flex-start; color: var(--muted); font-size: .86rem; }
+.tr-rights input { margin-top: .25rem; }

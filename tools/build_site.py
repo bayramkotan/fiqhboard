@@ -91,6 +91,9 @@ def main() -> None:
     shutil.copyfile(ROOT / "packaging" / "fiqhboard.ico", OUT / "favicon.ico")
     for page in OUT.rglob("*.html"):
         page.write_text(stamp(page.read_text(encoding="utf-8").replace("{{VERSION}}", __version__)), encoding="utf-8")
+    # the accounts (site.php, app/*.php, 0.0.19) carry the version too: the stylesheet links and the footer
+    for code in OUT.rglob("*.php"):
+        code.write_text(code.read_text(encoding="utf-8").replace("{{VERSION}}", __version__), encoding="utf-8")
     data = load()
     (OUT / "data").mkdir(exist_ok=True)
     payload = json.dumps(export(data), ensure_ascii=False, separators=(",", ":"))

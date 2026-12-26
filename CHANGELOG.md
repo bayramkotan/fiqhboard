@@ -2,6 +2,19 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.19] — 2026-12-26
+
+- **fiqhboard.com has accounts, and the books can be translated by everyone, paragraph by paragraph** — the system of isnady.net brought over:
+  - **Accounts**: sign up with a username and an e-mail (verified by a link); sign in with a password or a link sent by e-mail; a profile with the languages one speaks; messages between users and to the team; sessions and devices on *My account*; two-step sign-in (authenticator app and recovery codes), required for the team; deleting one's account. The pages are in Turkish, English and Arabic and follow the language chosen on the site.
+  - **Translating in the reader** (`book.html`): a *Translation* menu under the book's title (the languages one speaks first, then those with translations, then all); under each paragraph the approved translation with its translator and reviewer; *Translate* / *Edit* opens an editor in place — one's own work or a public-domain translation (named), under CC BY-SA 4.0. One's own waiting or not-accepted translation is seen by oneself alone; editors approve or reject waiting ones right there. A translation is tied to its paragraph by volume, page, place and a fingerprint (SHA-256 of the folded Arabic), and says so when the Arabic under it has changed.
+  - **My translations**: everything one sent, with its status and the editor's note, withdrawn while waiting; and a form to send a whole translation (a file up to 50 MB or a link) for these books or another book of fiqh.
+  - **fiqhboard.com/contributors**: every translator with their languages and published paragraphs, by language and by book.
+  - **The admin panel** (`/admin`): users (roles, bans, the bin, renames, sessions, two-step reset), the queue of paragraph translations (by status, language — *my languages* — and book; one by one with a note, or many at once), whole translations, messages to the team, announcements, the e-mail log and test, reserved names, backups (and their download), exports (accounts as CSV or JSON, published translations as JSON), the activity log. Roles: super admin, admin, editor (the translations), moderator.
+  - **For the apps**: `/api/tr/langs`, `/api/tr/page` and `/api/tr/export` give the published translations as JSON, open to every origin.
+  - The header of every page shows *Sign in* or one's @username with the unread messages.
+- **Server**: plain PHP 8 with SQLite, beside the static pages (`site/src/site.php`, `site/src/app/`); the accounts live outside the web root in `fiqhboard-db/`, which the deploy never touches; mail goes out as no-reply@fiqhboard.com over SMTP. `app/deploy/` has the scripts run over SSH: `first_run.sh` (after every deploy: the folder, and only the first time the e-mail and the first super admin), `mail_setup.sh`, `admin_account.sh`, `accounts_backup.sh` (for a daily cron job), `accounts_restore.sh`, `mfa_reset.sh`.
+- **Tests**: the sign-up, a paragraph translated, approved and read back as the reader and the apps read it, under PHP's own server (skipped where PHP is not installed).
+
 ## [0.0.18] — 2026-12-26
 
 - **Two new topics and 9 more questions**, every position quoted from the school's own text with volume and page:

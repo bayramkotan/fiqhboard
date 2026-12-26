@@ -172,6 +172,8 @@ function num(n) {
 function applyLang(lang, onChange) {
   LANG = lang;
   try { localStorage.setItem("fiqhboard.lang", lang); } catch (e) { /* private window */ }
+  // the account pages (site.php) are written in Turkish, English and Arabic: they follow the choice made here
+  document.cookie = `fqb_lang=${lang}; path=/; max-age=31536000; samesite=lax`;
   document.documentElement.lang = lang;
   document.documentElement.dir = RTL.includes(lang) ? "rtl" : "ltr";
   document.documentElement.classList.toggle("content-fallback", !DATA_LANGS.includes(lang));
@@ -182,6 +184,7 @@ function applyLang(lang, onChange) {
   document.querySelectorAll(".lang-switch button").forEach((b) => { b.setAttribute("aria-current", String(b.dataset.lang === lang)); });
   document.querySelectorAll("select.lang").forEach((s) => { s.value = lang; s.setAttribute("aria-label", t("lang_label")); });
   document.querySelectorAll(".content-note").forEach((n) => { n.hidden = DATA_LANGS.includes(lang); });
+  drawAccountChip();
   if (onChange) onChange();
 }
 
@@ -281,4 +284,42 @@ function el(tag, attrs, ...children) {
   }
   for (const c of children.flat()) if (c !== null && c !== undefined && c !== false) e.append(c.nodeType ? c : document.createTextNode(c));
   return e;
+}
+
+// ---------------------------------------------------------------- 0.0.19: the account
+// fiqhboard.com has accounts (site.php, as isnady.net has): /api/me says who is signed in. The header gets a chip,
+// "Sign in" or the username with the unread messages, and book.js asks the same answer before it lets one translate.
+// Opened as files (file://) or where the site has no PHP, there is no answer and nothing changes.
+let ME_PROMISE = null;
+function accountMe(fresh) {
+  if (!ME_PROMISE || fresh) {
+    ME_PROMISE = /^https?:$/.test(location.protocol)
+      ? fetch("/api/me", { credentials: "same-origin", cache: "no-store" })
+          .then((r) => (r.ok && (r.headers.get("Content-Type") || "").includes("json") ? r.json() : null)).catch(() => null)
+      : Promise.resolve(null);
+  }
+  return ME_PROMISE;
+}
+
+function drawAccountChip() {
+  accountMe().then((me) => {
+    if (!me) return;
+    document.querySelectorAll("header.top, header.masthead").forEach((top) => {
+      let a = top.querySelector(".acc-chip-top");
+      if (!a) {
+        a = document.createElement("a");
+        a.className = "acc-chip-top";
+        const before = top.querySelector(".tools .get, select.lang");
+        if (before) before.before(a); else top.append(a);
+      }
+      if (me.signed_in) {
+        a.href = "/account";
+        a.textContent = "@" + me.username;
+        if (me.unread) { const b = document.createElement("b"); b.textContent = num(me.unread); a.append(b); }
+      } else {
+        a.href = "/signin?next=" + encodeURIComponent(location.pathname + location.hash);
+        a.textContent = t("acc_signin");
+      }
+    });
+  });
 }
