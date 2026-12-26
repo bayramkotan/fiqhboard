@@ -1,0 +1,264 @@
+{
+ "id": "salat.invalidators",
+ "path": {
+  "en": [
+   "Prayer",
+   "What spoils the prayer"
+  ],
+  "tr": [
+   "Namaz",
+   "Namazı bozanlar"
+  ],
+  "ar": [
+   "الصلاة",
+   "مبطلات الصلاة"
+  ]
+ },
+ "title": {
+  "en": "What spoils the prayer: eating out of forgetfulness, and speaking to set the prayer right",
+  "tr": "Namazı bozanlar: unutarak yemek ve namazı düzeltmek için konuşmak",
+  "ar": "مبطلات الصلاة: الأكل نسيانا، والكلام لإصلاحها"
+ },
+ "lead": {
+  "en": "All four hold that deliberate speech, eating and drinking spoil the prayer. They differ on a little eating out of forgetfulness, which the Hanafis alone count, and on the one who gives the salām too early and speaks to set the prayer right — the story of Dhū al-Yadayn.",
+  "tr": "Dördü de kasten konuşmanın, yemenin ve içmenin namazı bozduğunu kabul eder. Unutarak az yemekte — bunu yalnız Hanefîler bozucu sayar — ve erken selam verip namazı düzeltmek için konuşan kişide — Zü'l-yedeyn kıssası — ayrılırlar.",
+  "ar": "اتفقوا على أن الكلام والأكل والشرب عمدا تبطل الصلاة، واختلفوا في يسير الأكل نسيانا، وفيمن سلم قبل تمامها ثم تكلم لإصلاحها، وهي قصة ذي اليدين."
+ },
+ "questions": [
+  {
+   "id": "eating_forgetful",
+   "text": {
+    "en": "Does a little eating or drinking out of forgetfulness spoil the prayer?",
+    "tr": "Unutarak az bir şey yiyip içmek namazı bozar mı?",
+    "ar": "هل يبطل الصلاة يسير الأكل أو الشرب نسيانا؟"
+   },
+   "answers": [
+    {
+     "id": "spoils",
+     "label": {
+      "en": "yes; eating or drinking spoils it, deliberate or forgetful",
+      "tr": "evet; yiyip içmek, kasten de unutarak da onu bozar",
+      "ar": "نعم، يفسدها الأكل والشرب عمدا أو نسيانا"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; a little out of forgetfulness does not spoil it",
+      "tr": "hayır; unutarak az bir şey onu bozmaz",
+      "ar": "لا يبطلها يسيره نسيانا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "spoils",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 64,
+       "quote": "ولا يأكل ولا يشرب لأنه ليس من أعمال الصلاة فإن أكل أو شرب عامدا أو ناسيا فسدت صلاته لأنه عمل كثير وحالة الصلاة مذكرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not eat or drink, for that is not of the acts of the prayer; if he eats or drinks, deliberately or forgetfully, his prayer is spoiled, because it is much action, and the state of prayer is a reminder (so forgetting is not excused).",
+      "tr": "Yiyip içmez, çünkü bu namazın amellerinden değildir; kasten ya da unutarak yer ya da içerse namazı bozulur, çünkü bu amel-i kesîrdir ve namaz hâli hatırlatıcıdır (bu yüzden unutmak mazeret sayılmaz).",
+      "ar": "ولا يأكل ولا يشرب … فإن أكل أو شرب عامدا أو ناسيا فسدت صلاته لأنه عمل كثير وحالة الصلاة مذكرة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 289,
+       "quote": "( وفيها ) أيضا في كتاب الصلاة الثاني منها ( إن أكل أو شرب ) سهوا ( انجبر ) بالسجود"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Al-Dardīr:) In the Mudawwana too, in its second book of prayer: if he eats or drinks out of forgetfulness, it is made good by the prostration (of forgetfulness). (The prayer is spoiled when forgetful salām, eating and drinking all come together; deliberate eating or drinking spoils it.)",
+      "tr": "(Derdîr:) Müdevvene'de de, ikinci namaz kitabında: unutarak yer ya da içerse (sehiv) secdesiyle telafi edilir. (Unutarak selam, yemek ve içmek bir arada olursa namaz bozulur; kasten yiyip içmek onu bozar.)",
+      "ar": "وفيها أيضا في كتاب الصلاة الثاني منها إن أكل أو شرب سهوا انجبر بالسجود."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 32,
+       "quote": "وتبطل بقليل الأكل قلت: إلا أن يكون ناسيا أو جاهلا تحريمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is spoiled by a little eating. (Al-Nawawī:) I say: unless he is forgetful, or does not know it is forbidden.",
+      "tr": "Az yemekle bozulur. (Nevevî:) Derim ki: unutmuşsa ya da haram olduğunu bilmiyorsa başka.",
+      "ar": "وتبطل بقليل الأكل قلت إلا أن يكون ناسيا أو جاهلا تحريمه."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 398,
+       "quote": "(وإن كان) الأكل أو الشرب (سهوا أو جهلا) ولم يذكره جماعة (لم يبطل يسيره فرضا كان) ما حصل ذلك فيه (أو نفلا)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the eating or drinking was out of forgetfulness or ignorance, a little of it does not spoil the prayer, whether obligatory or voluntary.",
+      "tr": "Yemek ya da içmek unutarak ya da bilmeyerek olduysa, azı namazı bozmaz — farz da olsa nafile de olsa.",
+      "ar": "وإن كان الأكل أو الشرب سهوا أو جهلا لم يبطل يسيره فرضا كان أو نفلا."
+     }
+    }
+   }
+  },
+  {
+   "id": "speech_after_salam",
+   "text": {
+    "en": "One who gives the salām thinking the prayer finished, then speaks a little to set it right: may he complete it, or is it spoiled?",
+    "tr": "Namazı bitti sanıp selam veren, sonra onu düzeltmek için az konuşan kişi namazını tamamlayabilir mi, yoksa namaz bozulur mu?",
+    "ar": "من سلم ظانا تمام صلاته ثم تكلم يسيرا لإصلاحها: هل يبني أم تبطل؟"
+   },
+   "answers": [
+    {
+     "id": "spoiled",
+     "label": {
+      "en": "it is spoiled: speech spoils the prayer, deliberate or forgetful",
+      "tr": "bozulur: konuşmak, kasten de unutarak da namazı bozar",
+      "ar": "تبطل، فالكلام يفسدها عمدا وسهوا"
+     }
+    },
+    {
+     "id": "builds",
+     "label": {
+      "en": "it is not spoiled; he completes it",
+      "tr": "bozulmaz; tamamlar",
+      "ar": "لا تبطل ويبني"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "spoiled",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 62,
+       "quote": "ومن تكلم في صلاته عامدا أو ساهيا بطلت صلاته خلافا للشافعي رحمه الله في الخطأ والنسيان ومفزعة الحديث المعروف. ولنا قوله عليه الصلاة والسلام إن صلاتنا هذه لا يصلح فيها شيء من كلام الناس وإنما هي التسبيح والتهليل وقراءة القرآن وما رواه محمول على رفع الإثم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever speaks in his prayer, deliberately or forgetfully, his prayer is void — against al-Shāfiʿī on mistake and forgetfulness, whose recourse is the well-known hadith. Ours is his saying ﷺ: “Nothing of people's speech is fit in this prayer of ours; it is glorification, the testimony of oneness and the recitation of the Qurʾān”; what he related is taken as lifting the sin.",
+      "tr": "Namazında kasten ya da unutarak konuşanın namazı batıl olur — hata ve unutmada Şâfiî'ye karşı; onun dayanağı bilinen hadistir. Bizimki Peygamber ﷺ'in “Bu namazımızda insan sözünden hiçbir şey uygun değildir; o ancak tesbih, tehlil ve Kur'an okumaktır” sözüdür; onun rivayet ettiği ise günahın kaldırılmasına hamledilir.",
+      "ar": "ومن تكلم في صلاته عامدا أو ساهيا بطلت صلاته خلافا للشافعي رحمه الله في الخطأ والنسيان … وما رواه محمول على رفع الإثم."
+     }
+    },
+    "maliki": {
+     "answer": "builds",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 36,
+       "quote": "وكلام لإصلاحها بعد سلام"
+      },
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 289,
+       "quote": "( إلا ) أن يكون تعمد الكلام ( لإصلاحها ) أي الصلاة ( ف ) لا تبطل إلا ( بكثيره ) كذا بكثيره سهوا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(No prostration of forgetfulness is owed for) speech to set the prayer right after the salām. (Al-Dardīr:) unless the speech was for setting it right: then it is spoiled only by much of it; likewise by much of it out of forgetfulness.",
+      "tr": "Selamdan sonra namazı düzeltmek için konuşmaya (sehiv secdesi gerekmez). (Derdîr:) konuşma namazı düzeltmek için olduysa ancak çoğuyla bozulur; unutarak çoğuyla da böyle.",
+      "ar": "وكلام لإصلاحها بعد سلام … إلا أن يكون تعمد الكلام لإصلاحها فلا تبطل إلا بكثيره كذا بكثيره سهوا."
+     }
+    },
+    "shafii": {
+     "answer": "builds",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 32,
+       "quote": "ويعذر في يسير الكلام إن سبق لسانه أو نسي الصلاة أو جهل تحريمه إن قرب عهده بالإسلام لا كثيره في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A little speech is excused if his tongue ran ahead, or he forgot he was praying, or did not know it was forbidden being new to Islam — not much of it, by the soundest view.",
+      "tr": "Dili sürçerse, namazda olduğunu unutursa ya da İslam'a yeni girdiği için haram olduğunu bilmezse az konuşma mazur görülür — en sahih görüşe göre çoğu değil.",
+      "ar": "ويعذر في يسير الكلام إن سبق لسانه أو نسي الصلاة أو جهل تحريمه إن قرب عهده بالإسلام لا كثيره في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "spoiled",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 401,
+       "quote": "(و) قال القاضي علاء الدين المرداوي، المعروف (بالمنقح: بلى) تبطل صلاته وإن تكلم يسيرا لمصلحتها قال في الإنصاف: وهي المذهب وعليه أكثر الأصحاب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Al-Mardāwī, known as the Munaqqiḥ, said: yes — his prayer is void even if he spoke a little to set it right; in al-Inṣāf: this is the madhhab, and most of the companions hold it.",
+      "tr": "Munakkıh diye bilinen Merdâvî: evet — namazı düzeltmek için az konuşmuş olsa bile namazı batıl olur, dedi; el-İnsâf'ta: mezhep budur ve ashabın çoğu bu görüştedir.",
+      "ar": "وقال المرداوي المعروف بالمنقح: بلى تبطل صلاته وإن تكلم يسيرا لمصلحتها قال في الإنصاف وهي المذهب وعليه أكثر الأصحاب."
+     },
+     "other_views": [
+      {
+       "answer": "builds",
+       "term": null,
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "kashshaf",
+         "vol": 1,
+         "page": 400,
+         "quote": "(وإن تكلم) من سلم قبل إتمام صلاته سهوا (يسيرا) عرفا (لمصلحتها) أي الصلاة (لم تبطل) صلاته إماما كان أو مأموما نص عليه"
+        }
+       ],
+       "note": {
+        "en": "By another narration — which al-Muwaffaq held better — it is not spoiled, after the story of Dhū al-Yadayn.",
+        "tr": "Başka bir rivayete göre — Muvaffak bunu daha uygun bulmuştur — Zü'l-yedeyn kıssası sebebiyle bozulmaz.",
+        "ar": "وإن تكلم من سلم قبل إتمام صلاته سهوا يسيرا لمصلحتها لم تبطل صلاته."
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

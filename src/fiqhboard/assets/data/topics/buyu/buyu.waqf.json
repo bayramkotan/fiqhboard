@@ -1,0 +1,371 @@
+{
+ "id": "buyu.waqf",
+ "path": {
+  "en": [
+   "Sales",
+   "Endowments (waqf)"
+  ],
+  "tr": [
+   "Alışveriş",
+   "Vakıf"
+  ],
+  "ar": [
+   "البيوع",
+   "الوقف"
+  ]
+ },
+ "title": {
+  "en": "Endowments: movable property, a waqf on oneself, and a mosque in ruin",
+  "tr": "Vakıf: taşınır mal, kişinin kendine vakfı ve harap olan mescit",
+  "ar": "الوقف: وقف المنقول، والوقف على النفس، وبيع المسجد إذا خرب"
+ },
+ "lead": {
+  "en": "A waqf holds property back for good and gives its use away. The schools differ on whether movables can be endowed — the Hanafis only with land or by custom — on whether a founder can endow to himself, and on whether a mosque in ruin may be sold, which the Hanbalis alone allow.",
+  "tr": "Vakıf, malı ebediyen alıkoyar ve yararını bağışlar. Taşınırların vakfedilip edilemeyeceğinde — Hanefîler yalnız araziye bağlı ya da âdetle kabul eder — kurucunun kendine vakıf yapıp yapamayacağında ve harap olan mescidin satılıp satılamayacağında ayrılırlar; bunu yalnız Hanbelîler caiz görür.",
+  "ar": "الوقف تحبيس الأصل وتسبيل المنفعة، واختلفوا في وقف المنقول، وفي وقف الإنسان على نفسه، وفي بيع المسجد إذا خرب، وأجازه الحنابلة وحدهم."
+ },
+ "questions": [
+  {
+   "id": "movables",
+   "text": {
+    "en": "May movable property — an animal, weapons, books — be made a waqf?",
+    "tr": "Taşınır mal — bir hayvan, silah, kitap — vakfedilebilir mi?",
+    "ar": "هل يصح وقف المنقول كالحيوان والسلاح والكتب؟"
+   },
+   "answers": [
+    {
+     "id": "custom",
+     "label": {
+      "en": "only with land, or where people customarily do so",
+      "tr": "yalnız araziye bağlı olarak ya da insanlar arasında âdet olan yerde",
+      "ar": "تبعا للعقار أو فيما جرى فيه التعامل"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, whatever lasts and can be used",
+      "tr": "evet; kalıcı olan ve yararlanılabilen her şey",
+      "ar": "نعم، كل ما يدوم الانتفاع به"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "custom",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 127,
+       "quote": "ويصح وقف العقار ولا يجوز وقف ما ينقل ويحول وقال أبو يوسف: إذا وقف ضيعة ببقرها وهم عبيده جاز وقال محمد: يجوز حبس الكراع والسلاح"
+      },
+      {
+       "work": "radd",
+       "vol": 4,
+       "page": 363,
+       "quote": "دخلت تحت قول محمد المفتى به في وقف كل منقول فيه تعامل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A waqf of land is valid; what can be moved and carried may not be made waqf. Abū Yūsuf: if he makes an estate waqf with its cattle and its slaves, it is allowed; Muḥammad: horses and weapons may be held. Ibn ʿĀbidīn: the view followed in fatwa is Muḥammad's — every movable in which people customarily deal.",
+      "tr": "Arazinin vakfı geçerlidir; taşınıp nakledilebilen vakfedilemez. Ebû Yûsuf: bir çiftliği sığırları ve köleleriyle vakfederse caizdir; Muhammed: atlar ve silahlar vakfedilebilir. İbn Âbidîn: fetvaya esas olan Muhammed'in görüşüdür — insanlar arasında muamelesi yaygın her taşınır.",
+      "ar": "ويصح وقف العقار ولا يجوز وقف ما ينقل ويحول … وقال محمد: يجوز حبس الكراع والسلاح … قول محمد المفتى به في وقف كل منقول فيه تعامل."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 212,
+       "quote": "صح وقف مملوك وإن بأجرة ولو حيوانا ورقيقا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A waqf of anything owned is valid — even if owned by a lease, even an animal or a slave.",
+      "tr": "Mülk olan her şeyin vakfı geçerlidir — kira ile malik olunan bile, hayvan ya da köle bile.",
+      "ar": "صح وقف مملوك وإن بأجرة ولو حيوانا ورقيقا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 168,
+       "quote": "والموقوف دوام الانتفاع به لا مطعوم وريحان ويصح وقف عقار ومنقول ومشاع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The condition of) what is made waqf is that its use lasts — not food or sweet herbs; and a waqf of land, of movables and of an undivided share is valid.",
+      "tr": "Vakfedilende (şart) yararının sürmesidir — yiyecek ve reyhan değil; arazinin, taşınırın ve hisseli malın vakfı geçerlidir.",
+      "ar": "والموقوف دوام الانتفاع به لا مطعوم وريحان ويصح وقف عقار ومنقول ومشاع."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 243,
+       "quote": "(عقارا كان) الموقوف كأرض (أو شجرا أو منقولا كالحيوان) كفرس وقفه على الغزاة. (و) ك (الأثاث) كبساط يفرش في مسجد ونحوه (و) ك (السلاح) كسيف أو رمح أو قوس على الغزاة (والمصحف وكتب العلم ونحوه)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whether what is made waqf is land, trees, or a movable like an animal — a horse made waqf for those who fight — furnishings like a carpet spread in a mosque, weapons, a copy of the Qurʾān, or books of knowledge.",
+      "tr": "Vakfedilen ister arazi, ister ağaç, ister hayvan gibi bir taşınır olsun — savaşanlara vakfedilen at — mescide serilen halı gibi eşya, silah, Mushaf ya da ilim kitapları.",
+      "ar": "عقارا كان أو شجرا أو منقولا كالحيوان والأثاث والسلاح والمصحف وكتب العلم."
+     }
+    }
+   }
+  },
+  {
+   "id": "on_self",
+   "text": {
+    "en": "May a person make a waqf for himself — the income to him during his life?",
+    "tr": "Kişi kendine vakıf yapabilir mi — gelir hayatı boyunca kendisine?",
+    "ar": "هل يصح أن يقف الإنسان على نفسه؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم يصح"
+     }
+    },
+    {
+     "id": "void",
+     "label": {
+      "en": "no; a waqf on oneself is void",
+      "tr": "hayır; kişinin kendine vakfı batıldır",
+      "ar": "لا يصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 128,
+       "quote": "وإذا جعل الوقف غلة الوقف لنفسه أو جعل الولاية إليه جاز عند أبي يوسف"
+      },
+      {
+       "work": "radd",
+       "vol": 4,
+       "page": 384,
+       "quote": "وعن أبي يوسف: جوازه وهو المعتمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the founder makes the income of the waqf his own, or keeps its management, it is allowed according to Abū Yūsuf. Ibn ʿĀbidīn: (a waqf on oneself) — from Abū Yūsuf its validity, and that is the view relied upon.",
+      "tr": "Vakıf kurucusu vakfın gelirini kendine ayırır ya da yönetimini kendinde tutarsa, Ebû Yûsuf'a göre caizdir. İbn Âbidîn: (kişinin kendine vakfı) — Ebû Yûsuf'tan caiz olduğu rivayet edilmiştir ve dayanılan görüş budur.",
+      "ar": "وإذا جعل الواقف غلة الوقف لنفسه أو جعل الولاية إليه جاز عند أبي يوسف … وعن أبي يوسف جوازه وهو المعتمد."
+     }
+    },
+    "maliki": {
+     "answer": "void",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 212,
+       "quote": "وبطل على معصية وحربي وكافر لكمسجد أو على بنيه دون بناته أو عاد لسكنى مسكنه قبل عام أو جهل سبقه لدين إن كان على محجوره أو على نفسه ولو بشريك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is void on a sin, on an enemy combatant, on an unbeliever for (something like) a mosque, on one's sons without one's daughters … or on oneself, even with a partner.",
+      "tr": "Günah üzerine, harbî üzerine, (mescit gibi) için kâfir üzerine, kızları hariç oğullar üzerine … ya da kişinin kendi üzerine — bir ortakla bile — batıldır.",
+      "ar": "وبطل على معصية وحربي … أو على نفسه ولو بشريك."
+     }
+    },
+    "shafii": {
+     "answer": "void",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 168,
+       "quote": "ويصح على ذمي لا مرتد وحربي ونفسه في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid on a dhimmī, not on an apostate, an enemy combatant, or oneself, by the soundest view.",
+      "tr": "Zimmî üzerine geçerlidir; en sahih görüşe göre mürted, harbî ya da kişinin kendisi üzerine değil.",
+      "ar": "ويصح على ذمي لا مرتد وحربي ونفسه في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "void",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 247,
+       "quote": "(ولا) يصح وقف الإنسان (على نفسه) عند الأكثر نقل حنبل، وأبو طالب ما سمعت بهذا ولا أعرف الوقف إلا ما أخرجه لله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A person's waqf on himself is not valid, according to most; Ḥanbal and Abū Ṭālib transmitted: “I have not heard of this, and I know waqf only as what is given out for Allah.”",
+      "tr": "Çoğunluğa göre kişinin kendine vakfı geçerli değildir; Hanbel ve Ebû Tâlib nakletti: “Bunu işitmedim; vakfı ancak Allah için çıkarılan olarak bilirim.”",
+      "ar": "ولا يصح وقف الإنسان على نفسه عند الأكثر … ما سمعت بهذا ولا أعرف الوقف إلا ما أخرجه لله."
+     },
+     "other_views": [
+      {
+       "answer": "valid",
+       "term": null,
+       "basis": "riwaya",
+       "sources": [
+        {
+         "work": "kashshaf",
+         "vol": 4,
+         "page": 247,
+         "quote": "وعنه يصح الوقف على النفس اختارها جماعة قال في الإنصاف عليها العمل في زمننا وقبله عند حكامنا من أزمنة متطاولة، وهو الصواب"
+        }
+       ],
+       "note": {
+        "en": "Another narration makes it valid, chosen by a group; al-Mardāwī: courts have long ruled by it, and it is right.",
+        "tr": "Başka bir rivayet onu geçerli sayar, bir grup bunu seçmiştir; Merdâvî: mahkemeler uzun zamandır buna göre hükmeder ve doğru olan budur.",
+        "ar": "وعنه يصح الوقف على النفس اختارها جماعة."
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ruined_mosque",
+   "text": {
+    "en": "If a mosque falls into ruin, or the people around it leave, may it be sold?",
+    "tr": "Bir mescit harap olursa ya da çevresindeki halk giderse satılabilir mi?",
+    "ar": "إذا خرب المسجد أو خرب ما حوله: هل يباع؟"
+   },
+   "answers": [
+    {
+     "id": "never",
+     "label": {
+      "en": "no; it remains a mosque — a waqf is not sold even in ruin",
+      "tr": "hayır; mescit olarak kalır — vakıf harap olsa da satılmaz",
+      "ar": "لا، يبقى مسجدا ولا يباع الوقف ولو خرب"
+     }
+    },
+    {
+     "id": "sold",
+     "label": {
+      "en": "yes; if its use is gone and it cannot be restored, it is sold and the price put into another",
+      "tr": "evet; yararı kalmamış ve yeniden kurulamıyorsa satılır, bedeli bir benzerine harcanır",
+      "ar": "نعم إذا تعطلت منافعه وتعذرت عمارته بيع وصرف ثمنه في مثله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "never",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 4,
+       "page": 358,
+       "quote": "(ولو خرب ما حوله واستغني عنه يبقى مسجدا عند الإمام والثاني) أبدا إلى قيام الساعة (وبه يفتي) حاوي القدسي (وعاد إلى الملك) أي ملك الباني أو ورثته (عند محمد)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If what is around it falls into ruin and it is no longer needed, it remains a mosque for ever, for the Imam and the second (Abū Yūsuf) — and fatwa is given by this; for Muḥammad it returns to the ownership (of the builder or his heirs).",
+      "tr": "Çevresi harap olur ve ona ihtiyaç kalmazsa İmam ve ikinciye (Ebû Yûsuf) göre ebediyen mescit olarak kalır — fetva buna göredir; Muhammed'e göre (yapanın ya da mirasçılarının) mülküne döner.",
+      "ar": "ولو خرب ما حوله واستغني عنه يبقى مسجدا عند الإمام والثاني أبدا إلى قيام الساعة وبه يفتى وعاد إلى الملك عند محمد."
+     }
+    },
+    "maliki": {
+     "answer": "never",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 213,
+       "quote": "وبيع: ما لا ينتفع به من غير عقار في مثله أو شقصه كأن أتلف وفضل الذكور وما كبر من الإناث في إناث لا عقار وإن خرب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What can no longer be used is sold, if it is not land, (and the price put) into its like … but not land (or a building), even if it is in ruin.",
+      "tr": "Artık yararlanılamayan şey — arazi değilse — satılır (ve bedeli) benzerine (konur) … ama arazi (ya da bina), harap olsa bile, satılmaz.",
+      "ar": "وبيع ما لا ينتفع به من غير عقار في مثله … لا عقار وإن خرب."
+     }
+    },
+    "shafii": {
+     "answer": "never",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 170,
+       "quote": "ولو انهدم مسجد وتعذرت إعادته لم يبع بحال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a mosque collapses and cannot be rebuilt, it is not sold in any case.",
+      "tr": "Bir mescit yıkılır ve yeniden yapılamazsa hiçbir durumda satılmaz.",
+      "ar": "ولو انهدم مسجد وتعذرت إعادته لم يبع بحال."
+     }
+    },
+    "hanbali": {
+     "answer": "sold",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 292,
+       "quote": "(ولا يصح بيعه ولا هبته ولا المناقلة به) أي: إبداله ولو بخير منه (نصا) للحديث السابق وقد صنف الشيخ يوسف المرداوي كتابا لطيفا في رد المناقلة، وأجاد، وأفاد (إلا أن تتعطل منافعه) أي: الوقف (المقصودة منه بخراب) له أو لمحلته (أو غيره مما يأتي التنبيه عليه بحيث لا يرد) الوقف (شيئا) على أهله (أو يرد شيئا لا يعد نفعا) بالنسبة إليه (وتتعذر عمارته، وعود نفعه) بأن لا يكون في الوقف ما يعمر به. (ولو) كان الخارب الذي تعطلت منفعته منفعته وتعذرت إعادته (مسجدا حتى يضيقه على أهله) المصلين به. (وتعذر توسيعه) في محله (أو) كان مسجدا، وتعذر الانتفاع به ل (خراب محلته) أي: الناحية التي بها المسجد (أو كان موضعه) أي: المسجد (قذرا فيصح بيعه) ، ويصرف ثمنه في مثله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It may not be sold, given away or exchanged — even for something better — unless the use it was meant for is gone, through its ruin or its quarter's, so that it yields nothing, and it cannot be restored; even if it is a mosque that has become too small for its people and cannot be widened, or its quarter is ruined — then its sale is valid, and its price is spent on its like.",
+      "tr": "Satılamaz, hibe edilemez, daha iyisiyle bile değiştirilemez — ancak kendisinin ya da mahallesinin harap olmasıyla amaçlanan yararı kalmaz, hiçbir şey getirmez ve yeniden kurulamazsa başka; cemaatine dar gelip genişletilemeyen ya da mahallesi harap olan bir mescit olsa bile — o zaman satışı geçerlidir ve bedeli benzerine harcanır.",
+      "ar": "ولا يصح بيعه ولا هبته ولا المناقلة به إلا أن تتعطل منافعه … ولو كان مسجدا … فيصح بيعه ويصرف ثمنه في مثله."
+     }
+    }
+   }
+  }
+ ]
+}

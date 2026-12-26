@@ -1,0 +1,251 @@
+{
+ "id": "slaughter",
+ "path": {
+  "en": [
+   "Food",
+   "Slaughter"
+  ],
+  "tr": [
+   "Yiyecekler",
+   "Kesim"
+  ],
+  "ar": [
+   "الأطعمة",
+   "الذكاة"
+  ]
+ },
+ "title": {
+  "en": "Slaughter: which passages of the throat are cut, and cutting from the back of the neck",
+  "tr": "Kesim: boğazdaki hangi kanalların kesileceği ve enseden kesmek",
+  "ar": "الذكاة: ما يقطع من العروق، والذبح من القفا"
+ },
+ "lead": {
+  "en": "All four slaughter at the throat with a blade, mentioning Allah's name. They differ on what must be cut — any three of the four vessels for the Hanafis, the windpipe with both jugulars for the Malikis, the windpipe with the gullet for the Shafiʿis and Hanbalis — and on an animal cut from the back of the neck, which the Malikis alone never eat.",
+  "tr": "Dördü de Allah'ın adını anarak boğazdan bıçakla keser. Neyin kesilmesi gerektiğinde — Hanefîlere göre dört damardan herhangi üçü, Mâlikîlere göre nefes borusu ve iki şah damarı, Şâfiî ve Hanbelîlere göre nefes borusu ve yemek borusu — ve enseden kesilen hayvanda ayrılırlar; onu yalnız Mâlikîler hiç yemez.",
+  "ar": "اتفقوا على الذبح في الحلق بمحدد مع التسمية، واختلفوا فيما يجب قطعه: ثلاثة من الأربعة عند الحنفية، والحلقوم والودجان عند المالكية، والحلقوم والمريء عند الشافعية والحنابلة، وفي الذبيحة من القفا ولا يأكلها المالكية."
+ },
+ "questions": [
+  {
+   "id": "vessels",
+   "text": {
+    "en": "Which of the throat's passages must the slaughterer cut?",
+    "tr": "Kesen, boğazdaki kanallardan hangilerini kesmelidir?",
+    "ar": "ما الذي يجب قطعه في الذكاة من العروق؟"
+   },
+   "answers": [
+    {
+     "id": "three_of_four",
+     "label": {
+      "en": "of the four — windpipe, gullet and the two jugular veins — any three",
+      "tr": "dördünden — nefes borusu, yemek borusu ve iki şah damarı — herhangi üçü",
+      "ar": "ثلاث أيها كان من الأربعة: الحلقوم والمريء والودجين"
+     }
+    },
+    {
+     "id": "windpipe_jugulars",
+     "label": {
+      "en": "the whole windpipe and both jugular veins",
+      "tr": "nefes borusunun tamamı ve iki şah damarı",
+      "ar": "تمام الحلقوم والودجين"
+     }
+    },
+    {
+     "id": "windpipe_gullet",
+     "label": {
+      "en": "the whole windpipe and the gullet; the jugulars are recommended",
+      "tr": "nefes borusunun tamamı ve yemek borusu; şah damarları müstehaptır",
+      "ar": "كل الحلقوم والمريء، ويستحب الودجان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three_of_four",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 348,
+       "quote": "والعروق التي تقطع في الذكاة أربعة: الحلقوم، والمريء، والودجان لقوله عليه الصلاة والسلام: أفر الأوداج بما شئت . وهي اسم جمع وأقله الثلاث فيتناول المريء والودجين، وهو حجة على الشافعي في الاكتفاء بالحلقوم والمريء، إلا أنه لا يمكن قطع هذه الثلاثة إلا بقطع الحلقوم فيثبت قطع الحلقوم باقتضائه، وبظاهر ما ذكرنا يحتج مالك ولا يجوز الأكثر منها بل يشترط قطع جميعها وعندنا إن قطعها حل الأكل، وإن قطع أكثرها فكذلك عند أبي حنيفة رحمه الله"
+      },
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 349,
+       "quote": "والحاصل: أن عند أبي حنيفة إذا قطع الثلاث: أي ثلاث كان يحل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The vessels cut in slaughter are four: the windpipe, the gullet and the two jugulars … With us, if he cuts them the meat is lawful, and if he cuts most of them, likewise, according to Abū Ḥanīfa … In sum: for Abū Ḥanīfa, if he cuts three — any three — it is lawful.",
+      "tr": "Kesimde kesilen damarlar dörttür: nefes borusu, yemek borusu ve iki şah damarı … Bize göre bunları keserse eti helâldir; çoğunu keserse de Ebû Hanîfe'ye göre böyledir … Özetle: Ebû Hanîfe'ye göre üçünü — hangi üçü olursa — keserse helâldir.",
+      "ar": "والعروق التي تقطع في الذكاة أربعة الحلقوم والمريء والودجان … وإن قطع أكثرها فكذلك عند أبي حنيفة … إذا قطع الثلاث أي ثلاث كان يحل."
+     }
+    },
+    "maliki": {
+     "answer": "windpipe_jugulars",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 78,
+       "quote": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين من المقدم بلا رفع قبل التمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Slaughter is the cutting, by a discerning person whose women one may marry, of the whole windpipe and the two jugulars, from the front, without lifting (the blade) before it is complete.",
+      "tr": "Kesim, kadınlarıyla evlenilebilen temyiz sahibi birinin nefes borusunun tamamını ve iki şah damarını önden, tamamlanmadan (bıçağı) kaldırmadan kesmesidir.",
+      "ar": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين من المقدم بلا رفع قبل التمام."
+     }
+    },
+    "shafii": {
+     "answer": "windpipe_gullet",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 318,
+       "quote": "وذكاة كل حيوان قدر عليه بقطع كل الحلقوم وهو مخرج النفس والمرىء وهو مجرى الطعام ويستحب قطع الودجين وهما عرقان في صفحتي العنق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The slaughter of every animal one has power over is by cutting all of the windpipe — the passage of breath — and the gullet — the passage of food; cutting the two jugulars, the two veins on the sides of the neck, is recommended.",
+      "tr": "Gücün yettiği her hayvanın kesimi, nefes borusunun — nefesin yolu — tamamını ve yemek borusunu — yemeğin yolu — kesmekledir; boynun iki yanındaki iki damar olan şah damarlarını kesmek müstehaptır.",
+      "ar": "وذكاة كل حيوان قدر عليه بقطع كل الحلقوم وهو مخرج النفس والمريء وهو مجرى الطعام ويستحب قطع الودجين."
+     }
+    },
+    "hanbali": {
+     "answer": "windpipe_gullet",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 203,
+       "quote": "(وهي) أي الذكاة شرعا (ذبح) مقدور عليه (أو نحر مقدور عليه مباح أكله من حيوان يعيش في البر لا جراد ونحوه) كالجندب والدبا بوزن عصا الجراد يتحرك قبل أن تثبت أجنحته (بقطع حلقوم ومريء)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Slaughter in the law is the cutting, or stabbing at the base of the neck, of an animal one has power over that may be eaten and lives on land, by cutting the windpipe and the gullet.",
+      "tr": "Şeriatta kesim, gücün yettiği, eti yenen ve karada yaşayan bir hayvanı nefes borusunu ve yemek borusunu keserek boğazlamak ya da gerdan çukurundan bıçaklamaktır.",
+      "ar": "وهي أي الذكاة شرعا ذبح أو نحر مقدور عليه مباح أكله … بقطع حلقوم ومريء."
+     }
+    }
+   }
+  },
+  {
+   "id": "nape",
+   "text": {
+    "en": "If an animal is cut from the back of its neck and the blade reaches the throat while it still lives, may it be eaten?",
+    "tr": "Bir hayvan ensesinden kesilir ve bıçak, hayvan hâlâ canlıyken boğaza ulaşırsa yenir mi?",
+    "ar": "إذا ذبحت من قفاها فأتت السكين على موضع الذبح وفيها حياة: هل تؤكل؟"
+   },
+   "answers": [
+    {
+     "id": "eaten",
+     "label": {
+      "en": "yes, if it was still alive when the throat was cut (though it is disliked or a sin to do so)",
+      "tr": "evet; boğaz kesildiğinde hâlâ canlıysa (bunu yapmak mekruh ya da günah olsa da)",
+      "ar": "نعم إن بقيت حية حتى قطع موضع الذبح مع الكراهة أو الإثم"
+     }
+    },
+    {
+     "id": "not",
+     "label": {
+      "en": "no; slaughter must be from the front",
+      "tr": "hayır; kesim önden olmalıdır",
+      "ar": "لا، لا بد أن يكون من المقدم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "eaten",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 206,
+       "quote": "وإن ذبح الشاة من قفاها فإن بقيت حية قطع العروق جاز ويكره"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he slaughters a sheep from the back of its neck: if it remains alive until he cuts the vessels, it is allowed, and disliked; (if it dies before the vessels are cut, it is not eaten).",
+      "tr": "Koyunu ensesinden keserse: damarları kesene kadar canlı kalırsa caizdir ve mekruhtur; (damarlar kesilmeden ölürse yenmez).",
+      "ar": "وإن ذبح الشاة من قفاها فإن بقيت حية حتى قطع العروق جاز ويكره."
+     }
+    },
+    "maliki": {
+     "answer": "not",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 99,
+       "quote": "( من المقدم ) متعلق بقطع فلا يؤكل ما ذبح من القفا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Al-Dardīr on Khalīl's “from the front”:) it belongs with “cutting”, so what is slaughtered from the back of the neck is not eaten.",
+      "tr": "(Derdîr, Halîl'in “önden” sözü hakkında:) “kesmek”e bağlıdır; bu yüzden enseden kesilen yenmez.",
+      "ar": "من المقدم متعلق بقطع فلا يؤكل ما ذبح من القفا."
+     }
+    },
+    "shafii": {
+     "answer": "eaten",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 318,
+       "quote": "ولو ذبحه من قفاه عصى فإن أسرع فقطع الحلقوم والمريء وبه حياة مستقرة حل وإلا فلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he slaughters it from the back of its neck he has sinned; and if he is quick and cuts the windpipe and the gullet while it still has settled life, it is lawful; otherwise not.",
+      "tr": "Ensesinden keserse günah işlemiş olur; hızlı davranıp hayvanda yerleşik hayat varken nefes borusunu ve yemek borusunu keserse helâldir; yoksa değil.",
+      "ar": "ولو ذبحه من قفاه عصى فإن أسرع فقطع الحلقوم والمريء وبه حياة مستقرة حل وإلا فلا."
+     }
+    },
+    "hanbali": {
+     "answer": "eaten",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 207,
+       "quote": "(وإن ذبحها من قفاها ولو عمدا فأتت السكين على موضع ذبحها) وهي الحلقوم والمريء (وفيها حياة مستقرة أكلت)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he slaughters it from the back of its neck, even deliberately, and the blade reaches the place of slaughter — the windpipe and the gullet — while it still has settled life, it is eaten.",
+      "tr": "Ensesinden — kasten bile — keser ve bıçak kesim yerine — nefes borusu ve yemek borusu — hayvanda yerleşik hayat varken ulaşırsa yenir.",
+      "ar": "وإن ذبحها من قفاها ولو عمدا فأتت السكين على موضع ذبحها وفيها حياة مستقرة أكلت."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -64,6 +64,10 @@ def main() -> None:
     if synced.returncode != 0:
         fail("js/README.md is not in step with README.md — run  python tools/sync_readme.py  and commit")
     print(synced.stdout.strip())
+    docs = subprocess.run([sys.executable, str(ROOT / "tools/cli_docs.py"), "--check"], capture_output=True, text=True)
+    if docs.returncode != 0:
+        fail(docs.stdout.strip() or docs.stderr.strip())
+    print(docs.stdout.strip())
     crate = subprocess.run([sys.executable, str(ROOT / "tools/sync_crate.py"), "--check"], capture_output=True, text=True)
     if crate.returncode != 0:
         fail(crate.stderr.strip() or crate.stdout.strip())

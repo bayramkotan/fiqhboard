@@ -132,3 +132,16 @@ def citations(data: Data) -> dict[str, list[tuple[str, str, str]]]:
                         if src.get("work") in out and entry not in out[src["work"]]:
                             out[src["work"]].append(entry)
     return out
+
+
+def question_of_the_day(data: Data, day=None):
+    """One (topic, question) for the day: the same all day, a different one the next, walking every question —
+    the same pick on the start page, in `fqb today`, on the phone and on fiqhboard.com."""
+    import datetime
+
+    rows = [(topic, q) for topic in data.topics for q in topic.questions]
+    if not rows:
+        return None
+    day = day or datetime.date.today()
+    # A stride prime to most counts spreads neighbouring days across the books instead of walking one topic.
+    return rows[(day.toordinal() * 97) % len(rows)]

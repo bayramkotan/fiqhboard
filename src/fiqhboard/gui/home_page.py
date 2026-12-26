@@ -1,7 +1,6 @@
 """The start page: what fiqhboard holds, the topics as cards, and two pictures of the comparison — how often two
 schools give the same answer, and which school stands alone how often."""
 
-import datetime
 
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtGui import QFontMetrics
@@ -9,6 +8,7 @@ from PySide6.QtWidgets import (QButtonGroup, QFrame, QGridLayout, QHBoxLayout, Q
                                QWidget)
 
 from fiqhboard.core import stats
+from fiqhboard.core.stats import question_of_the_day
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
 from fiqhboard.core import i18n
 from fiqhboard.core.i18n import n_, t
@@ -33,16 +33,6 @@ class Card(QFrame):
         if event.button() == Qt.MouseButton.LeftButton:
             self.clicked.emit(self.key)
         super().mousePressEvent(event)
-
-
-def question_of_the_day(data: Data, day: datetime.date | None = None):
-    """One (topic, question) for the day: the same all day, a different one the next, walking every question."""
-    rows = [(topic, q) for topic in data.topics for q in topic.questions]
-    if not rows:
-        return None
-    day = day or datetime.date.today()
-    # A stride prime to most counts spreads neighbouring days across the books instead of walking one topic.
-    return rows[(day.toordinal() * 97) % len(rows)]
 
 
 class HomePage(QWidget):

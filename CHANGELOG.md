@@ -2,6 +2,24 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.17] — 2026-12-26
+
+- **A much fuller command line — 31 commands, every one with its examples.**
+  - **New commands**: `fqb tree` (the books, their topics and a bar of how often the four agree), `fqb q` / `fqb question` (one question in full by its id alone, with *did you mean …?*), `fqb today` (the question of the day — the same pick as the start page, the phone and fiqhboard.com; `--date`), `fqb random` (`--differ`, `--topic`, `--seed`), `fqb compare A B` (every question on which two schools part, side by side, with how often they agree; `--same`, `--count`), `fqb alone SCHOOL` (where one school stands against the other three), `fqb school SCHOOL` (its imam, its works and how many positions quote each, how often it agrees with each of the others, its own terms), `fqb evidence` (each verse and hadith with every question that cites it; `--kind quran|hadith`), `fqb figure` (the drawings at the head of a topic; `-o FILE.svg`), `fqb info` (this copy: version, data, counts, folders), `fqb completion bash|zsh|fish|powershell` (Tab completes commands, topics, questions, schools, books, terms and evidence) and `fqb help COMMAND`.
+  - **Richer output**: colour on a terminal in the window's school colours, plain text in a pipe or file (`--color auto|always|never`, `--no-color`, `NO_COLOR`, `FORCE_COLOR`); text wrapped to the terminal; answers coloured by group; topics grouped by book; `fqb topics --book`, `--agree`, `--differ`; `fqb topic … --school`; a wrong topic or question name answers with the nearest ones.
+  - `fqb export` writes **CSV** (one row per question and school, with source and quoted passage; opens in Excel) and **JSON** besides Markdown, HTML, PDF and PNG.
+  - Every command's summary, description, options and examples are kept in one place in the code; `--help`, `fqb help`, the README and fiqhboard.com are all made from it.
+- **README**: a full command-line section — every command, grouped, with its examples and a fold of its options, and real sessions of `fqb` — made by `tools/cli_docs.py` from the command line itself and checked by the release check, so it can never describe a command or an output that is not there. The npm and crates.io READMEs carry it too.
+- **fiqhboard.com/cli.html**: the command line on the site — a terminal that plays real sessions of `fqb` in its colours, every command as a card with copyable examples and its options, a filter, the install lines; linked from every page, in all 19 site languages.
+- **Four new topics, 11 more questions**, every position quoted from the school's own text with volume and page:
+  - **Washing the dead**: whether a husband may wash his wife; a fetus born dead at four months without a cry — washed, prayed over, or neither; a martyr who fell in a state of janāba.
+  - **What spoils the prayer**: a little eating out of forgetfulness; speaking to set the prayer right after an early salām (the story of Dhū al-Yadayn).
+  - **Endowments (waqf)**: endowing movables; a waqf on oneself; selling a mosque in ruin.
+  - **Slaughter**: which passages of the throat must be cut; an animal cut from the back of the neck.
+  - **Blood-money**: who the ʿāqila are — the army register or the agnates.
+  - 96 topics, 324 questions, 1296 positions (1295 checked against the text).
+- `question_of_the_day` moved into the core (`core/stats.py`), shared by the start page and `fqb today`.
+
 ## [0.0.16] — 2026-12-26
 
 - **The books, to read in the application and on fiqhboard.com.** A new Books page holds the eleven works the positions are quoted from and al-Dhahabī's *Siyar*, as their editions print them (OpenITI's texts, kept in fiqhboard-data):

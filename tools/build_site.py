@@ -114,6 +114,14 @@ def main() -> None:
     names = {sid: data.school(sid)["name"] for sid in ("hanafi", "maliki", "shafii", "hanbali")}
     (OUT / "data" / "books.json").write_text(json.dumps({"schools": names, "works": shelf}, ensure_ascii=False),
                                              encoding="utf-8")
+    # the command-line page: every command from the command line itself, and real sessions in its colours
+    sys.path.insert(0, str(ROOT / "tools"))
+    import cli_docs
+    from fiqhboard.cli import reference
+    cli_page = {"version": __version__, "commands": reference(),
+                "sessions": [{"command": x["command"], "html": cli_docs.ansi_html(x["output"])}
+                             for x in cli_docs.sessions(colour=True)]}
+    (OUT / "data" / "cli.json").write_text(json.dumps(cli_page, ensure_ascii=False), encoding="utf-8")
     (OUT / "img").mkdir(exist_ok=True)
     for name in SHOTS:
         shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)

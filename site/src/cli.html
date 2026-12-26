@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The command line — fiqhboard</title>
+<meta name="description" content="fqb, fiqhboard's command line: the four Sunni schools side by side in a terminal — every topic and question, where two schools part, the books page by page, the scholars, the evidence; JSON for scripts, Tab completion for bash, zsh, fish and PowerShell.">
+<meta name="theme-color" content="#14304F">
+<meta property="og:title" content="fqb — the four schools in a terminal">
+<meta property="og:description" content="Every command of fiqhboard's command line, with real output.">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="cli.css">
+<script>try{var m=localStorage.getItem('fiqhboard.theme');if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
+</head>
+<body class="cli-page">
+<a class="skip" href="#main" data-i="skip">Skip to content</a>
+
+<div class="langbar">
+  <div class="wrap langbar-in">
+    <span class="langbar-label"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.8 3.8 5.8 3.8 9s-1.2 6.2-3.8 9c-2.6-2.8-3.8-5.8-3.8-9S9.4 5.8 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span data-i="lang_bar">Language of the site</span></span>
+    <details class="lang-pick">
+      <summary><span class="lang-current">English</span><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+      <nav class="lang-switch"></nav>
+    </details>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap mast">
+    <a class="brand" href="./" aria-label="fiqhboard"><img src="img/icon.png" alt="" width="40" height="40"><span class="wm">fiqhboard</span><span class="wm-ar" lang="ar">فقه</span></a>
+    <nav class="tabs" aria-label="fiqhboard">
+      <a href="./" data-i="nav_home">Home</a>
+      <a href="compare.html" data-i="nav_compare">Compare online</a>
+      <a href="book.html" data-i="nav_books">Books</a>
+      <a href="cli.html" aria-current="page" data-i="nav_cli">Command line</a>
+      <a href="./#download" data-i="nav_download">Download</a>
+    </nav>
+    <div class="tools">
+      <button class="theme" type="button" data-i-title="theme" title="Light or dark"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+      <a class="get" href="./#download" data-i="nav_download">Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="cli-hero">
+  <div class="wrap cli-hero-in">
+    <div class="cli-copy">
+      <h1><span class="prompt" aria-hidden="true">$</span> fqb <span data-i="cli_title">— the four schools in a terminal</span></h1>
+      <p class="cli-lead" data-i="cli_lead">Everything the window shows, from the same core, without a window: every topic and question with its quoted passages, where two schools part, the books page by page, the scholars, the evidence. Plain text in a pipe, JSON for scripts, colour on a terminal.</p>
+      <div class="install">
+        <div class="install-line"><code>pip install fiqhboard</code><button type="button" class="copy" data-copy="pip install fiqhboard" data-i="cli_copy">Copy</button></div>
+        <div class="install-line"><code>pipx install fiqhboard</code><button type="button" class="copy" data-copy="pipx install fiqhboard" data-i="cli_copy">Copy</button></div>
+      </div>
+      <p class="cli-facts"><span class="count"></span></p>
+    </div>
+    <figure class="term" aria-label="fqb">
+      <div class="term-bar"><i></i><i></i><i></i><span class="term-title">fqb</span>
+        <div class="term-tabs" role="tablist"></div></div>
+      <pre class="term-body" tabindex="0"></pre>
+    </figure>
+  </div>
+</section>
+
+<section class="cli-ref">
+  <div class="wrap cli-ref-in">
+    <aside class="cli-index">
+      <input type="search" class="cli-filter" data-i-placeholder="cli_filter" placeholder="Filter the commands" aria-label="Filter the commands">
+      <nav class="cli-toc"></nav>
+    </aside>
+    <div class="cli-list">
+      <p class="cli-note" data-i="cli_english">The commands and their help speak English; --lang en|tr|ar chooses the language of the content they print.</p>
+      <div class="cli-groups"></div>
+      <p class="cli-none" hidden data-i="cli_none">No command matches.</p>
+      <section class="cli-every">
+        <h2 data-i="cli_every">For every command</h2>
+        <dl>
+          <div><dt><code>--lang en|tr|ar</code> · <code>--json</code></dt><dd data-i="cli_e_lang">The language of the content, and JSON for programs instead of text.</dd></div>
+          <div><dt><code>--color always|never</code> · <code>NO_COLOR</code></dt><dd data-i="cli_e_color">Colour on a terminal, plain text in a pipe or a file; the four schools have the window's colours.</dd></div>
+          <div><dt><code>fqb completion bash|zsh|fish|powershell</code></dt><dd data-i="cli_e_tab">Tab completes the commands, topics, questions, schools, books and terms.</dd></div>
+          <div><dt><code>fqb help COMMAND</code></dt><dd data-i="cli_e_help">Every option of a command, with its examples; a wrong name gets a “did you mean …?”.</dd></div>
+        </dl>
+      </section>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-base"><span>© 2026 <a href="https://kotan.tech">Kotan Tech</a></span><span><a href="https://github.com/kotan-tech/fiqhboard">GitHub</a> · <a href="https://pypi.org/project/fiqhboard/">PyPI</a></span><span>fiqhboard {{VERSION}}</span></div>
+</footer>
+<script src="i18n.js"></script>
+<script src="i18n-langs.js"></script>
+<script src="cli.js"></script>
+</body>
+</html>

@@ -249,6 +249,115 @@
      }
     }
    }
+  },
+  {
+   "id": "aqila",
+   "text": {
+    "en": "Who bears the blood-money of an accidental killing with the killer — his fellows in the army register, or his male kin?",
+    "tr": "Hata ile öldürmede diyeti katille birlikte kim üstlenir — ordu defterindeki arkadaşları mı, erkek akrabaları mı?",
+    "ar": "من العاقلة التي تحمل دية الخطأ: أهل الديوان أم العصبة؟"
+   },
+   "answers": [
+    {
+     "id": "diwan",
+     "label": {
+      "en": "those in his army register (dīwān) first, if he is one of them; otherwise his tribe or agnates",
+      "tr": "önce — kendisi onlardansa — ordu defterindeki (dîvân) arkadaşları; yoksa kabilesi ya da asabesi",
+      "ar": "أهل الديوان إن كان منهم، وإلا فقبيلته أو عصبته"
+     }
+    },
+    {
+     "id": "kin",
+     "label": {
+      "en": "his male agnates by kin (and patronage), not the register",
+      "tr": "neseb (ve velâ) yoluyla erkek asabesi; defter değil",
+      "ar": "عصبته من النسب والولاء لا أهل الديوان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "diwan",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 194,
+       "quote": "والعاقلة: أهل الديوان إن كان القاتل من أهل الديوان يؤخذ من عطاياهم في ثلاث سنين فإن خرجت العطايا في أكثر من ثلاث سنين أو أقل أخذت منها ومن لم يكن من أهل الديوان فعاقلته قبيلته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ʿāqila are the people of the register, if the killer is one of them, taken from their stipends over three years … whoever is not of the people of the register, his ʿāqila is his tribe.",
+      "tr": "Âkıle, katil defter ehlindense defter ehlidir; diyet onların maaşlarından üç yılda alınır … defter ehlinden olmayanın âkılesi kabilesidir.",
+      "ar": "والعاقلة أهل الديوان إن كان القاتل من أهل الديوان يؤخذ من عطاياهم في ثلاث سنين … ومن لم يكن من أهل الديوان فعاقلته قبيلته."
+     }
+    },
+    "maliki": {
+     "answer": "diwan",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 234,
+       "quote": "وهي العصبة وبدىء بالديوان إن أعطوا ثم بها الأقرب فالأقرب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (the ʿāqila) is the agnates — beginning with the register, if they are paid — then, among them, the nearest and the next nearest.",
+      "tr": "O (âkıle) asabedir — maaş alıyorlarsa defterden başlanır — sonra onlar arasında en yakın, sonra yakın olan.",
+      "ar": "وهي العصبة وبدئ بالديوان إن أعطوا ثم بها الأقرب فالأقرب."
+     }
+    },
+    "shafii": {
+     "answer": "kin",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 285,
+       "quote": "دية الخطأ أو شبه العمد تلزم العاقلة وهم عصبته إلا الأصل والفرع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The blood-money of an accidental or quasi-deliberate killing falls on the ʿāqila: they are his agnates, except his forebears and descendants.",
+      "tr": "Hata ya da kasıt benzeri öldürmenin diyeti âkıleye düşer: onlar, usûlü ve fürûu hariç asabesidir.",
+      "ar": "دية الخطأ أو شبه العمد تلزم العاقلة وهم عصبته إلا الأصل والفرع."
+     }
+    },
+    "hanbali": {
+     "answer": "kin",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 59,
+       "quote": "(فعاقلة الجاني ذكرا كان أو أنثى ذكور عصبته نسبا) كالآباء والأبناء والإخوة لغير أم والأعمام كذلك (وولاء)"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 60,
+       "quote": "فإذا قتل واحد من ديوان لم يعقلوا عنه كأهل محلته لأنهم لا يرثونه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The ʿāqila of the offender, man or woman, are the males of his agnates by kin — such as fathers, sons, brothers not through the mother, and uncles — and by patronage … If one of a register kills, they do not bear it for him, like the people of his quarter, since they do not inherit from him.",
+      "tr": "Kadın ya da erkek suçlunun âkılesi, neseb yoluyla asabesinin erkekleridir — babalar, oğullar, anne bir olmayan kardeşler ve amcalar gibi — ve velâ yoluyla … Bir defter ehlinden biri öldürürse, mahallesinin halkı gibi onun yerine üstlenmezler, çünkü ona mirasçı olmazlar.",
+      "ar": "فعاقلة الجاني ذكرا كان أو أنثى ذكور عصبته نسبا وولاء … فإذا قتل واحد من ديوان لم يعقلوا عنه كأهل محلته لأنهم لا يرثونه."
+     }
+    }
+   }
   }
  ]
 }

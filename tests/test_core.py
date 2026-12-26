@@ -555,3 +555,65 @@ def test_book_command_line(tmp_path, monkeypatch, capsys):
     assert cli.main(["book", "test", "--toc"]) == 0 and "باب الوضوء" in capsys.readouterr().out
     assert cli.main(["book", "test", "--search", "النية"]) == 0 and "1/3" in capsys.readouterr().out
     assert cli.main(["book", "test", "9"]) == 1
+
+
+def test_reading_and_comparing_commands(tmp_path, capsys):
+    import datetime
+
+    assert cli.main(["tree", "--json"]) == 0
+    books = json.loads(capsys.readouterr().out)
+    assert books and sum(len(b["topics"]) for b in books) == len(load().topics)
+    assert cli.main(["topics", "--book", "purity", "--differ", "--json"]) == 0
+    rows = json.loads(capsys.readouterr().out)
+    assert rows and all(q["agreement"] == "differ" for t in rows for q in t["questions"])
+    assert cli.main(["q", "wudu.obligatory/niyya", "--school", "hanafi", "--json"]) == 0
+    one = json.loads(capsys.readouterr().out)
+    assert one["id"] == "niyya" and list(one["positions"]) == ["hanafi"]
+    assert cli.main(["q", "niyya"]) == 2                       # in three topics: the command asks which
+    assert "fqb q wudu.obligatory/niyya" in capsys.readouterr().err
+    assert cli.main(["today", "--date", "2026-12-25", "--json"]) == 0
+    day = json.loads(capsys.readouterr().out)
+    picked = stats.question_of_the_day(load(), datetime.date(2026, 12, 25))
+    assert (day["topic"], day["id"]) == (picked[0].id, picked[1].id)
+    assert cli.main(["random", "--seed", "7", "--differ", "--json"]) == 0
+    assert json.loads(capsys.readouterr().out)["agreement"] == "differ"
+    assert cli.main(["compare", "hanafi", "shafii", "--json"]) == 0
+    c = json.loads(capsys.readouterr().out)
+    assert c["same"] + c["differ"] == c["questions"] == len(c["rows"]) + c["same"]
+    assert cli.main(["compare", "hanafi", "hanafi"]) == 2
+    assert cli.main(["alone", "hanbali", "--json"]) == 0
+    alone = json.loads(capsys.readouterr().out)
+    assert len(alone) == stats.alone(load())["hanbali"]
+    assert cli.main(["school", "maliki", "--json"]) == 0
+    assert set(json.loads(capsys.readouterr().out)["agrees_with"]) == {"hanafi", "shafii", "hanbali"}
+    assert cli.main(["evidence", "quran:5:6", "--json"]) == 0
+    assert json.loads(capsys.readouterr().out)[0]["cited_by"]
+    assert cli.main(["figure", "salat.times", "-o", str(tmp_path / "t.svg")]) == 0
+    assert (tmp_path / "t.svg").read_text(encoding="utf-8").startswith("<svg")
+    assert cli.main(["export", "salat.times", "-f", "csv", "-o", str(tmp_path / "t.csv")]) == 0
+    text = (tmp_path / "t.csv").read_text(encoding="utf-8-sig")
+    assert text.startswith("topic,question") and text.count("\n") == 1 + 4 * len(load().topic("salat.times").questions)
+    capsys.readouterr()
+    assert cli.main(["info", "--json"]) == 0
+    assert json.loads(capsys.readouterr().out)["totals"]["topics"] == len(load().topics)
+
+
+def test_help_completion_and_colour(capsys, monkeypatch):
+    with pytest.raises(SystemExit):
+        cli.main(["help", "compare"])
+    out = capsys.readouterr().out
+    assert "examples:" in out and "fqb compare hanafi shafii" in out.replace("fiqhboard compare", "fqb compare")
+    assert cli.main(["__complete"]) == 0
+    assert "compare" in capsys.readouterr().out.split()
+    assert cli.main(["__complete", "topic", "wudu.obligatory"]) == 0
+    assert "niyya" in capsys.readouterr().out.split()
+    assert cli.main(["completion", "bash"]) == 0
+    assert "complete -F _fqb_complete fqb" in capsys.readouterr().out
+    ref = cli.reference()
+    assert [r["name"] for r in ref] == list(cli.COMMANDS_DOC) and all(r["examples"] for r in ref)
+    assert set(cli.COMMANDS_DOC) <= set(cli.COMMANDS)
+    monkeypatch.delenv("NO_COLOR", raising=False)
+    assert cli.main(["--color", "always", "alone", "maliki"]) == 0
+    assert "\033[" in capsys.readouterr().out
+    assert cli.main(["alone", "maliki", "--no-color"]) == 0
+    assert "\033[" not in capsys.readouterr().out

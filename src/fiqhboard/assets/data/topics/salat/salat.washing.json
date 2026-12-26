@@ -1,0 +1,366 @@
+{
+ "id": "salat.washing",
+ "path": {
+  "en": [
+   "Prayer",
+   "Washing the dead"
+  ],
+  "tr": [
+   "Namaz",
+   "Ölüyü yıkamak"
+  ],
+  "ar": [
+   "الصلاة",
+   "غسل الميت"
+  ]
+ },
+ "title": {
+  "en": "Washing the dead: the husband and wife, the stillborn, and the martyr who was junub",
+  "tr": "Ölüyü yıkamak: karı-koca, ölü doğan cenin ve cünüp şehit",
+  "ar": "غسل الميت: الزوجان، والسقط، والشهيد الجنب"
+ },
+ "lead": {
+  "en": "All four wash the dead as one washes for janāba, a man by men and a woman by women. They differ on whether a husband may wash his wife, on a fetus born dead at four months without a cry — washed, prayed over, or neither — and on a martyr who fell in a state of janāba.",
+  "tr": "Dördü de ölüyü cünüplükten yıkanır gibi yıkar; erkeği erkekler, kadını kadınlar. Kocanın karısını yıkayıp yıkayamayacağında, dört aylıkken ses çıkarmadan ölü doğan ceninde — yıkanır mı, namazı kılınır mı, hiçbiri mi — ve cünüp hâlde düşen şehitte ayrılırlar.",
+  "ar": "يغسل الميت كغسل الجنابة، الرجل يغسله الرجال والمرأة النساء، واختلفوا في غسل الزوج زوجته، وفي السقط الذي لم يستهل وقد بلغ أربعة أشهر، وفي الشهيد إذا قتل جنبا."
+ },
+ "questions": [
+  {
+   "id": "spouse",
+   "text": {
+    "en": "May a husband wash his dead wife?",
+    "tr": "Koca, ölen karısını yıkayabilir mi?",
+    "ar": "هل يجوز للزوج أن يغسل زوجته الميتة؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no; she may wash him, but he may not wash her",
+      "tr": "hayır; kadın kocasını yıkayabilir ama koca onu yıkayamaz",
+      "ar": "لا، تغسله هي ولا يغسلها"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes; each spouse may wash the other",
+      "tr": "evet; eşlerden her biri diğerini yıkayabilir",
+      "ar": "نعم، يغسل كل منهما صاحبه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 198,
+       "quote": "(ويمنع زوجها من غسلها ومسها لا من النظر إليها على الأصح) منية"
+      },
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 199,
+       "quote": "المرأة تغسل زوجها؛ لأن إباحة الغسل مستفادة بالنكاح، فتبقى ما بقي النكاح، والنكاح بعد الموت باق إلى أن تنقضي العدة بخلاف ما إذا ماتت فلا يغسلها لانتهاء ملك النكاح لعدم المحل فصار أجنبيا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Her husband is kept from washing her and touching her, though not from looking at her, by the soundest view. The wife washes her husband, since the marriage lasts after his death until her waiting period ends; when she dies the marriage ends with her, and he becomes a stranger.",
+      "tr": "Kocası onu yıkamaktan ve ona dokunmaktan men edilir, en sahih görüşe göre ona bakmaktan değil. Kadın kocasını yıkar, çünkü nikâh onun ölümünden sonra iddeti bitene kadar sürer; kadın ölünce nikâh onunla biter ve koca yabancı olur.",
+      "ar": "ويمنع زوجها من غسلها ومسها لا من النظر إليها على الأصح … المرأة تغسل زوجها … بخلاف ما إذا ماتت فلا يغسلها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 49,
+       "quote": "وقدم الزوجان إن صح النكاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The spouses come first (in washing each other) if the marriage was valid.",
+      "tr": "(Birbirini yıkamakta) eşler, nikâh sahihse öne geçer.",
+      "ar": "وقدم الزوجان إن صح النكاح."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 57,
+       "quote": "ويغسل الرجل الرجل والمرأة المرأة ويغسل أمته وزوجته وهي زوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A man washes a man and a woman a woman; and he washes his slave-woman and his wife, and she her husband.",
+      "tr": "Erkeği erkek, kadını kadın yıkar; erkek câriyesini ve karısını, kadın da kocasını yıkar.",
+      "ar": "ويغسل الرجل الرجل والمرأة المرأة ويغسل أمته وزوجته وهي زوجها."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 89,
+       "quote": "(ولكل واحد من الزوجين، إن لم تكن الزوجة ذمية: غسل صاحبه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Each of the spouses may wash the other, unless the wife is a dhimmī.",
+      "tr": "Eşlerden her biri diğerini yıkayabilir; kadın zimmî ise başka.",
+      "ar": "ولكل واحد من الزوجين إن لم تكن الزوجة ذمية غسل صاحبه."
+     }
+    }
+   }
+  },
+  {
+   "id": "stillborn",
+   "text": {
+    "en": "A fetus born dead that never cried, at four months or more: is it washed, and prayed over?",
+    "tr": "Hiç ses çıkarmadan ölü doğan dört aylık ya da daha büyük cenin yıkanır mı, namazı kılınır mı?",
+    "ar": "السقط الذي لم يستهل وقد بلغ أربعة أشهر: هل يغسل ويصلى عليه؟"
+   },
+   "answers": [
+    {
+     "id": "washed",
+     "label": {
+      "en": "it is washed and wrapped, but not prayed over",
+      "tr": "yıkanır ve sarılır, ama namazı kılınmaz",
+      "ar": "يغسل ويلف ولا يصلى عليه"
+     }
+    },
+    {
+     "id": "neither",
+     "label": {
+      "en": "neither washed nor prayed over: its blood is washed off and it is wrapped and buried",
+      "tr": "ne yıkanır ne namazı kılınır: kanı yıkanır, sarılıp gömülür",
+      "ar": "لا يغسل ولا يصلى عليه، ويغسل دمه ويلف ويوارى"
+     }
+    },
+    {
+     "id": "both",
+     "label": {
+      "en": "it is washed and prayed over",
+      "tr": "yıkanır ve namazı kılınır",
+      "ar": "يغسل ويصلى عليه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "washed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 91,
+       "quote": "ومن استهل بعد الولادة سمى وغسل وصلي عليه لقوله صلى الله عليه وسلم إذا استهل المولود صلي عليه وإن لم يستهل لم يصل عليه ولأن الاستهلال دلالة الحياة فتحقق في حقه سنة الموتى وإن لم يستهل أدرج في خرقة كرامة لبني آدم ولم يصل عليه لما روينا. ويغسل في غير الظاهر من الرواية لأنه نفس من وجه وهو المختار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever cried out after birth is named, washed and prayed over … If it did not cry, it is wrapped in a cloth out of honour for the children of Adam and is not prayed over; and it is washed — outside the manifest transmission — since it is a soul in one respect, and that is the chosen view.",
+      "tr": "Doğumdan sonra ses çıkaran (yeni doğan) isimlendirilir, yıkanır ve namazı kılınır … Ses çıkarmadıysa Âdemoğluna saygıdan bir beze sarılır ve namazı kılınmaz; zâhirü'r-rivâye dışındaki rivayete göre yıkanır, çünkü bir bakıma bir candır — tercih edilen de budur.",
+      "ar": "وإن لم يستهل أدرج في خرقة كرامة لبني آدم ولم يصل عليه … ويغسل في غير الظاهر من الرواية لأنه نفس من وجه وهو المختار."
+     }
+    },
+    "maliki": {
+     "answer": "neither",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 52,
+       "quote": "ولا سقط لم يستهل ولو تحرك أو عطس أو بال أو رضع إلا أن تتحقق الحياة وغسل دمه ولف بخرقة ووري"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Nor is) a fetus that did not cry (washed or prayed over), even if it moved, sneezed, urinated or suckled — unless life is certain; its blood is washed off, it is wrapped in a cloth and buried.",
+      "tr": "Ses çıkarmayan cenin de (yıkanmaz, namazı kılınmaz), kımıldamış, aksırmış, idrar etmiş ya da emmiş olsa bile — hayatı kesinleşmedikçe; kanı yıkanır, bir beze sarılır ve gömülür.",
+      "ar": "ولا سقط لم يستهل ولو تحرك أو عطس أو بال أو رضع إلا أن تتحقق الحياة وغسل دمه ولف بخرقة ووري."
+     }
+    },
+    "shafii": {
+     "answer": "washed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "وإن لم تظهر ولم يبلغ أربعة أشهر لم يصل عليه وكذا إن بلغها في الأظهر"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 3,
+       "page": 163,
+       "quote": "ويغسل ويكفن ويدفن قطعا إن ظهرت خلقة آدمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If no sign of life appears and it has not reached four months, it is not prayed over; and likewise if it has reached them, by the more evident view. (Al-Haytamī:) It is washed, shrouded and buried without question, if the form of a human being has appeared.",
+      "tr": "Hayat belirtisi görünmez ve dört aya ulaşmamışsa namazı kılınmaz; en zahir görüşe göre ulaşmışsa da böyledir. (Heytemî:) İnsan şekli belirmişse kesin olarak yıkanır, kefenlenir ve gömülür.",
+      "ar": "وإن لم تظهر ولم يبلغ أربعة أشهر لم يصل عليه وكذا إن بلغها في الأظهر … ويغسل ويكفن ويدفن قطعا إن ظهرت خلقة آدمي."
+     }
+    },
+    "hanbali": {
+     "answer": "both",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 101,
+       "quote": "(وإذا ولد السقط لأكثر من أربعة أشهر) أي: لأربعة أشهر فأكثر (غسل وصلي عليه) نص عليه في رواية حرب وصالح لقوله: - صلى الله عليه وسلم - «والسقط يصلى عليه ويدعى لوالديه بالمغفرة والرحمة» رواه أحمد وأبو داود ورواه النسائي والترمذي وصححه ولفظهما: «والطفل يصلى عليه» واحتج به أحمد ولأنه نسمة نفخ فيها الروح. (ولو لم يستهل)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the fetus is born at four months or more, it is washed and prayed over — Aḥmad stated it — by his words ﷺ: “The fetus is prayed over, and forgiveness and mercy are asked for its parents”; and because it is a soul into which the spirit was breathed — even if it did not cry.",
+      "tr": "Cenin dört ay ya da daha fazlasında doğarsa yıkanır ve namazı kılınır — Ahmed bunu açıkça söylemiştir — Peygamber ﷺ'in “Cenine namaz kılınır, ana babası için mağfiret ve rahmet dilenir” sözü sebebiyle; ve ruh üflenmiş bir can olduğu için — ses çıkarmamış olsa bile.",
+      "ar": "وإذا ولد السقط لأكثر من أربعة أشهر غسل وصلي عليه … ولو لم يستهل."
+     }
+    }
+   }
+  },
+  {
+   "id": "martyr_junub",
+   "text": {
+    "en": "A martyr killed in battle while in a state of major impurity (janāba): is he washed?",
+    "tr": "Cünüp hâlde savaşta öldürülen şehit yıkanır mı?",
+    "ar": "الشهيد إذا قتل جنبا: هل يغسل؟"
+   },
+   "answers": [
+    {
+     "id": "washed",
+     "label": {
+      "en": "yes, he is washed",
+      "tr": "evet, yıkanır",
+      "ar": "نعم، يغسل"
+     }
+    },
+    {
+     "id": "not",
+     "label": {
+      "en": "no; like any martyr he is not washed",
+      "tr": "hayır; her şehit gibi yıkanmaz",
+      "ar": "لا يغسل كسائر الشهداء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "washed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 49,
+       "quote": "وإذا استشهد الجنب غسل عند أبي حنيفة"
+      },
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 247,
+       "quote": "فإذا استشهد الجنب يغسل، وهذا عنده خلافا لهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When one in a state of janāba is martyred he is washed, according to Abū Ḥanīfa; (the two companions disagree). Ibn ʿĀbidīn: the martyr's condition “pure” means without janāba, so the junub martyr is washed — that is his (Abū Ḥanīfa's) view, against the two.",
+      "tr": "Cünüp olan şehit olursa Ebû Hanîfe'ye göre yıkanır; (iki talebesi buna muhaliftir). İbn Âbidîn: şehidin şartı olan “temiz” cünüp olmamak demektir; bu yüzden cünüp şehit yıkanır — bu onun (Ebû Hanîfe'nin) görüşüdür, ikisine karşı.",
+      "ar": "وإذا استشهد الجنب غسل عند أبي حنيفة … فإذا استشهد الجنب يغسل وهذا عنده خلافا لهما."
+     }
+    },
+    "maliki": {
+     "answer": "not",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 51,
+       "quote": "ولا يغسل شهيد معترك فقط ولو ببلد الإسلام الشهيد أو لم يقاتل وإن أجنب على الأحسن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The martyr of the battlefield alone is not washed — even in the land of Islam, even if he did not fight — and even if he was junub, by the better view.",
+      "tr": "Yalnız savaş meydanının şehidi yıkanmaz — İslam diyarında olsa da, savaşmamış olsa da — en güzel görüşe göre cünüp olsa bile.",
+      "ar": "ولا يغسل شهيد معترك فقط ولو ببلد الإسلام أو لم يقاتل وإن أجنب على الأحسن."
+     }
+    },
+    "shafii": {
+     "answer": "not",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 60,
+       "quote": "ولو استشهد جنب فالأصح أنه لا يغسل وأنه تزال نجاسته غير الدم ويكفن في ثيابه الملطخة بالدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If one in a state of janāba is martyred, the soundest view is that he is not washed, that impurity other than the blood is removed from him, and that he is shrouded in his blood-stained clothes.",
+      "tr": "Cünüp olan şehit olursa en sahih görüşe göre yıkanmaz, kandan başka necaset ondan giderilir ve kanlı elbiseleri içinde kefenlenir.",
+      "ar": "ولو استشهد جنب فالأصح أنه لا يغسل وأنه تزال نجاسته غير الدم ويكفن في ثيابه الملطخة بالدم."
+     }
+    },
+    "hanbali": {
+     "answer": "washed",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 99,
+       "quote": "(إلا أن يكون) الشهيد (جنبا) قبل أن يقتل فيغسل لما روى ابن إسحاق في المغازي عن عاصم بن عمر بن قتادة عن محمود بن لبيد أن النبي - صلى الله عليه وسلم - قال «إن صاحبكم لتغسله الملائكة يعني حنظلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The martyr is not washed) unless he was junub before he was killed: then he is washed, by the report that the Prophet ﷺ said: “Your companion is being washed by the angels” — meaning Ḥanẓala.",
+      "tr": "(Şehit yıkanmaz) ancak öldürülmeden önce cünüpse yıkanır; Peygamber ﷺ'in “Arkadaşınızı melekler yıkıyor” — yani Hanzala'yı — dediği rivayeti sebebiyle.",
+      "ar": "إلا أن يكون الشهيد جنبا قبل أن يقتل فيغسل لما روي … إن صاحبكم لتغسله الملائكة يعني حنظلة."
+     }
+    }
+   }
+  }
+ ]
+}
