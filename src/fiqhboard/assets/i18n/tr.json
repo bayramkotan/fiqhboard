@@ -368,5 +368,8 @@
  "Not found in this book.": "Bu kitapta bulunamadı.",
  "Read the book ↗": "Kitabı oku ↗",
  "Open in the book ↗": "Kitapta aç ↗",
- "The page this passage is on, in the book itself": "Bu ibarenin bulunduğu sayfa, kitabın kendisinde"
+ "The page this passage is on, in the book itself": "Bu ibarenin bulunduğu sayfa, kitabın kendisinde",
+ "The same in the terminal — click to copy": "Terminalde aynısı — kopyalamak için tıklayın",
+ "Every command of fqb, on fiqhboard.com": "fqb'nin bütün komutları, fiqhboard.com'da",
+ "Copied: {command}": "Kopyalandı: {command}"
 }

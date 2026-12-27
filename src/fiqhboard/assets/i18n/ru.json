@@ -368,5 +368,8 @@
  "Not found in this book.": "В этой книге не найдено.",
  "Read the book ↗": "Читать книгу ↗",
  "Open in the book ↗": "Открыть в книге ↗",
- "The page this passage is on, in the book itself": "Страница этого отрывка в самой книге"
+ "The page this passage is on, in the book itself": "Страница этого отрывка в самой книге",
+ "The same in the terminal — click to copy": "То же в терминале — нажмите, чтобы скопировать",
+ "Every command of fqb, on fiqhboard.com": "Все команды fqb на fiqhboard.com",
+ "Copied: {command}": "Скопировано: {command}"
 }

@@ -368,5 +368,8 @@
  "Not found in this book.": "Bu kitobda topilmadi.",
  "Read the book ↗": "Kitobni o‘qish ↗",
  "Open in the book ↗": "Kitobda ochish ↗",
- "The page this passage is on, in the book itself": "Shu matn turgan sahifa, kitobning o‘zida"
+ "The page this passage is on, in the book itself": "Shu matn turgan sahifa, kitobning o‘zida",
+ "The same in the terminal — click to copy": "Terminalda xuddi shu — nusxalash uchun bosing",
+ "Every command of fqb, on fiqhboard.com": "fqb ning barcha buyruqlari fiqhboard.com saytida",
+ "Copied: {command}": "Nusxalandi: {command}"
 }

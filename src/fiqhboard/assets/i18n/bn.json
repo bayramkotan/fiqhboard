@@ -368,5 +368,8 @@
  "Not found in this book.": "এই গ্রন্থে পাওয়া যায়নি।",
  "Read the book ↗": "গ্রন্থ পড়ুন ↗",
  "Open in the book ↗": "গ্রন্থে খুলুন ↗",
- "The page this passage is on, in the book itself": "এই অংশ যে পৃষ্ঠায় আছে, মূল গ্রন্থে"
+ "The page this passage is on, in the book itself": "এই অংশ যে পৃষ্ঠায় আছে, মূল গ্রন্থে",
+ "The same in the terminal — click to copy": "টার্মিনালে একই — কপি করতে ক্লিক করুন",
+ "Every command of fqb, on fiqhboard.com": "fqb-এর সব কমান্ড, fiqhboard.com-এ",
+ "Copied: {command}": "কপি হয়েছে: {command}"
 }

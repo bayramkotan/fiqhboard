@@ -2,6 +2,11 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [Unreleased]
+
+- **The desktop shows the command line's way to each page**: a small chip at the right of the status bar, `$ fqb …`, follows what the window shows — the topic and question open (with `--differ`, or `fqb compare A B --topic …` when two schools are side by side), the glossary term, the search, the diagram and its school, the schools' sources of law, the scholar chosen, the book's volume and page. A click copies the command; the `?` beside it opens every command on fiqhboard.com/cli.html. In all 15 interface languages.
+- fiqhboard.com: the command-line page links fqb's packages on PyPI, crates.io and npm and its GitHub repository (opened in a new tab), and shows `cargo install fiqhboard`.
+
 ## [0.0.19] — 2026-12-26
 
 - **fiqhboard.com has accounts, and the books can be translated by everyone, paragraph by paragraph** — the system of isnady.net brought over:

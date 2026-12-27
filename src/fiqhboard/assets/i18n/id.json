@@ -368,5 +368,8 @@
  "Not found in this book.": "Tidak ditemukan dalam kitab ini.",
  "Read the book ↗": "Baca kitab ↗",
  "Open in the book ↗": "Buka di kitab ↗",
- "The page this passage is on, in the book itself": "Halaman tempat kutipan ini, di kitab aslinya"
+ "The page this passage is on, in the book itself": "Halaman tempat kutipan ini, di kitab aslinya",
+ "The same in the terminal — click to copy": "Sama di terminal — klik untuk menyalin",
+ "Every command of fqb, on fiqhboard.com": "Semua perintah fqb di fiqhboard.com",
+ "Copied: {command}": "Disalin: {command}"
 }

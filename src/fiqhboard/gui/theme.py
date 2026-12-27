@@ -378,6 +378,13 @@ def stylesheet(t: Tokens) -> str:
     QScrollBar::handle:vertical:hover {{ background: {t.muted}; }}
     QScrollBar::add-line, QScrollBar::sub-line {{ height: 0; }}
     QStatusBar {{ background: {t.window}; color: {t.muted}; }}
+    QStatusBar::item {{ border: none; }}
+    QFrame#CliHint {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 9px; margin: 2px 6px 3px 0; }}
+    QFrame#CliHint:hover {{ border-color: {t.gold}; }}
+    QLabel#CliPrompt {{ color: {t.gold}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-weight: 600; }}
+    QLabel#CliText {{ color: {t.ink}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; }}
+    QToolButton#CliMore {{ color: {t.muted}; background: transparent; border: none; border-radius: 7px; padding: 0 5px; font-weight: 700; }}
+    QToolButton#CliMore:hover {{ color: {t.lapis}; background: {t.lapis_soft}; }}
     """
 
 

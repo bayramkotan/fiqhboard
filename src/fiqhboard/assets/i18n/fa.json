@@ -368,5 +368,8 @@
  "Not found in this book.": "در این کتاب یافت نشد.",
  "Read the book ↗": "خواندن کتاب ↗",
  "Open in the book ↗": "گشودن در کتاب ↗",
- "The page this passage is on, in the book itself": "صفحه‌ای که این متن در آن است، در خود کتاب"
+ "The page this passage is on, in the book itself": "صفحه‌ای که این متن در آن است، در خود کتاب",
+ "The same in the terminal — click to copy": "همین در ترمینال — برای کپی کلیک کنید",
+ "Every command of fqb, on fiqhboard.com": "همهٔ فرمان‌های fqb در fiqhboard.com",
+ "Copied: {command}": "کپی شد: {command}"
 }

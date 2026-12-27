@@ -34,6 +34,7 @@ from fiqhboard.core.data import pick
 from fiqhboard.core.i18n import N_, t
 from fiqhboard.gui import theme
 from fiqhboard.gui.bookmarks_page import BookmarksPage
+from fiqhboard.gui.cli_hint import CliHint, command_for
 from fiqhboard.gui.books_page import BooksPage
 from fiqhboard.gui.diagram_page import DiagramPage
 from fiqhboard.gui.home_page import HomePage
@@ -143,6 +144,18 @@ class MainWindow(QMainWindow):
         rbox.addWidget(self.stack, 1)
         row.addWidget(right, 1)
         self.setCentralWidget(root)
+        # the terminal's way to the page shown (cli_hint.py): it follows navigation and, for the pages that change
+        # inside themselves (the diagram's school, the scholar chosen, the book's page), a light look twice a second
+        if hasattr(self, "cli_hint"):                     # made again (rebuild): the old chip leaves the status bar
+            self._cli_timer.stop()
+            self.statusBar().removeWidget(self.cli_hint)
+            self.cli_hint.deleteLater()
+        self.cli_hint = CliHint()
+        self.cli_hint.copied.connect(lambda cmd: self.statusBar().showMessage(t("Copied: {command}", command=cmd), 4000))
+        self.statusBar().addPermanentWidget(self.cli_hint)
+        self._cli_timer = QTimer(self, interval=500)
+        self._cli_timer.timeout.connect(self._update_cli_hint)
+        self._cli_timer.start()
         if config.get("data.folder"):
             self.statusBar().showMessage(t("Reading the data in {folder}", folder=self.data.folder))
             return
@@ -397,12 +410,18 @@ class MainWindow(QMainWindow):
         if kind == "topic":
             state = ("topic", self.topics.topic.id if self.topics.topic else "", self.topics.selected or "")
         self.state = state
+        if hasattr(self, "cli_hint"):
+            self.cli_hint.set_command(command_for(state, self._pages))
         self._sync_tree()                    # after self.state: it highlights the topic of the state being shown
         if push and (self.position < 0 or self.history[self.position] != state):
             del self.history[self.position + 1:]
             self.history.append(state)
             self.position = len(self.history) - 1
         self._update_arrows()
+
+    def _update_cli_hint(self) -> None:
+        if self.isActiveWindow() or not self.cli_hint.command:
+            self.cli_hint.set_command(command_for(self.state, self._pages))
 
     def _start_state(self) -> tuple:
         """Home, or — with view.start = last — the row read last, if it is still in the data."""

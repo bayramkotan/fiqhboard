@@ -368,5 +368,8 @@
  "Not found in this book.": "Introuvable dans ce livre.",
  "Read the book ↗": "Lire le livre ↗",
  "Open in the book ↗": "Ouvrir dans le livre ↗",
- "The page this passage is on, in the book itself": "La page de ce passage, dans le livre lui-même"
+ "The page this passage is on, in the book itself": "La page de ce passage, dans le livre lui-même",
+ "The same in the terminal — click to copy": "La même chose dans le terminal — cliquez pour copier",
+ "Every command of fqb, on fiqhboard.com": "Toutes les commandes de fqb sur fiqhboard.com",
+ "Copied: {command}": "Copié : {command}"
 }
