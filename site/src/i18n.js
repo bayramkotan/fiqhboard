@@ -201,7 +201,11 @@ function wireLang(onChange) {
   document.querySelectorAll(".lang-switch").forEach((nav) => {
     nav.replaceChildren(...LANGS.map((code) => {
       const b = document.createElement("button");
-      b.type = "button"; b.dataset.lang = code; b.lang = code; b.dir = RTL.includes(code) ? "rtl" : "ltr"; b.textContent = LANG_NAMES[code];
+      // the button follows the page's direction, so every name lines up on the same side; the name inside keeps its
+      // own language and direction, so العربية, فارسی and اردو still join and read right to left
+      const name = document.createElement("span");
+      name.lang = code; name.dir = RTL.includes(code) ? "rtl" : "ltr"; name.textContent = LANG_NAMES[code];
+      b.type = "button"; b.dataset.lang = code; b.append(name);
       b.addEventListener("click", () => { applyLang(code, onChange); const d = nav.closest("details"); if (d) d.open = false; });
       return b;
     }));
