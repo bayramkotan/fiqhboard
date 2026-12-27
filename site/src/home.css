@@ -317,7 +317,7 @@ html[dir="rtl"] .timeline .tick { transform: translateX(50%); }
 
 /* footer */
 .foot { background: var(--deeper); color: var(--on-deep2); font-size: .94rem; }
-.foot-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(4, minmax(0, 1fr)); gap: 32px; padding-top: 56px; padding-bottom: 40px; }
+.foot-grid { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 32px; padding-top: 56px; padding-bottom: 40px; }
 .foot .brand { color: #fff; }
 .foot .wm-ar { color: #E2C06E; border-color: rgba(255, 255, 255, .15); }
 .foot-about p { max-width: 46ch; margin: 14px 0 0; }
@@ -396,6 +396,15 @@ html[dir="rtl"] .timeline .tick { transform: translateX(50%); }
 .acc-chip-top b { display: inline-block; min-width: 1.3em; padding: 0 .35em; margin-inline-start: .35em; border-radius: 999px;
   background: #A47E24; color: #fff; font-size: .78rem; text-align: center; }
 
-/* the sister sites of Kotan Tech in the footer: the domain, and the Arabic name beside it where it has one */
-.foot .kt-sites a { direction: ltr; unicode-bidi: isolate; }
-.foot .kt-sites span[lang="ar"] { font-family: var(--ar); color: #E2C06E; margin-inline-start: 6px; font-size: .95em; }
+/* Kotan Tech and its sister sites, the same row as on openislamicrepo.com and isnady.net: the maker first, on its own
+   card, then each site by its icon, its name and its address */
+.foot-family { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; padding-top: 22px; padding-bottom: 22px;
+  border-top: 1px solid rgba(255, 255, 255, .08); }
+.foot-family .fam { display: inline-flex; align-items: center; gap: 14px; padding: 10px 18px 10px 10px; border-radius: 16px;
+  color: var(--on-deep); transition: background .15s; }
+.foot-family .fam:hover { text-decoration: none; background: rgba(255, 255, 255, .06); }
+.foot-family .fam-kt { background: rgba(255, 255, 255, .05); }
+.foot-family img { width: 48px; height: 48px; border-radius: 12px; }
+.foot-family span { display: flex; flex-direction: column; line-height: 1.25; direction: ltr; text-align: left; }
+.foot-family b { font-size: 1.02rem; font-weight: 700; color: #F1F4F8; }
+.foot-family small { font-size: .86rem; color: var(--on-deep2); }
