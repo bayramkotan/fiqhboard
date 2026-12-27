@@ -1027,12 +1027,20 @@ class ScholarsPage(QWidget):
                 row.addStretch(1)
                 row.addWidget(arabic(w_["ar"], 12, color=tk.ink))
                 lay.addLayout(row)
-        lay.addWidget(label(t("TEACHERS AND STUDENTS"), "DrawerHeading"))
-        lay.addWidget(self._ego(pid))
-        for heading, links, end in ((t("Learned from"), s.teachers(pid), "from"), (t("Taught"), s.students(pid), "to")):
+        # the Prophet ﷺ had no teacher (2026-12-27: "Resulullah'ın hocası yok!"): his heading names those who learned
+        # from him; anyone else's names what the data has for them
+        teachers, students = s.teachers(pid), s.students(pid)
+        prophet = s.people[pid].get("generation") == "prophet"
+        heading = (t("THOSE WHO LEARNED FROM HIM") if prophet else t("TEACHERS AND STUDENTS") if teachers and students
+                   else t("STUDENTS") if students else t("TEACHERS"))
+        if teachers or students:
+            lay.addWidget(label(heading, "DrawerHeading"))
+            lay.addWidget(self._ego(pid))
+        for heading, links, end in ((t("Learned from"), [] if prophet else teachers, "from"), (t("Taught"), students, "to")):
             if not links:
                 continue
-            lay.addWidget(label(heading, "DrawerMuted"))
+            if not prophet:
+                lay.addWidget(label(heading, "DrawerMuted"))
             for link in links:
                 other = link[end]
                 kind = s.kinds.get(link["kind"], {})

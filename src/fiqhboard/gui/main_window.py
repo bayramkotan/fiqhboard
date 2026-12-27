@@ -35,6 +35,7 @@ from fiqhboard.core.i18n import N_, t
 from fiqhboard.gui import theme
 from fiqhboard.gui.bookmarks_page import BookmarksPage
 from fiqhboard.gui.cli_hint import CliHint, command_for
+from fiqhboard.gui.cli_page import CliPage
 from fiqhboard.gui.books_page import BooksPage
 from fiqhboard.gui.diagram_page import DiagramPage
 from fiqhboard.gui.home_page import HomePage
@@ -49,9 +50,9 @@ HOME = "https://github.com/bayramkotan/fiqhboard"
 ISNADY = "https://isnady.net"
 PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("diagrams", "🌳", N_("Diagrams")),
          ("schools", "🕌", N_("Schools")), ("scholars", "🕸️", N_("Scholars")), ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")),
-         ("books", "📜", N_("Books")),
+         ("books", "📜", N_("Books")), ("cli", "⌨️", N_("Command line")),
          ("bookmarks", "⭐", N_("Saved"))]
-STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools", "scholars", "books"]
+STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagrams", "schools", "scholars", "books", "cli"]
 CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
 THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
                "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
@@ -135,6 +136,18 @@ class MainWindow(QMainWindow):
         rbox.setContentsMargins(0, 0, 0, 0)
         rbox.setSpacing(0)
         rbox.addWidget(self._top_bar())
+        # the terminal's way to the page shown (cli_hint.py), at the head of every page; it follows navigation and,
+        # for the pages that change inside themselves (the diagram's school, the scholar chosen, the book's page),
+        # a light look twice a second while the window is active
+        self.cli_hint = CliHint()
+        self.cli_hint.copied.connect(lambda cmd: self.statusBar().showMessage(t("Copied: {command}", command=cmd), 4000))
+        self.cli_hint.open_all.connect(lambda: self.navigate(("cli",)))
+        rbox.addWidget(self.cli_hint)
+        if hasattr(self, "_cli_timer"):
+            self._cli_timer.stop()
+        self._cli_timer = QTimer(self, interval=500)
+        self._cli_timer.timeout.connect(self._update_cli_hint)
+        self._cli_timer.start()
         self.stack = QStackedWidget()
         # Each page is made the first time it is shown, not all at start: making all nine took most of the start
         # (the scholars' graph, the diagrams, every source's citations), and on Windows that was seconds.
@@ -144,18 +157,6 @@ class MainWindow(QMainWindow):
         rbox.addWidget(self.stack, 1)
         row.addWidget(right, 1)
         self.setCentralWidget(root)
-        # the terminal's way to the page shown (cli_hint.py): it follows navigation and, for the pages that change
-        # inside themselves (the diagram's school, the scholar chosen, the book's page), a light look twice a second
-        if hasattr(self, "cli_hint"):                     # made again (rebuild): the old chip leaves the status bar
-            self._cli_timer.stop()
-            self.statusBar().removeWidget(self.cli_hint)
-            self.cli_hint.deleteLater()
-        self.cli_hint = CliHint()
-        self.cli_hint.copied.connect(lambda cmd: self.statusBar().showMessage(t("Copied: {command}", command=cmd), 4000))
-        self.statusBar().addPermanentWidget(self.cli_hint)
-        self._cli_timer = QTimer(self, interval=500)
-        self._cli_timer.timeout.connect(self._update_cli_hint)
-        self._cli_timer.start()
         if config.get("data.folder"):
             self.statusBar().showMessage(t("Reading the data in {folder}", folder=self.data.folder))
             return
@@ -173,7 +174,7 @@ class MainWindow(QMainWindow):
             return page
         make = {"home": HomePage, "topics": TopicPage, "glossary": GlossaryPage, "sources": SourcesPage,
                 "bookmarks": BookmarksPage, "search": SearchPage, "diagrams": DiagramPage, "schools": SchoolsPage,
-                "scholars": ScholarsPage, "books": BooksPage}[key]
+                "scholars": ScholarsPage, "books": BooksPage, "cli": CliPage}[key]
         page = make(self.data, self.lang)
         self._pages[key] = page
         if key == "home":
@@ -217,6 +218,7 @@ class MainWindow(QMainWindow):
     schools = property(lambda self: self._page("schools"))
     scholars = property(lambda self: self._page("scholars"))
     books = property(lambda self: self._page("books"))
+    cli_page = property(lambda self: self._page("cli"))
 
     def _top_bar(self) -> QFrame:
         bar = QFrame()
@@ -390,6 +392,10 @@ class MainWindow(QMainWindow):
                 page = "bookmarks"
             elif kind == "diagrams":
                 page = "diagrams"
+            elif kind == "cli":
+                if self.state and self.state[0] != "cli":       # its terminal starts with the page one came from
+                    self.cli_page.set_command(command_for(self.state, self._pages))
+                page = "cli"
             elif kind == "books":
                 if len(state) > 1 and state[1]:
                     self.books.open_at(state[1], state[2] or None, state[3] or None, state[4] or None)

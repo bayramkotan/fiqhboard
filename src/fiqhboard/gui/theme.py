@@ -379,12 +379,33 @@ def stylesheet(t: Tokens) -> str:
     QScrollBar::add-line, QScrollBar::sub-line {{ height: 0; }}
     QStatusBar {{ background: {t.window}; color: {t.muted}; }}
     QStatusBar::item {{ border: none; }}
-    QFrame#CliHint {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 9px; margin: 2px 6px 3px 0; }}
+    /* the command line: the strip above every page and the Command line page (cli_hint.py, cli_page.py) */
+    QFrame#CliStrip {{ background: {t.window}; border: none; border-bottom: 1px solid {t.border}; }}
+    QFrame#CliHint {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 9px; }}
     QFrame#CliHint:hover {{ border-color: {t.gold}; }}
-    QLabel#CliPrompt {{ color: {t.gold}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-weight: 600; }}
-    QLabel#CliText {{ color: {t.ink}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; }}
-    QToolButton#CliMore {{ color: {t.muted}; background: transparent; border: none; border-radius: 7px; padding: 0 5px; font-weight: 700; }}
-    QToolButton#CliMore:hover {{ color: {t.lapis}; background: {t.lapis_soft}; }}
+    QLabel#CliPrompt {{ color: {t.gold}; background: transparent; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-weight: 700; }}
+    QLabel#CliText {{ color: {t.ink}; background: transparent; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: {9.5 * s:.1f}pt; }}
+    QPushButton#CliStripButton, QPushButton#CliCopy, QPushButton#CliRun, QPushButton#CliPackage {{ background: transparent; color: {t.lapis};
+        border: 1px solid {t.border}; border-radius: 8px; padding: 3px 10px; font-size: {9 * s:.1f}pt; font-weight: 600; }}
+    QPushButton#CliStripButton:hover, QPushButton#CliCopy:hover, QPushButton#CliRun:hover, QPushButton#CliPackage:hover {{
+        border-color: {t.gold}; background: {t.lapis_soft}; }}
+    QPushButton#CliRun {{ background: {t.lapis}; color: {on_lapis}; border-color: {t.lapis}; }}
+    QPushButton#CliRun:hover {{ background: {t.gold}; border-color: {t.gold}; color: {on_lapis}; }}
+    QFrame#CliLine {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 10px; }}
+    QLabel#CliLineText {{ color: {t.ink}; background: transparent; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: {9.5 * s:.1f}pt; }}
+    QFrame#CliTerm {{ background: #0A1626; border: 1px solid rgba(214, 178, 94, 0.28); border-radius: 12px; }}
+    QFrame#CliTermBar {{ background: #0F2036; border: none; border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        border-top-left-radius: 12px; border-top-right-radius: 12px; }}
+    QLabel#CliTermTitle {{ color: #8E9BAA; background: transparent; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: {9 * s:.1f}pt; }}
+    QPushButton#CliTermCopy {{ background: transparent; color: #D6B25E; border: 1px solid rgba(214, 178, 94, 0.35); border-radius: 7px;
+        padding: 2px 10px; font-size: {8.5 * s:.1f}pt; font-weight: 600; }}
+    QPushButton#CliTermCopy:hover {{ background: rgba(214, 178, 94, 0.12); }}
+    QTextBrowser#CliTermBody {{ background: #0A1626; color: #C9D3DE; border: none; padding: 10px 14px;
+        border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }}
+    QLabel#CliGroup {{ color: {t.gold}; font-size: {12 * s:.1f}pt; font-weight: 700; padding-top: 14px; }}
+    QLabel#CliName {{ color: {t.ink}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: {11 * s:.1f}pt; font-weight: 700; }}
+    QLabel#CliUsage {{ color: {t.muted}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: {9 * s:.1f}pt; }}
+    QLabel#CliExample {{ color: {t.ink}; font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: {9.5 * s:.1f}pt; }}
     """
 
 

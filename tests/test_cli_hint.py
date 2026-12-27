@@ -54,3 +54,13 @@ def test_the_commands_run_on_the_bundled_data(capsys, tmp_path, monkeypatch):
             continue
         assert cli.main(shlex.split(cmd)[1:]) in (0, None), cmd
         capsys.readouterr()
+
+
+def test_command_line_page_runs_reading_commands_only():
+    from fiqhboard.gui.cli_page import ansi_html, run, runnable
+    assert runnable("fqb topic wudu.obligatory", "read") and runnable("fqb scholar malik", "books")
+    assert not runnable("fqb book hidaya 1/16", "books") and not runnable("fqb export salat.times -f csv -o t.csv", "yours")
+    assert not runnable("fqb bookmark add wudu.obligatory niyya", "yours")
+    html = run("fqb scholar prophet", "en")
+    assert "those who learned from him" in html and "learned from:" not in html      # the Prophet ﷺ had no teacher
+    assert 'style="color:#' in ansi_html("\x1b[38;5;179mgold\x1b[0m plain")

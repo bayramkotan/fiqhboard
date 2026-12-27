@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "Shu matn turgan sahifa, kitobning o‘zida",
  "The same in the terminal — click to copy": "Terminalda xuddi shu — nusxalash uchun bosing",
  "Every command of fqb, on fiqhboard.com": "fqb ning barcha buyruqlari fiqhboard.com saytida",
- "Copied: {command}": "Nusxalandi: {command}"
+ "Copied: {command}": "Nusxalandi: {command}",
+ "All commands": "Barcha buyruqlar",
+ "Command line": "Buyruqlar satri",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb ushbu oyna ko‘rsatganini o‘sha yadrodan terminalda chiqaradi: quvurda oddiy matn, skriptlar uchun JSON, terminalda rang. Buyruqlar va yordami inglizcha; --lang chiqish tilini tanlaydi.",
+ "Filter the commands": "Buyruqlarni saralash",
+ "No command matches.": "Mos buyruq yo‘q.",
+ "Run": "Ishga tushirish",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Nusxalab terminalda ishga tushiring: u bu nusxani yoki kompyuterni o‘zgartiradi yoki kitob yuklab oladi.",
+ "THOSE WHO LEARNED FROM HIM": "UNDAN O‘RGANGANLAR",
+ "STUDENTS": "SHOGIRDLARI",
+ "TEACHERS": "USTOZLARI"
 }

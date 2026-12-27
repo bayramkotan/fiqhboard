@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "Bu mətnin olduğu səhifə, kitabın özündə",
  "The same in the terminal — click to copy": "Terminalda eynisi — kopyalamaq üçün klikləyin",
  "Every command of fqb, on fiqhboard.com": "fqb-nin bütün əmrləri fiqhboard.com-da",
- "Copied: {command}": "Kopyalandı: {command}"
+ "Copied: {command}": "Kopyalandı: {command}",
+ "All commands": "Bütün əmrlər",
+ "Command line": "Əmr sətri",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb bu pəncərənin göstərdiklərini eyni nüvədən terminalda yazır: boruda sadə mətn, skriptlər üçün JSON, terminalda rəng. Əmrlər və köməkləri ingiliscədir; --lang çap olunanın dilini seçir.",
+ "Filter the commands": "Əmrləri süz",
+ "No command matches.": "Uyğun əmr yoxdur.",
+ "Run": "İşə sal",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Kopyalayıb terminalda işə salın: bu nüsxəni və ya kompüteri dəyişir, ya da kitab endirir.",
+ "THOSE WHO LEARNED FROM HIM": "ONDAN ÖYRƏNƏNLƏR",
+ "STUDENTS": "TƏLƏBƏLƏRİ",
+ "TEACHERS": "MÜƏLLİMLƏRİ"
 }

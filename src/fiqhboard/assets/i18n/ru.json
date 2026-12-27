@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "Страница этого отрывка в самой книге",
  "The same in the terminal — click to copy": "То же в терминале — нажмите, чтобы скопировать",
  "Every command of fqb, on fiqhboard.com": "Все команды fqb на fiqhboard.com",
- "Copied: {command}": "Скопировано: {command}"
+ "Copied: {command}": "Скопировано: {command}",
+ "All commands": "Все команды",
+ "Command line": "Командная строка",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb выводит в терминале то, что показывает это окно, из того же ядра: простой текст в конвейере, JSON для скриптов, цвет в терминале. Команды и справка — на английском; --lang выбирает язык вывода.",
+ "Filter the commands": "Фильтр команд",
+ "No command matches.": "Нет подходящих команд.",
+ "Run": "Запустить",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Скопируйте и запустите в терминале: команда меняет эту копию или компьютер либо скачивает книгу.",
+ "THOSE WHO LEARNED FROM HIM": "ТЕ, КТО УЧИЛСЯ У НЕГО",
+ "STUDENTS": "УЧЕНИКИ",
+ "TEACHERS": "УЧИТЕЛЯ"
 }

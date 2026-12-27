@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "الصفحة التي فيها هذا النص، في الكتاب نفسه",
  "The same in the terminal — click to copy": "الأمر نفسه في الطرفية — انقر للنسخ",
  "Every command of fqb, on fiqhboard.com": "كل أوامر fqb على fiqhboard.com",
- "Copied: {command}": "نُسخ: {command}"
+ "Copied: {command}": "نُسخ: {command}",
+ "All commands": "كل الأوامر",
+ "Command line": "سطر الأوامر",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "يطبع fqb ما تعرضه هذه النافذة، من النواة نفسها، في الطرفية: نصًّا مجردًا في الأنبوب، وJSON للبرامج، وألوانًا في الطرفية. الأوامر وتعليماتها بالإنجليزية؛ ويختار ‎--lang‎ لغة ما تطبعه.",
+ "Filter the commands": "تصفية الأوامر",
+ "No command matches.": "لا أمر يطابق.",
+ "Run": "شغّل",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "انسخه وشغّله في الطرفية: فهو يغيّر هذه النسخة أو الحاسوب، أو ينزّل كتابًا.",
+ "THOSE WHO LEARNED FROM HIM": "الذين أخذوا عنه",
+ "STUDENTS": "تلاميذه",
+ "TEACHERS": "شيوخه"
 }

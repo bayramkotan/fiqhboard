@@ -2,10 +2,14 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
-## [Unreleased]
+## [0.0.20] — 2026-12-27
 
-- **The desktop shows the command line's way to each page**: a small chip at the right of the status bar, `$ fqb …`, follows what the window shows — the topic and question open (with `--differ`, or `fqb compare A B --topic …` when two schools are side by side), the glossary term, the search, the diagram and its school, the schools' sources of law, the scholar chosen, the book's volume and page. A click copies the command; the `?` beside it opens every command on fiqhboard.com/cli.html. In all 15 interface languages.
-- fiqhboard.com: the command-line page links fqb's packages on PyPI, crates.io and npm and its GitHub repository (opened in a new tab), and shows `cargo install fiqhboard`.
+- **The command line, shown in the window**:
+  - **A strip above every page** gives the `fqb` command that prints what the page shows, and follows it: the topic and question open (with `--differ`, or `fqb compare A B --topic …` when two schools are side by side), the glossary term, the search, the diagram and its school, the schools' sources of law, the scholar chosen, the book's volume and page. A click on it, or *Copy*, copies it; *All commands* opens the new page.
+  - **The Command line page** (in the sidebar): how to install fqb (pip, pipx, cargo, each with a copy button), its packages on PyPI, crates.io and npm, GitHub and fiqhboard.com; a terminal that starts with the command of the page one came from and runs it on this computer, on the data in use, in the colours fqb prints; every command by group with its description, usage and examples — *Run* puts a reading example in the terminal, *Copy* copies any; a filter. Commands that change the copy or the computer, or download a book, are only copied.
+  - The new texts are in all 15 interface languages.
+- **The Prophet ﷺ had no teacher**: on the Scholars page his panel is headed *Those who learned from him* (it said *Teachers and students*), and `fqb scholar prophet` prints *those who learned from him*. Others are headed by what the data has for them: teachers and students, students, or teachers.
+- fiqhboard.com: the command-line page links fqb's packages on PyPI, crates.io and npm and its GitHub repository (opened in a new tab), and shows `cargo install fiqhboard`; the validate workflow of fiqhboard-data runs with read-only permissions.
 
 ## [0.0.19] — 2026-12-26
 

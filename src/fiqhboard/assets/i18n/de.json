@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "Die Seite dieser Stelle, im Buch selbst",
  "The same in the terminal — click to copy": "Dasselbe im Terminal — zum Kopieren klicken",
  "Every command of fqb, on fiqhboard.com": "Alle Befehle von fqb auf fiqhboard.com",
- "Copied: {command}": "Kopiert: {command}"
+ "Copied: {command}": "Kopiert: {command}",
+ "All commands": "Alle Befehle",
+ "Command line": "Kommandozeile",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb gibt aus demselben Kern im Terminal aus, was dieses Fenster zeigt: reinen Text in einer Pipe, JSON für Skripte, Farbe im Terminal. Die Befehle und ihre Hilfe sind englisch; --lang wählt die Sprache der Ausgabe.",
+ "Filter the commands": "Befehle filtern",
+ "No command matches.": "Kein Befehl passt.",
+ "Run": "Ausführen",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Kopieren und im Terminal ausführen: Er ändert diese Kopie oder den Rechner oder lädt ein Buch herunter.",
+ "THOSE WHO LEARNED FROM HIM": "DIE VON IHM LERNTEN",
+ "STUDENTS": "SCHÜLER",
+ "TEACHERS": "LEHRER"
 }

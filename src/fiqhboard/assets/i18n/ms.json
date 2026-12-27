@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "Halaman petikan ini, dalam kitab itu sendiri",
  "The same in the terminal — click to copy": "Sama di terminal — klik untuk menyalin",
  "Every command of fqb, on fiqhboard.com": "Semua arahan fqb di fiqhboard.com",
- "Copied: {command}": "Disalin: {command}"
+ "Copied: {command}": "Disalin: {command}",
+ "All commands": "Semua arahan",
+ "Command line": "Baris arahan",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb mencetak apa yang dipaparkan tetingkap ini, daripada teras yang sama, di terminal: teks biasa dalam paip, JSON untuk skrip, warna di terminal. Arahan dan bantuannya dalam bahasa Inggeris; --lang memilih bahasa outputnya.",
+ "Filter the commands": "Tapis arahan",
+ "No command matches.": "Tiada arahan yang sepadan.",
+ "Run": "Jalankan",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Salin dan jalankan di terminal: ia mengubah salinan ini atau komputer, atau memuat turun buku.",
+ "THOSE WHO LEARNED FROM HIM": "YANG BELAJAR DARIPADA BAGINDA",
+ "STUDENTS": "MURID",
+ "TEACHERS": "GURU"
 }

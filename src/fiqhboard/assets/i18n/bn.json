@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "এই অংশ যে পৃষ্ঠায় আছে, মূল গ্রন্থে",
  "The same in the terminal — click to copy": "টার্মিনালে একই — কপি করতে ক্লিক করুন",
  "Every command of fqb, on fiqhboard.com": "fqb-এর সব কমান্ড, fiqhboard.com-এ",
- "Copied: {command}": "কপি হয়েছে: {command}"
+ "Copied: {command}": "কপি হয়েছে: {command}",
+ "All commands": "সব কমান্ড",
+ "Command line": "কমান্ড লাইন",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb এই উইন্ডো যা দেখায় তা একই কেন্দ্র থেকে টার্মিনালে ছাপে: পাইপে সাধারণ লেখা, স্ক্রিপ্টের জন্য JSON, টার্মিনালে রং। কমান্ড ও সাহায্য ইংরেজিতে; --lang ছাপার ভাষা বেছে নেয়।",
+ "Filter the commands": "কমান্ড ছাঁকুন",
+ "No command matches.": "কোনো কমান্ড মেলেনি।",
+ "Run": "চালান",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "কপি করে টার্মিনালে চালান: এটি এই কপি বা কম্পিউটার বদলায়, অথবা একটি বই নামায়।",
+ "THOSE WHO LEARNED FROM HIM": "যাঁরা তাঁর কাছে শিখেছেন",
+ "STUDENTS": "ছাত্ররা",
+ "TEACHERS": "শিক্ষকগণ"
 }

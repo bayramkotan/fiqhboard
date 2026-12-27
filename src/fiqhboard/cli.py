@@ -848,7 +848,9 @@ def cmd_scholar(args) -> int:
     if p.get("cities"):
         print("  " + " → ".join(pick(s.cities[c]["name"], lang) for c in p["cities"]))
     print(f"\n  {pick(p['life'], lang)}")
-    for title, links, end in (("learned from", s.teachers(pid), "from"), ("taught", s.students(pid), "to")):
+    prophet = p.get("generation") == "prophet"            # he had no teacher: those who learned from him
+    for title, links, end in (("learned from", [] if prophet else s.teachers(pid), "from"),
+                              ("those who learned from him" if prophet else "taught", s.students(pid), "to")):
         if links:
             print(f"\n  {title}:")
             for link in links:

@@ -371,5 +371,15 @@
  "The page this passage is on, in the book itself": "وہ صفحہ جس پر یہ عبارت ہے، اصل کتاب میں",
  "The same in the terminal — click to copy": "یہی ٹرمینل میں — نقل کے لیے کلک کریں",
  "Every command of fqb, on fiqhboard.com": "fqb کی تمام کمانڈز، fiqhboard.com پر",
- "Copied: {command}": "نقل ہو گیا: {command}"
+ "Copied: {command}": "نقل ہو گیا: {command}",
+ "All commands": "تمام کمانڈز",
+ "Command line": "کمانڈ لائن",
+ "fqb prints what this window shows, from the same core, in a terminal: plain text in a pipe, JSON for scripts, colour on a terminal. The commands and their help are in English; --lang chooses the language of what they print.": "fqb اس ونڈو میں دکھائی جانے والی چیزیں اسی بنیاد سے ٹرمینل میں چھاپتا ہے: پائپ میں سادہ متن، اسکرپٹس کے لیے JSON، ٹرمینل میں رنگ۔ کمانڈز اور ان کی مدد انگریزی میں ہیں؛ ‎--lang‎ چھپنے والے مواد کی زبان چنتا ہے۔",
+ "Filter the commands": "کمانڈز چھانیں",
+ "No command matches.": "کوئی کمانڈ نہیں ملی۔",
+ "Run": "چلائیں",
+ "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "اسے نقل کر کے ٹرمینل میں چلائیں: یہ اس نسخے یا کمپیوٹر کو بدلتی ہے یا کوئی کتاب ڈاؤن لوڈ کرتی ہے۔",
+ "THOSE WHO LEARNED FROM HIM": "جنہوں نے آپ سے سیکھا",
+ "STUDENTS": "شاگرد",
+ "TEACHERS": "اساتذہ"
 }
