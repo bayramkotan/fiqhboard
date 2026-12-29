@@ -232,6 +232,121 @@
      }
     }
    }
+  },
+  {
+   "id": "kitabi_slave",
+   "text": {
+    "en": "May a Muslim man marry a Jewish or Christian slave woman?",
+    "tr": "Müslüman bir erkek Yahudi ya da Hristiyan bir câriye ile evlenebilir mi?",
+    "ar": "هل يجوز للمسلم أن يتزوج أمة كتابية؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 189,
+       "quote": "ويجوز تزويج الأمة مسلمة كانت أو كتابية وقال الشافعي رحمه الله لا يجوز للحر أن يتزوج بأمة كتابية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Marrying a slave woman is permitted, whether she is Muslim or of the People of the Book. Al-Shāfiʿī said: a free man may not marry a slave woman of the People of the Book.",
+      "tr": "Câriye ile evlenmek, Müslüman olsun Ehl-i kitaptan olsun caizdir. Şâfiî: hür kişi Ehl-i kitaptan bir câriye ile evlenemez, dedi.",
+      "ar": "ويجوز تزويج الأمة مسلمة كانت أو كتابية وقال الشافعي رحمه الله لا يجوز للحر أن يتزوج بأمة كتابية."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 101,
+       "quote": "والكافرة إلا الحرة الكتابية بكره وتأكد بدار الحرب ولو يهودية تنصرت وبالعكس وأمتهم بالملك"
+      },
+      {
+       "work": "sharh_kabir",
+       "vol": 2,
+       "page": 267,
+       "quote": "أي الأمة الكتابية فيجوز وطؤها لمالكها المسلم ( بالملك ) بخلاف نكاحها فلا يجوز لمسلم ولو عبدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khalīl: (forbidden is) the unbelieving woman, except the free woman of the People of the Book, with dislike … and their slave women by ownership. Al-Dardīr: that is, the slave woman of the People of the Book may be had by her Muslim owner by ownership — unlike marrying her, which is not permitted to a Muslim, even a slave.",
+      "tr": "Halîl: (haram olan) kâfir kadındır; ancak Ehl-i kitaptan hür kadın kerâhetle (helâldir) … onların câriyeleri ise mülk yoluyla. Derdîr: yani Ehl-i kitaptan câriye ile Müslüman sahibi mülk yoluyla birlikte olabilir — onunla evlenmek ise Müslümana, köle olsa bile, caiz değildir.",
+      "ar": "والكافرة إلا الحرة الكتابية بكره … وأمتهم بالملك. (الشرح الكبير: أي الأمة الكتابية فيجوز وطؤها لمالكها المسلم بالملك بخلاف نكاحها فلا يجوز لمسلم ولو عبدا)."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 211,
+       "quote": "ولا الحر امة غيره إلا بشروط"
+      },
+      {
+       "work": "minhaj",
+       "page": 212,
+       "quote": "وإسلامها وتحل لحر وعبد كتابين أمة كتابيه على الصحيح لا لعبد مسلم في المشهور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor (does) a free man (marry) another's slave woman except on conditions … and her being Muslim. A slave woman of the People of the Book is lawful to a free man or a slave who are themselves of the People of the Book, on the sound view — not to a Muslim slave, on the well-known view.",
+      "tr": "Hür kişi de başkasının câriyesiyle ancak şartlarla (evlenir) … ve onun Müslüman olması. Ehl-i kitaptan câriye, sahih görüşe göre, Ehl-i kitaptan hür ya da köleye helâldir — meşhur görüşe göre Müslüman köleye değil.",
+      "ar": "ولا الحر أمة غيره إلا بشروط … وإسلامها، وتحل لحر وعبد كتابيين أمة كتابية على الصحيح لا لعبد مسلم في المشهور."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 84,
+       "quote": "ولا يحل لمسلم ولو عبدا نكاح أمة كتابية لقوله تعالى {من فتياتكم المؤمنات} [النساء: 25] ولئلا يؤدي إلى استرقاق الكافر ولدها المسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A Muslim, even a slave, may not marry a slave woman of the People of the Book — for God says \"of your believing maids\" (al-Nisāʾ 25) — and lest it lead to the unbeliever owning her Muslim child as a slave.",
+      "tr": "Müslüman, köle olsa bile, Ehl-i kitaptan bir câriye ile evlenemez — çünkü Allah \"mümin câriyelerinizden\" (Nisâ 25) buyurur — ve kâfirin onun Müslüman çocuğunu köle edinmesine yol açmasın diye.",
+      "ar": "ولا يحل لمسلم ولو عبدا نكاح أمة كتابية لقوله تعالى: {من فتياتكم المؤمنات} ولئلا يؤدي إلى استرقاق الكافر ولدها المسلم."
+     }
+    }
+   }
   }
  ]
 }

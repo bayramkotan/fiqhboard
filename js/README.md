@@ -12,15 +12,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.20-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.21-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS%20(pip)-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.20-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.21-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <a href="https://crates.io/crates/fiqhboard">
-    <img src="https://img.shields.io/badge/crates.io-v0.0.20-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.21-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.20).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1363 of the 1364 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.21).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — all 1436 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -102,6 +102,7 @@ Comparing the four schools usually means reading four books, each in its own voc
 - **Terms explained where they are read** — hover over a school's term in a cell for its definition and what it means in that school.
 - **The glossary** — rulings, concepts, method and ranks (qiyās, istiḥsān, maṣlaḥa, ʿurf, istiṣḥāb, the schools' names for their relied-upon views…): each term's root, its general definition, its sense in each school, and the terms related to it. **The sources** — the works by school, with the author's death year, and every row that cites each work, one click away.
 - **The books** — the works themselves, as their editions print them: al-Qudūrī, al-Hidāya, Radd al-Muḥtār, Khalīl, al-Dardīr, al-Nawawī, al-Haytamī, Ibn Qudāma, al-Buhūtī, Ibn Rushd and al-Dhahabī's Siyar. Read a book by its chapters, volumes and pages, search inside it (harakat and letter forms ignored), or press **Open in the book** under a quoted passage to land on its page with the passage marked. A book is downloaded from fiqhboard-data the first time it is opened, checked against its SHA-256, and kept; the same reader is on [fiqhboard.com](https://fiqhboard.com/book.html).
+- **Open Islamic Repo** — every work carries its permanent id in the [Open Islamic Repo](https://openislamicrepo.com) (`oir-000053` for al-Qudūrī's *al-Mukhtaṣar*) and a link to its page there: on the Sources and Books pages, under each source in the evidence drawer, in exports, in `fqb sources`, `fqb question` and `fqb book`, and as `oir` and `oir_url` in works.json.
 - **Back and forward** through everything visited (<kbd>Alt</kbd> <kbd>←</kbd> / <kbd>Alt</kbd> <kbd>→</kbd>), search with <kbd>Ctrl</kbd> <kbd>K</kbd>, the pages with <kbd>Ctrl</kbd> <kbd>1</kbd>–<kbd>7</kbd>, Preferences with <kbd>Ctrl</kbd> <kbd>,</kbd>, all shortcuts with <kbd>F1</kbd>. **Help → Check for updates** asks PyPI and npm and updates each copy where it is; **Help → Check the installation** shows every copy of fiqhboard on the computer (as `fqb doctor`).
 
 ## 🧩 How a row is built
@@ -553,7 +554,7 @@ fqb figure salat.times -o times.svg   # one drawing as SVG
 
 ### The books and the scholars
 
-**`fqb sources`** — The works by school, with their authors and death years, and how many positions cite each.
+**`fqb sources`** — The works by school, with their authors and death years, and each one's permanent id and page on the Open Islamic Repo (openislamicrepo.com).
 
 ```text
 fqb sources   # the list
@@ -843,21 +844,21 @@ Shafi'i  (150–204 AH)
   followed today in: Egypt, Yemen, East Africa, Southeast Asia, the Kurdish lands, Dagestan
 
 How often it gives the same answer as
-  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  89/341
-  Maliki      █████████████░░░░░░░░░░░░░░░░░  44%  149/341
-  Hanbali     ██████████████████░░░░░░░░░░░░  59%  200/341
+  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  92/359
+  Maliki      █████████████░░░░░░░░░░░░░░░░░  45%  161/359
+  Hanbali     ██████████████████░░░░░░░░░░░░  60%  216/359
 
 Its works quoted here
-  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  317 positions
-  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  28 positions
+  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  335 positions  oir-000088
+  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  29 positions  oir-000115
 
-Stands alone in 22 of 341 questions:  fqb alone shafii
+Stands alone in 23 of 359 questions:  fqb alone shafii
 Its own terms: al-aṣaḥḥ, farḍ, istiḥsān, qawl al-ṣaḥābī, sunna, wājib
 ```
 
 ```text
 $ fqb tree --book prayer
-Prayer  20 topics · 76 questions · the four agree in 0
+Prayer  20 topics · 79 questions · the four agree in 0
 ├─ Conditions of the prayer: impurity, covering, the Kaʿb… ░░░░░░░░░░░░  0/6  salat.conditions
 ├─ The prayer times: the end of noon, the best time for d… ░░░░░░░░░░░░  0/3  salat.times
 ├─ The call to prayer and the iqāma                        ░░░░░░░░░░░░  0/3  salat.adhan
@@ -891,21 +892,21 @@ $ fqb today --date 2027-01-01
 The question of 2027-01-01
 
 Zakat › Paying it, and the alms of the Fiṭr › Paying zakat: its value, its recipients, paying early, carrying it elsewhere, and the alms of breaking the fast
-May zakat — the alms of the Fiṭr included — be paid in its value, in money, instead of the thing
-due?
-zakat.giving value   they differ
+May the alms of breaking the fast be given to a poor non-Muslim subject (dhimmī)?
+zakat.giving fitr_dhimmi   they differ
 
-  Hanafi   yes, it is valid       al-muftā bihi
-  Maliki   no, it is not valid    al-mashhūr
-  Shafi'i  no, it is not valid    al-aṣaḥḥ
-  Hanbali  no, it is not valid    al-madhhab
+  Hanafi   yes — though not zakat on wealth    al-muftā bihi
+  Maliki   no                                  al-mashhūr
+  Shafi'i  no                                  al-aṣaḥḥ
+  Hanbali  no                                  al-madhhab
 
-  Hanafi  yes, it is valid
-    The aim is to meet the poor person's need, which value meets.
-    al-Qudūrī, al-Mukhtaṣar, p. 55
-    « ويجوز دفع القيم في الزكاة »
+  Hanafi  yes — though not zakat on wealth
+    Zakat may not be given to a dhimmī, by the Prophet's ﷺ word to Muʿādh: "take it from their rich
+    and return it to their poor". Other alms besides it may be given to him; al-Shāfiʿī said they
+    may not — a report from Abū Yūsuf too — by analogy with zakat.
+    al-Marghīnānī, al-Hidāya, 1/111
+    « ولا يجوز أن يدفع الزكاة إلى ذمي لقوله عليه الصلاة والسلام لمعاذ رضي الله عنه خذها من أغنيائهم وردها في فقرائهم . قال: ويدفع إليه ما سوى ذلك من الصدقة وقال الشافعي رحمه الله: لا يدفع وهو رواية عن أبي يوسف رحمه الله اعتبارا بالزكاة »
 
-  Maliki  no, it is not valid
 …
 ```
 

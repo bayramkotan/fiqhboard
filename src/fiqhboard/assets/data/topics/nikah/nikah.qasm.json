@@ -1,0 +1,243 @@
+{
+ "id": "nikah.qasm",
+ "path": {
+  "en": [
+   "Marriage",
+   "Fairness between wives"
+  ],
+  "tr": [
+   "Nikâh",
+   "Eşler arasında adalet"
+  ],
+  "ar": [
+   "النكاح",
+   "القسم بين الزوجات"
+  ]
+ },
+ "title": {
+  "en": "Fairness between wives: the new bride's nights, and taking one wife on a journey",
+  "tr": "Eşler arasında adalet: yeni gelinin geceleri ve yolculuğa bir eşi götürmek",
+  "ar": "القسم بين الزوجات: حق العروس، والسفر بإحداهن"
+ },
+ "lead": {
+  "en": "A man with more than one wife must share his nights between them equally. The schools differ on whether a new bride first has nights of her own, and on whether a husband travelling with one wife must choose her by lot.",
+  "tr": "Birden fazla eşi olan erkek gecelerini aralarında eşit paylaştırmalıdır. Mezhepler, yeni gelinin önce kendine ait geceleri olup olmadığında ve bir eşiyle yolculuğa çıkan kocanın onu kurayla seçmesi gerekip gerekmediğinde ayrılır.",
+  "ar": "يجب على من له أكثر من زوجة أن يسوي بينهن في المبيت، ويختلفون في اختصاص العروس الجديدة بليال، وفي وجوب القرعة إذا سافر بإحداهن."
+ },
+ "questions": [
+  {
+   "id": "bride_nights",
+   "text": {
+    "en": "Does a new bride first get nights of her own — seven for a virgin, three for one previously married — before the turns begin?",
+    "tr": "Yeni gelin, sıra başlamadan önce kendine ait geceler alır mı — bakire için yedi, dul için üç?",
+    "ar": "هل تختص العروس الجديدة بسبع إن كانت بكرا وثلاث إن كانت ثيبا ثم يدور؟"
+   },
+   "answers": [
+    {
+     "id": "equal",
+     "label": {
+      "en": "no: old and new wives are equal",
+      "tr": "hayır: eski ve yeni eşler eşittir",
+      "ar": "لا، القديمة والجديدة سواء"
+     }
+    },
+    {
+     "id": "seven_three",
+     "label": {
+      "en": "yes: seven for a virgin, three for a previously married wife",
+      "tr": "evet: bakireye yedi, dula üç",
+      "ar": "نعم: للبكر سبع وللثيب ثلاث"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "equal",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 215,
+       "quote": "والقديمة والجديدة سواء لإطلاق ما روينا ولأن القسم من حقوق النكاح ولا تفاوت بينهن في ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The old wife and the new are equal, because what is related (on equal division) makes no distinction, and because the share of nights is one of the rights of marriage, in which there is no difference between them.",
+      "tr": "Eski eş ile yeni eş eşittir; çünkü (eşit paylaştırma hakkında) rivayet edilen ayrım yapmaz ve gece payı nikâhın haklarındandır, bunda aralarında fark yoktur.",
+      "ar": "والقديمة والجديدة سواء لإطلاق ما روينا ولأن القسم من حقوق النكاح ولا تفاوت بينهن في ذلك."
+     }
+    },
+    "maliki": {
+     "answer": "seven_three",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 111,
+       "quote": "وقضي للبكر بسبع وللثيب بثلاث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The virgin is given seven (nights) and the previously married wife three.",
+      "tr": "Bakireye yedi, dula üç (gece) hükmedilir.",
+      "ar": "وقضي للبكر بسبع وللثيب بثلاث."
+     }
+    },
+    "shafii": {
+     "answer": "seven_three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 224,
+       "quote": "وتخص بكر جديدة عند زفاف بسبع بلا قضاء وثيب بثلاث ويسن تخييرها بين ثلاث بلا قضاء وسبع بقضاء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A new virgin bride is given seven (nights) at the wedding, without making them up to the others, and a previously married one three; it is sunna to let the latter choose between three without making up and seven with making up.",
+      "tr": "Yeni bakire gelin zifafta, diğerlerine kaza edilmeksizin yedi (gece), dul gelin üç alır; dula, kazasız üç ile kazalı yedi arasında seçim hakkı tanımak sünnettir.",
+      "ar": "وتخص بكر جديدة عند زفاف بسبع بلا قضاء وثيب بثلاث ويسن تخييرها بين ثلاث بلا قضاء وسبع بقضاء."
+     }
+    },
+    "hanbali": {
+     "answer": "seven_three",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 99,
+       "quote": "وإذا أعرس على بكر أقام عندها سبعا ثم دار وإن أعرس على ثيب أقام عندها ثلاثا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When he marries a virgin he stays with her seven (nights) and then goes round; when he marries one previously married, he stays with her three.",
+      "tr": "Bakireyle evlenince yanında yedi (gece) kalır, sonra sıraya döner; dulla evlenince yanında üç kalır.",
+      "ar": "وإذا أعرس على بكر أقام عندها سبعا ثم دار وإن أعرس على ثيب أقام عندها ثلاثا."
+     }
+    }
+   }
+  },
+  {
+   "id": "travel_lot",
+   "text": {
+    "en": "A husband travels and takes one of his wives: must he choose her by drawing lots?",
+    "tr": "Koca yolculuğa çıkar ve eşlerinden birini götürür: onu kurayla mı seçmelidir?",
+    "ar": "إذا سافر الزوج بإحدى زوجاته: هل يجب أن يقرع بينهن؟"
+   },
+   "answers": [
+    {
+     "id": "choice",
+     "label": {
+      "en": "no: he takes whom he wishes; a lot is better",
+      "tr": "hayır: dilediğini götürür; kura daha iyidir",
+      "ar": "لا، يسافر بمن شاء والقرعة أولى"
+     }
+    },
+    {
+     "id": "lot_some",
+     "label": {
+      "en": "he chooses, except for raiding and Hajj, where he draws lots",
+      "tr": "seçer; ancak gazâ ve hacda kura çeker",
+      "ar": "يختار إلا في الغزو والحج فيقرع"
+     }
+    },
+    {
+     "id": "lot",
+     "label": {
+      "en": "yes: by lot",
+      "tr": "evet: kurayla",
+      "ar": "نعم بالقرعة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "choice",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 216,
+       "quote": "ولا حق لهن في القسم حالة السفر فيسافر الزوج بمن شاء منهن والأولى أن يقرع بينهن فيسافر بمن خرجت قرعتها وقال الشافعي رحمه الله القرعة مستحقة لما روي أن النبي عليه الصلاة والسلام كان إذا أراد سفرا أقرع بين نسائه إلا أنا نقول إن القرعة لتطييب قلوبهن فيكون من باب الاستحباب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They have no right to a share while he travels, so the husband travels with whichever of them he wishes; it is better to draw lots between them and travel with the one whose lot comes out. Al-Shāfiʿī said the lot is owed, since the Prophet ﷺ drew lots between his wives when he meant to travel; we say the lot was to please them, and so is recommended.",
+      "tr": "Yolculuk hâlinde (gece) paylaşımında hakları yoktur; koca dilediğiyle yolculuğa çıkar; aralarında kura çekip kurası çıkanla gitmesi daha iyidir. Şâfiî: kura gereklidir, dedi; çünkü Peygamber ﷺ yolculuğa çıkmak istediğinde eşleri arasında kura çekerdi. Biz deriz ki kura gönüllerini hoş etmek içindi, bu yüzden müstehaptır.",
+      "ar": "ولا حق لهن في القسم حالة السفر فيسافر الزوج بمن شاء منهن والأولى أن يقرع بينهن … وقال الشافعي رحمه الله القرعة مستحقة … إلا أنا نقول إن القرعة لتطييب قلوبهن فيكون من باب الاستحباب."
+     }
+    },
+    "maliki": {
+     "answer": "lot_some",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 111,
+       "quote": "وإن سافر اختار إلا في الغزو والحج فيقرع وتؤولت بالاختيار مطلقا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he travels he chooses, except for raiding and Hajj, where he draws lots — and (the Mudawwana) has also been read as giving him the choice in every case.",
+      "tr": "Yolculuğa çıkarsa seçer; ancak gazâ ve hacda kura çeker — (Müdevvene) her durumda seçim hakkı veriyor diye de yorumlanmıştır.",
+      "ar": "وإن سافر اختار إلا في الغزو والحج فيقرع وتؤولت بالاختيار مطلقا."
+     }
+    },
+    "shafii": {
+     "answer": "lot",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 225,
+       "quote": "وفي سائر الأسفار الطويلة وكذا القصيرة في الأصح يستصحب بعضهن بقرعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On all long journeys — and, on the sounder view, short ones too — he takes some of them with him by lot.",
+      "tr": "Bütün uzun yolculuklarda — esah görüşe göre kısa olanlarda da — bazılarını kurayla yanına alır.",
+      "ar": "وفي سائر الأسفار الطويلة وكذا القصيرة في الأصح يستصحب بعضهن بقرعة."
+     }
+    },
+    "hanbali": {
+     "answer": "lot",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 99,
+       "quote": "ولا السفر بها إلا بقرعة فإن النبي صلى الله عليه وسلم إذا أراد سفرا أقرع بين نسائه فأيتهن خرج سهمها خرج بها معه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor (may he) travel with her except by lot, for when the Prophet ﷺ meant to travel he drew lots between his wives, and whichever's lot came out, he took her with him.",
+      "tr": "Onunla ancak kurayla yolculuğa çıkabilir; çünkü Peygamber ﷺ yolculuğa çıkmak istediğinde eşleri arasında kura çekerdi, kimin kurası çıkarsa onu yanında götürürdü.",
+      "ar": "ولا السفر بها إلا بقرعة فإن النبي صلى الله عليه وسلم إذا أراد سفرا أقرع بين نسائه فأيتهن خرج سهمها خرج بها معه."
+     }
+    }
+   }
+  }
+ ]
+}

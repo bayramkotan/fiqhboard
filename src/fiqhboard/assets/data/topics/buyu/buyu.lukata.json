@@ -15,9 +15,9 @@
   ]
  },
  "title": {
-  "en": "Lost property: may the finder keep it after a year?",
-  "tr": "Buluntu mal: bulan bir yıl sonra onu sahiplenebilir mi?",
-  "ar": "اللقطة: هل يتملكها الملتقط بعد الحول؟"
+  "en": "Lost property (luqaṭa): keeping a find after a year, and the stray camel",
+  "tr": "Lukata: bir yıl sonra buluntuya sahip olmak ve başıboş deve",
+  "ar": "اللقطة: تملكها بعد الحول، وضالة الإبل"
  },
  "lead": {
   "en": "All four require a valuable find to be announced for a year. They differ on whether, afterwards, a finder who is not poor may take it as his own.",
@@ -123,6 +123,109 @@
       "en": "Announced for a year where people gather; if not claimed, it is like the rest of his property.",
       "tr": "İnsanların toplandığı yerlerde bir yıl ilan edilir; sahibi çıkmazsa diğer malları gibidir.",
       "ar": "يعرف حولًا فإن لم يعرف فهو كسائر ماله."
+     }
+    }
+   }
+  },
+  {
+   "id": "camel",
+   "text": {
+    "en": "May a stray camel found in open country be picked up?",
+    "tr": "Kırda bulunan başıboş bir deve alınabilir mi?",
+    "ar": "هل تلتقط ضالة الإبل في الصحراء؟"
+   },
+   "answers": [
+    {
+     "id": "may_take",
+     "label": {
+      "en": "yes, it may be picked up",
+      "tr": "evet, alınabilir",
+      "ar": "نعم يجوز التقاطها"
+     }
+    },
+    {
+     "id": "leave",
+     "label": {
+      "en": "no: it is left, not taken to be owned",
+      "tr": "hayır: bırakılır, sahiplenmek için alınmaz",
+      "ar": "لا، تترك ولا تلتقط للتملك"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "may_take",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 418,
+       "quote": "ويجوز الالتقاط في الشاة والبقر والبعير وقال مالك والشافعي رحمهما الله إذا وجد البعير والبقر في الصحراء فالترك أفضل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Picking up a sheep, a cow or a camel is permitted. Mālik and al-Shāfiʿī said: if the camel or the cow is found in the open country, leaving it is better.",
+      "tr": "Koyun, sığır ve deveyi (yitik olarak) almak caizdir. Mâlik ve Şâfiî: deve ve sığır kırda bulunursa bırakmak daha iyidir, dedi.",
+      "ar": "ويجوز الالتقاط في الشاة والبقر والبعير وقال مالك والشافعي رحمهما الله إذا وجد البعير والبقر في الصحراء فالترك أفضل."
+     }
+    },
+    "maliki": {
+     "answer": "leave",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 216,
+       "quote": "كبقر بمحل خوف وإلا تركت كإبل وإن أخذت: عرفت ثم تركت بمحلها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(He may eat a sheep found in the desert), as cattle where there is fear; otherwise they are left, like camels; and if (camels) are taken, they are announced and then left where they were.",
+      "tr": "(Çölde bulunan koyunu yiyebilir), korku olan yerdeki sığır gibi; yoksa bırakılır, develer gibi; (develer) alınırsa ilan edilir, sonra yerlerine bırakılır.",
+      "ar": "كبقر بمحل خوف وإلا تركت كإبل وإن أخذت عرفت ثم تركت بمحلها."
+     }
+    },
+    "shafii": {
+     "answer": "leave",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 173,
+       "quote": "الحيوان المملوك الممتنع من صغار السباع بقوة كبعير وفرس أو بعدو كأرنب وظبي أو طيران كحمام إن وجد بمفازة للقاضي التقاطه للحفظ وكذا لغيره في الأصح ويحرم التقاطه لتملك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An owned animal that can defend itself from small beasts — by strength, like a camel or a horse; by running, like a hare or a gazelle; or by flight, like a pigeon — if found in the open country, the judge may pick it up to keep it, and so may others on the sounder view; picking it up to own it is forbidden.",
+      "tr": "Küçük yırtıcılardan kendini koruyabilen sahipli hayvan — deve ve at gibi güçle, tavşan ve ceylan gibi koşarak ya da güvercin gibi uçarak — kırda bulunursa kadı onu korumak için alabilir; esah görüşe göre başkası da; sahiplenmek için almak ise haramdır.",
+      "ar": "الحيوان المملوك الممتنع من صغار السباع بقوة كبعير وفرس أو بعدو كأرنب وظبي أو طيران كحمام إن وجد بمفازة فللقاضي التقاطه للحفظ وكذا لغيره في الأصح ويحرم التقاطه لتملك."
+     }
+    },
+    "hanbali": {
+     "answer": "leave",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 61,
+       "quote": "صغار السباع كالإبل والخيل ونحوهما فلا يجوز أخذها لأن النبي صلى الله عليه وسلم سئل عن ضالة الإبل فقال: مالك ولها دعها معها حذاؤها وسقاؤها ترد الماء وتأكل الشجر حتى يأتيها ربها 2 ومن أخذ هذا لم يملكه ولزمه ضمانه ولم يبرأ منه إلا بدفعه إلى نائب الأمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(What can defend itself from) small beasts, like camels, horses and the like, may not be taken — for the Prophet ﷺ was asked about the stray camel and said: \"What have you to do with it? It has its feet and its water-skin; it goes down to water and eats from the trees until its owner finds it\" — and whoever takes it does not own it, is liable for it, and is not clear of it until he hands it to the ruler's deputy.",
+      "tr": "Küçük yırtıcılardan (kendini koruyan) deve, at ve benzerleri alınamaz — çünkü Peygamber'e ﷺ başıboş deve soruldu ve \"Sana ne ondan? Ayakkabısı ve su kırbası yanında; suya iner, ağaçtan yer, sonunda sahibi onu bulur\" buyurdu — onu alan sahip olmaz, onu tazminle yükümlü olur ve imamın naibine teslim etmedikçe sorumluluktan kurtulmaz.",
+      "ar": "كالإبل والخيل ونحوهما فلا يجوز أخذها لأن النبي صلى الله عليه وسلم سئل عن ضالة الإبل فقال: مالك ولها دعها معها حذاؤها وسقاؤها ترد الماء وتأكل الشجر حتى يأتيها ربها، ومن أخذ هذا لم يملكه ولزمه ضمانه ولم يبرأ منه إلا بدفعه إلى نائب الإمام."
      }
     }
    }

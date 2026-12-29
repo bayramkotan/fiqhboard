@@ -760,6 +760,110 @@
      }
     }
    }
+  },
+  {
+   "id": "women_witness",
+   "text": {
+    "en": "In matters that are not property — marriage, divorce, taking back a wife — are one man and two women accepted as witnesses?",
+    "tr": "Mal olmayan işlerde — nikâh, talâk, ric'at — bir erkek ve iki kadının şahitliği kabul edilir mi?",
+    "ar": "هل تقبل شهادة رجل وامرأتين فيما ليس بمال كالنكاح والطلاق والرجعة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: only two men",
+      "tr": "hayır: yalnız iki erkek",
+      "ar": "لا، إلا رجلان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 116,
+       "quote": "وما سوى ذلك من الحقوق يقبل فيها شهادة رجلين أو رجل وامرأتين سواء كان الحق مالا أو غير مال مثل: النكاح والطلاق والعتاق والعدة والحوالة والوقف والصلح والوكالة والوصية والهبة والإقرار والإبراء والولد والولاد والنسب ونحو ذلك. وقال الشافعي رحمه الله: لا تقبل شهادة النساء مع الرجال إلا في الأموال وتوابعها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For other rights, the testimony of two men, or of a man and two women, is accepted, whether the right is property or not — such as marriage, divorce, manumission, the waiting period, transfer of debt, endowment, settlement, agency, bequest, gift, acknowledgement, release, the child, birth, lineage and the like. Al-Shāfiʿī said: women's testimony with men is accepted only in property and what goes with it.",
+      "tr": "Diğer haklarda iki erkeğin ya da bir erkek ve iki kadının şahitliği kabul edilir; hak mal olsun olmasın — nikâh, talâk, azat, iddet, havale, vakıf, sulh, vekâlet, vasiyet, hibe, ikrar, ibra, çocuk, doğum, nesep ve benzeri gibi. Şâfiî: kadınların erkeklerle şahitliği yalnız mallarda ve onlara bağlı işlerde kabul edilir, dedi.",
+      "ar": "وما سوى ذلك من الحقوق يقبل فيها شهادة رجلين أو رجل وامرأتين سواء كان الحق مالا أو غير مال مثل النكاح والطلاق … وقال الشافعي رحمه الله لا تقبل شهادة النساء مع الرجال إلا في الأموال وتوابعها."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 224,
+       "quote": "ولما ليس بمال ولا آيل له: كعتق ورجعة وكتابة: عدلان وإلا فعدل وامرأتان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For what is not property and does not lead to it — such as manumission, taking back a wife, and a contract of freedom — two upright men; otherwise (for property) an upright man and two women.",
+      "tr": "Mal olmayan ve mala varmayan şeyler için — azat, ric'at ve kitâbet gibi — iki âdil erkek; değilse (mal için) bir âdil erkek ve iki kadın.",
+      "ar": "ولما ليس بمال ولا آيل له كعتق ورجعة وكتابة عدلان وإلا فعدل وامرأتان."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 347,
+       "quote": "وما يطلع عليه رجال غالبا كنكاح وطلاق ورجعة وإسلام وردة وجرح وتعديل وموت وإعسار ووكالة ووصاية وشهادة على شهادة رجلان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For what men usually see — marriage, divorce, taking back, conversion, apostasy, impugning and vouching for witnesses, death, insolvency, agency, guardianship by will, and testimony on testimony — two men.",
+      "tr": "Erkeklerin çoğunlukla muttali olduğu şeyler için — nikâh, talâk, ric'at, İslâm'a giriş, irtidat, cerh ve tadil, ölüm, iflas, vekâlet, vasilik ve şahitlik üzerine şahitlik — iki erkek.",
+      "ar": "وما يطلع عليه رجال غالبا كنكاح وطلاق ورجعة وإسلام وردة وجرح وتعديل وموت وإعسار ووكالة ووصاية وشهادة على شهادة رجلان."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 434,
+       "quote": "ولا يقبل فيما ليس بعقوبة ولا مال، ويطلع عليه الرجال غالبا كنكاح وطلاق ورجعة ونسب وولاء وإيصاء) في غير مال (وتوكيل في غير مال وتعديل شهود وجرحتهم أقل من رجلين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "In what is neither punishment nor property and men usually see — marriage, divorce, taking back, lineage, clientship, appointment by will (not over property), agency (not over property), vouching for and impugning witnesses — fewer than two men is not accepted.",
+      "tr": "Ne ceza ne de mal olan ve erkeklerin çoğunlukla muttali olduğu şeylerde — nikâh, talâk, ric'at, nesep, velâ, (mal dışında) vasi tayini, (mal dışında) vekâlet, şahitlerin tadili ve cerhi — iki erkekten azı kabul edilmez.",
+      "ar": "ولا يقبل فيما ليس بعقوبة ولا مال ويطلع عليه الرجال غالبا كنكاح وطلاق ورجعة ونسب وولاء وإيصاء وتوكيل في غير مال وتعديل شهود وجرحتهم أقل من رجلين."
+     }
+    }
+   }
   }
  ]
 }

@@ -15,9 +15,9 @@
   ]
  },
  "title": {
-  "en": "When the shares do not use up the estate, the wider kin, the killer, and heirs of different religions",
-  "tr": "Paylar tereke'yi tüketmezse, uzak akrabalar, katil ve farklı dinden mirasçılar",
-  "ar": "الرد، وذوو الأرحام، والقاتل، واختلاف الملل"
+  "en": "When the shares do not use up the estate, the wider kin, the killer, heirs of different religions, and those who die together",
+  "tr": "Paylar tereke'yi tüketmezse, uzak akrabalar, katil, farklı dinden mirasçılar ve birlikte ölenler",
+  "ar": "الرد، وذوو الأرحام، والقاتل، واختلاف الملل، والغرقى"
  },
  "lead": {
   "en": "When the fixed shares leave something over and there is no agnatic heir, two schools return the surplus to the sharers and let the wider kin inherit, while the other two send it to the public treasury. Further differences: whether one who killed by mistake inherits, and whether non-Muslims of different religions inherit from each other.",
@@ -433,6 +433,110 @@
       "en": "The first (impediment) is difference of religion: the people of one religion do not inherit from the people of another, by the Prophet's ﷺ word \"the Muslim does not inherit from the unbeliever, nor the unbeliever from the Muslim\" and \"the people of two different religions do not inherit from each other\".",
       "tr": "Birincisi (engel) din farkıdır: bir dinin ehli başka bir dinin ehline mirasçı olmaz; Peygamber'in ﷺ \"Müslüman kâfire, kâfir Müslümana mirasçı olmaz\" ve \"iki ayrı dinin ehli birbirine mirasçı olmaz\" sözleriyle.",
       "ar": "فلا يرث أهل ملة أهل ملة أخرى."
+     }
+    }
+   }
+  },
+  {
+   "id": "drowned",
+   "text": {
+    "en": "Two heirs of each other die together — drowned, under a fallen house — and no one knows who died first: do they inherit from each other?",
+    "tr": "Birbirine vâris iki kişi birlikte ölür — boğularak, yıkılan bir evin altında — ve hangisinin önce öldüğü bilinmez: birbirlerine vâris olurlar mı?",
+    "ar": "إذا مات متوارثان بغرق أو هدم وجهل أولهما موتا: هل يتوارثان؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: each one's estate goes to his living heirs",
+      "tr": "hayır: her birinin terekesi hayattaki vârislerine gider",
+      "ar": "لا يتوارثان ومال كل لورثته الأحياء"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: each inherits from the other's own former property",
+      "tr": "evet: her biri ötekinin önceden sahip olduğu maldan vâris olur",
+      "ar": "يرث كل منهما صاحبه من تلاد ماله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 798,
+       "quote": "لا توارث بين الغرقى والحرقى إلا إذا علم ترتيب الموتى) فيرث المتأخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no inheriting between those who drown or burn together unless the order of their deaths is known, when the later one inherits.",
+      "tr": "Birlikte boğulanlar ya da yananlar arasında, ölüm sırası bilinmedikçe vârislik yoktur; bilinirse sonra ölen vâris olur.",
+      "ar": "لا توارث بين الغرقى والحرقى إلا إذا علم ترتيب الموتى فيرث المتأخر."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 263,
+       "quote": "ولا من جهل تأخر موته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor (does he inherit) whose dying later is not known.",
+      "tr": "Daha sonra öldüğü bilinmeyen de (vâris olmaz).",
+      "ar": "ولا من جهل تأخر موته."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 185,
+       "quote": "ولو مات متوارثان بغرق أو هدم أو في غربة معا أو جهل أسبقهما لم يتوارثا ومال كل لباقي ورثته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If two heirs of each other die by drowning, a falling house or abroad together, or it is not known which went first, they do not inherit from each other, and each one's estate goes to the rest of his heirs.",
+      "tr": "Birbirine vâris iki kişi boğularak, yıkıntı altında ya da gurbette birlikte ölürse veya hangisinin önce öldüğü bilinmezse birbirlerine vâris olmazlar; her birinin malı geri kalan vârislerine gider.",
+      "ar": "ولو مات متوارثان بغرق أو هدم أو في غربة معا أو جهل أسبقهما لم يتوارثا ومال كل لباقي ورثته."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 474,
+       "quote": "إذا مات متوارثان بغرق أو هدم) بأن انهدم عليهما بيت ونحوه (أو غير ذلك) كطاعون (وجهل أولهما موتا أو علم) أولهما موتا (ثم نسي أو جهلوا عينه) بأن علم السبق وجهل السابق، أو جهل الحال (ولم يختلفوا في السابق) بأن لم يدع ورثة كل سبق موت الآخر (ورث كل واحد من الموتى صاحبه … تلاد ماله) والتلاد بكسر التاء: القديم ضد الطارئ وهو الحادث، أي الذي مات وهو يملكه (دون ما ورثه من الميت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If two heirs of each other die by drowning, a falling house or the like, and it is not known which died first … and (their heirs) do not dispute who went first, each of the dead inherits from the other — the view of ʿUmar and ʿAlī; Aḥmad said: I take ʿUmar's view — from his own former property, not from what he inherited from the one who died with him.",
+      "tr": "Birbirine vâris iki kişi boğularak, yıkıntı altında ya da benzeri bir şekilde ölür ve hangisinin önce öldüğü bilinmezse … ve (vârisleri) önce öleni tartışmazlarsa, ölülerin her biri ötekine vâris olur — Ömer ve Ali'nin görüşü; Ahmed: Ömer'in görüşünü alırım, dedi — kendi önceki malından, birlikte öldüğü kişiden miras aldığından değil.",
+      "ar": "إذا مات متوارثان بغرق أو هدم … ولم يختلفوا في السابق ورث كل واحد من الموتى صاحبه … من تلاد ماله دون ما ورثه من الميت."
      }
     }
    }

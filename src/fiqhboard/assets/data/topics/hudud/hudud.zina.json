@@ -345,6 +345,118 @@
      }
     }
    }
+  },
+  {
+   "id": "liwat",
+   "text": {
+    "en": "What is the punishment for sodomy (liwāṭ)?",
+    "tr": "Livâtanın cezası nedir?",
+    "ar": "ما حد اللواط؟"
+   },
+   "answers": [
+    {
+     "id": "tazir",
+     "label": {
+      "en": "no fixed punishment; a discretionary one",
+      "tr": "belirli (had) ceza yok; ta'zir",
+      "ar": "لا حد فيه ويعزر"
+     }
+    },
+    {
+     "id": "stoning",
+     "label": {
+      "en": "both are stoned, married or not",
+      "tr": "evli olsun olmasın ikisi de recmedilir",
+      "ar": "يرجمان مطلقا أحصنا أو لم يحصنا"
+     }
+    },
+    {
+     "id": "as_zina",
+     "label": {
+      "en": "the punishment of fornication: stoning if married, otherwise flogging",
+      "tr": "zinanın cezası: evliyse recm, değilse celde",
+      "ar": "حد الزنا: الرجم إن أحصن وإلا الجلد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "tazir",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 346,
+       "quote": "ومن أتى امرأة في الموضع المكروه أو عمل عمل قوم لوط فلا حد عليه عند أبي حنيفة رحمه الله ويعزر وزاد في الجامع الصغير ويودع في السجن وقالا هو كالزنا فيحد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever comes to a woman in the forbidden place, or does the deed of the people of Lot, has no fixed punishment according to Abū Ḥanīfa, but is punished at discretion — and al-Jāmiʿ al-Ṣaghīr adds: and kept in prison. The two (Abū Yūsuf and Muḥammad) said: it is like fornication, so the fixed punishment is due.",
+      "tr": "Kadına yasak yerden yaklaşan ya da Lût kavminin işini yapana Ebû Hanîfe'ye göre had yoktur, ta'zir edilir — el-Câmiu's-Sağîr'de: hapsedilir, diye eklenir. İmameyn (Ebû Yûsuf ve Muhammed) ise: zina gibidir, had uygulanır, dedi.",
+      "ar": "ومن أتى امرأة في الموضع المكروه أو عمل عمل قوم لوط فلا حد عليه عند أبي حنيفة ويعزر وزاد في الجامع الصغير ويودع في السجن وقالا هو كالزنا فيحد."
+     }
+    },
+    "maliki": {
+     "answer": "stoning",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 240,
+       "quote": "يرجم المكلف الحر المسلم إن صاب بعدهن بنكاح لازم صح بحجارة معتدلة ولم يعرف بداءة البينة ثم الإمام كلائط مطلقا وإن عبدين كافرين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The responsible, free Muslim is stoned if, after these, he had intercourse in a binding, valid marriage — with stones of middling size; the witnesses begin, then the ruler — as is the sodomite, absolutely, even if both are slaves or unbelievers.",
+      "tr": "Mükellef, hür Müslüman, bunlardan sonra bağlayıcı ve geçerli bir nikâhla cinsel ilişkide bulunmuşsa, orta boy taşlarla recmedilir; önce şahitler, sonra imam başlar — livâta yapan da mutlak olarak böyledir, ikisi köle ya da kâfir olsa bile.",
+      "ar": "يرجم المكلف الحر المسلم إن أصاب بعدهن بنكاح لازم صح بحجارة معتدلة … ثم الإمام كلائط مطلقا وإن عبدين كافرين."
+     }
+    },
+    "shafii": {
+     "answer": "as_zina",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 295,
+       "quote": "كتاب الزنا إيلاج الذكر بفرج محرم لعينه خال عن الشبهة مشتهى يوجب الحد ودبر ذكر أو أنثى كقبل على المذهب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fornication — putting the male organ into a vagina forbidden in itself, free of any doubtful claim, and desirable — makes the fixed punishment due; and the anus of a male or a female is like the vagina, on the school's position.",
+      "tr": "Zina — erkeklik organını, kendisi haram, şüpheden uzak ve arzu edilen bir fercin içine sokmak — haddi gerektirir; erkeğin ya da kadının dübürü de, mezhebe göre, ferc gibidir.",
+      "ar": "كتاب الزنا: إيلاج الذكر بفرج محرم لعينه خال عن الشبهة مشتهى يوجب الحد ودبر ذكر أو أنثى كقبل على المذهب."
+     }
+    },
+    "hanbali": {
+     "answer": "as_zina",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 94,
+       "quote": "وحد اللواط الفاعل والمفعول به كزان) لقوله - صلى الله عليه وسلم -: «إذا أتى الرجل الرجل فهما زانيان» ولأنه فرج مقصود بالاستمتاع فوجب فيه الحد كفرج المرأة فإن كان محصنا رجم وإلا جلد حر مائة وغرب عاما وقن خمسين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The punishment of sodomy, for the one who does it and the one it is done to, is that of the fornicator — for the Prophet ﷺ said, \"When a man comes to a man, both are fornicators\" — so if married he is stoned; if not, a free man is flogged a hundred and exiled for a year, and a slave fifty.",
+      "tr": "Livâtanın haddi, yapan için de yapılan için de zâninin haddidir — çünkü Peygamber ﷺ \"Erkek erkeğe yaklaşırsa ikisi de zânidir\" buyurdu — evliyse recmedilir; değilse hür yüz celde vurulup bir yıl sürgün edilir, köle elli.",
+      "ar": "وحد اللواط الفاعل والمفعول به كزان … فإن كان محصنا رجم وإلا جلد حر مائة وغرب عاما وقن خمسين."
+     }
+    }
+   }
   }
  ]
 }

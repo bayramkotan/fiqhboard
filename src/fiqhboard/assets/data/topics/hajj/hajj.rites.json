@@ -905,6 +905,120 @@
      }
     }
    }
+  },
+  {
+   "id": "mina_nights",
+   "text": {
+    "en": "Is spending the nights of tashrīq at Minā obligatory?",
+    "tr": "Teşrîk gecelerini Minâ'da geçirmek vacip midir?",
+    "ar": "هل المبيت بمنى ليالي التشريق واجب؟"
+   },
+   "answers": [
+    {
+     "id": "not_obligatory",
+     "label": {
+      "en": "not obligatory: leaving it is disliked, nothing is owed",
+      "tr": "vacip değil: terki mekruhtur, bir şey gerekmez",
+      "ar": "ليس بواجب: يكره تركه ولا شيء عليه"
+     }
+    },
+    {
+     "id": "obligatory",
+     "label": {
+      "en": "obligatory",
+      "tr": "vaciptir",
+      "ar": "واجب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "not_obligatory",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 147,
+       "quote": "ويكره أن لا يبيت بمنى ليالي الرمي لأن النبي عليه الصلاة والسلام بات بها وعمر رضي الله عنه كان يؤدب على ترك المقام بها ولو بات في غيرها متعمدا لا يلزمه شيء عندنا خلافا للشافعي رحمه الله لأنه وجب ليسهل عليه الرمي في أيامه فلم يكن من أفعال الحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is disliked not to spend the nights of stoning at Minā, for the Prophet ﷺ spent them there and ʿUmar used to discipline those who left; if he deliberately spends them elsewhere, nothing is owed according to us, unlike al-Shāfiʿī — for it was required to make the stoning easy in its days, and so is not one of the acts of the Hajj.",
+      "tr": "Remy gecelerini Minâ'da geçirmemek mekruhtur; çünkü Peygamber ﷺ orada gecelemiştir ve Hz. Ömer orada kalmayı terk edeni te'dib ederdi. Bilerek başka yerde gecelerse, Şâfiî'nin aksine, bize göre bir şey gerekmez; çünkü bu, remy günlerinde remyi kolaylaştırmak için istenmiştir, haccın fiillerinden değildir.",
+      "ar": "ويكره أن لا يبيت بمنى ليالي الرمي لأن النبي عليه الصلاة والسلام بات بها وعمر رضي الله عنه كان يؤدب على ترك المقام بها ولو بات في غيرها متعمدا لا يلزمه شيء عندنا خلافا للشافعي."
+     }
+    },
+    "maliki": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 70,
+       "quote": "وعاد للمبيت بمنى فوق العقبة ثلاثا وإن ترك جل ليلة فدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He returns to spend the night at Minā, beyond al-ʿAqaba, three nights; if he leaves out most of a night, a blood-offering (is owed).",
+      "tr": "Minâ'da, Akabe'nin ötesinde üç gece gecelemek için geri döner; bir gecenin çoğunu terk ederse dem (gerekir).",
+      "ar": "وعاد للمبيت بمنى فوق العقبة ثلاثا وإن ترك جل ليلة فدم."
+     }
+    },
+    "shafii": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 90,
+       "quote": "إذا عاد إلى منى بات بها ليلتي التشريق ورمى كل يوم إلى الجمرات الثلاث"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 125,
+       "quote": "إذا عاد إلى منى) من مكة، أو لم يعد بأن لم يذهب لمكة (بات) وجوبا على الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Al-Nawawī: when he returns to Minā he spends the first two nights of tashrīq there and stones the three pillars each day. Ibn Ḥajar: he spends them there as an obligation, on the sounder view.",
+      "tr": "Nevevî: Minâ'ya dönünce teşrîkin ilk iki gecesini orada geçirir ve her gün üç cemreyi taşlar. İbn Hacer: sahih görüşe göre bunları orada vacip olarak geçirir.",
+      "ar": "إذا عاد إلى منى بات بها ليلتي التشريق ورمى كل يوم إلى الجمرات الثلاث. (تحفة المحتاج: بات وجوبا على الأصح)."
+     }
+    },
+    "hanbali": {
+     "answer": "obligatory",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 50,
+       "quote": "وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع"
+      },
+      {
+       "work": "umda",
+       "page": 51,
+       "quote": "ومن ترك واجبا جبره بدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its obligations (of the Hajj) are: consecration from the mīqāt, standing at ʿArafa into the night, spending the night at Muzdalifa until midnight, the running, spending the night at Minā, the stoning, the shaving and the farewell circuit … and whoever leaves out an obligation makes it good with a blood-offering.",
+      "tr": "(Haccın) vacipleri: mîkattan ihram, Arafat'ta geceye kadar vakfe, Müzdelife'de gece yarısına kadar gecelemek, sa'y, Minâ'da gecelemek, remy, tıraş ve vedâ tavafıdır … bir vacibi terk eden onu dem ile telafi eder.",
+      "ar": "وواجباته الإحرام من الميقات والوقوف بعرفة إلى الليل والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع … ومن ترك واجبا جبره بدم."
+     }
+    }
+   }
   }
  ]
 }

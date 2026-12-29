@@ -4,7 +4,26 @@ Every release of fiqhboard, newest first. The same version number is published o
 
 ## [Unreleased]
 
-- **8 more questions in the chapters begun, every position quoted from its book with volume and page**: partnership of reputations (*sharikat al-wujūh*), the poor grandfather's maintenance, rent for the use of usurped property, when the sacrifice may first be slaughtered, until when a girl stays in her mother's custody, the idle oath (*laghw*), whether the ṭawāf of arrival is obligatory, and the divorce of the drunk. 98 topics, 341 questions, 1364 positions.
+- **2 new topics and 9 more questions, every position quoted from its book with volume and page**:
+  - new topic **Livestock**: herds kept together by two owners, and animals used for work;
+  - new topic **Fairness between wives**: the new bride's nights, and drawing lots to take one wife on a journey;
+  - the prayer for rain: the sermon, and turning the cloak;
+  - the working partner's expenses in a silent partnership (*muḍāraba*);
+  - whether one man and two women may witness marriage, divorce and the like;
+  - how many must be present for the Friday prayer.
+- 100 topics, 359 questions, 1436 positions.
+
+## [0.0.21] — 2026-12-29
+
+- **Every work carries its Open Islamic Repo id and a link to its page** ([openislamicrepo.com](https://openislamicrepo.com)): `oir` and `oir_url` in works.json (and the Siyar in scholars.json), matched on the exact OpenITI edition each work is quoted from — al-Qudūrī's *al-Mukhtaṣar* is `oir-000053`, al-Hidāya `oir-000074`, Mukhtaṣar Khalīl `oir-004678`, Minhāj al-Ṭālibīn `oir-000088`, ʿUmdat al-Fiqh `oir-003469`, and so on for all twelve. Shown:
+  - **in the window**: on the Sources page beside "Read the book", under each source in the evidence drawer, at the head of the book in Books, and under the passages on the Scholars page — "OIR oir-000053 ↗" opens the work's page;
+  - **in exports**: Markdown and HTML list each work with its OIR id as a link;
+  - **on the command line**: `fqb sources` gives each work's id and page, `fqb question` ends with the works on openislamicrepo.com, `fqb school` and `fqb book` name them, and `--json` carries `oir` and `oir_url`; `fiqhboard-rs` likewise;
+  - **on fiqhboard.com**: the list of works, the evidence drawer of Compare and the head of each book.
+- The validator checks the ids (`oir-` and six digits) and that each link is that id's page. The data now needs fiqhboard 0.0.21 or newer (`requires` in its manifest): older copies say so instead of rejecting the new fields.
+- **10 more questions in the chapters begun, every position quoted from its book with volume and page**: the punishment for sodomy, whether the nights at Minā are obligatory, how pre-emption is divided among several partners and how soon it must be claimed, selling meat for a live animal of its kind, heirs who die together (drowned, under a fallen house), marrying a slave woman of the People of the Book, guaranteeing an unknown debt, picking up a stray camel, and forbidding oneself something lawful.
+- The question on when the sacrifice may first be slaughtered, added twice under two names, is kept once.
+- 98 topics, 350 questions, 1400 positions.
 
 ## [0.0.20] — 2026-12-27
 

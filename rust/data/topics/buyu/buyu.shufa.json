@@ -15,9 +15,9 @@
   ]
  },
  "title": {
-  "en": "Pre-emption (shufʿa): does the neighbour have it?",
-  "tr": "Şuf'a: komşunun şuf'a hakkı var mı?",
-  "ar": "الشفعة: هل تثبت للجار؟"
+  "en": "Pre-emption (shufʿa): the neighbour, several pre-emptors, and how soon it is claimed",
+  "tr": "Şuf'a: komşu, birden fazla şefi' ve ne kadar sürede istenir",
+  "ar": "الشفعة: الجار، وتعدد الشفعاء، ووقت المطالبة"
  },
  "lead": {
   "en": "All four give the co-owner of undivided land the right to take a share sold to a stranger at its price. They differ on whether a neighbour has it too.",
@@ -123,6 +123,212 @@
       "en": "An undivided share is a condition; once boundaries are set and ways separated there is no pre-emption.",
       "tr": "Bölünmemiş pay şarttır; sınırlar konup yollar ayrılınca şuf'a yoktur.",
       "ar": "يشترط أن يكون شقصًا مشاعًا، فإذا وقعت الحدود فلا شفعة."
+     }
+    }
+   }
+  },
+  {
+   "id": "division",
+   "text": {
+    "en": "Several partners have the right of pre-emption: how is the sold share divided among them?",
+    "tr": "Birden fazla ortağın şuf'a hakkı varsa satılan pay aralarında nasıl bölünür?",
+    "ar": "إذا تعدد الشفعاء فكيف يقسم الشقص المبيع بينهم؟"
+   },
+   "answers": [
+    {
+     "id": "heads",
+     "label": {
+      "en": "equally, by heads",
+      "tr": "eşit olarak, kişi sayısına göre",
+      "ar": "على عدد الرءوس"
+     }
+    },
+    {
+     "id": "shares",
+     "label": {
+      "en": "in proportion to their shares",
+      "tr": "payları oranında",
+      "ar": "على قدر الأنصباء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "heads",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 309,
+       "quote": "وإذا اجتمع الشفعاء فالشفعة بينهم على عدد رءوسهم ولا يعتبر اختلاف الأملاك وقال الشافعي: هي على مقادير الأنصباء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the pre-emptors gather, the pre-emption is between them by the number of heads, and the difference in what they own is not counted. Al-Shāfiʿī said: it goes by the size of the shares.",
+      "tr": "Şefi'ler bir araya gelirse şuf'a aralarında kişi sayısına göredir; mülklerinin farklılığına bakılmaz. Şâfiî: payların miktarına göredir, dedi.",
+      "ar": "وإذا اجتمع الشفعاء فالشفعة بينهم على عدد رءوسهم ولا يعتبر اختلاف الأملاك وقال الشافعي: هي على مقادير الأنصباء."
+     }
+    },
+    "maliki": {
+     "answer": "shares",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 194,
+       "quote": "وهي على الأنصباء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (pre-emption) goes by the shares.",
+      "tr": "(Şuf'a) paylara göredir.",
+      "ar": "وهي على الأنصباء."
+     }
+    },
+    "shafii": {
+     "answer": "shares",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 152,
+       "quote": "ولو استحق الشفعة جمع أخذوا على قدر الحصص وفي قول على الرؤس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a group has the right of pre-emption, they take in proportion to their portions; in one view, by heads.",
+      "tr": "Bir topluluk şuf'a hakkına sahip olursa, hisseleri oranında alırlar; bir görüşe göre kişi sayısına göre.",
+      "ar": "ولو استحق الشفعة جمع أخذوا على قدر الحصص وفي قول على الرؤوس."
+     }
+    },
+    "hanbali": {
+     "answer": "shares",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 66,
+       "quote": "ولو كان له شفيعان فالشفعة بينهما على قدر سهامهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it has two pre-emptors, the pre-emption is between them in proportion to their portions.",
+      "tr": "İki şefi' varsa şuf'a aralarında hisseleri oranındadır.",
+      "ar": "ولو كان له شفيعان فالشفعة بينهما على قدر سهامهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "timing",
+   "text": {
+    "en": "How soon must the pre-emptor claim once he learns of the sale?",
+    "tr": "Şefi', satışı öğrenince şuf'ayı ne kadar sürede istemelidir?",
+    "ar": "متى يجب على الشفيع أن يطالب بالشفعة إذا علم بالبيع؟"
+   },
+   "answers": [
+    {
+     "id": "at_once",
+     "label": {
+      "en": "at once: delay without excuse loses it",
+      "tr": "hemen: özürsüz gecikme hakkı düşürür",
+      "ar": "على الفور، فإن أخر بلا عذر سقطت"
+     }
+    },
+    {
+     "id": "period",
+     "label": {
+      "en": "within a period: lost after two months' silence if he was at the sale, otherwise a year",
+      "tr": "bir süre içinde: satışta bulunduysa iki ay, değilse bir yıl susarsa düşer",
+      "ar": "تسقط بسكوت شهرين إن حضر العقد وإلا سنة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "at_once",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 310,
+       "quote": "وإذا علم الشفيع بالبيع أشهد في مجلسه ذلك على المطالبة اعلم أن الطلب على ثلاثة أوجه: طلب المواثبة وهو أن يطلبها كما علم، حتى لو بلغ الشفيع البيع ولم يطلب شفعة بطلت الشفعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the pre-emptor learns of the sale he calls witnesses, in that same sitting, to his claim. The claim is of three kinds: the claim of leaping up (ṭalab al-muwāthaba), which is to claim it as soon as he learns, so that if news of the sale reached him and he did not claim, the pre-emption is void.",
+      "tr": "Şefi' satışı öğrenince, o mecliste talebine şahit tutar. Talep üç türlüdür: müvâsebe talebi, yani öğrenir öğrenmez istemesi; öyle ki satış haberi ulaştığı hâlde istemezse şuf'a bâtıl olur.",
+      "ar": "وإذا علم الشفيع بالبيع أشهد في مجلسه ذلك على المطالبة. اعلم أن الطلب على ثلاثة أوجه: طلب المواثبة وهو أن يطلبها كما علم، حتى لو بلغ الشفيع البيع ولم يطلب شفعة بطلت الشفعة."
+     }
+    },
+    "maliki": {
+     "answer": "period",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 194,
+       "quote": "وسقطت إن قاسم أو اشترى أو ساوم أو ساقى أو استأجر أو باع حصته أو سكت بهدم أو بناء أو شهرين إن حضر العقد وإلا سنة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It falls if he divides (with the buyer), buys, bargains, takes in sharecropping or hires (the share), sells his own share, or keeps silent while (the buyer) pulls down or builds, or for two months if he was present at the contract, and otherwise a year.",
+      "tr": "(Alıcıyla) taksim eder, (payı) satın alır, pazarlık eder, müsâkâta ya da kiraya alır, kendi payını satar ya da (alıcı) yıkıp yaparken susarsa, veya akitte bulunduysa iki ay, bulunmadıysa bir yıl susarsa (şuf'a) düşer.",
+      "ar": "وسقطت إن قاسم أو اشترى أو ساوم أو ساقى أو استأجر أو باع حصته أو سكت بهدم أو بناء أو شهرين إن حضر العقد وإلا سنة."
+     }
+    },
+    "shafii": {
+     "answer": "at_once",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 153,
+       "quote": "والأظهر أن الشفعة على الفور فإذا علم الشفيع بالبيع فليبادر على العادة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The more evident view is that pre-emption is immediate: once the pre-emptor learns of the sale, let him hasten in the usual way.",
+      "tr": "Ezher görüşe göre şuf'a fevrîdir: şefi' satışı öğrenince âdet üzere acele etsin.",
+      "ar": "والأظهر أن الشفعة على الفور فإذا علم الشفيع بالبيع فليبادر على العادة."
+     }
+    },
+    "hanbali": {
+     "answer": "at_once",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 67,
+       "quote": "السابع: المطالبة بها على الفور ساعة يعلم فإن أخرها بطلت شفعته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Seventh (condition): claiming it at once, the moment he learns; if he delays it, his pre-emption is void.",
+      "tr": "Yedinci (şart): öğrendiği anda hemen istemek; geciktirirse şuf'ası bâtıl olur.",
+      "ar": "السابع: المطالبة بها على الفور ساعة يعلم فإن أخرها بطلت شفعته."
      }
     }
    }

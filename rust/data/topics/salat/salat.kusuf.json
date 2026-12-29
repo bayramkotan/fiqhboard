@@ -335,6 +335,212 @@
      }
     }
    }
+  },
+  {
+   "id": "rain_khutba",
+   "text": {
+    "en": "Is a sermon given at the prayer for rain?",
+    "tr": "Yağmur duasında hutbe okunur mu?",
+    "ar": "هل يخطب في الاستسقاء؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, as at the ʿĪd",
+      "tr": "evet, bayramdaki gibi",
+      "ar": "نعم كالعيد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 184,
+       "quote": "هو دعاء واستغفار) لأنه السبب لإرسال الأمطار (بلا جماعة) مسنونة بل هي جائزة (و) بلا (خطبة) وقالا: تفعل كالعيد وهل يكبر للزوائد؟ خلاف (و) بلا (قلب رداء) خلافا لمحمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prayer for rain is supplication and asking forgiveness — without a sunna congregation (though praying in one is allowed), without a sermon (the two, Abū Yūsuf and Muḥammad, said: it is done like the ʿĪd), and without turning the cloak, unlike Muḥammad.",
+      "tr": "Yağmur duası dua ve istiğfardır — sünnet bir cemaat olmaksızın (cemaatle kılmak caizdir), hutbesiz (İmameyn, Ebû Yûsuf ve Muhammed: bayram gibi yapılır, dedi) ve ridâ çevirmeden; Muhammed buna muhaliftir.",
+      "ar": "(هو دعاء واستغفار … بلا جماعة مسنونة بل هي جائزة، وبلا خطبة، وقالا: تفعل كالعيد … وبلا قلب رداء خلافا لمحمد)."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 48,
+       "quote": "وانفرد لا بيوم ثم خطب: كالعيد وبدل التكبير بالاستغفار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "… then he gives a sermon as at the ʿĪd, putting asking forgiveness in place of the takbīr.",
+      "tr": "… sonra bayramdaki gibi hutbe okur, tekbirin yerine istiğfar getirir.",
+      "ar": "ثم خطب كالعيد وبدل التكبير بالاستغفار."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 54,
+       "quote": "ويخطب كالعيد لكن يستغفر الله تعالى بدل التكبير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He gives a sermon as at the ʿĪd, but asks God's forgiveness in place of the takbīr.",
+      "tr": "Bayramdaki gibi hutbe okur; ancak tekbirin yerine Allah'tan mağfiret diler.",
+      "ar": "ويخطب كالعيد لكن يستغفر الله تعالى بدل التكبير."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 28,
+       "quote": "فيصلي بهم ركعتين كصلاة العيد ثم يخطب بهم خطبة واحدة ويكثر فيها الاستغفار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He leads them in two rakʿas like the ʿĪd prayer, then gives them a single sermon, asking forgiveness much in it.",
+      "tr": "Onlara bayram namazı gibi iki rekât kıldırır, sonra tek bir hutbe okur ve onda çokça istiğfar eder.",
+      "ar": "فيصلي بهم ركعتين كصلاة العيد ثم يخطب بهم خطبة واحدة ويكثر فيها الاستغفار."
+     }
+    }
+   }
+  },
+  {
+   "id": "rain_cloak",
+   "text": {
+    "en": "At the prayer for rain, is the cloak turned round?",
+    "tr": "Yağmur duasında ridâ (üst örtü) ters çevrilir mi?",
+    "ar": "هل يحول الرداء في الاستسقاء؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 184,
+       "quote": "هو دعاء واستغفار) لأنه السبب لإرسال الأمطار (بلا جماعة) مسنونة بل هي جائزة (و) بلا (خطبة) وقالا: تفعل كالعيد وهل يكبر للزوائد؟ خلاف (و) بلا (قلب رداء) خلافا لمحمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The prayer for rain is supplication and asking forgiveness — without a sunna congregation (though praying in one is allowed), without a sermon (the two, Abū Yūsuf and Muḥammad, said: it is done like the ʿĪd), and without turning the cloak, unlike Muḥammad.",
+      "tr": "Yağmur duası dua ve istiğfardır — sünnet bir cemaat olmaksızın (cemaatle kılmak caizdir), hutbesiz (İmameyn, Ebû Yûsuf ve Muhammed: bayram gibi yapılır, dedi) ve ridâ çevirmeden; Muhammed buna muhaliftir.",
+      "ar": "(هو دعاء واستغفار … بلا جماعة مسنونة بل هي جائزة، وبلا خطبة، وقالا: تفعل كالعيد … وبلا قلب رداء خلافا لمحمد)."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 48,
+       "quote": "مستقبلا ثم حول رداءه يمينه يساره بلا تنكيس وكذا الرجال فقط قعودا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "… facing the qibla; then he turns his cloak, its right to his left, without turning it upside down — and so do the men only, sitting.",
+      "tr": "… kıbleye dönerek; sonra ridâsını sağını soluna getirerek, baş aşağı etmeden çevirir — yalnız erkekler de oturarak aynısını yapar.",
+      "ar": "مستقبلا ثم حول رداءه يمينه يساره بلا تنكيس وكذا الرجال فقط قعودا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 55,
+       "quote": "ويحول رداءه عند استقباله فيجعل يمينه يساره وعكسه وينكسه على الجديد فيجعل أعلاه أسفله وعكسه ويحول الناس مثله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He turns his cloak when he faces the qibla, putting its right on his left and the reverse, and — in the new doctrine — turns it upside down; the people turn theirs likewise.",
+      "tr": "Kıbleye dönünce ridâsını çevirir, sağını soluna, solunu sağına getirir ve — yeni mezhebe göre — altını üstüne getirir; insanlar da aynısını yapar.",
+      "ar": "ويحول رداءه عند استقباله فيجعل يمينه يساره وعكسه وينكسه على الجديد فيجعل أعلاه أسفله وعكسه ويحول الناس مثله."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 28,
+       "quote": "ويحول الناس أرديتهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "And the people turn their cloaks round.",
+      "tr": "İnsanlar da ridâlarını çevirir.",
+      "ar": "ويحول الناس أرديتهم."
+     }
+    }
+   }
   }
  ]
 }

@@ -15,9 +15,9 @@
   ]
  },
  "title": {
-  "en": "Partnership in labour: two craftsmen sharing what they earn",
-  "tr": "Emek ortaklığı: iki zanaatkârın kazancı paylaşması",
-  "ar": "شركة الأبدان: اشتراك الصانعين فيما يكسبان"
+  "en": "Partnerships: in labour, on reputation, and the silent partnership's expenses",
+  "tr": "Ortaklıklar: emek ortaklığı, itibar ortaklığı ve mudârabede masraflar",
+  "ar": "الشركات: الأبدان والوجوه، ونفقة المضارب"
  },
  "lead": {
   "en": "All four allow partners to pool money and share the profit. They differ on a partnership with no capital, where two workers share whatever their labour earns.",
@@ -229,6 +229,110 @@
       "en": "The third kind, the partnership of reputations: that the two buy something on their credit, on their standing, and share its profit without capital … It is permitted, for it means each is the other's agent in buying and selling and guarantor of the price; and all of that is valid.",
       "tr": "Üçüncü tür vücûh şirketi: ikisinin sermayesiz, itibarlarıyla zimmetlerine bir şey alıp kârını paylaşması … Caizdir; çünkü anlamı, her birinin alım-satımda ötekinin vekili ve bedelin kefili olmasıdır; bunların hepsi geçerlidir.",
       "ar": "القسم الثالث شركة الوجوه وهي أن يشتريا في ذمتيهما بجاهيهما شيئا يشتركان في ربحه من غير أن يكون لهما رأس مال … وهي جائزة إذ معناها وكالة كل واحد منهما صاحبه في الشراء والبيع والكفالة بالثمن وكل ذلك صحيح."
+     }
+    }
+   }
+  },
+  {
+   "id": "mudarib_expenses",
+   "text": {
+    "en": "May the working partner in a silent partnership (muḍāraba) take his food and travel costs from its capital?",
+    "tr": "Mudârabede çalışan ortak yiyeceğini ve yol masraflarını sermayeden karşılayabilir mi?",
+    "ar": "هل للمضارب أن ينفق على نفسه من مال المضاربة؟"
+   },
+   "answers": [
+    {
+     "id": "travel",
+     "label": {
+      "en": "yes, when he travels with it",
+      "tr": "evet, onunla yolculuğa çıkınca",
+      "ar": "نعم إذا سافر به"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no, unless it was stipulated",
+      "tr": "hayır, şart koşulmadıkça",
+      "ar": "لا إلا بشرط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "travel",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 209,
+       "quote": "وإذا عمل المضارب في المصر فليست نفقته في المال، وإن سافر فطعامه وشرابه وكسوته وركوبه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the working partner works in his own town his upkeep is not from the capital; if he travels, his food, drink, clothing and mount are from the capital.",
+      "tr": "Mudârib kendi şehrinde çalışırsa nafakası sermayeden değildir; yolculuğa çıkarsa yiyeceği, içeceği, giyeceği ve bineği sermayedendir.",
+      "ar": "وإذا عمل المضارب في المصر فليست نفقته في المال وإن سافر فطعامه وشرابه وكسوته وركوبه في المال."
+     }
+    },
+    "maliki": {
+     "answer": "travel",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 199,
+       "quote": "وأنفق إن سافر ولم يبن بزوجته واحتمل المال لغير أهل وحج وغزو بالمعروف في المال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He spends (on himself) if he travels and has not consummated with his wife, and the capital can bear it — not for (travel to his) family, Hajj or raiding — in the customary way, from the capital.",
+      "tr": "Yolculuğa çıkmışsa, karısıyla zifafa girmemişse ve sermaye kaldırıyorsa (kendine) harcar — aile, hac ya da gazâ için değil — örfe göre, sermayeden.",
+      "ar": "وأنفق إن سافر ولم يبن بزوجته واحتمل المال لغير أهل وحج وغزو بالمعروف في المال."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 155,
+       "quote": "ولا ينفق منه على نفسه حضرا وكذا سفرا في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not spend from it on himself at home, nor while travelling, on the more evident view.",
+      "tr": "Ondan kendine ne ikamette harcar ne de, ezher görüşe göre, yolculukta.",
+      "ar": "ولا ينفق منه على نفسه حضرا وكذا سفرا في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 516,
+       "quote": "وليس للمضارب نفقة) من مال المضاربة (ولو مع السفر) بمال المضاربة؛ لأنه دخل على أن يستحق من الربح شيئا فلا يستحق غيره إذ لو استحقها لأفضى إلى اختصاصه به حيث لم يربح سوى النفقة (إلا بشرط كوكيل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The working partner has no upkeep from the capital, even when travelling with it, for he entered on the terms of a share of the profit and so deserves nothing else — unless it is stipulated, as with an agent.",
+      "tr": "Mudâribin, sermayeyle yolculukta bile, sermayeden nafakası yoktur; çünkü kârdan bir pay almak üzere girmiştir, başka bir şeye hak kazanmaz — vekil gibi, şart koşulmadıkça.",
+      "ar": "وليس للمضارب نفقة من مال المضاربة ولو مع السفر … إلا بشرط كوكيل."
      }
     }
    }

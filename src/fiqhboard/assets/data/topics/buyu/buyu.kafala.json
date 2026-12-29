@@ -15,9 +15,9 @@
   ]
  },
  "title": {
-  "en": "Guarantee: may the creditor go to the guarantor first?",
-  "tr": "Kefalet: alacaklı önce kefile gidebilir mi?",
-  "ar": "الضمان: هل يطالب الضامن مع حضور المدين؟"
+  "en": "Guarantee (kafāla): going to the guarantor first, and an unknown debt",
+  "tr": "Kefalet: önce kefile başvurmak ve miktarı bilinmeyen borç",
+  "ar": "الكفالة: مطالبة الكفيل أولا، وضمان المجهول"
  },
  "lead": {
   "en": "All four allow a guarantee of a debt, and let the guarantor who paid by the debtor's leave claim it back from him. The Mālikīs alone keep the creditor from demanding the guarantor while the debtor is present and able to pay.",
@@ -125,6 +125,110 @@
       "en": "If someone guarantees it for him he is not released: the debt is on both, and its owner may demand whichever of them he wishes.",
       "tr": "Biri ona kefil olursa borçlu kurtulmaz: borç ikisinin üzerindedir ve sahibi dilediğinden ister.",
       "ar": "صار الدين عليهما ولصاحبه مطالبة من شاء منهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "unknown",
+   "text": {
+    "en": "May one guarantee a debt whose amount is not known (\"I guarantee what he owes you\")?",
+    "tr": "Miktarı bilinmeyen bir borca kefil olunabilir mi (\"Onun sana borcuna kefilim\")?",
+    "ar": "هل يصح ضمان الدين المجهول (ضمنت ما لك عليه)؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم يصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no: the debt must be known",
+      "tr": "hayır: borcun bilinmesi gerekir",
+      "ar": "لا، يشترط كونه معلوما"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 90,
+       "quote": "وأما الكفالة بالمال فجائزة معلوما كان المكفول به أو مجهولا إذا كان دينا صحيحا مثل أن يقول تكفلت عنه بألف أو بما لك عليه أو بما يدركك في هذا البيع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A guarantee of property is permitted whether what is guaranteed is known or unknown, if it is a sound debt — as when he says \"I guarantee a thousand for him\", or \"what you are owed by him\", or \"what may fall on you in this sale\".",
+      "tr": "Mala kefalet, kefil olunan şey bilinsin bilinmesin, sahih bir borç ise caizdir — \"Onun için bine kefilim\", \"Onda alacağına\" ya da \"Bu satışta sana düşecek olana\" demesi gibi.",
+      "ar": "وأما الكفالة بالمال فجائزة معلوما كان المكفول به أو مجهولا إذا كان دينا صحيحا مثل أن يقول تكفلت عنه بألف أو بما لك عليه أو بما يدركك في هذا البيع."
+     }
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 176,
+       "quote": "بدين لازم أو آيل إليه لا كتابة بل كجعل وداين فلانا ولزم فيما ثبت وهل يقيد بما يعامل به؟ تأويلان وله الرجوع قبل المعاملة بخلاف احلف وأنا ضامن به إن أمكن استيفاؤه من ضامنه وإن جهل أو من له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The guarantee is) of a binding debt, or one that will become binding … if it can be recovered from its guarantor, even if (the debt) is unknown, or (the person) it is owed to.",
+      "tr": "(Kefalet) bağlayıcı ya da bağlayıcı hâle gelecek bir borca olur … kefilinden tahsil edilebilecekse, (borç) bilinmese de, kime olduğu (bilinmese de).",
+      "ar": "بدين لازم أو آيل إليه … إن أمكن استيفاؤه من ضامنه وإن جهل أو من له."
+     }
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 129,
+       "quote": "ويشترط في المضمون كونه ثابتا … وكونه معلوما في الجديد والإبراء من المجهول باطل في الجديد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is a condition of what is guaranteed that it be established … and that it be known, in the new doctrine; and releasing from an unknown (debt) is void, in the new doctrine.",
+      "tr": "Kefil olunan şeyin sabit olması şarttır … ve yeni mezhebe göre bilinmesi; yeni mezhebe göre bilinmeyen (borç)tan ibra da bâtıldır.",
+      "ar": "ويشترط في المضمون كونه ثابتا … وكونه معلوما في الجديد والإبراء من المجهول باطل في الجديد."
+     }
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 367,
+       "quote": "كون الحق معلوما) ؛ لأنه التزام حق في الذمة من غير معاوضة فصح في المجهول كالإقرار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor is it required that the right be known, for it is taking on a right in one's liability without an exchange, and so is valid for what is unknown, like an acknowledgement.",
+      "tr": "Hakkın bilinmesi de şart değildir; çünkü bu, karşılıksız olarak zimmete bir hak üstlenmektir; bu yüzden ikrar gibi bilinmeyende de geçerlidir.",
+      "ar": "ولا يعتبر كون الحق معلوما لأنه التزام حق في الذمة من غير معاوضة فصح في المجهول كالإقرار."
      }
     }
    }

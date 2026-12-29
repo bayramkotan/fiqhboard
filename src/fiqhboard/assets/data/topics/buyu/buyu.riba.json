@@ -353,6 +353,110 @@
      }
     }
    }
+  },
+  {
+   "id": "meat_animal",
+   "text": {
+    "en": "May meat be sold for a living animal of its own kind (mutton for a live sheep)?",
+    "tr": "Et, kendi cinsinden canlı bir hayvan karşılığında (koyun eti canlı koyuna) satılabilir mi?",
+    "ar": "هل يجوز بيع اللحم بالحيوان من جنسه؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يجوز"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا يجوز"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 63,
+       "quote": "ويجوز بيع اللحم بالحيوان عند أبي حنيفة وأبي يوسف. وقال محمد: إذا باعه بلحم من جنسه لا يجوز إلا إذا كان اللحم المفرز أكثر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling meat for an animal is permitted according to Abū Ḥanīfa and Abū Yūsuf. Muḥammad said: if he sells it for meat of its own kind it is not permitted unless the separated meat is more.",
+      "tr": "Ebû Hanîfe ve Ebû Yûsuf'a göre eti hayvan karşılığında satmak caizdir. Muhammed: kendi cinsinden (hayvanın) etine karşılık satarsa, ayrılmış et daha fazla olmadıkça caiz değildir, dedi.",
+      "ar": "ويجوز بيع اللحم بالحيوان عند أبي حنيفة وأبي يوسف. وقال محمد: إذا باعه بلحم من جنسه لا يجوز إلا إذا كان اللحم المفرز أكثر."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 148,
+       "quote": "وفسد منهي عنه إلا لدليل كحيوان بلحم جنسه إن لم يطبخ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is forbidden is void unless there is proof (otherwise), such as an animal for the meat of its own kind, if (the meat) is not cooked.",
+      "tr": "Yasaklanan şey, aksine delil olmadıkça fâsiddir; pişirilmemişse hayvanın kendi cinsinin etiyle (satışı) gibi.",
+      "ar": "وفسد منهي عنه إلا لدليل كحيوان بلحم جنسه إن لم يطبخ."
+     }
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 96,
+       "quote": "ويحرم بيع اللحم بالحيوان من جنسه وكذا بغير جنسه من مأكول وغيره في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling meat for an animal of its own kind is forbidden, and so for one of another kind, eaten or not, on the more evident view.",
+      "tr": "Eti kendi cinsinden hayvana satmak haramdır; ezher görüşe göre, yenen olsun olmasın başka cinsten hayvana satmak da öyledir.",
+      "ar": "ويحرم بيع اللحم بالحيوان من جنسه وكذا بغير جنسه من مأكول وغيره في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 255,
+       "quote": "ولا يجوز بيع لحم بحيوان من جنسه) لما روى مالك عن زيد بن أسلم عن سعيد بن المسيب «أن النبي - صلى الله عليه وسلم - نهى عن بيع اللحم بالحيوان» قال ابن عبد البر: هذا أحسن أسانيده ولأنه مال ربوي بيع بما فيه من جنسه مع جهالة المقدار كالسمسم بالشيرج (ويصح) بيع لحم (ب) حيوان (غير جنسه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling meat for an animal of its own kind is not permitted, for Mālik relates from Saʿīd ibn al-Musayyab that the Prophet ﷺ forbade selling meat for an animal … and because it is a usurious good sold for what contains its own kind without knowing the amount, like sesame for its oil. Selling meat for an animal of another kind is valid.",
+      "tr": "Eti kendi cinsinden hayvana satmak caiz değildir; çünkü Mâlik, Saîd b. el-Müseyyeb'den Peygamber'in ﷺ eti hayvana satmayı yasakladığını rivayet eder … ve çünkü bu, miktarı bilinmeden içinde kendi cinsi bulunan şeye satılmış ribevî bir maldır, susamı yağına satmak gibi. Eti başka cinsten hayvana satmak ise geçerlidir.",
+      "ar": "ولا يجوز بيع لحم بحيوان من جنسه … ولأنه مال ربوي بيع بما فيه من جنسه مع جهالة المقدار كالسمسم بالشيرج، ويصح بيع لحم بحيوان غير جنسه."
+     }
+    }
+   }
   }
  ]
 }

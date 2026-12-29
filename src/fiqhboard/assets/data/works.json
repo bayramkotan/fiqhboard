@@ -8,7 +8,9 @@
   "author_ar": "القدوري",
   "died": 428,
   "edition": "تحقيق كامل محمد محمد عويضة، دار الكتب العلمية، ط. الأولى، 1418ه - 1997م",
-  "openiti": "0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1"
+  "openiti": "0428AbuHusaynQuduri.Mukhtasar.Sham19Y0124336-ara1",
+  "oir": "oir-000053",
+  "oir_url": "https://openislamicrepo.com/oir-000053"
  },
  {
   "id": "hidaya",
@@ -19,7 +21,9 @@
   "author_ar": "المرغيناني",
   "died": 593,
   "edition": "تحقيق طلال يوسف، دار احياء التراث العربي - بيروت - لبنان، 4 أجزاء",
-  "openiti": "0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1"
+  "openiti": "0593BurhanDinFarghaniMarghinani.HidayaFiSharhBidaya.Shamela0011820-ara1",
+  "oir": "oir-000074",
+  "oir_url": "https://openislamicrepo.com/oir-000074"
  },
  {
   "id": "radd",
@@ -30,7 +34,9 @@
   "author_ar": "ابن عابدين",
   "died": 1252,
   "edition": "دار الفكر-بيروت، ط. الثانية، 1412هـ - 1992م، 6 أجزاء",
-  "openiti": "1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1"
+  "openiti": "1252IbnCabidinDimashqi.RaddMukhtar.Shamela0021613-ara1",
+  "oir": "oir-006573",
+  "oir_url": "https://openislamicrepo.com/oir-006573"
  },
  {
   "id": "khalil",
@@ -41,7 +47,9 @@
   "author_ar": "خليل بن إسحاق",
   "died": 776,
   "edition": "تحقيق أحمد جاد، دار الحديث/القاهرة، ط. الأولى، 1426هـ/2005مـ",
-  "openiti": "0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1"
+  "openiti": "0767KhalilIbnIshaq.MukhtasarKhalil.Shamela0011355-ara1",
+  "oir": "oir-004678",
+  "oir_url": "https://openislamicrepo.com/oir-004678"
  },
  {
   "id": "sharh_kabir",
@@ -52,7 +60,9 @@
   "author_ar": "الدردير",
   "died": 1201,
   "edition": "تحقيق محمد عليش، دار الفكر، 4 أجزاء",
-  "openiti": "1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1"
+  "openiti": "1201AhmadDardirAbuBarakat.SharhKabir.JK000193-ara1",
+  "oir": "oir-006411",
+  "oir_url": "https://openislamicrepo.com/oir-006411"
  },
  {
   "id": "minhaj",
@@ -63,7 +73,9 @@
   "author_ar": "النووي",
   "died": 676,
   "edition": "تحقيق عوض قاسم أحمد عوض، دار الفكر، ط. الأولى، 1425هـ/2005م",
-  "openiti": "0676Nawawi.MinhajTalibin.Shamela0012096-ara1"
+  "openiti": "0676Nawawi.MinhajTalibin.Shamela0012096-ara1",
+  "oir": "oir-000088",
+  "oir_url": "https://openislamicrepo.com/oir-000088"
  },
  {
   "id": "tuhfa",
@@ -74,7 +86,9 @@
   "author_ar": "ابن حجر الهيتمي",
   "died": 974,
   "edition": "المكتبة التجارية الكبرى بمصر لصاحبها مصطفى محمد، 10 أجزاء",
-  "openiti": "0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1"
+  "openiti": "0974IbnHajarHaytami.TuhfatMuhtaj.Shamela0009059BK1-ara1",
+  "oir": "oir-000115",
+  "oir_url": "https://openislamicrepo.com/oir-000115"
  },
  {
   "id": "umda",
@@ -85,7 +99,9 @@
   "author_ar": "ابن قدامة",
   "died": 620,
   "edition": "تحقيق أحمد محمد عزوز، المكتبة العصرية، ط. 1425هـ - 2004م",
-  "openiti": "0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1"
+  "openiti": "0620IbnQudamaMaqdisi.CumdatFiqh.Shamela0011315-ara1",
+  "oir": "oir-003469",
+  "oir_url": "https://openislamicrepo.com/oir-003469"
  },
  {
   "id": "kashshaf",
@@ -96,7 +112,9 @@
   "author_ar": "البهوتي",
   "died": 1051,
   "edition": "دار الكتب العلمية، 6 أجزاء",
-  "openiti": "1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1"
+  "openiti": "1051IbnYunusBuhutiHanbali.KashshafQinac.Shamela0021642-ara1",
+  "oir": "oir-006058",
+  "oir_url": "https://openislamicrepo.com/oir-006058"
  },
  {
   "id": "bidaya",
@@ -107,7 +125,9 @@
   "author_ar": "ابن رشد",
   "died": 595,
   "edition": "دار الحديث - القاهرة، 4 أجزاء",
-  "openiti": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1"
+  "openiti": "0595IbnRushdHafid.BidayatMujtahid.Shamela0021739-ara1",
+  "oir": "oir-000075",
+  "oir_url": "https://openislamicrepo.com/oir-000075"
  },
  {
   "id": "mughni",
@@ -118,6 +138,8 @@
   "author_ar": "ابن قدامة",
   "died": 620,
   "edition": "مكتبة القاهرة، 10 أجزاء",
-  "openiti": "0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1"
+  "openiti": "0620IbnQudamaMaqdisi.Mughni.Shamela0008463-ara1",
+  "oir": "oir-000078",
+  "oir_url": "https://openislamicrepo.com/oir-000078"
  }
 ]

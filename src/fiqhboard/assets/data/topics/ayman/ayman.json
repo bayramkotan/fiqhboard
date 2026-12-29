@@ -569,6 +569,109 @@
      }
     }
    }
+  },
+  {
+   "id": "tahrim",
+   "text": {
+    "en": "Someone says of a lawful thing other than his wife — a food, a garment — \"it is forbidden to me\": if he then uses it, does he owe the expiation of an oath?",
+    "tr": "Biri karısı dışında helâl bir şey — bir yiyecek, bir elbise — için \"bu bana haramdır\" der: sonra onu kullanırsa yemin kefareti gerekir mi?",
+    "ar": "من حرم على نفسه شيئا من الحلال غير زوجته كطعام أو ثوب: هل تلزمه كفارة يمين إن فعله؟"
+   },
+   "answers": [
+    {
+     "id": "expiation",
+     "label": {
+      "en": "yes: it does not become forbidden, but using it owes an oath's expiation",
+      "tr": "evet: haram olmaz ama kullanırsa yemin kefareti gerekir",
+      "ar": "نعم: لا يحرم وعليه كفارة يمين إن فعله"
+     }
+    },
+    {
+     "id": "idle",
+     "label": {
+      "en": "no: the words are idle",
+      "tr": "hayır: söz boştur (lağv)",
+      "ar": "لا: هو لغو"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "expiation",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 320,
+       "quote": "ومن حرم على نفسه شيئا مما يملكه لم يصر محرما وعليه إن استباحه كفارة يمين وقال الشافعي رحمه الله لا كفارة عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever forbids himself something he owns does not make it forbidden, but if he takes it as lawful he owes the expiation of an oath. Al-Shāfiʿī said he owes no expiation.",
+      "tr": "Sahip olduğu bir şeyi kendine haram kılan onu haram yapmış olmaz; ama onu helâl sayıp kullanırsa yemin kefareti gerekir. Şâfiî: ona kefaret gerekmez, dedi.",
+      "ar": "ومن حرم على نفسه شيئا مما يملكه لم يصر محرما وعليه إن استباحه كفارة يمين وقال الشافعي رحمه الله لا كفارة عليه."
+     }
+    },
+    "maliki": {
+     "answer": "idle",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 83,
+       "quote": "وتحريم الحلال في غير الزوجة والأمة: لغو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Forbidding the lawful, other than the wife and the slave woman, is idle.",
+      "tr": "Eş ve câriye dışında helâli haram kılmak lağvdır (boştur).",
+      "ar": "وتحريم الحلال في غير الزوجة والأمة لغو."
+     }
+    },
+    "shafii": {
+     "answer": "idle",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 231,
+       "quote": "ولو قال هذا الثوب أو الطعام أو العبد حرام علي فلغو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he says \"this garment\", or \"this food\", or \"this slave is forbidden to me\", it is idle.",
+      "tr": "\"Bu elbise\", \"bu yiyecek\" ya da \"bu köle bana haramdır\" derse, bu lağvdır (boştur).",
+      "ar": "ولو قال هذا الثوب أو الطعام أو العبد حرام علي فلغو."
+     }
+    },
+    "hanbali": {
+     "answer": "expiation",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 109,
+       "quote": "وإن ظاهر من أمته أو حرمها أو حرم شيئا مباحا أو ظاهرات المرأة من زوجها أو حرمته لم يحرم وكفارته كفارة يمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he declares ẓihār from his slave woman, or forbids her, or forbids something permitted … it does not become forbidden, and its expiation is the expiation of an oath.",
+      "tr": "Câriyesinden zıhâr yapar, onu haram kılar ya da mubah bir şeyi haram kılarsa … haram olmaz; kefareti yemin kefaretidir.",
+      "ar": "وإن ظاهر من أمته أو حرمها أو حرم شيئا مباحا … لم يحرم وكفارته كفارة يمين."
+     }
+    }
+   }
   }
  ]
 }
