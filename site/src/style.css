@@ -362,3 +362,9 @@ html[dir="rtl"] .mrow:hover .mq, html[dir="rtl"] .mrow.on .mq { box-shadow: inse
 .tr-src { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: center; }
 .tr-rights { display: flex; gap: .5rem; align-items: flex-start; color: var(--muted); font-size: .86rem; }
 .tr-rights input { margin-top: .25rem; }
+
+/* Open Islamic Repo: a work's permanent page on openislamicrepo.com */
+.oir-link { font: 500 0.8rem var(--sans); color: var(--lapis); text-decoration: none; white-space: nowrap; }
+.oir-link:hover, .oir-link:focus-visible { text-decoration: underline; }
+.drawer .oir-row { grid-column: 2; display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin: 0 0 0.4rem; }
+.book-oir { align-self: center; }

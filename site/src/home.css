@@ -408,3 +408,4 @@ html[dir="rtl"] .timeline .tick { transform: translateX(50%); }
 .foot-family span { display: flex; flex-direction: column; line-height: 1.25; direction: ltr; text-align: left; }
 .foot-family b { font-size: 1.02rem; font-weight: 700; color: #F1F4F8; }
 .foot-family small { font-size: .86rem; color: var(--on-deep2); }
+.work-oir { margin-top: 4px; font-size: .82rem; font-family: var(--ui); color: var(--brand); align-self: flex-start; }

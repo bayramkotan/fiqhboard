@@ -38,7 +38,7 @@ from fiqhboard.core import bookmarks, compare, export
 from fiqhboard.core.data import SCHOOL_IDS, Data, Position, Question, Topic, checked, cite, pick
 from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
-from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label, small
+from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label, oir_link, small
 
 ISNADY_SEARCH = "https://isnady.net/search?q={q}&book={book}"
 HADITH_BOOKS = {"bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "malik", "ahmad", "darimi"}
@@ -368,6 +368,9 @@ class Drawer(QScrollArea):
                                                                               s.get("quote") or ""))
                 row = QHBoxLayout()
                 row.addStretch(1)
+                link = oir_link(data.works.get(s["work"], {}))
+                if link:
+                    row.addWidget(link)
                 row.addWidget(go)
                 box.addLayout(row)
         return card

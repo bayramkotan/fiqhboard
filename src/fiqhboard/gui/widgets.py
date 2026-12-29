@@ -146,3 +146,22 @@ class FlowLayout(QLayout):
             line = max(line, hint.height())
         return y + line - rect.y() + m.bottom()
 
+
+
+def oir_link(work: dict) -> QPushButton | None:
+    """'OIR oir-000053 ↗': the work's permanent page on openislamicrepo.com, or None when it has no OIR id."""
+    from PySide6.QtCore import QUrl
+    from PySide6.QtGui import QDesktopServices
+
+    from fiqhboard.core import oir
+
+    found = oir.of(work)
+    if not found:
+        return None
+    oir_id, url = found
+    button = QPushButton(f"OIR {oir_id} ↗")
+    button.setObjectName("Link")
+    button.setCursor(Qt.CursorShape.PointingHandCursor)
+    button.setToolTip(url)
+    button.clicked.connect(lambda _c=False, u=url: QDesktopServices.openUrl(QUrl(u)))
+    return button

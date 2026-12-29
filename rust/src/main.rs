@@ -186,6 +186,7 @@ fn topic(data: &Data, a: &Args) -> u8 {
                 "positions": SCHOOLS.iter().filter_map(|s| q.positions.get(*s).map(|p| (s.to_string(), json!({
                     "answer": p.answer, "label": q.answer_label(&p.answer, lang), "term": p.term, "basis": p.basis,
                     "source": data.cite(&p.sources), "status": p.status,
+                    "oir": p.sources.iter().filter_map(|s| data.work(&s.work)).filter_map(|w| w.oir.clone()).collect::<Vec<_>>(),
                     "quotes": p.sources.iter().filter_map(|s| s.quote.clone()).collect::<Vec<_>>(),
                     "note": p.note.as_ref().map(|n| pick(n, lang))})))).collect::<serde_json::Map<_, _>>(),
                 "evidence": q.evidence.iter().filter_map(|e| data.evidence(e)).map(|e| json!({
@@ -220,6 +221,24 @@ fn topic(data: &Data, a: &Args) -> u8 {
             }
         }
         if single {
+            let mut cited: Vec<&fiqhboard::Work> = Vec::new();
+            for s in SCHOOLS {
+                for src in q.positions.get(s).map(|p| p.sources.as_slice()).unwrap_or(&[]) {
+                    if let Some(work) = data.work(&src.work) {
+                        if work.oir.is_some() && !cited.iter().any(|c| c.id == work.id) {
+                            cited.push(work);
+                        }
+                    }
+                }
+            }
+            if !cited.is_empty() {
+                println!("\n  Sources on openislamicrepo.com");
+                for work in cited {
+                    let id = work.oir.clone().unwrap_or_default();
+                    let url = work.oir_url.clone().unwrap_or_else(|| format!("https://openislamicrepo.com/{id}"));
+                    println!("    {} — {}  {id}  {url}", work.title, work.author);
+                }
+            }
             for e in q.evidence.iter().filter_map(|e| data.evidence(e)) {
                 println!("\n  {}: {}", pick(&e.reference, lang), e.ar);
                 if lang != "ar" && !e.text.is_empty() {

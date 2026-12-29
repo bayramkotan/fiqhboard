@@ -136,6 +136,12 @@ pub struct Work {
     /// The OpenITI version of the text the passages were read in.
     #[serde(default)]
     pub openiti: Option<String>,
+    /// The work's permanent id in the Open Islamic Repo, such as `oir-000053`.
+    #[serde(default)]
+    pub oir: Option<String>,
+    /// The work's page there: `https://openislamicrepo.com/<oir>`.
+    #[serde(default)]
+    pub oir_url: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]

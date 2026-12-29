@@ -9,12 +9,13 @@ from __future__ import annotations
 
 import html
 
-from PySide6.QtCore import QSize, QThread, Qt, QTimer, Signal
+from PySide6.QtCore import QSize, QThread, Qt, QTimer, QUrl, Signal
+from PySide6.QtGui import QDesktopServices
 from PySide6.QtWidgets import (QComboBox, QFrame, QHBoxLayout, QLineEdit, QListWidget, QListWidgetItem, QProgressBar,
                                QPushButton, QSplitter, QStackedWidget, QTextBrowser, QTreeWidget, QTreeWidgetItem,
                                QVBoxLayout, QWidget)
 
-from fiqhboard.core import books
+from fiqhboard.core import books, oir
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
 from fiqhboard.core.i18n import t
 from fiqhboard.gui import theme
@@ -118,6 +119,12 @@ class BooksPage(QWidget):
         bar = QHBoxLayout()
         self.book_title = arabic("", 15, bold=True, color=theme.current().ink)
         bar.addWidget(self.book_title, 1)
+        self.oir = QPushButton()      # the work's page on openislamicrepo.com, when it has an OIR id
+        self.oir.setObjectName("Link")
+        self.oir.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.oir.clicked.connect(lambda: QDesktopServices.openUrl(QUrl(self.oir.toolTip())))
+        self.oir.hide()
+        bar.addWidget(self.oir)
         self.find = QLineEdit()
         self.find.setPlaceholderText(t("Search in this book…"))
         self.find.setClearButtonEnabled(True)
@@ -210,6 +217,13 @@ class BooksPage(QWidget):
         self._fill_shelf(result)
         if self.pending:
             QTimer.singleShot(0, lambda: self.open_at(*self.pending))
+
+    def _work(self, wid: str) -> dict:
+        """The work's record: works.json, or the Siyar in scholars.json."""
+        if wid in self.data.works:
+            return self.data.works[wid]
+        work = getattr(self.data.scholars, "work", None) or {}
+        return work if work.get("id") == wid else {}
 
     def _work_info(self, wid: str) -> tuple[str, str, str]:
         """(group, the name in the interface language, the Arabic name)"""
@@ -318,6 +332,11 @@ class BooksPage(QWidget):
         _g, latin, ar = self._work_info(wid)
         self.book_title.setText(ar)
         self.book_title.setToolTip(latin)
+        found = oir.of(self._work(wid))
+        self.oir.setVisible(bool(found))
+        if found:
+            self.oir.setText(f"OIR {found[0]} ↗")
+            self.oir.setToolTip(found[1])
         self._fill_toc()
         self.vol.blockSignals(True)
         self.vol.clear()

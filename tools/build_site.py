@@ -48,6 +48,10 @@ def export(data) -> dict:
                if s.get("work") in data.works and data.works[s["work"]].get("edition")]
         if eds:
             out["ed"] = eds
+        # the works quoted, once each: their Open Islamic Repo ids and links are in "works"
+        cited = list(dict.fromkeys(s["work"] for s in p.sources if s.get("work") in data.works))
+        if cited:
+            out["w"] = cited
         return out
 
     return {
@@ -109,11 +113,13 @@ def main() -> None:
                                               encoding="utf-8")
     # the books page: the works, by school, with their names; the texts themselves come from fiqhboard-data
     shelf = [{"id": w["id"], "school": w.get("school") or "", "latin": f"{w['author']}, {w['title']}",
-              "ar": f"{w['title_ar']} — {w['author_ar']}", "edition": w.get("edition", "")} for w in data.works.values()]
+              "ar": f"{w['title_ar']} — {w['author_ar']}", "edition": w.get("edition", ""),
+              "oir": w.get("oir", ""), "oir_url": w.get("oir_url", "")} for w in data.works.values()]
     if data.scholars and data.scholars.work:
         w = data.scholars.work
         shelf.append({"id": w["id"], "school": "scholars", "latin": f"{w['author']}, {w['title']}",
-                      "ar": f"{w['title_ar']} — {w['author_ar']}", "edition": w.get("edition", "")})
+                      "ar": f"{w['title_ar']} — {w['author_ar']}", "edition": w.get("edition", ""),
+                      "oir": w.get("oir", ""), "oir_url": w.get("oir_url", "")})
     names = {sid: data.school(sid)["name"] for sid in ("hanafi", "maliki", "shafii", "hanbali")}
     (OUT / "data" / "books.json").write_text(json.dumps({"schools": names, "works": shelf}, ensure_ascii=False),
                                              encoding="utf-8")

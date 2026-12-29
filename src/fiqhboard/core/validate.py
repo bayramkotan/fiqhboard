@@ -51,7 +51,7 @@ KEYS = {   # allowed keys per object (a misspelt key is an error, not a silently
     "doption": {"label", "to"},
     "school": {"id", "name", "eponym", "founder", "born", "died", "city", "students", "regions"},
     "basis": {"latin", "ar", "school", "relied"},
-    "work": {"id", "school", "title", "title_ar", "author", "author_ar", "died", "openiti", "edition"},
+    "work": {"id", "school", "title", "title_ar", "author", "author_ar", "died", "openiti", "oir", "oir_url", "edition"},
     "evidence": {"id", "kind", "ref", "ar", "text"},
     "term": {"id", "latin", "ar", "kind", "def", "root", "see"},
     "school_term": {"id", "def"},
@@ -121,7 +121,7 @@ def _read(report: Report, rel: str):
 _STR = (str,)
 TYPES = {
     **{k: (_STR, "a string") for k in ("id", "answer", "term", "basis", "work", "kind", "status", "latin",
-                                       "use", "school", "quote")},
+                                       "use", "school", "quote", "oir", "oir_url")},
     **{k: ((str, int), "a string or a number") for k in ("vol", "page")},
     **{k: ((list,), "a list") for k in ("answers", "questions", "sources", "other_views", "terms", "evidence", "see",
                                         "rows", "options", "topics", "diagrams", "schools")},
@@ -247,8 +247,21 @@ def _works(report: Report) -> set:
             report.error(f, where, f"unknown school {w.get('school')!r} (null for a comparative work)")
         if not isinstance(w.get("died"), int) or not 0 < w.get("died", 0) < 1500:
             report.error(f, where, "died must be the hijri year of the author's death, a number")
+        _oir(report, f, where, w)
     report.counts["works"] = len(ids)
     return ids
+
+
+def _oir(report: Report, f: str, where: str, w: dict) -> None:
+    """A work's Open Islamic Repo id and link: oir-NNNNNN, and the link is that id's page."""
+    from fiqhboard.core import oir
+
+    if "oir" not in w and "oir_url" not in w:
+        return
+    if not isinstance(w.get("oir"), str) or not oir.ID.fullmatch(w["oir"]):
+        report.error(f, where, f"oir must be an Open Islamic Repo id like oir-000053, not {w.get('oir')!r}")
+    elif w.get("oir_url", oir.url(w["oir"])) != oir.url(w["oir"]):
+        report.error(f, where, f"oir_url must be {oir.url(w['oir'])}, the page of {w['oir']}")
 
 
 def _evidence(report: Report) -> set:
@@ -597,6 +610,8 @@ def _scholars(report, rel) -> None:
                     report.error(rel, w, "give the page (and volume), or the section for an unpaged part")
 
     keys("", s, "file", ("people", "links", "work", "cities", "generations"))
+    if isinstance(s.get("work"), dict):
+        _oir(report, rel, "work", s["work"])
     cities = {c.get("id") for c in s.get("cities") or [] if isinstance(c, dict)}
     roles = {r.get("id") for r in s.get("roles") or [] if isinstance(r, dict)}
     people = {}

@@ -2,7 +2,7 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
-## [Unreleased]
+## [0.0.21] — 2026-12-30
 
 - **The books now come from the Open Islamic Repo** ([openislamicrepo.com](https://openislamicrepo.com)): when a book is opened for the first time it is downloaded from fiqhboard-data, then, if that cannot be reached, from its file in the Open Islamic Repo at the commit sources.json names, and only then from OpenITI's release. All thirteen texts are the same bytes there (checked against the repo's catalog). fiqhboard-data fetches its texts from the Open Islamic Repo too.
 - **A new source for the Mālikī school: al-Kharashī's commentary on Mukhtaṣar Khalīl** (*Sharḥ Mukhtaṣar Khalīl*, d. 1101, Dār al-Fikr, 8 volumes; Open Islamic Repo [oir-006193](https://openislamicrepo.com/oir-006193)) — a full commentary covering every chapter, so Mālikī positions in sales and the other dealings can be quoted from it where Khalīl's own wording is too brief. In works.json, the Sources page, the Books shelf and `fqb sources`; its text is in fiqhboard-data.
@@ -10,8 +10,6 @@ Every release of fiqhboard, newest first. The same version number is published o
 - **8 more questions, every position quoted from its book with volume and page**: the sermon and the turning of the cloak at the prayer for rain; the working partner's expenses in a silent partnership (*muḍāraba*); whether one man and two women may witness marriage, divorce and the like; selling fresh dates for dried; whether circumcision is obligatory.
 - Three questions added twice under other names are kept once: the Friday quorum (in Congregational prayer), and working animals and herds kept together (in Zakat on wealth).
 - 99 topics, 358 questions, 1432 positions, 12 works.
-
-## [0.0.21] — 2026-12-29
 
 - **Every work carries its Open Islamic Repo id and a link to its page** ([openislamicrepo.com](https://openislamicrepo.com)): `oir` and `oir_url` in works.json (and the Siyar in scholars.json), matched on the exact OpenITI edition each work is quoted from — al-Qudūrī's *al-Mukhtaṣar* is `oir-000053`, al-Hidāya `oir-000074`, Mukhtaṣar Khalīl `oir-004678`, Minhāj al-Ṭālibīn `oir-000088`, ʿUmdat al-Fiqh `oir-003469`, and so on for all twelve. Shown:
   - **in the window**: on the Sources page beside "Read the book", under each source in the evidence drawer, at the head of the book in Books, and under the passages on the Scholars page — "OIR oir-000053 ↗" opens the work's page;

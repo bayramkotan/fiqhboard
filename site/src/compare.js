@@ -140,6 +140,7 @@ function drawDrawer() {
         term ? [el("dt", {}, t("cmp_term")), el("dd", {}, el("span", { class: "arabic" }, term.ar), " ", term.latin)] : null,
         el("dt", {}, t("cmp_basis")), el("dd", {}, (DATA.bases[p.b] || {}).latin || p.b, " ", el("span", { class: "arabic" }, (DATA.bases[p.b] || {}).ar || "")),
         el("dt", {}, t("cmp_source")), el("dd", {}, el("span", { title: (p.ed || []).join("\n") }, p.src), " ", el("span", { class: "status" }, p.st === "reviewed" ? t("cmp_reviewed") : t("cmp_draft"))),
+        oirLinks(p.w),
         (p.q || []).map((text, i) => el("dd", { class: "passage-row" }, el("p", { class: "arabic passage", dir: "rtl" }, text),
           p.loc && p.loc[i] ? el("a", { class: "book-link", href: bookHref(p.loc[i], text) }, t("bk_open") + " ↗") : null)),
         p.n ? [el("dt", {}, t("cmp_note")), el("dd", {}, pick(p.n))] : null));
@@ -159,6 +160,14 @@ function drawDrawer() {
 }
 
 /** The page of the book a passage is on, the passage's first words carried along to be marked there. */
+/** The quoted works' permanent pages on openislamicrepo.com: "OIR oir-000074 ↗", one per work. */
+function oirLinks(works) {
+  const found = (works || []).map((id) => DATA.works[id]).filter((w) => w && w.oir);
+  if (!found.length) return null;
+  return el("dd", { class: "oir-row" }, ...found.map((w) => el("a", { class: "oir-link", href: w.oir_url || `https://openislamicrepo.com/${w.oir}`,
+    target: "_blank", rel: "noopener", title: `${w.author}, ${w.title} — openislamicrepo.com` }, `OIR ${w.oir} ↗`)));
+}
+
 function bookHref([work, vol, page], quote) {
   const words = (quote || "").split("…")[0].trim().split(/\s+/).slice(0, 8).join(" ");
   return `book.html#${work}/${vol || 0}/${page}` + (words ? `/${encodeURIComponent(words)}` : "");

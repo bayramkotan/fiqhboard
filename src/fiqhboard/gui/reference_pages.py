@@ -8,7 +8,7 @@ from fiqhboard.core import stats
 from fiqhboard.core.data import SCHOOL_IDS, Data, pick
 from fiqhboard.core.i18n import n_, t
 from fiqhboard.gui import theme
-from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label
+from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, direction, label, oir_link
 
 
 class _Page(QWidget):
@@ -242,6 +242,9 @@ class SourcesPage(_Page):
                 read.setCursor(Qt.CursorShape.PointingHandCursor)
                 read.clicked.connect(lambda _c=False, wid=w["id"]: self.open_book.emit(wid, 0, 0, ""))
                 row.addWidget(read)
+                link = oir_link(w)
+                if link:
+                    row.addWidget(link)
                 box.addLayout(row)
                 if w.get("edition"):
                     edition = arabic(w["edition"], 10.5, color=theme.current().muted)

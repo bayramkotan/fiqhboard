@@ -102,7 +102,8 @@ COMMANDS_DOC = {
                "prayer by the shadow …); -o writes one as an SVG file.",
                [("fqb figure", "the list"), ("fqb figure salat.times -o times.svg", "one drawing as SVG")]),
     "sources": ("books", "the works the positions are quoted from",
-                "The works by school, with their authors and death years, and how many positions cite each.",
+                "The works by school, with their authors and death years, and each one's permanent id and page on "
+                "the Open Islamic Repo (openislamicrepo.com).",
                 [("fqb sources", "the list")]),
     "book": ("books", "the books themselves: read a page, the contents, search one",
              "The works themselves, as their editions print them. Each is downloaded from fiqhboard-data the first time "
@@ -442,6 +443,14 @@ def _positive(text: str) -> int:
     return n
 
 
+def _oir_of(data, work_id) -> dict:
+    """{"oir": …, "oir_url": …} of a work, for JSON output; {} when it has no Open Islamic Repo id."""
+    from fiqhboard.core import oir
+
+    found = oir.of(data.works.get(work_id) or {})
+    return {"oir": found[0], "oir_url": found[1]} if found else {}
+
+
 def _position_json(data, q, p, lang) -> dict:
     from fiqhboard.core.data import cite, pick
 
@@ -450,7 +459,7 @@ def _position_json(data, q, p, lang) -> dict:
     return {"answer": p.answer, "label": pick(q.answer(p.answer).label, lang),
             "term": {"id": p.term, "latin": term["latin"], "ar": term["ar"]} if term else None,
             "basis": {"id": p.basis, "latin": basis.get("latin"), "ar": basis.get("ar")},
-            "note": pick(p.note, lang) or None, "sources": [{**x, "cite": cite(data, x)} for x in p.sources],
+            "note": pick(p.note, lang) or None, "sources": [{**x, "cite": cite(data, x), **_oir_of(data, x.get("work"))} for x in p.sources],
             "status": p.status, "other": [_position_json(data, q, o, lang) for o in p.other]}
 
 
@@ -485,6 +494,7 @@ def cmd_term(args) -> int:
 
 
 def cmd_sources(args) -> int:
+    from fiqhboard.core import oir
     from fiqhboard.core.data import SCHOOL_IDS, load, pick
 
     data = load()
@@ -498,8 +508,10 @@ def cmd_sources(args) -> int:
         print(pick(data.school(school)["name"], args.lang) if school else "Comparative")
         for w in works:
             print(f"    {w['title']} — {w['author']} (d. {w['died']})    {w['title_ar']} — {w['author_ar']}")
+            if w.get("oir"):
+                print(f"        OIR {w['oir']}  {oir.url(w['oir'])}")
         print()
-    print("Death years are hijri.")
+    print("Death years are hijri. OIR: the work's permanent id and page on openislamicrepo.com.")
     return 0
 
 
@@ -692,7 +704,7 @@ def cmd_data(args) -> int:
 
 
 def cmd_book(args) -> int:
-    from fiqhboard.core import books
+    from fiqhboard.core import books, oir
 
     entries = books.catalog()
     if not entries:
@@ -700,12 +712,14 @@ def cmd_book(args) -> int:
         return 1
     if not args.work:
         rows = [{"work": e.id, "title": e.title_ar, "volumes": e.volumes, "size_mb": round(e.bytes / 1e6, 1),
-                 "downloaded": books.downloaded(e)} for e in entries.values()]
+                 "downloaded": books.downloaded(e), "oir": e.oir or None,
+                 "oir_url": oir.url(e.oir) if e.oir else None} for e in entries.values()]
         if args.json:
             _dump(rows)
         else:
             for r in rows:
-                print(f"{'✓' if r['downloaded'] else ' '} {r['work']:<12} {r['size_mb']:>5} MB  {r['title']}")
+                print(f"{'✓' if r['downloaded'] else ' '} {r['work']:<12} {r['size_mb']:>5} MB  {r['title']}"
+                      + (f"   {r['oir']}  {r['oir_url']}" if r["oir"] else ""))
         return 0
     entry = entries.get(args.work)
     if entry is None:
@@ -761,10 +775,13 @@ def cmd_book(args) -> int:
         print(f"no page {args.page} in {args.work}", file=sys.stderr)
         return 1
     if args.json:
-        _dump({"work": entry.id, "page": book.label(index),
+        _dump({"work": entry.id, "page": book.label(index), "oir": entry.oir or None,
+               "oir_url": oir.url(entry.oir) if entry.oir else None,
                "chapter": [h.title for h in book.chapter_of(index)], "text": book.page_text(index)})
     else:
         print(f"{entry.title_ar} · {book.label(index)} · " + " ‹ ".join(h.title for h in book.chapter_of(index)))
+        if entry.oir:
+            print(f"OIR {entry.oir}  {oir.url(entry.oir)}")
         print()
         print(book.page_text(index))
     return 0
@@ -1187,7 +1204,7 @@ def _row(data, q, lang, schools, names, w) -> list[str]:
 def _question_full(data, topic, q, lang, schools=None) -> None:
     """One question in full: the row, then each school's note, other views, source and quoted passage, then the
     evidence."""
-    from fiqhboard.core import compare
+    from fiqhboard.core import compare, oir
     from fiqhboard.core.data import SCHOOL_IDS, checked, cite, pick
 
     schools = schools or list(SCHOOL_IDS)
@@ -1227,6 +1244,17 @@ def _question_full(data, topic, q, lang, schools=None) -> None:
             print("      " + ev["ar"])
             if lang != "ar" and ev.get("text"):
                 print(st.wrap(pick(ev["text"], lang), 6))
+    cited = []
+    for s_ in schools:
+        for src in q.positions[s_].sources:
+            if src.get("work") in data.works and src["work"] not in cited:
+                cited.append(src["work"])
+    rows = [data.works[x] for x in cited if data.works[x].get("oir")]
+    if rows:
+        print()
+        print("  " + st.c("Sources on openislamicrepo.com", "bold"))
+        for work in sorted(rows, key=lambda w_: w_["died"]):
+            print(f"    {work['title']} — {work['author']}  " + st.c(f"{work['oir']}  {oir.url(work['oir'])}", "grey"))
     print()
     print(st.c("For learning, not fatwa: for your own situation, ask a qualified scholar.", "dim"))
 
@@ -1559,7 +1587,8 @@ def cmd_school(args) -> int:
                "agrees_with": {o: {"same": pairs[(args.school, o)][0], "of": pairs[(args.school, o)][1]}
                                for o in SCHOOL_IDS if o != args.school},
                "alone": [{"topic": t.id, "question": q.id} for t, q in alone],
-               "works": [{"id": w["id"], "title": w["title"], "cited_by": len(cited.get(w["id"], []))} for w in works],
+               "works": [{"id": w["id"], "title": w["title"], "cited_by": len(cited.get(w["id"], [])),
+                         **_oir_of(data, w["id"])} for w in works],
                "terms": terms})
         return 0
     span = f"  ({s['born']}–{s['died']} AH)" if s.get("born") and s.get("died") else ""
@@ -1577,7 +1606,8 @@ def cmd_school(args) -> int:
               f"  {st.c(f'{same}/{total}', 'grey')}")
     print("\n" + st.c("Its works quoted here", "bold"))
     for w in sorted(works, key=lambda w: w["died"]):
-        print(f"  {w['title']} — {w['author']} (d. {w['died']})  " + st.c(f"{len(cited.get(w['id'], []))} positions", "grey"))
+        print(f"  {w['title']} — {w['author']} (d. {w['died']})  " + st.c(f"{len(cited.get(w['id'], []))} positions", "grey")
+              + (st.c(f"  {w['oir']}", "dim") if w.get("oir") else ""))
     print(f"\n{st.c('Stands alone', 'bold')} in {len(alone)} of {questions} questions:  fqb alone {args.school}")
     if terms:
         print(f"{st.c('Its own terms', 'bold')}: " + ", ".join(data.glossary[x]["latin"] for x in terms if x in data.glossary))

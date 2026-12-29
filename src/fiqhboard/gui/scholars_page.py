@@ -46,7 +46,7 @@ class ScholarView(DiagramView):
         current = self.transform().m11()
         if (factor > 1 and current < 4) or (factor < 1 and current > 0.04):    # never stuck beyond a limit
             self.scale(factor, factor)
-from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, label
+from fiqhboard.gui.widgets import RIGHT, Segments, arabic, clear, content_css, label, oir_link
 
 NODE_W, NODE_H, NODE_GAP, ROW_STEP, BAND_PAD, PER_ROW, LABEL_W = 160, 60, 14, 92, 52, 9, 170
 SCHOOL_INDEX = {s: i for i, s in enumerate(SCHOOL_IDS)}
@@ -1099,6 +1099,9 @@ class ScholarsPage(QWidget):
         where.setToolTip(self.s.work.get("edition", ""))
         foot = QHBoxLayout()
         foot.addWidget(where, 1)
+        link = oir_link(self.s.work)
+        if link:
+            foot.addWidget(link)
         if src.get("page") and self.s.work.get("id"):
             go = QPushButton(t("Open in the book ↗"))
             go.setObjectName("Link")

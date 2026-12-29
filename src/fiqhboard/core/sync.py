@@ -35,7 +35,7 @@ REMOTES = ("https://raw.githubusercontent.com/kotan-tech/fiqhboard-data/main/", 
 REFRESH_SECONDS = 24 * 3600
 TIMEOUT = 15
 STATE = "data-sync.json"
-REQUIRES = "0.0.7"             # the oldest fiqhboard that reads this format of the data (with the manifest)
+REQUIRES = "0.0.21"            # the oldest fiqhboard that reads this data: 0.0.21 knows the works' OIR ids (oir, oir_url)
 
 
 @dataclass

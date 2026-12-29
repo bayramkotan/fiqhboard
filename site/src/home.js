@@ -67,7 +67,9 @@ function drawWorks() {
   const works = Object.entries(DATA.works).map(([id, w]) => ({ id, ...w }));
   const column = (title, list) => el("div", { class: "work-col" }, el("h3", {}, title),
     el("ul", {}, ...list.map((w) => el("li", {}, el("span", { class: "arabic" }, w.title_ar || ""),
-      el("span", { class: "work-title" }, w.title), el("span", { class: "work-author" }, w.author)))));
+      el("span", { class: "work-title" }, w.title), el("span", { class: "work-author" }, w.author),
+      w.oir ? el("a", { class: "work-oir", href: w.oir_url || `https://openislamicrepo.com/${w.oir}`, target: "_blank", rel: "noopener",
+        title: "openislamicrepo.com" }, `OIR ${w.oir} ↗`) : null))));
   document.querySelector(".works").replaceChildren(
     ...SCHOOLS.map((s) => column(schoolName(s), works.filter((w) => w.school === s))),
     column(t("comparative"), works.filter((w) => !w.school)));

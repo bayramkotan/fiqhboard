@@ -8,7 +8,7 @@ Every position carries its source; a draft says so. Qt-free.
 import html
 
 from fiqhboard import __version__
-from fiqhboard.core import compare
+from fiqhboard.core import compare, oir
 from fiqhboard.core.data import SCHOOL_IDS, Data, Topic, checked, cite, pick
 
 WORDS = {
@@ -136,7 +136,8 @@ def markdown(data: Data, topic: Topic, lang: str = "en", question: str | None = 
     out += [f"## {w('sources', lang)}", ""]
     for work in cited_works(data, topic, question):
         out.append(f"- {work['author']}, *{work['title']}* ({work['author_ar']}، {work['title_ar']}), "
-                   f"{w('died', lang, y=work['died'])}" + (f" — {_md(work['edition'])}" if work.get("edition") else ""))
+                   f"{w('died', lang, y=work['died'])}" + (f" — {_md(work['edition'])}" if work.get("edition") else "")
+                   + (f" — [OIR {work['oir']}]({oir.url(work['oir'])})" if work.get("oir") else ""))
     out += ["", f"> {w('ijma', lang)}", "", "---", "", f"*{w('footer', lang, v=__version__)}*", ""]
     return "\n".join(out)
 
@@ -200,6 +201,7 @@ def page_html(data: Data, topic: Topic, lang: str = "en", question: str | None =
         body.append(f"<li>{_e(work['author'])}, <i>{_e(work['title'])}</i> — <span class='ar'>{_e(work['title_ar'])}"
                     f"</span>, {_e(w('died', lang, y=work['died']))}"
                     + (f" — <span class='ar' dir='rtl'>{_e(work['edition'])}</span>" if work.get("edition") else "")
+                    + (f" — <a href='{_e(oir.url(work['oir']))}'>OIR {_e(work['oir'])}</a>" if work.get("oir") else "")
                     + "</li>")
     body.append(f"</ul><p class='lead'>{_e(w('ijma', lang))}</p>")
     body.append(f"<p class='foot'>{_e(w('footer', lang, v=__version__))}</p>")
