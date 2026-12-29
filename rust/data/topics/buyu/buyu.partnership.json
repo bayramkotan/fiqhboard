@@ -128,6 +128,110 @@
      }
     }
    }
+  },
+  {
+   "id": "wujuh",
+   "text": {
+    "en": "A partnership of reputations — two without capital buy on credit on their standing and share the profit: is it valid?",
+    "tr": "Vücûh şirketi — sermayesi olmayan iki kişinin itibarlarıyla veresiye alıp kârı paylaşması — geçerli midir?",
+    "ar": "شركة الوجوه — أن يشترك اثنان لا مال لهما فيشتريا بوجوههما ويقتسما الربح: هل تصح؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid",
+      "tr": "geçerlidir",
+      "ar": "تصح"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid",
+      "tr": "geçersizdir",
+      "ar": "لا تصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 12,
+       "quote": "وأما شركة الوجوه فالرجلان يشتركان ولا مال لهما على أن يشتريا بوجوههما ويبيعا فتصح الشركة على هذا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The partnership of reputations: two men become partners having no capital, on the terms that they buy on their standing and sell; the partnership on this is valid.",
+      "tr": "Vücûh şirketi: sermayesi olmayan iki adam, itibarlarıyla alıp satmak üzere ortak olur; bu şekilde şirket geçerlidir.",
+      "ar": "وأما شركة الوجوه فالرجلان يشتركان ولا مال لهما على أن يشتريا بوجوههما ويبيعا فتصح الشركة على هذا."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 179,
+       "quote": "وباشتراكهما بالذمم أن يشتريا بلا مال وهو بينهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The partnership is void) by their sharing on their credit: that they buy without capital and it is between them.",
+      "tr": "(Şirket) zimmetleriyle ortak olmaları, yani sermayesiz alıp malın aralarında olması ile fâsid olur.",
+      "ar": "وفسدت … باشتراكهما بالذمم أن يشتريا بلا مال وهو بينهما."
+     }
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 132,
+       "quote": "وشركة الوجوه بأن يشترك الوجيهان ليبتاع كل واحد منهما بمؤجل لهما فإذا باعا كان الفاضل عن الأثمان بينهما وهذه الأنواع باطلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The partnership of reputations — two men of standing become partners so that each buys on credit for both, and when they sell, what is left over the prices is between them — and these kinds are void.",
+      "tr": "Vücûh şirketi — itibarlı iki kişinin, her biri ikisi için veresiye alsın ve satınca bedellerden artan aralarında olsun diye ortak olması — ve bu türler bâtıldır.",
+      "ar": "وشركة الوجوه بأن يشترك الوجيهان ليبتاع كل واحد منهما بمؤجل لهما فإذا باعا كان الفاضل عن الأثمان بينهما وهذه الأنواع باطلة."
+     }
+    },
+    "hanbali": {
+     "answer": "valid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 526,
+       "quote": "القسم (الثالث شركة الوجوه وهي أن يشتريا في ذمتيهما بجاهيهما شيئا يشتركان في ربحه من غير أن يكون لهما رأس مال على أن ما اشترياه فهو بينهما نصفين أو ثلاثا أو نحو ذلك) مما يتفقان عليه سميت بذلك؛ لأنهما يعاملان فيها بوجههما والجاه والوجه واحد يقال: فلان وجيه إذا كان ذا جاه وهي جائزة، إذ معناها: وكالة كل واحد منهما صاحبه في الشراء والبيع والكفالة بالثمن. وكل ذلك صحيح لاشتمالها على مصلحة من غير مفسدة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The third kind, the partnership of reputations: that the two buy something on their credit, on their standing, and share its profit without capital … It is permitted, for it means each is the other's agent in buying and selling and guarantor of the price; and all of that is valid.",
+      "tr": "Üçüncü tür vücûh şirketi: ikisinin sermayesiz, itibarlarıyla zimmetlerine bir şey alıp kârını paylaşması … Caizdir; çünkü anlamı, her birinin alım-satımda ötekinin vekili ve bedelin kefili olmasıdır; bunların hepsi geçerlidir.",
+      "ar": "القسم الثالث شركة الوجوه وهي أن يشتريا في ذمتيهما بجاهيهما شيئا يشتركان في ربحه من غير أن يكون لهما رأس مال … وهي جائزة إذ معناها وكالة كل واحد منهما صاحبه في الشراء والبيع والكفالة بالثمن وكل ذلك صحيح."
+     }
+    }
+   }
   }
  ]
 }

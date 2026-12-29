@@ -339,6 +339,109 @@
      }
     }
    }
+  },
+  {
+   "id": "grandfather",
+   "text": {
+    "en": "Must a man support his poor grandfather?",
+    "tr": "Kişi fakir dedesinin nafakasını vermekle yükümlü müdür?",
+    "ar": "هل تجب على الرجل نفقة جده الفقير؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, as he supports his parents",
+      "tr": "evet, anne-babasına olduğu gibi",
+      "ar": "نعم كالأبوين"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no; only parents and children",
+      "tr": "hayır; yalnız anne-baba ve çocuklar",
+      "ar": "لا، إنما تجب للأبوين والأولاد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 292,
+       "quote": "وأما الأجداد والجدات فلأنهم من الآباء والأمهات ولهذا يقوم الجد مقام الأب عند عدمه ولأنهم سببوا لإحياءه فاستوجبوا عليه الإحياء بمنزلة الأبوين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As for grandfathers and grandmothers, they are among the fathers and mothers — so the grandfather takes the father's place when there is none — and they caused his life, so they are owed his keeping them alive, like the parents.",
+      "tr": "Dedeler ve nineler ise anne-babalardandır — bu yüzden dede, baba olmayınca onun yerine geçer — ve onun hayatına sebep olmuşlardır; anne-baba gibi onun kendilerini yaşatmasını hak ederler.",
+      "ar": "وأما الأجداد والجدات فلأنهم من الآباء والأمهات ولهذا يقوم الجد مقام الأب عند عدمه ولأنهم سببوا لإحيائه فاستوجبوا عليه الإحياء بمنزلة الأبوين."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 138,
+       "quote": "وبالقرابة على الموسر: نفقة الوالدين المعسرين وأثبتا العدم لا بيمين وهل الابن إذا طولب بالنفقة محمول على الهلاء أو العدم؟ قولان وخادمهما وخادم زوجة الأب وإعفافه بزوجة واحدة ولا تتعدد إن كانت إحداهما أمة على ظاهرها لا زوج أمه وجد وولد ابن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By kinship, the maintenance of poor parents is due from the well-off (child) … not of his mother's husband, nor of a grandfather or a son's child.",
+      "tr": "Akrabalık sebebiyle, varlıklı (evlada) fakir anne-babanın nafakası gerekir … annesinin kocasının, dedenin ve oğlunun çocuğunun değil.",
+      "ar": "وبالقرابة على الموسر نفقة الوالدين المعسرين … لا زوج أمه وجد وولد ابن."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 265,
+       "quote": "يلزمه نفقة الوالد وإن علا والولد وإن سفل وإن اختلف دينهما بشرط يسار المنفق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He must support the parent, however far up, and the child, however far down, even of a different religion, provided the one who pays is well off.",
+      "tr": "Ne kadar yukarı çıksa babanın (ana-babanın) ve ne kadar aşağı insa çocuğun nafakası, dinleri farklı olsa bile, veren varlıklıysa ona gerekir.",
+      "ar": "يلزمه نفقة الوالد وإن علا والولد وإن سفل وإن اختلف دينهما بشرط يسار المنفق."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 112,
+       "quote": "وعلى الإنسان نفقة والديه وإن علوا وأولاده وإن سفلوا ومن يرثه بفرض أو تعصيب إذا كانوا فقراء وله مال ينفق عليهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A person owes the maintenance of his parents, however far up, and his children, however far down, and of whoever inherits from him by a fixed share or as residuary, when they are poor and he has means to spend on them.",
+      "tr": "İnsan, ne kadar yukarı çıksa anne-babasının, ne kadar aşağı insa çocuklarının ve ona farz ya da asabe yoluyla vâris olanların, fakir olduklarında ve onlara harcayacak malı varsa, nafakasını borçlanır.",
+      "ar": "وعلى الإنسان نفقة والديه وإن علوا وأولاده وإن سفلوا ومن يرثه بفرض أو تعصيب إذا كانوا فقراء وله مال ينفق عليهم."
+     }
+    }
+   }
   }
  ]
 }

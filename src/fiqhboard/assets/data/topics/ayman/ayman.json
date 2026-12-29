@@ -465,6 +465,110 @@
      }
     }
    }
+  },
+  {
+   "id": "laghw",
+   "text": {
+    "en": "What is the idle oath (laghw) that God does not take to account?",
+    "tr": "Allah'ın hesaba çekmediği lağv yemini nedir?",
+    "ar": "ما يمين اللغو التي لا يؤاخذ الله بها؟"
+   },
+   "answers": [
+    {
+     "id": "past_belief",
+     "label": {
+      "en": "swearing to a past matter one believes true, which turns out otherwise",
+      "tr": "doğru sanılan geçmiş bir şeye yemin edip aksinin çıkması",
+      "ar": "الحلف على أمر ماض يظنه كما قال فإذا هو بخلافه"
+     }
+    },
+    {
+     "id": "slip",
+     "label": {
+      "en": "an oath slipping off the tongue without intent, like \"no, by God\" in talk",
+      "tr": "konuşma arasında \"hayır vallahi\" gibi, kasıtsız dilden kaçan yemin",
+      "ar": "ما سبق على اللسان بلا قصد كلا والله وبلى والله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "past_belief",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 317,
+       "quote": "واليمين اللغو أن يحلف على أمر ماض وهو يظن أنه كما قال والأمر يخلافه فهذه اليمين نرجو أن لا يؤاخذ الله بها صاحبها ومن اللغو أن يقول والله إنه لزيد وهو يظنه زيدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The idle oath is to swear to a past matter thinking it is as one says, when it is otherwise; we hope God will not take its maker to account. Among idle oaths is saying \"By God, that is Zayd\" while thinking him Zayd.",
+      "tr": "Lağv yemini, geçmiş bir şeye, söylediği gibi olduğunu sanarak yemin etmektir; oysa iş aksinedir; Allah'ın sahibini bununla hesaba çekmemesini umarız. \"Vallahi bu Zeyd'dir\" deyip onu Zeyd sanmak da lağvdandır.",
+      "ar": "واليمين اللغو أن يحلف على أمر ماض وهو يظن أنه كما قال والأمر بخلافه فهذه اليمين نرجو أن لا يؤاخذ الله بها صاحبها ومن اللغو أن يقول والله إنه لزيد وهو يظنه زيدا."
+     }
+    },
+    "maliki": {
+     "answer": "past_belief",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 82,
+       "quote": "ولا لغو على ما يعتقده فظهر نفيه ولم يفد في غير الله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(There is no expiation) in the idle oath — on what he believed and the contrary then appeared — and it does not avail in (an oath by) other than God.",
+      "tr": "(Kefaret yoktur) lağv yemininde — inandığı şeye (yemin edip) sonra aksinin ortaya çıkması — ve (lağv) Allah'tan başkasıyla (yeminde) fayda vermez.",
+      "ar": "ولا لغو على ما يعتقده فظهر نفيه ولم يفد في غير الله."
+     }
+    },
+    "shafii": {
+     "answer": "slip",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 326,
+       "quote": "ومن سبق لسانه إلى لفظها بلا قصد لم تنعقد وتصح على ماض ومستقبل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If one's tongue slips into the words of an oath without intending it, no oath is made; and an oath is valid about the past and the future.",
+      "tr": "Kimin dili kasıtsız yemin lafzına kaçarsa yemin olmaz; yemin geçmiş ve gelecek hakkında geçerlidir.",
+      "ar": "ومن سبق لسانه إلى لفظها بلا قصد لم تنعقد وتصح على ماض ومستقبل."
+     }
+    },
+    "hanbali": {
+     "answer": "slip",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 236,
+       "quote": "لغو اليمين وهو سبقها على لسانه من غير قصد كقوله: لا والله وبلى والله في عرض حديثه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The idle oath: its slipping off his tongue without intent, as saying \"no, by God\" and \"yes, by God\" in the course of his talk.",
+      "tr": "Lağv yemini: konuşması arasında \"hayır vallahi\", \"evet vallahi\" demesi gibi, yeminin kasıtsız diline gelmesidir.",
+      "ar": "لغو اليمين وهو سبقها على لسانه من غير قصد كقوله لا والله وبلى والله في عرض حديثه."
+     }
+    }
+   }
   }
  ]
 }

@@ -130,6 +130,118 @@
      }
     }
    }
+  },
+  {
+   "id": "usufruct",
+   "text": {
+    "en": "Does the usurper owe rent for the use of what he usurped (a house he lived in, an animal he rode)?",
+    "tr": "Gâsıp, gasbettiği şeyin kullanımı (oturduğu ev, bindiği hayvan) için kira borçlanır mı?",
+    "ar": "هل يضمن الغاصب منافع ما غصبه (دار سكنها أو دابة ركبها)؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, unless use diminished it",
+      "tr": "hayır, kullanım onu eksiltmedikçe",
+      "ar": "لا إلا أن ينقص باستعماله"
+     }
+    },
+    {
+     "id": "if_used",
+     "label": {
+      "en": "yes, for what he used",
+      "tr": "evet, kullandığı için",
+      "ar": "نعم إن استعمله"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, used or left idle",
+      "tr": "evet, kullansa da boş bıraksa da",
+      "ar": "نعم استعمله أو عطله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 304,
+       "quote": "ولا يضمن الغاصب منافع ما غصبه إلا أن ينقص باستعماله فيغرم النقصان وقال الشافعي: يضمنها، فيجب أجر المثل، ولا فرق في المذهبين بين ما إذا عطلها أو سكنها. وقال مالك: إن سكنها يجب أجر المثل، وإن عطلها لا شيء عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The usurper does not owe the usufruct of what he usurped, unless it diminished through his use, when he pays for the loss. Al-Shāfiʿī said he owes it, so the fair rent is due, whether he left it idle or lived in it; Mālik said that if he lived in it the fair rent is due, and if he left it idle nothing.",
+      "tr": "Gâsıp, kullanımıyla eksilmedikçe gasbettiği şeyin menfaatlerini ödemez; eksilirse eksikliği öder. Şâfiî, boş bıraksa da otursa da ödeyeceğini, emsal kiranın gerekeceğini; Mâlik ise oturduysa emsal kiranın gerekeceğini, boş bıraktıysa bir şey gerekmeyeceğini söyledi.",
+      "ar": "ولا يضمن الغاصب منافع ما غصبه إلا أن ينقص باستعماله فيغرم النقصان وقال الشافعي يضمنها فيجب أجر المثل … وقال مالك إن سكنها يجب أجر المثل وإن عطلها لا شيء عليه."
+     }
+    },
+    "maliki": {
+     "answer": "if_used",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 190,
+       "quote": "وله هدم بناء عليه وغلة مستعمل وصيد عبد وجارح وكراء أرض بنيت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The owner) may pull down a building put on it, and has the yield of what was used, … and the rent of land built on.",
+      "tr": "(Malik) üzerine yapılan binayı yıktırabilir; kullanılanın getirisi … ve üzerine bina yapılan arazinin kirası ona aittir.",
+      "ar": "وله هدم بناء عليه وغلة مستعمل … وكراء أرض بنيت."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 147,
+       "quote": "وتضمن منفعة الدار والعبد ونحوهما بالتفويت والفوات في يد عادية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The usufruct of a house, a slave and the like is owed whether it is used up (by him) or lapses (unused) in a wrongful hand.",
+      "tr": "Evin, kölenin ve benzerlerinin menfaati, haksız elde (onun tarafından) tüketilse de (kullanılmadan) kaçsa da tazmin edilir.",
+      "ar": "وتضمن منفعة الدار والعبد ونحوهما بالتفويت والفوات في يد عادية."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 111,
+       "quote": "فصل وإن كان للمغصوب منفعة تصح إجارتها) يعني إن كان المغصوب مما يؤجر عادة (فعلى الغاصب أجرة مثله مدة مقامه في يده) سواء (استوفى) الغاصب أو غيره (المنافع أو تركها تذهب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the usurped thing has a usufruct that may be hired out, the usurper owes its fair rent for the time it stayed in his hand, whether he (or another) used the usufruct or let it go to waste.",
+      "tr": "Gasbedilen şeyin kiraya verilebilen bir menfaati varsa, gâsıp onun elinde kaldığı süre için emsal kirasını borçlanır; menfaatten (kendisi ya da başkası) yararlansa da onu boşa gitmeye bıraksa da.",
+      "ar": "وإن كان للمغصوب منفعة تصح إجارتها فعلى الغاصب أجرة مثله مدة مقامه في يده سواء استوفى المنافع أو تركها تذهب."
+     }
+    }
+   }
   }
  ]
 }

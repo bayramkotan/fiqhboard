@@ -136,6 +136,130 @@
      }
     }
    }
+  },
+  {
+   "id": "girl",
+   "text": {
+    "en": "Divorced parents: until when does a girl stay in her mother's custody?",
+    "tr": "Boşanmış anne-baba: kız çocuk ne zamana kadar annesinin yanında kalır?",
+    "ar": "إذا افترق الأبوان: إلى متى تبقى البنت في حضانة أمها؟"
+   },
+   "answers": [
+    {
+     "id": "puberty",
+     "label": {
+      "en": "until she menstruates",
+      "tr": "hayız görene kadar",
+      "ar": "حتى تحيض"
+     }
+    },
+    {
+     "id": "marriage",
+     "label": {
+      "en": "until her husband consummates the marriage",
+      "tr": "kocası onunla zifafa girene kadar",
+      "ar": "حتى يدخل بها زوجها"
+     }
+    },
+    {
+     "id": "choice",
+     "label": {
+      "en": "once discerning, she stays with the parent she chooses",
+      "tr": "temyiz çağına gelince seçtiği ebeveynin yanında kalır",
+      "ar": "إذا ميزت فعند من اختارت"
+     }
+    },
+    {
+     "id": "seven",
+     "label": {
+      "en": "until seven; then her father has more right",
+      "tr": "yedi yaşına kadar; sonra babası daha haklıdır",
+      "ar": "إلى سبع ثم أبوها أحق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "puberty",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 284,
+       "quote": "والأم والجدة أحق بالجارية حتى تحيض لأن بعد الاستغناء تحتاج إلى معرفة آداب النساء والمرأة على ذلك أقدر وبعد البلوغ تحتاج إلى التحصين والحفظ والأب فيه أقوى وأهدى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The mother and the grandmother have more right to the girl until she menstruates, for after she can fend for herself she needs to learn women's ways, which a woman teaches better, and after puberty she needs protecting and guarding, at which the father is stronger and better guided. (From Muḥammad: she goes to the father once she reaches the age of desire.)",
+      "tr": "Anne ve nine, hayız görene kadar kız çocuğa daha haklıdır; çünkü kendi işini görecek hâle geldikten sonra kadınların âdabını öğrenmeye ihtiyaç duyar ve bunu kadın daha iyi öğretir; bulûğdan sonra ise korunmaya ve gözetilmeye ihtiyaç duyar, baba bunda daha güçlü ve daha isabetlidir. (İmam Muhammed'den: şehvet çağına gelince babaya verilir.)",
+      "ar": "والأم والجدة أحق بالجارية حتى تحيض لأن بعد الاستغناء تحتاج إلى معرفة آداب النساء والمرأة على ذلك أقدر وبعد البلوغ تحتاج إلى التحصين والحفظ والأب فيه أقوى وأهدى."
+     }
+    },
+    "maliki": {
+     "answer": "marriage",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 139,
+       "quote": "وحضانة الذكر: للبلوغ والأنثى: كالنفقة للأم"
+      },
+      {
+       "work": "khalil",
+       "page": 138,
+       "quote": "ونفقة الولد الذكر حتى يبلغ عاقلا قادرا على الكسب والأنثى حتى يدخل زوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Custody of a boy lasts to puberty, and of a girl as her maintenance does — to the mother. (Her maintenance, Khalīl says, lasts \"until her husband consummates the marriage\".)",
+      "tr": "Erkek çocuğun velâyeti bulûğa kadar, kızınki ise nafakası gibi (sürer) — anneye aittir. (Halîl'e göre kızın nafakası \"kocası onunla zifafa girene kadar\" sürer.)",
+      "ar": "وحضانة الذكر للبلوغ والأنثى كالنفقة للأم … ونفقة الولد الذكر حتى يبلغ … والأنثى حتى يدخل زوجها."
+     }
+    },
+    "shafii": {
+     "answer": "choice",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 267,
+       "quote": "والمميزان افترق أبواه كان عند من اختار منهما فإن كان في أحدهما جنون أو كفر أو رق أو فسق أو نكحت فالحق للآخر ويخير بين أم وجد وكذا أخ أو عم أو أب مع أخت أو خالة في الأصح وإن اختاره أحدهما ثم الآخر حول إليه فإن اختار الأب ذكر لم يمنعه زيارة أمه ويمنع أنثى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "All this is for one not yet discerning; a discerning child whose parents have parted stays with the one of them it chooses … If (the child) chooses the father, he does not keep a boy from visiting his mother, but keeps a girl (from going out to her).",
+      "tr": "Bunların hepsi temyiz çağına gelmemiş çocuk içindir; anne-babası ayrılmış temyiz sahibi çocuk, onlardan hangisini seçerse onun yanında kalır … Babayı seçerse erkek çocuğu annesini ziyaretten alıkoymaz, kızı ise (ona gitmekten) alıkoyar.",
+      "ar": "هذا كله في غير مميز والمميز إن افترق أبواه كان عند من اختار منهما … فإن اختار الأب ذكر لم يمنعه زيارة أمه ويمنع أنثى."
+     }
+    },
+    "hanbali": {
+     "answer": "seven",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 112,
+       "quote": "وإذا بلغ الغلام سبع سنين خير بين أبويه فكان عند من اختار منهما وإذا بلغت الجارية سبعا فأبوها أحق بها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the boy reaches seven he is given the choice between his parents and stays with whichever he chooses; and when the girl reaches seven, her father has more right to her.",
+      "tr": "Erkek çocuk yedi yaşına gelince anne-babası arasında serbest bırakılır ve seçtiğinin yanında kalır; kız çocuk yedi yaşına gelince babası ona daha haklıdır.",
+      "ar": "وإذا بلغ الغلام سبع سنين خير بين أبويه فكان عند من اختار منهما وإذا بلغت الجارية سبعا فأبوها أحق بها."
+     }
+    }
+   }
   }
  ]
 }

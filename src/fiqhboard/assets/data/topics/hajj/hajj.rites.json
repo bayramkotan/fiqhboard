@@ -800,6 +800,111 @@
      }
     }
    }
+  },
+  {
+   "id": "qudum",
+   "text": {
+    "en": "The circumambulation of arrival (ṭawāf al-qudūm): is it obligatory?",
+    "tr": "Kudûm tavafı vacip midir?",
+    "ar": "طواف القدوم: هل هو واجب؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "a sunna",
+      "tr": "sünnettir",
+      "ar": "سنة"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "obligatory (a sacrifice for leaving it)",
+      "tr": "vaciptir (terkine dem gerekir)",
+      "ar": "واجب يجبر بدم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 139,
+       "quote": "وهذا الطواف طواف القدوم ويسمى طواف التحية وهو سنة وليس بواجب وقال مالك رحمه الله إنه واجب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "This circumambulation is the ṭawāf of arrival, also called the ṭawāf of greeting; it is a sunna, not obligatory. Mālik said it is obligatory.",
+      "tr": "Bu tavaf kudûm tavafıdır, tahiyye tavafı da denir; sünnettir, vacip değildir. Mâlik vacip olduğunu söyledi.",
+      "ar": "وهذا الطواف طواف القدوم ويسمى طواف التحية وهو سنة وليس بواجب وقال مالك رحمه الله إنه واجب."
+     }
+    },
+    "maliki": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 69,
+       "quote": "ووجب كالسعي قبل عرفة إن أحرم من الحل ولم يراهق ولم يردف بحرم وإلا سعى بعد الإفاضة وإلا فدم إن قدم ولم يعد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The ṭawāf of arrival) is obligatory, like the saʿy before ʿArafa, if he entered iḥrām outside the sanctuary, was not pressed for time and did not add (ḥajj to ʿumra) inside the sanctuary; otherwise he does the saʿy after the ṭawāf al-ifāḍa — and otherwise a sacrifice, if he arrived and did not repeat it.",
+      "tr": "(Kudûm tavafı), Arafat'tan önceki sa'y gibi, harem dışından ihrama girmiş, vakti daralmamış ve haremde (umreye hac) eklememişse vaciptir; değilse sa'yi ifâda tavafından sonra yapar — değilse, gelip de onu iade etmediyse dem gerekir.",
+      "ar": "ووجب كالسعي قبل عرفة إن أحرم من الحل ولم يراهق ولم يردف بحرم وإلا سعى بعد الإفاضة وإلا فدم إن قدم ولم يعد."
+     }
+    },
+    "shafii": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 67,
+       "quote": "ولو حلالا فيما يظهر أيضا لما يأتي أنه يسن له طواف القدوم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Then he enters) the mosque at once, even if not in iḥrām, it seems, since — as comes later — the ṭawāf of arrival is a sunna for him.",
+      "tr": "(Sonra hemen) mescide (girer), görünen o ki ihramsız olsa bile; çünkü — ileride geleceği üzere — kudûm tavafı onun için sünnettir.",
+      "ar": "ثم يدخل فورا المسجد ولو حلالا فيما يظهر أيضا لما يأتي أنه يسن له طواف القدوم."
+     }
+    },
+    "hanbali": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 521,
+       "quote": "وما عداهن) أي: المذكورات من الأركان والواجبات، كالمبيت بمنى ليلة عرفة، وطواف القدوم والرمل، والاضطباع ونحوها. (سنن) للحج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Everything besides the pillars and obligations listed — like spending the night at Minā on the night of ʿArafa, the ṭawāf of arrival, the brisk walk (raml) and baring the right shoulder — is a sunna of the ḥajj.",
+      "tr": "Sayılan rükün ve vaciplerin dışındaki her şey — Arefe gecesi Mina'da gecelemek, kudûm tavafı, remel ve ıztıbâ gibi — haccın sünnetleridir.",
+      "ar": "وما عداهن أي المذكورات من الأركان والواجبات كالمبيت بمنى ليلة عرفة وطواف القدوم والرمل والاضطباع ونحوها سنن للحج."
+     }
+    }
+   }
   }
  ]
 }

@@ -2,6 +2,10 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [Unreleased]
+
+- **8 more questions in the chapters begun, every position quoted from its book with volume and page**: partnership of reputations (*sharikat al-wujūh*), the poor grandfather's maintenance, rent for the use of usurped property, when the sacrifice may first be slaughtered, until when a girl stays in her mother's custody, the idle oath (*laghw*), whether the ṭawāf of arrival is obligatory, and the divorce of the drunk. 98 topics, 341 questions, 1364 positions.
+
 ## [0.0.20] — 2026-12-27
 
 - **The command line, shown in the window**:

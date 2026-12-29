@@ -567,6 +567,109 @@
      }
     }
    }
+  },
+  {
+   "id": "drunk",
+   "text": {
+    "en": "Does the divorce of a man drunk on something forbidden take effect?",
+    "tr": "Haram bir şeyle sarhoş olan adamın boşaması geçerli olur mu?",
+    "ar": "هل يقع طلاق السكران بمحرم؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, it takes effect",
+      "tr": "evet, geçerli olur",
+      "ar": "نعم يقع"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا يقع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 224,
+       "quote": "وطلاق السكران واقع واختيار الكرخي والطحاوي رحمهما الله انه لا يقع وهو أحد قولي الشافعي رحمه الله لأن صحة القصد بالعقل وهو زائل العقل فصار كزواله بالبنج والدواء. ولنا أنه زال بسبب هو معصية فجعل باقيا حكما زجرا له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The divorce of the drunk takes effect. Al-Karkhī and al-Ṭaḥāwī chose that it does not, which is one of al-Shāfiʿī's two views, since valid intent comes from the mind and his is gone, as when it goes through banj or medicine. Our reason: it went through a cause that is a sin, so it is treated as still there, to deter him.",
+      "tr": "Sarhoşun boşaması geçerlidir. Kerhî ve Tahâvî geçerli olmadığını tercih etti; bu Şâfiî'nin iki görüşünden biridir; çünkü kastın sıhhati akılladır ve onun aklı gitmiştir, benc ya da ilaçla gitmesi gibi. Bizim gerekçemiz: aklı günah olan bir sebeple gitmiştir; bu yüzden onu caydırmak için hükmen var sayılır.",
+      "ar": "وطلاق السكران واقع واختيار الكرخي والطحاوي رحمهما الله أنه لا يقع وهو أحد قولي الشافعي … ولنا أنه زال بسبب هو معصية فجعل باقيا حكما زجرا له."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 114,
+       "quote": "إنما يصح طلاق المسلم المكلف ولو سكر حراما وهل إلا أن يميز أو مطلقا؟ تردد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Divorce is valid only from a legally responsible Muslim, even if he got drunk on something forbidden — whether only if he can still tell (things apart) or regardless: a hesitation (among the later scholars).",
+      "tr": "Boşama ancak mükellef Müslümandan geçerlidir; haram bir şeyle sarhoş olmuş olsa bile — yalnız ayırt edebiliyorsa mı, yoksa mutlak olarak mı: (sonrakiler arasında) tereddüt vardır.",
+      "ar": "إنما يصح طلاق المسلم المكلف ولو سكر حراما وهل إلا أن يميز أو مطلقا تردد."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 230,
+       "quote": "كتاب الطلاق يشترط لنفوذه التكليف إلا السكران"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For divorce to take effect, legal responsibility is a condition — except for the drunk (whose divorce takes effect).",
+      "tr": "Boşamanın geçerli olması için mükellefiyet şarttır — sarhoş hariç (onun boşaması geçerlidir).",
+      "ar": "كتاب الطلاق يشترط لنفوذه التكليف إلا السكران."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 103,
+       "quote": "ولا يصح طلاق المكره ولا زائل العقل إلا السكران"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The divorce of one coerced is not valid, nor of one whose mind is gone — except the drunk.",
+      "tr": "Zorlananın ve aklı gidenin boşaması geçerli değildir — sarhoş hariç.",
+      "ar": "ولا يصح طلاق المكره ولا زائل العقل إلا السكران."
+     }
+    }
+   }
   }
  ]
 }

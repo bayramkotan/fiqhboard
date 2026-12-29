@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.20).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1331 of the 1332 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.20).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — 1363 of the 1364 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -846,15 +846,15 @@ Shafi'i  (150–204 AH)
   followed today in: Egypt, Yemen, East Africa, Southeast Asia, the Kurdish lands, Dagestan
 
 How often it gives the same answer as
-  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  86/333
-  Maliki      █████████████░░░░░░░░░░░░░░░░░  44%  147/333
-  Hanbali     ██████████████████░░░░░░░░░░░░  59%  195/333
+  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  89/341
+  Maliki      █████████████░░░░░░░░░░░░░░░░░  44%  149/341
+  Hanbali     ██████████████████░░░░░░░░░░░░  59%  200/341
 
 Its works quoted here
-  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  310 positions
-  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  27 positions
+  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  317 positions
+  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  28 positions
 
-Stands alone in 22 of 333 questions:  fqb alone shafii
+Stands alone in 22 of 341 questions:  fqb alone shafii
 Its own terms: al-aṣaḥḥ, farḍ, istiḥsān, qawl al-ṣaḥābī, sunna, wājib
 ```
 
@@ -893,22 +893,22 @@ Qur'an, al-Ma'ida 5:6  quran:5:6  14 question(s)
 $ fqb today --date 2027-01-01
 The question of 2027-01-01
 
-Prayer › The traveller › The traveller's prayer: distance, shortening, joining, a sinful journey, and how long a stay
-How long a stay, once intended, ends the traveller's shortening?
-salat.travel stay   they differ
+Zakat › Paying it, and the alms of the Fiṭr › Paying zakat: its value, its recipients, paying early, carrying it elsewhere, and the alms of breaking the fast
+May zakat — the alms of the Fiṭr included — be paid in its value, in money, instead of the thing
+due?
+zakat.giving value   they differ
 
-  Hanafi   fifteen days or more            al-muftā bihi
-  Maliki   four days                       al-mashhūr
-  Shafi'i  four days                       al-aṣaḥḥ
-  Hanbali  more than twenty-one prayers    al-madhhab
+  Hanafi   yes, it is valid       al-muftā bihi
+  Maliki   no, it is not valid    al-mashhūr
+  Shafi'i  no, it is not valid    al-aṣaḥḥ
+  Hanbali  no, it is not valid    al-madhhab
 
-  Hanafi  fifteen days or more
-    He remains a traveller until he intends to stay in a town fifteen days or more; then he must
-    pray in full, and if he intends less he does not.
-    al-Qudūrī, al-Mukhtaṣar, p. 38
-    « ولا يزال على حكم السفر حتى ينوي الإقامة في بلد خمسة عشر يوما فصاعدا فيلزمه الإتمام وإن نوى الإقامة أقل من ذلك لم يتم »
+  Hanafi  yes, it is valid
+    The aim is to meet the poor person's need, which value meets.
+    al-Qudūrī, al-Mukhtaṣar, p. 55
+    « ويجوز دفع القيم في الزكاة »
 
-  Maliki  four days
+  Maliki  no, it is not valid
 …
 ```
 
