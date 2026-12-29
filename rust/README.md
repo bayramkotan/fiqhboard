@@ -43,7 +43,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.21).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — all 1436 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.21).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — all 1432 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -847,21 +847,21 @@ Shafi'i  (150–204 AH)
   followed today in: Egypt, Yemen, East Africa, Southeast Asia, the Kurdish lands, Dagestan
 
 How often it gives the same answer as
-  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  26%  92/359
-  Maliki      █████████████░░░░░░░░░░░░░░░░░  45%  161/359
-  Hanbali     ██████████████████░░░░░░░░░░░░  60%  216/359
+  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  25%  91/358
+  Maliki      █████████████░░░░░░░░░░░░░░░░░  45%  161/358
+  Hanbali     ██████████████████░░░░░░░░░░░░  60%  215/358
 
 Its works quoted here
-  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  335 positions  oir-000088
+  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  334 positions  oir-000088
   Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  29 positions  oir-000115
 
-Stands alone in 23 of 359 questions:  fqb alone shafii
+Stands alone in 23 of 358 questions:  fqb alone shafii
 Its own terms: al-aṣaḥḥ, farḍ, istiḥsān, qawl al-ṣaḥābī, sunna, wājib
 ```
 
 ```text
 $ fqb tree --book prayer
-Prayer  20 topics · 79 questions · the four agree in 0
+Prayer  20 topics · 78 questions · the four agree in 0
 ├─ Conditions of the prayer: impurity, covering, the Kaʿb… ░░░░░░░░░░░░  0/6  salat.conditions
 ├─ The prayer times: the end of noon, the best time for d… ░░░░░░░░░░░░  0/3  salat.times
 ├─ The call to prayer and the iqāma                        ░░░░░░░░░░░░  0/3  salat.adhan
@@ -894,22 +894,22 @@ Qur'an, al-Ma'ida 5:6  quran:5:6  14 question(s)
 $ fqb today --date 2027-01-01
 The question of 2027-01-01
 
-Zakat › Paying it, and the alms of the Fiṭr › Paying zakat: its value, its recipients, paying early, carrying it elsewhere, and the alms of breaking the fast
-May the alms of breaking the fast be given to a poor non-Muslim subject (dhimmī)?
-zakat.giving fitr_dhimmi   they differ
+Fixed punishments › False accusation of fornication › False accusation (qadhf): pardon, and the heirs
+Does the punishment for false accusation fall away if the accused pardons it?
+hudud.qadhf pardon   they differ
 
-  Hanafi   yes — though not zakat on wealth    al-muftā bihi
-  Maliki   no                                  al-mashhūr
-  Shafi'i  no                                  al-aṣaḥḥ
-  Hanbali  no                                  al-madhhab
+  Hanafi   no                                                al-muftā bihi
+  Maliki   yes before it reaches the ruler, and after only to keep a matter covered  al-mashhūr
+  Shafi'i  yes                                               al-aṣaḥḥ
+  Hanbali  yes                                               al-madhhab
 
-  Hanafi  yes — though not zakat on wealth
-    Zakat may not be given to a dhimmī, by the Prophet's ﷺ word to Muʿādh: "take it from their rich
-    and return it to their poor". Other alms besides it may be given to him; al-Shāfiʿī said they
-    may not — a report from Abū Yūsuf too — by analogy with zakat.
-    al-Marghīnānī, al-Hidāya, 1/111
-    « ولا يجوز أن يدفع الزكاة إلى ذمي لقوله عليه الصلاة والسلام لمعاذ رضي الله عنه خذها من أغنيائهم وردها في فقرائهم . قال: ويدفع إليه ما سوى ذلك من الصدقة وقال الشافعي رحمه الله: لا يدفع وهو رواية عن أبي يوسف رحمه الله اعتبارا بالزكاة »
+  Hanafi  no
+    Among the consequences: pardon — the pardon of the accused is not valid with us, and is valid
+    with al-Shāfiʿī.
+    al-Marghīnānī, al-Hidāya, 2/357
+    « ومنها العفو فإنه لا يصح عفو المقذوف عندنا ويصح عنده »
 
+  Maliki  yes before it reaches the ruler, and after only to keep a matter covered
 …
 ```
 
@@ -925,7 +925,7 @@ zakat.giving fitr_dhimmi   they differ
 
 ## 🌍 Translate the books with us
 
-The twelve works the positions are quoted from are on [fiqhboard.com/book.html](https://fiqhboard.com/book.html) in their Arabic, page by page as their editions print them. Anyone can translate them into their own language, **paragraph by paragraph**, as on [isnady.net](https://isnady.net):
+The thirteen works the positions are quoted from are on [fiqhboard.com/book.html](https://fiqhboard.com/book.html) in their Arabic, page by page as their editions print them. Anyone can translate them into their own language, **paragraph by paragraph**, as on [isnady.net](https://isnady.net):
 
 1. **Open an account** at [fiqhboard.com/join](https://fiqhboard.com/join) — a username and an e-mail are enough; a password is optional (a sign-in link comes by e-mail instead).
 2. **Open a book**, choose your language under its title, and press **Translate** under a paragraph. Your own words, or a public-domain translation with its translator and year, shared under **CC BY-SA 4.0**.

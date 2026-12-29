@@ -457,6 +457,116 @@
      }
     }
    }
+  },
+  {
+   "id": "fresh_dry",
+   "text": {
+    "en": "May fresh dates be sold for dried dates, measure for measure?",
+    "tr": "Taze hurma, ölçü ölçüye, kuru hurma karşılığında satılabilir mi?",
+    "ar": "هل يجوز بيع الرطب بالتمر مثلا بمثل؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes, measure for measure",
+      "tr": "evet, ölçü ölçüye",
+      "ar": "نعم مثلا بمثل"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 64,
+       "quote": "ويجوز بيع الرطب بالتمر مثلا بمثل عند أبي حنيفة وقالا: لا يجوز لقوله عليه الصلاة والسلام حين سأل عنه أو ينقص إذا جف؟ فقيل نعم، فقال عليه الصلاة والسلام: لا إذا وله أن الرطب تمر لقوله عليه الصلاة والسلام حين أهدى إليه رطب: أوكل تمر خيبر هكذا؟ سماه تمرا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling fresh dates for dried, measure for measure, is permitted according to Abū Ḥanīfa. The two (Abū Yūsuf and Muḥammad) said it is not, for the Prophet ﷺ, asked about it, said: \"Does it shrink when it dries?\" — told yes, he said: \"Then no.\" Abū Ḥanīfa's proof: fresh dates are dates, for when fresh dates were given to the Prophet ﷺ he asked, \"Are all the dates of Khaybar like this?\", calling them dates.",
+      "tr": "Ebû Hanîfe'ye göre taze hurmayı ölçü ölçüye kuru hurmaya satmak caizdir. İmameyn (Ebû Yûsuf ve Muhammed) caiz değildir dedi; çünkü Peygamber'e ﷺ bu sorulunca \"Kuruyunca eksilir mi?\" dedi, evet denince \"O hâlde hayır\" buyurdu. Ebû Hanîfe'nin delili: taze hurma da hurmadır; çünkü Peygamber'e ﷺ taze hurma hediye edilince \"Hayber'in bütün hurması böyle mi?\" diye sordu ve ona hurma (temr) adını verdi.",
+      "ar": "ويجوز بيع الرطب بالتمر مثلا بمثل عند أبي حنيفة وقالا لا يجوز لقوله عليه الصلاة والسلام حين سئل عنه: أوينقص إذا جف؟ فقيل نعم فقال: لا إذا. وله أن الرطب تمر لقوله عليه الصلاة والسلام حين أهدي إليه رطب: أوكل تمر خيبر هكذا؟ سماه تمرا."
+     }
+    },
+    "maliki": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "kharashi",
+       "vol": 5,
+       "page": 63,
+       "quote": "بيع البلح الصغير بمثله وبالأربعة بعده وبيع البلح الكبير بمثله وبالثلاثة بعده وبيع البسر بمثله وبالاثنين بعده وبيع الرطب بمثله وبالتمر وبيع التمر بالتمر والجائز من هذه الصور بيع كل بمثله وبيع البلح الصغير بالأربع بعده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Al-Kharashī lists the stages of the date — small green dates, large green dates, unripe, fresh, dried — each sold for its like or for the later stages: \"… selling fresh dates for their like and for dried dates, and dried for dried; of these, the permitted are selling each for its like, and the small green date for the four after it.\" Fresh for dried is not among the permitted.",
+      "tr": "Haraşî hurmanın aşamalarını sayar — küçük yeşil, büyük yeşil, olmamış, taze, kuru — her biri kendi benzeriyle ya da sonraki aşamalarla satılır: \"… taze hurmayı benzeriyle ve kuru hurmayla satmak, kuruyu kuruyla satmak; bunlardan caiz olanlar, her birini kendi benzeriyle satmak ve küçük yeşil hurmayı kendinden sonraki dördüyle satmaktır.\" Tazeyi kuruya satmak caiz olanlar arasında değildir.",
+      "ar": "… وبيع الرطب بمثله وبالتمر وبيع التمر بالتمر، والجائز من هذه الصور بيع كل بمثله وبيع البلح الصغير بالأربع بعده."
+     }
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 96,
+       "quote": "وتعتبر المماثلة وقت الجفاف وقد يعتبر الكمال أولا فلا يباع رطب برطب ولا بتمر ولا عنب بعنب ولا بزبيب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality is measured at the time of drying, and sometimes completeness is required from the start; so fresh dates are not sold for fresh dates, nor for dried, nor grapes for grapes, nor for raisins.",
+      "tr": "Eşitlik kuruma vaktine göre değerlendirilir; bazen baştan olgunluk da aranır; bu yüzden taze hurma taze hurmaya da kuru hurmaya da, üzüm üzüme de kuru üzüme de satılmaz.",
+      "ar": "وتعتبر المماثلة وقت الجفاف وقد يعتبر الكمال أولا فلا يباع رطب برطب ولا بتمر ولا عنب بعنب ولا بزبيب."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 54,
+       "quote": "ولا يجوز بيع رطب منها بيابس من جنسه ولا خالصة بمشوبة ولا نيئة بمطبوخة"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 256,
+       "quote": "رطبه) أي رطب جنس ربوي (بيابسه ك) بيع (الرطب بالتمر والعنب بالزبيب والحنطة المبلولة أو الرطبة باليابسة) لحديث سعد بن أبي وقاص «أن النبي - صلى الله عليه وسلم - سئل عن بيع الرطب بالتمر؟ فقال: أينقص الرطب إذا يبس؟ قالوا: نعم فنهى عن ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Ibn Qudāma: the fresh of a (usurious) kind may not be sold for the dry of its kind. Al-Buhūtī: such as fresh dates for dried, grapes for raisins … for the Prophet ﷺ, asked about selling fresh dates for dried, said: \"Do fresh dates shrink when they dry?\" — told yes, he forbade it.",
+      "tr": "İbn Kudâme: (ribevî) bir cinsin tazesi kendi cinsinin kurusuna satılamaz. Buhûtî: taze hurmayı kuru hurmaya, üzümü kuru üzüme … satmak gibi; çünkü Peygamber'e ﷺ taze hurmayı kuru hurmaya satmak sorulunca \"Taze hurma kuruyunca eksilir mi?\" dedi, evet denince bunu yasakladı.",
+      "ar": "ولا يجوز بيع رطب منها بيابس من جنسه. (كشاف القناع: كبيع الرطب بالتمر والعنب بالزبيب … سئل عن بيع الرطب بالتمر فقال: أينقص الرطب إذا يبس؟ قالوا: نعم، فنهى عن ذلك)."
+     }
+    }
+   }
   }
  ]
 }

@@ -15,9 +15,9 @@
   ]
  },
  "title": {
-  "en": "The sacrifice for a newborn (ʿaqīqa): its ruling, and how many for a boy",
-  "tr": "Akîka: hükmü ve erkek çocuk için kaç hayvan",
-  "ar": "العقيقة: حكمها، وكم عن الغلام"
+  "en": "The newborn: the sacrifice (ʿaqīqa) and how many for a boy, and circumcision",
+  "tr": "Yeni doğan: akîka ve erkek için kaç hayvan, sünnet",
+  "ar": "المولود: العقيقة وعددها للغلام، والختان"
  },
  "lead": {
   "en": "All four know the sacrifice slaughtered on the seventh day after a birth, with the shaving of the child's head and alms of its weight in silver. They differ on how strongly it is asked for, and on whether a boy has one sheep or two.",
@@ -239,6 +239,111 @@
       "en": "For a boy two matching sheep, for a girl one.",
       "tr": "Erkek için birbirine denk iki koyun, kız için bir.",
       "ar": "عن الغلام شاتان متكافئتان وعن الجارية شاة."
+     }
+    }
+   }
+  },
+  {
+   "id": "circumcision",
+   "text": {
+    "en": "Is circumcising a boy obligatory?",
+    "tr": "Erkek çocuğu sünnet ettirmek vacip midir?",
+    "ar": "هل ختان الذكر واجب؟"
+   },
+   "answers": [
+    {
+     "id": "sunna",
+     "label": {
+      "en": "no, a sunna",
+      "tr": "hayır, sünnettir",
+      "ar": "لا، سنة"
+     }
+    },
+    {
+     "id": "wajib",
+     "label": {
+      "en": "yes, obligatory",
+      "tr": "evet, vaciptir",
+      "ar": "نعم واجب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 6,
+       "page": 371,
+       "quote": "وذكر في الهداية الخافضة أيضا لأن الختان سنة للرجال من جملة الفطرة لا يمكن تركها وهي مكرمة في حق النساء أيضا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Al-Hidāya also mentions the woman who circumcises girls, because circumcision is a sunna for men, part of the natural way (fiṭra), which cannot be given up — and it is an honour for women too.",
+      "tr": "el-Hidâye kız çocuklarını sünnet eden kadını da anar; çünkü sünnet erkekler için fıtrattan olan, terk edilemeyen bir sünnettir — kadınlar için de bir ikramdır.",
+      "ar": "لأن الختان سنة للرجال من جملة الفطرة لا يمكن تركها وهي مكرمة في حق النساء أيضا."
+     }
+    },
+    "maliki": {
+     "answer": "sunna",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "kharashi",
+       "vol": 3,
+       "page": 48,
+       "quote": "وختانه يومها (ش) يعني أنه يكره أن يختن المولود يوم السابع وأحرى يوم ولادته لأنه من فعل اليهود لا من عمل الناس وحد الختان من حين يؤمر بالصلاة من سبع سنين إلى عشر وحكمه السنية في الذكور وهو قطع الجلدة الساترة والاستحباب في النساء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(It is disliked) to circumcise him on that day: that is, to circumcise the newborn on the seventh day, still more on the day of his birth, for that is what the Jews do … its time is from when he is told to pray, seven to ten years old; its ruling is sunna for males — cutting the covering skin — and recommended for women.",
+      "tr": "Onu o gün sünnet etmek (mekruhtur): yani yeni doğanı yedinci gün, hele doğduğu gün sünnet etmek; çünkü bu Yahudilerin yaptığıdır … vakti namaza emredildiği yaştan, yedi ile on yaş arasıdır; hükmü erkeklerde sünnet — örten derinin kesilmesi — kadınlarda müstehaptır.",
+      "ar": "(وختانه يومها) يعني أنه يكره أن يختن المولود يوم السابع … وحد الختان من حين يؤمر بالصلاة من سبع سنين إلى عشر وحكمه السنية في الذكور … والاستحباب في النساء."
+     }
+    },
+    "shafii": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 306,
+       "quote": "ويجب ختان المرأة بجزء من اللحمة بأعلى الفرج والرجل بقطع ما يغطي حشفته بعد البلوغ ويندب تعجيله في سابعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Circumcision is obligatory: for a woman, a part of the flesh at the top of the vulva; for a man, cutting what covers the glans — after puberty; it is recommended to do it early, on the seventh day.",
+      "tr": "Sünnet vaciptir: kadında fercin üst kısmındaki etten bir parça, erkekte haşefeyi örteni kesmekle — bulûğdan sonra; yedinci günde erkenden yapılması mendubtur.",
+      "ar": "ويجب ختان المرأة بجزء من اللحمة بأعلى الفرج والرجل بقطع ما يغطي حشفته بعد البلوغ ويندب تعجيله في سابعة."
+     }
+    },
+    "hanbali": {
+     "answer": "wajib",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 80,
+       "quote": "ويجب ختان ذكر وأنثى) لقوله - صلى الله عليه وسلم - لرجل أسلم «ألق عنك شعر الكفر واختتن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Circumcision of male and female is obligatory, for the Prophet ﷺ said to a man who became Muslim: \"Throw off the hair of unbelief and be circumcised.\"",
+      "tr": "Erkeğin ve kadının sünneti vaciptir; çünkü Peygamber ﷺ Müslüman olan bir adama \"Küfür saçını at ve sünnet ol\" buyurdu.",
+      "ar": "ويجب ختان ذكر وأنثى لقوله صلى الله عليه وسلم لرجل أسلم: ألق عنك شعر الكفر واختتن."
      }
     }
    }

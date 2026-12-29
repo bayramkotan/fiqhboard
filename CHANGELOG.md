@@ -4,14 +4,11 @@ Every release of fiqhboard, newest first. The same version number is published o
 
 ## [Unreleased]
 
-- **2 new topics and 9 more questions, every position quoted from its book with volume and page**:
-  - new topic **Livestock**: herds kept together by two owners, and animals used for work;
-  - new topic **Fairness between wives**: the new bride's nights, and drawing lots to take one wife on a journey;
-  - the prayer for rain: the sermon, and turning the cloak;
-  - the working partner's expenses in a silent partnership (*muḍāraba*);
-  - whether one man and two women may witness marriage, divorce and the like;
-  - how many must be present for the Friday prayer.
-- 100 topics, 359 questions, 1436 positions.
+- **A new source for the Mālikī school: al-Kharashī's commentary on Mukhtaṣar Khalīl** (*Sharḥ Mukhtaṣar Khalīl*, d. 1101, Dār al-Fikr, 8 volumes; Open Islamic Repo [oir-006193](https://openislamicrepo.com/oir-006193)) — a full commentary covering every chapter, so Mālikī positions in sales and the other dealings can be quoted from it where Khalīl's own wording is too brief. In works.json, the Sources page, the Books shelf and `fqb sources`; its text is in fiqhboard-data.
+- **New topic, Fairness between wives**: the new bride's nights, and drawing lots to take one wife on a journey.
+- **8 more questions, every position quoted from its book with volume and page**: the sermon and the turning of the cloak at the prayer for rain; the working partner's expenses in a silent partnership (*muḍāraba*); whether one man and two women may witness marriage, divorce and the like; selling fresh dates for dried; whether circumcision is obligatory.
+- Three questions added twice under other names are kept once: the Friday quorum (in Congregational prayer), and working animals and herds kept together (in Zakat on wealth).
+- 99 topics, 358 questions, 1432 positions, 12 works.
 
 ## [0.0.21] — 2026-12-29
 

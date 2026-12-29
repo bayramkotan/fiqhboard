@@ -65,6 +65,19 @@
   "oir_url": "https://openislamicrepo.com/oir-006411"
  },
  {
+  "id": "kharashi",
+  "school": "maliki",
+  "title": "Sharḥ Mukhtaṣar Khalīl",
+  "title_ar": "شرح مختصر خليل",
+  "author": "al-Kharashī",
+  "author_ar": "الخرشي",
+  "died": 1101,
+  "edition": "دار الفكر للطباعة، بيروت، 8 أجزاء",
+  "openiti": "1101IbnCabdAllahKharshi.SharhMukhtasarSayyidiKhalil.Shamela0000091-ara1",
+  "oir": "oir-006193",
+  "oir_url": "https://openislamicrepo.com/oir-006193"
+ },
+ {
   "id": "minhaj",
   "school": "shafii",
   "title": "Minhāj al-Ṭālibīn",
