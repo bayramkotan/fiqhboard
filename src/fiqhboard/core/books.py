@@ -1,12 +1,14 @@
 """The books themselves: the full Arabic text of every work a position or a scholar's link quotes, to read in its own
 order — book, chapter, volume and page — and to open at the page a position cites.
 
-The texts are OpenITI's (release v2025.1.9), unchanged, kept in fiqhboard-data under sources/<work>/<file> with their
-SHA-256 in sources/sources.json. fiqhboard does not carry them: a book is downloaded the first time it is opened
+The texts come from the Open Islamic Repo (openislamicrepo.com), which keeps them byte for byte as they came from
+OpenITI's release v2025.1.9; fiqhboard-data keeps the same files under sources/<work>/<file>, with their SHA-256 and
+their place in the Open Islamic Repo in sources/sources.json. fiqhboard does not carry them: a book is downloaded the first time it is opened
 (Radd al-Muḥtār alone is 23 MB), checked against its SHA-256 and kept in <data folder>/books/<work>/, where the
 next opening reads it without the network. Where it is read from, in order:
   1. the fiqhboard-data mirrors of core.sync (FIQHBOARD_DATA_URL, when set, is the only one asked)
-  2. OpenITI's own release, at the tag the checksum was taken from
+  2. the Open Islamic Repo, at the commit sources.json names
+  3. OpenITI's own release, at the tag the checksum was taken from
 
 The file is OpenITI mARkdown. A line "PageV02P135" closes page 135 of volume 2 (it may also stand inside a line);
 "### | title" is a heading, one "|" per level; "# " opens a paragraph and "~~" continues it; "ms12" marks are
@@ -35,6 +37,8 @@ INDEX_FORMAT = 2
 SOURCES = "sources/sources.json"
 OPENITI_TREE = "https://github.com/OpenITI/RELEASE/tree/"
 OPENITI_RAW = "https://raw.githubusercontent.com/OpenITI/RELEASE/"
+OIR_BLOB = "https://github.com/openislamicrepo/openislamicrepo/blob/"
+OIR_RAW = "https://raw.githubusercontent.com/openislamicrepo/openislamicrepo/"
 TIMEOUT = 30
 CHUNK = 1 << 16
 REFRESH_SECONDS = 7 * 24 * 3600     # the list of books is asked for again after a week
@@ -81,6 +85,8 @@ class Entry:
     volumes: str
     openiti: str                # the release's web address for the text
     release: str
+    oir: str = ""               # the work's Open Islamic Repo id (openislamicrepo.com), when sources.json has it
+    oir_text: str = ""          # the text's file in the Open Islamic Repo, at a pinned commit
 
 
 def catalog(refresh: bool = False) -> dict[str, Entry]:
@@ -112,7 +118,8 @@ def catalog(refresh: bool = False) -> dict[str, Entry]:
         return {}
     works = json.loads(raw).get("works", {})
     return {wid: Entry(wid, w["version"], w["sha256"], int(w.get("bytes") or 0), w.get("title", ""),
-                       str(w.get("volumes", "")), w.get("openiti", ""), w.get("release", ""))
+                       str(w.get("volumes", "")), w.get("openiti", ""), w.get("release", ""), w.get("oir", ""),
+                       w.get("oir_text", ""))
             for wid, w in works.items()}
 
 
@@ -130,8 +137,11 @@ def download(entry: Entry, progress=None) -> Path:
     from fiqhboard.core import sync
 
     urls = [f"{base}sources/{entry.id}/{entry.version}" for base in sync.remotes()]
-    if entry.openiti.startswith(OPENITI_TREE) and not os.environ.get("FIQHBOARD_DATA_URL"):
-        urls.append(OPENITI_RAW + entry.openiti[len(OPENITI_TREE):].rstrip("/") + "/" + entry.version)
+    if not os.environ.get("FIQHBOARD_DATA_URL"):
+        if entry.oir_text.startswith(OIR_BLOB):
+            urls.append(OIR_RAW + entry.oir_text[len(OIR_BLOB):])
+        if entry.openiti.startswith(OPENITI_TREE):
+            urls.append(OPENITI_RAW + entry.openiti[len(OPENITI_TREE):].rstrip("/") + "/" + entry.version)
     errors = []
     for url in urls:
         try:

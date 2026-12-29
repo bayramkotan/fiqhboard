@@ -1,5 +1,5 @@
 // The books: each work read by chapter and page, as its edition prints it, and opened at the page a position
-// cites (book.html#work/volume/page/first words). The texts are OpenITI's, kept in fiqhboard-data: the browser
+// cites (book.html#work/volume/page/first words). The texts come from the Open Islamic Repo (openislamicrepo.com), kept in fiqhboard-data: the browser
 // downloads a book the first time it is opened, checks it against its SHA-256 and keeps it (Cache Storage), as the
 // desktop application keeps it in its data folder. The reading follows core/books.py: "PageV02P135" closes page 135
 // of volume 2, "### |" is a heading (one bar per level), "# " opens a paragraph and "~~" continues it.
@@ -213,6 +213,9 @@ async function open(id, vol, page, words) {
   if (!w) { status(t("bk_choose")); return; }
   drawShelf(id);
   $(".book-title").textContent = w.ar;
+  const oir = $(".book-oir");     // the work's permanent page on openislamicrepo.com
+  oir.hidden = !w.oir;
+  if (w.oir) { oir.href = w.oir_url || `https://openislamicrepo.com/${w.oir}`; oir.textContent = `OIR ${w.oir} ↗`; oir.title = "openislamicrepo.com"; }
   if (!BOOK || BOOK.id !== id) {
     $(".pager").hidden = true; $(".book-find").disabled = true; $(".toc").replaceChildren(); $(".trail").textContent = "";
     const bar = el("progress", { max: 1, value: 0 });

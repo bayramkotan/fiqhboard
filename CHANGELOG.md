@@ -4,6 +4,7 @@ Every release of fiqhboard, newest first. The same version number is published o
 
 ## [Unreleased]
 
+- **The books now come from the Open Islamic Repo** ([openislamicrepo.com](https://openislamicrepo.com)): when a book is opened for the first time it is downloaded from fiqhboard-data, then, if that cannot be reached, from its file in the Open Islamic Repo at the commit sources.json names, and only then from OpenITI's release. All thirteen texts are the same bytes there (checked against the repo's catalog). fiqhboard-data fetches its texts from the Open Islamic Repo too.
 - **A new source for the Mālikī school: al-Kharashī's commentary on Mukhtaṣar Khalīl** (*Sharḥ Mukhtaṣar Khalīl*, d. 1101, Dār al-Fikr, 8 volumes; Open Islamic Repo [oir-006193](https://openislamicrepo.com/oir-006193)) — a full commentary covering every chapter, so Mālikī positions in sales and the other dealings can be quoted from it where Khalīl's own wording is too brief. In works.json, the Sources page, the Books shelf and `fqb sources`; its text is in fiqhboard-data.
 - **New topic, Fairness between wives**: the new bride's nights, and drawing lots to take one wife on a journey.
 - **8 more questions, every position quoted from its book with volume and page**: the sermon and the turning of the cloak at the prayer for rain; the working partner's expenses in a silent partnership (*muḍāraba*); whether one man and two women may witness marriage, divorce and the like; selling fresh dates for dried; whether circumcision is obligatory.
