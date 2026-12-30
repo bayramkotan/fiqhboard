@@ -672,6 +672,110 @@
      }
     }
    }
+  },
+  {
+   "id": "forgot",
+   "text": {
+    "en": "A man swears by God not to do something, then does it having forgotten his oath: is the oath broken, so that he owes the expiation?",
+    "tr": "Bir adam bir şeyi yapmayacağına Allah adına yemin eder, sonra yeminini unutarak onu yapar: yemin bozulmuş olur ve kefaret gerekir mi?",
+    "ar": "إذا حلف بالله لا يفعل شيئا ففعله ناسيا ليمينه: هل يحنث وتلزمه الكفارة؟"
+   },
+   "answers": [
+    {
+     "id": "broken",
+     "label": {
+      "en": "yes: the forgetful, the compelled and the deliberate are alike",
+      "tr": "evet: unutan, zorlanan ve kasteden aynıdır",
+      "ar": "نعم، القاصد والمكره والناسي سواء"
+     }
+    },
+    {
+     "id": "not_broken",
+     "label": {
+      "en": "no: an act done forgetting the oath does not break it",
+      "tr": "hayır: yemin unutularak yapılan fiil yemini bozmaz",
+      "ar": "لا يحنث ولا كفارة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "broken",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 317,
+       "quote": "ومن فعل المحلوف عليه مكرها أو ناسيا فهو سواء لأن الفعل الحقيقي لا ينعد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever does what he swore not to do, under compulsion or forgetting, it is all the same (he owes the expiation), for the act itself is not undone (by forgetting).",
+      "tr": "Yemin ettiği şeyi zorla ya da unutarak yapan için durum aynıdır (kefaret gerekir), çünkü fiilin kendisi (unutmakla) yok olmaz.",
+      "ar": "ومن فعل المحلوف عليه مكرها أو ناسيا فهو سواء لأن الفعل الحقيقي لا ينعدم."
+     }
+    },
+    "maliki": {
+     "answer": "broken",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 83,
+       "quote": "وحنث إن لم تكن له نية ولا بساط بفوت ما حلف عليه ولو لمانع شرعي أو سرقة لا بكموت حمام في ليذبحنه وبعزمه على ضده وبالنسيان إن أطلق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He breaks his oath — if he had no intention and no setting to restrict it — by the loss of what he swore about … and by forgetting, if he swore without restriction.",
+      "tr": "Bir niyeti ve onu kayıtlayan bir durum yoksa — yemin ettiği şeyin kaçmasıyla … ve kayıtsız yemin ettiyse unutmakla yeminini bozmuş olur.",
+      "ar": "وحنث إن لم تكن له نية ولا بساط بفوت ما حلف عليه … وبالنسيان إن أطلق."
+     }
+    },
+    "shafii": {
+     "answer": "not_broken",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 8,
+       "page": 173,
+       "quote": "لكنه فعل مكرها أو ناسيا لليمين فإنها لا تنحل به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The case of the oath of abstinence remaining after intercourse is pictured where) he did it under compulsion or forgetting the oath, for then it is not dissolved by it — (the forgetful act does not count as breaking the oath).",
+      "tr": "(Îlânın ilişkiden sonra da devam etmesi) onu zorla ya da yeminini unutarak yapması durumunda düşünülür; çünkü yemin bununla çözülmez — (unutarak yapılan fiil yemini bozmuş sayılmaz).",
+      "ar": "لكنه فعل مكرها أو ناسيا لليمين فإنها لا تنحل به."
+     }
+    },
+    "hanbali": {
+     "answer": "not_broken",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 123,
+       "quote": "ومن حلف أن لا يفعل شيئا ففعله، أو ليفعلنه في وقت فلم يفعله فيه فعليه كفارة يمين إلا أن يقول إن شاء الله متصلا بيمينه أو يفعله مكرها أو ناسيا فلا كفارة عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever swears not to do a thing and does it, or to do it at a time and does not, owes the expiation of an oath — unless he said \"if God wills\" joined to his oath, or does it under compulsion or forgetting: then he owes no expiation.",
+      "tr": "Bir şeyi yapmayacağına yemin edip yapan ya da belli bir vakitte yapacağına yemin edip yapmayan kimseye yemin kefareti gerekir — ancak yeminine bitişik olarak \"inşallah\" demişse ya da onu zorla veya unutarak yapmışsa kefaret gerekmez.",
+      "ar": "ومن حلف أن لا يفعل شيئا ففعله أو ليفعلنه في وقت فلم يفعله فيه فعليه كفارة يمين إلا أن يقول إن شاء الله متصلا بيمينه أو يفعله مكرها أو ناسيا فلا كفارة عليه."
+     }
+    }
+   }
   }
  ]
 }

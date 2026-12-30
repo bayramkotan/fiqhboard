@@ -259,6 +259,110 @@
      ]
     }
    }
+  },
+  {
+   "id": "gloves",
+   "text": {
+    "en": "May a woman in iḥrām wear gloves?",
+    "tr": "İhramlı kadın eldiven giyebilir mi?",
+    "ar": "هل للمحرمة لبس القفازين؟"
+   },
+   "answers": [
+    {
+     "id": "allowed",
+     "label": {
+      "en": "yes: leaving them off is only recommended",
+      "tr": "evet: giymemesi yalnız menduptur",
+      "ar": "يجوز، وتركه مندوب"
+     }
+    },
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "no: gloves are forbidden to her",
+      "tr": "hayır: eldiven ona haramdır",
+      "ar": "يحرم عليها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 528,
+       "quote": "زاد في البحر وغيره القفازين. قال في البدائع: لأن لبس القفازين ليس إلا تغطية يديها وأنها غير ممنوعة عن ذلك، وقوله - عليه الصلاة والسلام - «ولا تلبس القفازين» نهي ندب حملناه عليه جمعا بين الأدلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(She may wear sewn clothes and leather socks) — al-Baḥr and others add gloves. Al-Badāʾiʿ says: wearing gloves is nothing but covering her hands, and she is not barred from that; his saying ﷺ \"and she does not wear gloves\" is a prohibition of recommendation, which we read it as, to reconcile the proofs.",
+      "tr": "(Dikişli giysi ve mest giyebilir) — el-Bahr ve başkaları eldiveni ekler. el-Bedâi': eldiven giymek ellerini örtmekten başka bir şey değildir ve bundan men edilmiş değildir; Peygamber'in ﷺ \"eldiven giymez\" sözü, delilleri uzlaştırmak için mendupluk yasağı olarak yorumladığımız bir nehiydir, der.",
+      "ar": "زاد في البحر وغيره القفازين. قال في البدائع: لأن لبس القفازين ليس إلا تغطية يديها وأنها غير ممنوعة عن ذلك، وقوله عليه الصلاة والسلام «ولا تلبس القفازين» نهي ندب حملناه عليه جمعا بين الأدلة."
+     }
+    },
+    "maliki": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 72,
+       "quote": "حرم بالإحرام على المرأة: لبس قفاز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Iḥrām forbids the woman to wear gloves.",
+      "tr": "İhram kadına eldiven giymeyi haram kılar.",
+      "ar": "حرم بالإحرام على المرأة لبس قفاز."
+     }
+    },
+    "shafii": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 91,
+       "quote": "ووجه المرأة كرأسه ولها لبس المخيط إلا القفاز في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman's face is like his head; and she may wear sewn clothes except gloves, on the more apparent view.",
+      "tr": "Kadının yüzü erkeğin başı gibidir; ezher görüşe göre eldiven dışında dikişli giysi giyebilir.",
+      "ar": "ووجه المرأة كرأسه ولها لبس المخيط إلا القفاز في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 407,
+       "quote": "وأما المرأة فلها لبس المخيط في الإحرام) إلا القفازين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "As for the woman, she may wear sewn clothes in iḥrām — except gloves.",
+      "tr": "Kadına gelince, ihramda dikişli giysi giyebilir — eldiven hariç.",
+      "ar": "وأما المرأة فلها لبس المخيط في الإحرام إلا القفازين."
+     }
+    }
+   }
   }
  ]
 }

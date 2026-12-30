@@ -469,6 +469,109 @@
      }
     }
    }
+  },
+  {
+   "id": "umm_walad",
+   "text": {
+    "en": "When the master of a slave woman who bore him a child (umm walad) dies, how long does she wait before she may marry?",
+    "tr": "Kendisinden çocuk doğurmuş cariyenin (ümmü veled) efendisi ölünce, evlenebilmek için ne kadar bekler?",
+    "ar": "إذا مات سيد أم الولد: بكم تعتد أو تستبرئ قبل أن تنكح؟"
+   },
+   "answers": [
+    {
+     "id": "three",
+     "label": {
+      "en": "three menstruations, like a wife's waiting period",
+      "tr": "üç hayız, bir eşin iddeti gibi",
+      "ar": "ثلاث حيض كعدة النكاح"
+     }
+    },
+    {
+     "id": "one",
+     "label": {
+      "en": "one menstruation (istibrāʾ)",
+      "tr": "bir hayız (istibrâ)",
+      "ar": "حيضة واحدة استبراء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 275,
+       "quote": "وإذا مات مولى أم الولد عنها أو أعتقها بعدتها ثلاث حيض وقال الشافعي رحمه الله حيضة واحدة لأنها تجب بزوال ملك اليمين فشابهت الاستبراء ولنا أنها وجبت بزوال الفراش فأشبه عدة النكاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When the master of an umm walad dies, or frees her, her waiting period is three menstruations. Al-Shāfiʿī said: one menstruation, for it is owed by the end of ownership, so it resembles istibrāʾ. Ours: it is owed by the end of the bed (firāsh), so it resembles a wife's waiting period; and our imam in it is ʿUmar, who said: the waiting period of an umm walad is three menstruations.",
+      "tr": "Ümmü veledin efendisi ölür ya da onu azat ederse iddeti üç hayızdır. Şâfiî: bir hayızdır, çünkü mülkün sona ermesiyle gerekir, istibrâya benzer, dedi. Bizim delilimiz: firâşın sona ermesiyle gerekir, nikâh iddetine benzer; bu konuda imamımız Ömer'dir: ümmü veledin iddeti üç hayızdır, demiştir.",
+      "ar": "وإذا مات مولى أم الولد عنها أو أعتقها فعدتها ثلاث حيض وقال الشافعي حيضة واحدة لأنها تجب بزوال ملك اليمين فشابهت الاستبراء ولنا أنها وجبت بزوال الفراش فأشبه عدة النكاح."
+     }
+    },
+    "maliki": {
+     "answer": "one",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 133,
+       "quote": "وبموت سيد وإن استبرئت أو انقضت عدتها وبالعتق واستأنفت إن استبرئت أو غاب غيبة علم أنه لم يقدم أم الولد فقط بحيضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Istibrāʾ is owed) on the death of a master, even if she had already been cleared or her waiting period had ended, and on freeing … by one menstruation.",
+      "tr": "(İstibrâ) efendinin ölümüyle gerekir — daha önce istibrâ edilmiş ya da iddeti bitmiş olsa bile — ve azatla … bir hayızla.",
+      "ar": "وبموت سيد وإن استبرئت أو انقضت عدتها وبالعتق … بحيضة."
+     }
+    },
+    "shafii": {
+     "answer": "one",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 258,
+       "quote": "الثاني زوال فراش عن أمة موطوءة أو مستولدة بعتق أو موت السيد … وهو بقرء وهو حيضة كاملة في الجديد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second (cause of istibrāʾ) is the end of the bed over a slave woman he had intercourse with, or an umm walad, by freeing or by the master's death … and it is by one qurʾ, which is one full menstruation, in the new doctrine.",
+      "tr": "(İstibrânın) ikinci sebebi, efendinin cinsel ilişkide bulunduğu cariye ya da ümmü veled üzerindeki firâşın azat ya da efendinin ölümüyle sona ermesidir … ve yeni mezhepte bir kur' ile olur, o da tam bir hayızdır.",
+      "ar": "الثاني زوال فراش عن أمة موطوءة أو مستولدة بعتق أو موت السيد … وهو بقرء وهو حيضة كاملة في الجديد."
+     }
+    },
+    "hanbali": {
+     "answer": "one",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 108,
+       "quote": "الثالث: إذا أعتقهما سيدهما أو عتقا بموته لم ينكحا حتى يستبرئا أنفسهما. والاستبراء في جميع ذلك بوضع الحمل إن كانت حاملا أو حيضة إن كانت تحيض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Third (place where istibrāʾ is owed): when their master frees them, or they become free by his death, they may not marry until they clear themselves. Istibrāʾ in all of this is by giving birth if pregnant, or one menstruation if she menstruates.",
+      "tr": "Üçüncüsü (istibrânın gerektiği yer): efendileri onları azat eder ya da onun ölümüyle hür olurlarsa, istibrâ etmedikçe evlenemezler. Bütün bunlarda istibrâ, hamileyse doğumla, hayız görüyorsa bir hayızladır.",
+      "ar": "الثالث: إذا أعتقهما سيدهما أو عتقا بموته لم ينكحا حتى يستبرئا أنفسهما. والاستبراء في جميع ذلك بوضع الحمل إن كانت حاملا أو حيضة إن كانت تحيض."
+     }
+    }
+   }
   }
  ]
 }

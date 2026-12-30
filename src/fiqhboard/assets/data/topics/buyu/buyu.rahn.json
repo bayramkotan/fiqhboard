@@ -1,0 +1,242 @@
+{
+ "id": "buyu.rahn",
+ "path": {
+  "en": [
+   "Sales and dealings",
+   "Pledge (rahn)"
+  ],
+  "tr": [
+   "Alım-satım ve muâmelât",
+   "Rehin"
+  ],
+  "ar": [
+   "البيوع والمعاملات",
+   "الرهن"
+  ]
+ },
+ "title": {
+  "en": "Pledge (rahn): what may be pledged, and what grows from it",
+  "tr": "Rehin: neyin rehin verilebileceği ve ondan doğanın durumu",
+  "ar": "الرهن: ما يصح رهنه وحكم نمائه"
+ },
+ "lead": {
+  "en": "A pledge is property held as security for a debt, to be sold for it if the debt is not paid. The schools differ over pledging an undivided share and over whether what the pledge yields — offspring, fruit, wool — is pledged with it. (Whether the creditor owes for a pledge that perishes is under Trusts.)",
+  "tr": "Rehin, bir borca karşılık güvence olarak tutulan ve borç ödenmezse onun için satılan maldır. Mezhepler yaygın (bölünmemiş) bir payın rehin verilmesinde ve rehnin ürettiğinin — yavru, meyve, yün — onunla birlikte rehin olup olmadığında ayrılır. (Telef olan rehni alacaklının tazmin edip etmeyeceği Emanetler konusundadır.)",
+  "ar": "الرهن مال يجعل وثيقة بدين يستوفى من ثمنه إن تعذر الوفاء، واختلفوا في رهن المشاع وفي دخول النماء في الرهن."
+ },
+ "questions": [
+  {
+   "id": "musha",
+   "text": {
+    "en": "May an undivided share — a half of a house, say — be pledged?",
+    "tr": "Yaygın bir pay — örneğin bir evin yarısı — rehin verilebilir mi?",
+    "ar": "هل يصح رهن المشاع؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا يجوز"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 92,
+       "quote": "ولا يجوز رهن المشاع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pledging an undivided share is not allowed.",
+      "tr": "Yaygın payı rehin vermek caiz değildir.",
+      "ar": "ولا يجوز رهن المشاع."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 166,
+       "quote": "وصح: مشاع وحيز بجميعه إن بقي فيه للراهن ولا يستأذن شريكه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An undivided share is valid (as a pledge), and is taken into possession as a whole if the pledger keeps a part of it; he need not ask his partner's leave.",
+      "tr": "Yaygın pay (rehin olarak) sahihtir; rehin veren bir kısmını elinde tutuyorsa bütünüyle teslim alınır; ortağından izin istemez.",
+      "ar": "وصح مشاع وحيز بجميعه إن بقي فيه للراهن ولا يستأذن شريكه."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 114,
+       "quote": "ويصح رهن المشاع والأم دون ولدها وعكسه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pledging an undivided share is valid, and a mother without her child, and the reverse.",
+      "tr": "Yaygın payın rehni sahihtir; çocuğu olmadan annenin ve tersinin de.",
+      "ar": "ويصح رهن المشاع والأم دون ولدها وعكسه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 326,
+       "quote": "ويصح رهن المشاع من الشريك ومن أجنبي) ؛ لأنه يجوز بيعه في محل الحق أشبه المفرز"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pledging an undivided share is valid, to the partner or to an outsider, for it may be sold when the right falls due, like a separated portion.",
+      "tr": "Yaygın payın rehni, ortağa da yabancıya da sahihtir; çünkü hak vadesi geldiğinde satılabilir, ayrılmış pay gibi.",
+      "ar": "ويصح رهن المشاع من الشريك ومن أجنبي لأنه يجوز بيعه في محل الحق أشبه المفرز."
+     }
+    }
+   }
+  },
+  {
+   "id": "increase",
+   "text": {
+    "en": "Is what the pledge yields while pledged — offspring, fruit, wool — pledged along with it?",
+    "tr": "Rehnin rehinliyken ürettiği — yavru, meyve, yün — onunla birlikte rehin olur mu?",
+    "ar": "هل يدخل نماء الرهن المنفصل — الولد والثمرة والصوف — في الرهن؟"
+   },
+   "answers": [
+    {
+     "id": "all",
+     "label": {
+      "en": "yes: the growth is pledged with the original",
+      "tr": "evet: ürün asılla birlikte rehindir",
+      "ar": "نعم، يكون رهنا مع الأصل"
+     }
+    },
+    {
+     "id": "offspring_wool",
+     "label": {
+      "en": "offspring and full-grown wool yes; fruit and income no",
+      "tr": "yavru ve olgun yün evet; meyve ve gelir hayır",
+      "ar": "يندرج الولد والصوف التام دون الغلة والثمرة"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "no: the pledge does not reach its separate growth",
+      "tr": "hayır: rehin ayrı ürününe geçmez",
+      "ar": "لا يسري الرهن إلى زيادته المنفصلة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "all",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 93,
+       "quote": "ونماؤه للراهن فيكون رهنا مع الأصل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its growth belongs to the pledger and is pledged with the original.",
+      "tr": "Ürünü rehin verenindir ve asılla birlikte rehin olur.",
+      "ar": "ونماؤه للراهن فيكون رهنا مع الأصل."
+     }
+    },
+    "maliki": {
+     "answer": "offspring_wool",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 167,
+       "quote": "واندرج صوف تم وجنين وفرخ نخل لا غلة وثمرة وإن وجدت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Full-grown wool, the unborn young and the offshoots of palms are included — not income and fruit, even if already there.",
+      "tr": "Olgunlaşmış yün, cenin ve hurma fidanları rehne dahildir — gelir ve meyve, mevcut olsa bile, dahil değildir.",
+      "ar": "واندرج صوف تم وجنين وفرخ نخل لا غلة وثمرة وإن وجدت."
+     }
+    },
+    "shafii": {
+     "answer": "none",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 117,
+       "quote": "ولا يسري الرهن إلى زيادته المنفصلة كثمر وولد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The pledge does not extend to its separate increase, such as fruit and offspring.",
+      "tr": "Rehin, meyve ve yavru gibi ayrı artışına geçmez.",
+      "ar": "ولا يسري الرهن إلى زيادته المنفصلة كثمر وولد."
+     }
+    },
+    "hanbali": {
+     "answer": "all",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 58,
+       "quote": "وللراهن غنمه من غلته وكسبه ونمائه لكن يكون الراهن رهنا معه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The pledger has its gain — its income, earnings and growth — but it is pledged with it.",
+      "tr": "Rehin verenin kazancı — geliri, kazancı ve ürünü — onundur; ancak onunla birlikte rehin olur.",
+      "ar": "وللراهن غنمه من غلته وكسبه ونمائه لكن يكون رهنا معه."
+     }
+    }
+   }
+  }
+ ]
+}

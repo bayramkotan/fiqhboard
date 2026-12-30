@@ -230,15 +230,18 @@ def stylesheet(t: Tokens) -> str:
     QLabel#Wordmark {{ color: {t.sidebar_ink}; }}
     QLabel#WordmarkArabic {{ color: {t.gold}; }}
     QLabel#SidebarFooter {{ color: {t.sidebar_muted}; font-size: 8.5pt; }}
-    QLabel#SidebarHeading {{ color: {t.sidebar_muted}; font-size: 8pt; font-weight: 700; letter-spacing: 0.6px;
-                             padding: 0 28px; }}
-    QListWidget#Nav {{ background: transparent; border: none; outline: none; color: {t.sidebar_ink}; }}
-    QListWidget#Nav::item {{ padding-left: 16px; margin: 2px 12px; border-radius: 8px; color: {t.sidebar_muted}; }}
+    QLabel#SidebarHeading {{ color: {t.gold}; font-size: 10pt; font-weight: 700; letter-spacing: 0.8px;
+                             padding: 2px 26px 4px 26px; }}
+    QListWidget#Nav {{ background: transparent; border: none; outline: none; color: {t.sidebar_ink};
+                       padding: 0 12px; }}
+    QListWidget#Nav::item {{ padding-left: 8px; margin: 1px 2px; border-radius: 8px; color: {t.sidebar_muted};
+                             font-size: 9pt; }}
     QListWidget#Nav::item:hover {{ background: {t.sidebar_selected}; color: {t.sidebar_ink}; }}
     QListWidget#Nav::item:selected {{ background: {t.sidebar_selected}; color: {t.sidebar_ink};
                                       border-left: 3px solid {t.gold}; }}
-    QTreeWidget#Topics {{ background: transparent; border: none; outline: none; color: {t.sidebar_muted}; }}
-    QTreeWidget#Topics::item {{ padding: 5px 4px; border-radius: 6px; }}
+    QTreeWidget#Topics {{ background: transparent; border: none; outline: none; color: {t.sidebar_ink};
+                          font-size: 10.5pt; }}
+    QTreeWidget#Topics::item {{ padding: 6px 6px; border-radius: 7px; }}
     QTreeWidget#Topics::item:hover {{ background: {t.sidebar_selected}; color: {t.sidebar_ink}; }}
     QTreeWidget#Topics::item:selected {{ background: {t.sidebar_selected}; color: {t.sidebar_ink}; }}
     QTreeWidget#Topics::branch, QTreeWidget#Topics::branch:selected {{ background: transparent; border: none; }}
@@ -339,6 +342,13 @@ def stylesheet(t: Tokens) -> str:
     QComboBox#SideCombo QAbstractItemView {{ background: {t.surface}; color: {t.ink};
                                              selection-background-color: {t.lapis_soft}; }}
     QLabel#SideLabel {{ color: {t.sidebar_muted}; font-size: 8pt; }}
+    QComboBox#TopCombo {{ background: {t.surface}; color: {t.ink}; border: 1px solid {t.border};
+                          border-radius: 10px; padding: 7px 12px; min-width: 130px; }}
+    QComboBox#TopCombo:hover, QComboBox#TopCombo:focus {{ border-color: {t.lapis}; }}
+    QComboBox#TopCombo::drop-down {{ border: none; width: 22px; }}
+    QComboBox#TopCombo QAbstractItemView {{ background: {t.surface}; color: {t.ink}; border: 1px solid {t.border};
+                                            selection-background-color: {t.lapis_soft}; selection-color: {t.ink};
+                                            outline: none; padding: 4px; }}
 
     /* the start page */
     QFrame#Tile {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 14px; }}

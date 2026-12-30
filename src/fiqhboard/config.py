@@ -20,7 +20,7 @@ from pathlib import Path
 
 THEMES = ("system", "light", "dark", "paper", "slate", "emerald", "midnight", "contrast")
 CONTENT_LANGUAGES = ("en", "tr", "ar")
-UI_LANGUAGES = ("system", "en", "tr", "ar", "fa", "ur", "de", "fr", "es", "pt", "ru", "id", "ms", "az", "uz", "bn")
+UI_LANGUAGES = ("system", "en", "tr", "ar", "fa", "ur", "de", "fr", "es", "pt", "ru", "id", "ms", "az", "uz", "bn", "bs", "sq", "kk", "sw")
 
 DEFAULTS = {
     "view.theme": "system",
@@ -230,7 +230,7 @@ def validate(key: str, value):
 
 def ui_language() -> str:
     """The interface language to use now: the setting, or for "system" the computer's language if fiqhboard has
-    it (one of the fifteen of isnady), else English."""
+    it (one of its nineteen), else English."""
     value = get("view.ui_language")
     if value != "system":
         return value

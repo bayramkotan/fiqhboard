@@ -759,6 +759,117 @@
      }
     }
    }
+  },
+  {
+   "id": "istihada_wudu",
+   "text": {
+    "en": "A woman with chronic bleeding (istiḥāḍa), or someone whose urine leaks without stopping: how often must they make wuḍūʾ?",
+    "tr": "Özür kanı (istihâza) gören kadın ya da idrarı durmadan sızan kimse ne sıklıkla abdest almalıdır?",
+    "ar": "المستحاضة ومن به سلس البول: متى يجب عليهما الوضوء؟"
+   },
+   "answers": [
+    {
+     "id": "each_time",
+     "label": {
+      "en": "once for the time of each prayer, praying with it as many obligatory and voluntary prayers as they like within that time",
+      "tr": "her namaz vakti için bir kez; o vakit içinde onunla dilediği kadar farz ve nafile kılar",
+      "ar": "لوقت كل صلاة ويصلي به ما شاء من الفرائض والنوافل"
+     }
+    },
+    {
+     "id": "each_fard",
+     "label": {
+      "en": "for each obligatory prayer",
+      "tr": "her farz namaz için",
+      "ar": "لكل فرض"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "it does not break wuḍūʾ if it lasts most of the time; a new wuḍūʾ is only recommended",
+      "tr": "zamanın çoğunda devam ediyorsa abdesti bozmaz; yeni abdest yalnız menduptur",
+      "ar": "لا ينقض إن لازم أكثر الزمن ويندب الوضوء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "each_time",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 34,
+       "quote": "والمستحاضة ومن به سلس البول والرعاف الدائم والجرح الذي لا يرقأ يتوضئون لوقت كل صلاة فيصلون بذلك الوضوء في الوقت ما شاءوا من الفرائض والنوافل وقال الشافعي رحمه الله تتوضأ المستحاضة لكل مكتوبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The woman with chronic bleeding, one with leaking urine, a constant nosebleed or a wound that does not stop make wuḍūʾ for the time of each prayer, and pray with that wuḍūʾ within the time as many obligatory and voluntary prayers as they like. Al-Shāfiʿī said: the woman with chronic bleeding makes wuḍūʾ for each prescribed prayer.",
+      "tr": "Özür kanı gören kadın, idrarı sızan, burnu sürekli kanayan ya da yarası kapanmayan kimse her namaz vakti için abdest alır ve o abdestle vakit içinde dilediği kadar farz ve nafile kılar. Şâfiî: özür kanı gören kadın her farz namaz için abdest alır, dedi.",
+      "ar": "والمستحاضة ومن به سلس البول والرعاف الدائم والجرح الذي لا يرقأ يتوضئون لوقت كل صلاة فيصلون بذلك الوضوء في الوقت ما شاءوا من الفرائض والنوافل وقال الشافعي تتوضأ المستحاضة لكل مكتوبة."
+     }
+    },
+    "maliki": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 21,
+       "quote": "وبسلس فارق أكثر: كسلس مذي قدر على رفعه وندب إن لازم أكثر لا إن شق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Wuḍūʾ is broken) by a chronic discharge that is absent most of the time … and (wuḍūʾ is) recommended if it is present most of the time — not if that is hard.",
+      "tr": "(Abdest) zamanın çoğunda kesik olan süregen bir akıntıyla (bozulur) … zamanın çoğunda devam ediyorsa (abdest) menduptur — zor gelirse değil.",
+      "ar": "وبسلس فارق أكثر … وندب إن لازم أكثر لا إن شق."
+     }
+    },
+    "shafii": {
+     "answer": "each_fard",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 19,
+       "quote": "ويجب الوضوء لكل فرض وكذا تجديد العصابة في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wuḍūʾ is owed for each obligatory prayer, and so is renewing the bandage, on the sounder view.",
+      "tr": "Her farz için abdest vaciptir; esah görüşe göre sargıyı yenilemek de.",
+      "ar": "ويجب الوضوء لكل فرض وكذا تجديد العصابة في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "each_time",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 18,
+       "quote": "وتتوضأ لوقت كل صلاة وتصلي وكذا حكم من به سلس البول وما في معناه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "She makes wuḍūʾ for the time of each prayer and prays; and so is the rule for one with leaking urine and the like.",
+      "tr": "Her namaz vakti için abdest alır ve kılar; idrarı sızan ve benzeri kimsenin hükmü de böyledir.",
+      "ar": "وتتوضأ لوقت كل صلاة وتصلي وكذا حكم من به سلس البول وما في معناه."
+     }
+    }
+   }
   }
  ]
 }

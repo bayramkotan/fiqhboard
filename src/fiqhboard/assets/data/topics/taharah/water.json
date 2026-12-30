@@ -346,6 +346,110 @@
      }
     }
    }
+  },
+  {
+   "id": "pure_mixed",
+   "text": {
+    "en": "Water whose colour, taste or smell has changed from something pure mixed into it — saffron, soap, milk: does it still purify?",
+    "tr": "Rengi, tadı ya da kokusu, içine karışan temiz bir şeyle — zaferan, sabun, süt — değişen su hâlâ temizler mi?",
+    "ar": "الماء الذي غير أحد أوصافه شيء طاهر خالطه كالزعفران والصابون: هل يتطهر به؟"
+   },
+   "answers": [
+    {
+     "id": "purifies",
+     "label": {
+      "en": "yes, so long as it is still water (not cooked with it, not overcome)",
+      "tr": "evet, hâlâ su olduğu sürece (onunla pişirilmemiş, ona yenilmemiş)",
+      "ar": "نعم ما لم يطبخ أو يغلب عليه"
+     }
+    },
+    {
+     "id": "not",
+     "label": {
+      "en": "no: it is pure but no longer purifies",
+      "tr": "hayır: temizdir ama artık temizlemez",
+      "ar": "لا، طاهر غير مطهر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "purifies",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 21,
+       "quote": "وتجوز الطهارة بماء خالطه شيء طاهر فغير أحد أوصافه كماء المد والماء الذي اختلط به اللبن أو الزعفران أو الصابون أو الأشنان"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Purification is allowed with water mixed with something pure that changed one of its qualities, like flood water, and water with milk, saffron, soap or potash mixed in.",
+      "tr": "İçine temiz bir şey karışıp vasıflarından birini değiştirmiş suyla temizlenmek caizdir; sel suyu ve içine süt, zaferan, sabun ya da çöven karışmış su gibi.",
+      "ar": "وتجوز الطهارة بماء خالطه شيء طاهر فغير أحد أوصافه كماء المد والماء الذي اختلط به اللبن أو الزعفران أو الصابون أو الأشنان."
+     }
+    },
+    "maliki": {
+     "answer": "not",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 15,
+       "quote": "لا بمتغير لونا أو طعما أو ريحا بما يفارقه غالبا من طاهر أو نجس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Ritual impurity and filth are lifted by pure water …) not by water changed in colour, taste or smell by something it is usually free of, pure or impure.",
+      "tr": "(Hades ve necaset mutlak su ile giderilir …) çoğunlukla ondan ayrı duran temiz ya da necis bir şeyle rengi, tadı ya da kokusu değişmiş suyla değil.",
+      "ar": "لا بمتغير لونا أو طعما أو ريحا بما يفارقه غالبا من طاهر أو نجس."
+     }
+    },
+    "shafii": {
+     "answer": "not",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 9,
+       "quote": "فالمتغير بمستغنى عنه كزعفران تغيرا يمنع إطلاق اسم الماء غير طهور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Water changed by something it can do without, like saffron, so much that it may no longer simply be called water, does not purify.",
+      "tr": "Zaferan gibi kendisinden müstağni olunan bir şeyle, artık mutlak olarak su denemeyecek kadar değişen su temizleyici değildir.",
+      "ar": "فالمتغير بمستغنى عنه كزعفران تغيرا يمنع إطلاق اسم الماء غير طهور."
+     }
+    },
+    "hanbali": {
+     "answer": "not",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 40,
+       "quote": "في طاهر غيره من الماء) كالمستعمل في غسل ميت أو غسل يدي قائم من نوم ليل وكالطهور الذي تغير كثير من لونه أو طعمه أو ريحه بطاهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(If an impurity falls) into other pure — but not purifying — water, like … water that was purifying but whose colour, taste or smell has changed a good deal from something pure.",
+      "tr": "(Necaset) başka temiz — ama temizleyici olmayan — suya (düşerse); örneğin … temizleyici iken rengi, tadı ya da kokusu temiz bir şeyle çokça değişmiş su.",
+      "ar": "أو وقعت في طاهر غيره من الماء … وكالطهور الذي تغير كثير من لونه أو طعمه أو ريحه بطاهر."
+     }
+    }
+   }
   }
  ]
 }

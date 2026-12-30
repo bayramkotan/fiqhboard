@@ -1,0 +1,132 @@
+{
+ "id": "talaq.ila",
+ "path": {
+  "en": [
+   "Divorce",
+   "The oath of abstinence (īlāʾ)"
+  ],
+  "tr": [
+   "Talâk",
+   "Îlâ (cinsel ilişkiden uzak durma yemini)"
+  ],
+  "ar": [
+   "الطلاق",
+   "الإيلاء"
+  ]
+ },
+ "title": {
+  "en": "The oath of abstinence (īlāʾ): what follows when four months pass",
+  "tr": "Îlâ: dört ay geçince ne olur",
+  "ar": "الإيلاء: ما يكون بمضي الأربعة الأشهر"
+ },
+ "lead": {
+  "en": "A husband who swears not to approach his wife for four months or more is given four months (Qur'an 2:226). The schools part over what happens when they pass without his going back to her: a divorce that falls by itself, or a demand that he return to her or divorce.",
+  "tr": "Karısına dört ay ya da daha uzun süre yaklaşmayacağına yemin eden kocaya dört ay süre tanınır (Bakara 2:226). Mezhepler, bu süre o karısına dönmeden geçince ne olacağında ayrılır: kendiliğinden düşen bir talâk mı, yoksa dönmesi ya da boşaması talebi mi.",
+  "ar": "من حلف ألا يقرب امرأته أربعة أشهر فأكثر يتربص أربعة أشهر، واختلفوا فيما إذا مضت ولم يفئ: هل تبين بمضيها أم يوقف فيؤمر بالفيئة أو الطلاق."
+ },
+ "questions": [
+  {
+   "id": "after_four",
+   "text": {
+    "en": "Four months pass after the oath and he has not gone back to her: what follows?",
+    "tr": "Yeminden sonra dört ay geçti ve kocası ona dönmedi: ne olur?",
+    "ar": "إذا مضت أربعة أشهر من الإيلاء ولم يفئ: ما الحكم؟"
+   },
+   "answers": [
+    {
+     "id": "falls",
+     "label": {
+      "en": "she is divorced irrevocably by one divorce when they pass",
+      "tr": "süre geçince bir bâin talâkla boş olur",
+      "ar": "تبين بتطليقة بمضيها"
+     }
+    },
+    {
+     "id": "demand",
+     "label": {
+      "en": "she may demand that he go back to her or divorce; if he refuses both, the judge divorces",
+      "tr": "ondan dönmesini ya da boşamasını isteyebilir; ikisini de reddederse hâkim boşar",
+      "ar": "توقف فتطالبه بالفيئة أو الطلاق، فإن أبى طلق عليه الحاكم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "falls",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 259,
+       "quote": "وإن لم يقربها حتى مضت أربعة أشهر بانت منه بتطليقة . وقال الشافعي رحمه الله تبين بتفريق القاضي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he does not approach her until four months have passed, she is parted from him by one divorce. Al-Shāfiʿī said: she is parted by the judge's separating them.",
+      "tr": "Dört ay geçinceye kadar ona yaklaşmazsa bir talâkla ondan bâin olur. Şâfiî: hâkimin ayırmasıyla bâin olur, dedi.",
+      "ar": "وإن لم يقربها حتى مضت أربعة أشهر بانت منه بتطليقة. وقال الشافعي تبين بتفريق القاضي."
+     }
+    },
+    "maliki": {
+     "answer": "demand",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 124,
+       "quote": "فلها ولسيدها إن لم يمتنع وطؤها المطالبة بعد الأجل بالفيئة: وهي تغييب الحشفة في القبل وافتضاض البكر إن حل ولو مع جنون لا بوطء بين فخذين وحنث إلا أن ينوي الفرج وطلق إن قال: لا أطأ بلا تلوم وإلا اختبر مرة ومرة وصدق إن ادعاه وإلا أمر بالطلاق وإلا طلق عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "She — and her master, if she is a slave whose intercourse is not barred — may demand after the term that he go back (fayʾa) … otherwise he is ordered to divorce, and otherwise (the judge) divorces for him.",
+      "tr": "Kadının — ve cariye ise, cinsel ilişki engelli değilse efendisinin — süre bitince dönmesini (fey') isteme hakkı vardır … yoksa boşaması emredilir, o da olmazsa (hâkim) onun adına boşar.",
+      "ar": "فلها ولسيدها إن لم يمتنع وطؤها المطالبة بعد الأجل بالفيئة … وإلا أمر بالطلاق وإلا طلق عليه."
+     }
+    },
+    "shafii": {
+     "answer": "demand",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 244,
+       "quote": "فإن وطىء في المدة وإلا فلها مطالبة بأن يفيء أو يطلق … وإن أبى الفيئة والطلاق فالأظهر أن القاضي يطلق عليه طلقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he has intercourse within the term (it ends); otherwise she may demand that he go back or divorce … and if he refuses both going back and divorce, the more apparent view is that the judge divorces her from him with one divorce.",
+      "tr": "Süre içinde ilişkide bulunursa (îlâ biter); yoksa kadın ondan dönmesini ya da boşamasını isteyebilir … dönmeyi de boşamayı da reddederse, ezher görüşe göre hâkim onun adına bir talâkla boşar.",
+      "ar": "فإن وطئ في المدة وإلا فلها مطالبة بأن يفيء أو يطلق … وإن أبى الفيئة والطلاق فالأظهر أن القاضي يطلق عليه طلقة."
+     }
+    },
+    "hanbali": {
+     "answer": "demand",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 99,
+       "quote": "وإن أقر بذلك أمر بالفيئة عند طلبها وهي الجماع فإن فاء فإن الله غفور رحيم فإن لم يف أمر بالطلاق فإن طلق وإلا طلق الحاكم عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he admits it, he is ordered to go back when she asks, and that is intercourse; if he goes back — God is Forgiving, Merciful; if he does not, he is ordered to divorce; if he divorces (so be it), otherwise the judge divorces for him.",
+      "tr": "Kabul ederse, kadın istediğinde dönmesi emredilir; o da cinsel ilişkidir. Dönerse — Allah bağışlayan, merhamet edendir; dönmezse boşaması emredilir; boşarsa (ne âlâ), yoksa hâkim onun adına boşar.",
+      "ar": "وإن أقر بذلك أمر بالفيئة عند طلبها وهي الجماع فإن فاء فإن الله غفور رحيم فإن لم يف أمر بالطلاق فإن طلق وإلا طلق الحاكم عليه."
+     }
+    }
+   }
+  }
+ ]
+}

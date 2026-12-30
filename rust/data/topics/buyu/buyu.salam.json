@@ -230,6 +230,315 @@
      }
     }
    }
+  },
+  {
+   "id": "hawala_recourse",
+   "text": {
+    "en": "A creditor accepted a transfer of his debt onto another man, who then went bankrupt, died penniless or denied the debt: may the creditor go back to the original debtor?",
+    "tr": "Alacaklı, alacağının başka birine havalesini kabul etti; o kişi sonra iflas etti, malsız öldü ya da borcu inkâr etti: alacaklı asıl borçluya dönebilir mi?",
+    "ar": "إذا احتال المحتال ثم أفلس المحال عليه أو مات مفلسا أو جحد: هل يرجع على المحيل؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if the right is lost (tawā)",
+      "tr": "evet, hakkı zayi olursa (tevâ)",
+      "ar": "نعم إذا توي حقه"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: the debt has moved and does not come back",
+      "tr": "hayır: borç geçmiştir, geri dönmez",
+      "ar": "لا يرجع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 99,
+       "quote": "ولا يرجع المحتال على المحيل إلا أن يتوى حقه وقال الشافعي رحمه الله: لا يرجع وإن توي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one transferred does not go back to the transferor unless his right is lost. Al-Shāfiʿī said: he does not go back even if it is lost.",
+      "tr": "Muhtâl, hakkı zayi olmadıkça muhîle dönemez. Şâfiî: zayi olsa bile dönemez, dedi.",
+      "ar": "ولا يرجع المحتال على المحيل إلا أن يتوى حقه. وقال الشافعي لا يرجع وإن توي."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 175,
+       "quote": "ويتحول حق المحال على المحال عليه وإن أفلس أو جحد إلا أن يعلم المحيل بإفلاسه فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The right of the one transferred moves onto the one transferred upon, even if he goes bankrupt or denies — unless the transferor alone knew of his bankruptcy.",
+      "tr": "Havale edilenin hakkı, iflas etse ya da inkâr etse bile üzerine havale edilene geçer — ancak iflasını yalnız havale eden biliyorsa başka.",
+      "ar": "ويتحول حق المحال على المحال عليه وإن أفلس أو جحد إلا أن يعلم المحيل بإفلاسه فقط."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 128,
+       "quote": "فإن تعذر بفلس أو جحد وحلف ونحوهما لم يرجع على المحيل فلو كان مفلسا عند الحوالة وجهله المحتال فلا رجوع له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it cannot be had, through bankruptcy, or denial on oath, and the like, he does not go back to the transferor; and if (the one transferred upon) was already bankrupt at the transfer and the creditor did not know it, he has no recourse.",
+      "tr": "İflas, yeminli inkâr ve benzeri sebeple alınamazsa muhîle dönmez; havale sırasında (üzerine havale edilen) zaten müflis idiyse ve alacaklı bunu bilmiyorduysa da dönme hakkı yoktur.",
+      "ar": "فإن تعذر بفلس أو جحد وحلف ونحوهما لم يرجع على المحيل فلو كان مفلسا عند الحوالة وجهله المحتال فلا رجوع له."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 383,
+       "quote": "فلا يملك المحتال على المليء) الرجوع على المحيل بحال؛ لأن الحق انتقل فلا يعود بعد انتقاله هذا إذا اجتمعت شروطها؛ لأنها براءة من دين ليس فيها قبض ممن هو عليه، ولا ممن يدفع عنه أشبه ما لو أبرأه من الدين (ولا) يملك (المحتال) ولو على غير مليء (برضاه) بالحوالة (إذا لم يشترط يسار المحتال عليه وجهله) أي: يساره (أو ظنه مليئا) ثم تبين خلافه (الرجوع على المحيل بحال أي: سواء أمكن استيفاء الحق) من المحال عليه (أو تعذر) استيفاؤه (لمطل، أو فلس أو موت"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The one transferred onto a solvent man may never go back to the transferor, for the right has moved and does not return once moved; nor may one who accepted a transfer onto a man not solvent, if he did not stipulate solvency — whether the right could be had or not, through stalling, bankruptcy or death.",
+      "tr": "Ödeme gücü olan birine havale edilen, asla muhîle dönemez, çünkü hak geçmiştir ve geçtikten sonra geri dönmez; ödeme gücü olmayan birine havaleye razı olan da, ödeme gücünü şart koşmadıysa dönemez — hakkını alabilsin ya da oyalama, iflas veya ölüm yüzünden alamasın.",
+      "ar": "فلا يملك المحتال على المليء الرجوع على المحيل بحال لأن الحق انتقل فلا يعود بعد انتقاله … ولا يملك المحتال ولو على غير مليء برضاه إذا لم يشترط يسار المحال عليه … الرجوع على المحيل بحال أي سواء أمكن استيفاء الحق أو تعذر لمطل أو فلس أو موت."
+     }
+    }
+   }
+  },
+  {
+   "id": "immediate",
+   "text": {
+    "en": "Must a forward sale (salam) have a deferred date of delivery, or may it be for immediate delivery?",
+    "tr": "Selem satışında teslim için ileri bir vade şart mıdır, yoksa hemen teslim için de olur mu?",
+    "ar": "هل يشترط في السلم أن يكون مؤجلا، أم يصح حالا؟"
+   },
+   "answers": [
+    {
+     "id": "deferred",
+     "label": {
+      "en": "it must be deferred to a known date",
+      "tr": "bilinen bir vadeye ertelenmesi şarttır",
+      "ar": "لا يصح إلا مؤجلا بأجل معلوم"
+     }
+    },
+    {
+     "id": "either",
+     "label": {
+      "en": "it is valid immediate or deferred",
+      "tr": "peşin de vadeli de sahihtir",
+      "ar": "يصح حالا ومؤجلا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "deferred",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 88,
+       "quote": "ولا يصح السلم إلا مؤجلا ولا يجوز إلا بأجل معلوم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A forward sale is valid only deferred, and only to a known date.",
+      "tr": "Selem ancak vadeli olarak sahihtir ve ancak bilinen bir vadeye caizdir.",
+      "ar": "ولا يصح السلم إلا مؤجلا ولا يجوز إلا بأجل معلوم."
+     }
+    },
+    "maliki": {
+     "answer": "deferred",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 163,
+       "quote": "وأن يؤجل بمعلوم زائد على نصف شهر: كالنيروز والحصاد والدراس وقدوم الحاج"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Its conditions include) that it be deferred to a known date more than half a month away, like Nowruz, the harvest, the threshing or the pilgrims' return.",
+      "tr": "(Şartlarından biri) yarım aydan uzun, bilinen bir vadeye ertelenmesidir; Nevruz, hasat, harman ya da hacıların dönüşü gibi.",
+      "ar": "وأن يؤجل بمعلوم زائد على نصف شهر كالنيروز والحصاد والدراس وقدوم الحاج."
+     }
+    },
+    "shafii": {
+     "answer": "either",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 110,
+       "quote": "ويصح حالا ومؤجلا فإن أطلق انعقد حالا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid immediate and deferred; if nothing is said, it is contracted as immediate.",
+      "tr": "Peşin de vadeli de sahihtir; mutlak bırakılırsa peşin olarak akdedilmiş olur.",
+      "ar": "ويصح حالا ومؤجلا فإن أطلق انعقد حالا."
+     }
+    },
+    "hanbali": {
+     "answer": "deferred",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 56,
+       "quote": "ويصح السلم في كل ما ينضبط بالصفة إذا ضبطه بها وذكر قدره بما يقدر به من كيل أو وزن أو ذرع أو عد وجعل له أجلا معلوما وأعطاه الثمن قبل تفرقهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A forward sale is valid in whatever can be pinned down by description, if he pins it down, states its amount by its measure — volume, weight, length or number — sets it a known date, and hands over the price before they part.",
+      "tr": "Selem, vasıfla belirlenebilen her şeyde sahihtir; şu şartla ki onu vasıfla belirlesin, miktarını ölçüsüyle — hacim, ağırlık, uzunluk ya da sayı — söylesin, ona bilinen bir vade koysun ve ayrılmadan önce bedeli teslim etsin.",
+      "ar": "ويصح السلم في كل ما ينضبط بالصفة إذا ضبطه بها وذكر قدره بما يقدر به من كيل أو وزن أو ذرع أو عد وجعل له أجلا معلوما وأعطاه الثمن قبل تفرقهما."
+     }
+    }
+   }
+  },
+  {
+   "id": "existence",
+   "text": {
+    "en": "Must the goods of a forward sale be on the market from the day of the contract until delivery, or only at the time of delivery?",
+    "tr": "Selem malının akit gününden teslime kadar piyasada bulunması mı şarttır, yoksa yalnız teslim vaktinde mi?",
+    "ar": "هل يشترط وجود المسلم فيه من حين العقد إلى حين المحل، أم عند المحل فقط؟"
+   },
+   "answers": [
+    {
+     "id": "throughout",
+     "label": {
+      "en": "from the contract to the date of delivery",
+      "tr": "akitten teslim vaktine kadar",
+      "ar": "من حين العقد إلى حين المحل"
+     }
+    },
+    {
+     "id": "at_delivery",
+     "label": {
+      "en": "only at the time of delivery",
+      "tr": "yalnız teslim vaktinde",
+      "ar": "عند المحل فقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "throughout",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 88,
+       "quote": "ولا يجوز السلم حتى يكون المسلم فيه موجودا من حين العقد إلى حين المحل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A forward sale is not allowed unless the goods are to be had from the time of the contract to the time of delivery.",
+      "tr": "Selem, malın akit vaktinden teslim vaktine kadar bulunması olmadıkça caiz değildir.",
+      "ar": "ولا يجوز السلم حتى يكون المسلم فيه موجودا من حين العقد إلى حين المحل."
+     }
+    },
+    "maliki": {
+     "answer": "at_delivery",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 163,
+       "quote": "وكونه دينا ووجوده عند: حلوله وإن انقطع قبله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Conditions:) that it be a debt (in liability), and that it be to be had when it falls due, even if it is not on the market before then.",
+      "tr": "(Şartlar:) zimmette borç olması ve vadesi geldiğinde bulunması; daha önce piyasadan kesilmiş olsa bile.",
+      "ar": "وكونه دينا ووجوده عند حلوله وإن انقطع قبله."
+     }
+    },
+    "shafii": {
+     "answer": "at_delivery",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 111,
+       "quote": "يشترط كون المسلم فيه مقدورا على تسليمه عند وجوب التسليم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The goods of a forward sale must be deliverable at the time delivery falls due.",
+      "tr": "Selem malının, teslimin vacip olduğu vakitte teslim edilebilir olması şarttır.",
+      "ar": "يشترط كون المسلم فيه مقدورا على تسليمه عند وجوب التسليم."
+     }
+    },
+    "hanbali": {
+     "answer": "at_delivery",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 303,
+       "quote": "الخامس) للسلم (أن يكون المسلم فيه عام الوجود في محله) بكسر الحاء أي: وقت حلوله غالبا لوجوب تسليمه إذن (سواء كان) المسلم فيه (موجودا حال العقد أو معدوما) كالسلم في الرطب والعنب زمن الشتاء إلى الصيف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fifth condition of a forward sale: that the goods be generally to be had at their due time — whether they exist at the time of the contract or not, like a forward sale in fresh dates and grapes made in winter for the summer.",
+      "tr": "Selemin beşinci şartı: malın vadesi geldiğinde genel olarak bulunur olması — akit sırasında mevcut olsun ya da olmasın; kışın yaz için yapılan taze hurma ve üzüm selemi gibi.",
+      "ar": "الشرط الخامس للسلم أن يكون المسلم فيه عام الوجود في محله أي وقت حلوله غالبا … سواء كان المسلم فيه موجودا حال العقد أو معدوما كالسلم في الرطب والعنب زمن الشتاء إلى الصيف."
+     }
+    }
+   }
   }
  ]
 }

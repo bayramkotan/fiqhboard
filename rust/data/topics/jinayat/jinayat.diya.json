@@ -358,6 +358,109 @@
      }
     }
    }
+  },
+  {
+   "id": "woman_wounds",
+   "text": {
+    "en": "Is the compensation for a woman's wounds and limbs half a man's from the start, or equal to his until it reaches a third of the full blood-money?",
+    "tr": "Kadının yaraları ve uzuvları için tazminat baştan erkeğinkinin yarısı mıdır, yoksa tam diyetin üçte birine ulaşıncaya kadar erkeğinkine eşit midir?",
+    "ar": "هل أرش جراح المرأة وأطرافها نصف أرش الرجل مطلقا، أم يساويه إلى ثلث الدية؟"
+   },
+   "answers": [
+    {
+     "id": "half",
+     "label": {
+      "en": "half a man's, in her life and in her wounds alike",
+      "tr": "canda da yaralarda da erkeğinkinin yarısı",
+      "ar": "على النصف من الرجل نفسا وجرحا"
+     }
+    },
+    {
+     "id": "equal_third",
+     "label": {
+      "en": "equal to a man's up to a third of the blood-money, then half",
+      "tr": "diyetin üçte birine kadar erkeğinkine eşit, sonra yarısı",
+      "ar": "تساويه إلى ثلث الدية ثم على النصف"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "half",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 461,
+       "quote": "ودية المرأة على النصف من دية الرجل وقد ورد هذا اللفظ موقوفا على علي رضي الله عنه ومرفوعا إلى النبي عليه الصلاة والسلام. وقال الشافعي: ما دون الثلث لا يتنصف، وإمامه فيه زيد بن ثابت رضي الله عنه، والحجة عليه ما رويناه بعمومه، ولأن حالها أنقص من حال الرجل ومنفعتها أقل، وقد ظهر أثر النقصان بالتنصيف في النفس فكذا في أطرافها وأجزائها اعتبارا بها وبالثلث وما فوقه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman's blood-money is half a man's — the wording is reported from ʿAlī as his own and from the Prophet ﷺ. Al-Shāfiʿī said: what is below a third is not halved … The proof against him is what we have reported, by its general wording; and her state is less than a man's and her use smaller; the mark of that lessening has shown in halving her life, so likewise for her limbs and parts, on the analogy of her life and of a third and above.",
+      "tr": "Kadının diyeti erkeğin diyetinin yarısıdır — bu lafız Ali'den mevkuf olarak ve Peygamber'den ﷺ merfû olarak rivayet edilmiştir. Şâfiî: üçte birin altındaki yarıya inmez, dedi … Ona karşı delil, rivayet ettiğimiz hadisin genelliğidir; ayrıca kadının hâli erkeğinkinden eksik, faydası daha azdır; bu eksikliğin etkisi canında yarılamayla ortaya çıkmıştır; canına ve üçte bir ile üstüne kıyasla uzuvlarında ve parçalarında da böyledir.",
+      "ar": "ودية المرأة على النصف من دية الرجل وقد ورد هذا اللفظ موقوفا على علي ومرفوعا إلى النبي عليه الصلاة والسلام. وقال الشافعي: ما دون الثلث لا يتنصف … والحجة عليه ما رويناه بعمومه ولأن حالها أنقص من حال الرجل ومنفعتها أقل وقد ظهر أثر النقصان بالتنصيف في النفس فكذا في أطرافها وأجزائها اعتبارا بها وبالثلث وما فوقه."
+     }
+    },
+    "maliki": {
+     "answer": "equal_third",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 234,
+       "quote": "وساوت المرأة الرجل لثلث ديته فترجع لديتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The woman is equal to the man up to a third of his blood-money; then she goes back to her own.",
+      "tr": "Kadın, erkeğin diyetinin üçte birine kadar ona eşittir; sonra kendi diyetine döner.",
+      "ar": "وساوت المرأة الرجل لثلث ديته فترجع لديتها."
+     }
+    },
+    "shafii": {
+     "answer": "half",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 279,
+       "quote": "والمرأة والخنثى كنصف رجل نفسا وجرحا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The woman and the hermaphrodite are as half a man, in life and in wounds.",
+      "tr": "Kadın ve hünsâ, canda da yarada da erkeğin yarısı gibidir.",
+      "ar": "والمرأة والخنثى كنصف رجل نفسا وجرحا."
+     }
+    },
+    "hanbali": {
+     "answer": "equal_third",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 131,
+       "quote": "ودية الحرة المسلمة نصف دية الرجل وتساوي جراحها جراحه إلى ثلث الدية فإذا زادت صارت على النصف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The blood-money of a free Muslim woman is half a man's, and her wounds equal his up to a third of the blood-money; if they go beyond it, they are at half.",
+      "tr": "Hür Müslüman kadının diyeti erkeğin diyetinin yarısıdır; yaraları ise diyetin üçte birine kadar onunkine eşittir; aşarsa yarıya iner.",
+      "ar": "ودية الحرة المسلمة نصف دية الرجل وتساوي جراحها جراحه إلى ثلث الدية فإذا زادت صارت على النصف."
+     }
+    }
+   }
   }
  ]
 }

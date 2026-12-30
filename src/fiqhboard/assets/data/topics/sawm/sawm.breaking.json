@@ -770,6 +770,122 @@
      }
     }
    }
+  },
+  {
+   "id": "forgot_intercourse",
+   "text": {
+    "en": "A fasting man has intercourse with his wife in a day of Ramadan, having forgotten he is fasting: what does he owe?",
+    "tr": "Oruçlu bir adam, oruçlu olduğunu unutarak Ramazan gününde karısıyla ilişkide bulunur: ne gerekir?",
+    "ar": "إذا جامع الصائم في نهار رمضان ناسيا: ماذا عليه؟"
+   },
+   "answers": [
+    {
+     "id": "nothing",
+     "label": {
+      "en": "nothing: his fast is not broken",
+      "tr": "hiçbir şey: orucu bozulmaz",
+      "ar": "لا شيء، ولا يفطر"
+     }
+    },
+    {
+     "id": "makeup",
+     "label": {
+      "en": "he makes the day up, with no expiation",
+      "tr": "günü kaza eder, kefaret yoktur",
+      "ar": "يقضي ولا كفارة"
+     }
+    },
+    {
+     "id": "makeup_expiation",
+     "label": {
+      "en": "he makes it up and owes the expiation",
+      "tr": "kaza eder ve kefaret borçlanır",
+      "ar": "عليه القضاء والكفارة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "nothing",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 62,
+       "quote": "فإن أكل الصائم أو شرب أو جامع ناسيا لم يفطر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the fasting person eats, drinks or has intercourse forgetfully, he has not broken his fast.",
+      "tr": "Oruçlu unutarak yer, içer ya da cinsel ilişkide bulunursa orucu bozulmaz.",
+      "ar": "فإن أكل الصائم أو شرب أو جامع ناسيا لم يفطر."
+     }
+    },
+    "maliki": {
+     "answer": "makeup",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وبترك جماع وإخراج: مني ومذي وقيء وإيصال متحلل أو غيره على المختار: لمعدة بحقنة بمائع أو حلق وإن من أنف وأذن وعين وبخور وقيء وبلغم أمكن طرحه مطلقا أو غالب من مضمضة أو سواك وقضى في الفرض مطلقا"
+      },
+      {
+       "work": "khalil",
+       "page": 62,
+       "quote": "وكفر إن تعمد بلا تأويل قريب وجهل في رمضان فقط: جماعا أو رفع نية نهارا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Its validity is) by leaving off intercourse and emitting … and he makes up in an obligatory fast in every case … and he expiates if he did it on purpose, without a plausible reading or ignorance, in Ramadan only: intercourse, or giving up the intention by day …",
+      "tr": "(Orucun sıhhati) cinsel ilişkiyi ve çıkarmayı terk etmekledir … farz oruçta her durumda kaza eder … kasten, yakın bir te'vil ve cehalet olmaksızın, yalnız Ramazan'da yaparsa kefaret öder: cinsel ilişki ya da gündüz niyeti kaldırma …",
+      "ar": "وبترك جماع وإخراج … وقضى في الفرض مطلقا … وكفر إن تعمد بلا تأويل قريب وجهل في رمضان فقط جماعا أو رفع نية نهارا …"
+     }
+    },
+    "shafii": {
+     "answer": "nothing",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 76,
+       "quote": "وإن أكل ناسيا لم يفطر إلا أن يكثر في الأصح قلت: الأصح لا يفطر والله أعلم والجماع كالأكل على المذهب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he eats forgetfully he has not broken his fast, unless he eats a lot, on the sounder view — (al-Nawawī:) I say: the sounder is that he has not broken it; and intercourse is like eating, on the established doctrine.",
+      "tr": "Unutarak yerse orucu bozulmaz, esah görüşe göre çok yemedikçe — (Nevevî:) Derim ki: esah olan bozulmamasıdır; yerleşik görüşe göre cinsel ilişki de yemek gibidir.",
+      "ar": "وإن أكل ناسيا لم يفطر إلا أن يكثر في الأصح قلت: الأصح لا يفطر والله أعلم والجماع كالأكل على المذهب."
+     }
+    },
+    "hanbali": {
+     "answer": "makeup_expiation",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 324,
+       "quote": "فعليه القضاء والكفارة عامدا كان أو ساهيا أو جاهلا أو مخطئا مختارا أو مكرها نصا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Whoever has intercourse in a day of Ramadan …) owes the make-up and the expiation, whether deliberately or by oversight, in ignorance or by mistake, by choice or under compulsion — stated by Aḥmad.",
+      "tr": "(Ramazan gününde cinsel ilişkide bulunan …) kasten ya da yanılarak, cehaletle ya da hatayla, isteyerek ya da zorlanarak olsun, kaza ve kefaret borçlanır — Ahmed'in nassıdır.",
+      "ar": "فعليه القضاء والكفارة عامدا كان أو ساهيا أو جاهلا أو مخطئا مختارا أو مكرها نصا."
+     }
+    }
+   }
   }
  ]
 }

@@ -858,6 +858,221 @@
      }
     }
    }
+  },
+  {
+   "id": "son_guardian",
+   "text": {
+    "en": "May a woman's son give her in marriage as her guardian, and where does he stand among her guardians?",
+    "tr": "Kadının oğlu onu veli olarak evlendirebilir mi; velileri arasında yeri neresidir?",
+    "ar": "هل يزوج الابن أمه بالولاية، وما رتبته بين الأولياء؟"
+   },
+   "answers": [
+    {
+     "id": "before_father",
+     "label": {
+      "en": "yes, and he comes before her father",
+      "tr": "evet, babasından önce gelir",
+      "ar": "نعم، ويقدم على الأب"
+     }
+    },
+    {
+     "id": "after_father",
+     "label": {
+      "en": "yes, after her father and grandfather",
+      "tr": "evet, baba ve dededen sonra",
+      "ar": "نعم، بعد الأب والجد"
+     }
+    },
+    {
+     "id": "not",
+     "label": {
+      "en": "not by being her son",
+      "tr": "oğulluk sebebiyle hayır",
+      "ar": "لا يزوج بالبنوة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "before_father",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 195,
+       "quote": "وإذا اجتمع في المجنونة أبوها وابنها فالولي في إنكاحها ابنها في قول أبي حنيفة وأبي يوسف رحمهما الله وقال محمد رحمه الله أبوها لأنه أوفر شفقة من الابن ولهما أن الابن هو المقدم في العصوبة وهذه الولاية مبنية عليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When a mad woman has both her father and her son, her guardian in marrying her is her son, in the view of Abū Ḥanīfa and Abū Yūsuf; Muḥammad said: her father, for he is more tender. Theirs: the son comes first in agnatic kinship, and this guardianship is built on it.",
+      "tr": "Deli bir kadının hem babası hem oğlu bulunursa, Ebû Hanîfe ve Ebû Yûsuf'a göre onu evlendirmede velisi oğludur; Muhammed: babasıdır, çünkü şefkati daha fazladır, dedi. İkisinin delili: asabelikte oğul öndedir ve bu velayet ona dayanır.",
+      "ar": "وإذا اجتمع في المجنونة أبوها وابنها فالولي في إنكاحها ابنها في قول أبي حنيفة وأبي يوسف وقال محمد أبوها لأنه أوفر شفقة من الابن ولهما أن الابن هو المقدم في العصوبة وهذه الولاية مبنية عليها."
+     }
+    },
+    "maliki": {
+     "answer": "before_father",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 97,
+       "quote": "وقدم ابن فابنه فأب فابنه فجد فعم فابنه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The son comes first, then his son, then the father, then his son, then the grandfather, then the paternal uncle, then his son.",
+      "tr": "Önce oğul, sonra onun oğlu, sonra baba, sonra onun oğlu, sonra dede, sonra amca, sonra onun oğlu gelir.",
+      "ar": "وقدم ابن فابنه فأب فابنه فجد فعم فابنه."
+     }
+    },
+    "shafii": {
+     "answer": "not",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 207,
+       "quote": "ولا يزوج ابن ببنوة فإن كان ابن ابن عم أو معتقا أو قاضيا زوج به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A son does not give in marriage by being a son; if he is her paternal cousin's son, or her emancipator, or the judge, he gives her in marriage by that.",
+      "tr": "Oğul, oğulluk sebebiyle evlendiremez; amcasının oğlunun oğlu, azat edeni ya da kadı ise, bu sıfatla evlendirir.",
+      "ar": "ولا يزوج ابن ببنوة فإن كان ابن ابن عم أو معتقا أو قاضيا زوج به."
+     }
+    },
+    "hanbali": {
+     "answer": "after_father",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 90,
+       "quote": "وأولى الناس بتزويج الحرة أبوها ثم أبوه وإن علا ثم ابنها ثم ابنه وإن نزل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The first of people to give a free woman in marriage is her father, then his father however high, then her son, then his son however low.",
+      "tr": "Hür kadını evlendirmeye en layık olan babasıdır, sonra ne kadar yukarı çıkarsa çıksın babasının babası, sonra oğlu, sonra ne kadar aşağı inerse insin oğlunun oğlu.",
+      "ar": "وأولى الناس بتزويج الحرة أبوها ثم أبوه وإن علا ثم ابنها ثم ابنه وإن نزل."
+     }
+    }
+   }
+  },
+  {
+   "id": "fasiq_witnesses",
+   "text": {
+    "en": "Is a marriage contracted before two witnesses who are openly sinful (fāsiq)?",
+    "tr": "Açıkça günahkâr (fâsık) iki şahidin huzurunda kıyılan nikâh sahih olur mu?",
+    "ar": "هل ينعقد النكاح بحضرة شاهدين فاسقين؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes: uprightness is not a condition",
+      "tr": "evet: adalet şart değildir",
+      "ar": "نعم، لا تشترط العدالة"
+     }
+    },
+    {
+     "id": "upright",
+     "label": {
+      "en": "no: the witnesses must be upright",
+      "tr": "hayır: şahitler âdil olmalıdır",
+      "ar": "لا، يشترط أن يكونا عدلين"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 185,
+       "quote": "ولا تشترط العدالة حتى ينعقد بحضرة الفاسقين عندنا خلافا للشافعي رحمه الله له أن الشهادة من باب الكرامة والفاسق من أهل الإهانة. ولنا أنه من أهل الولاية فيكون من أهل الشهادة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Uprightness is not a condition, so that the marriage is contracted in the presence of two sinful men, in our view — against al-Shāfiʿī: for him testimony is an honour and the sinful man deserves dishonour. Ours: he can be a guardian, so he can be a witness.",
+      "tr": "Adalet şart değildir; öyle ki bize göre nikâh iki fâsığın huzurunda kıyılır — Şâfiî buna muhaliftir: ona göre şahitlik bir ikramdır, fâsık ise ihanete ehildir. Bizim delilimiz: fâsık veli olabilir, dolayısıyla şahit de olabilir.",
+      "ar": "ولا تشترط العدالة حتى ينعقد بحضرة الفاسقين عندنا خلافا للشافعي له أن الشهادة من باب الكرامة والفاسق من أهل الإهانة ولنا أنه من أهل الولاية فيكون من أهل الشهادة."
+     }
+    },
+    "maliki": {
+     "answer": "upright",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 96,
+       "quote": "وإشهاد عدلين غير الولي بعقده وفسخ إن دخلا بلا هو"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended is) having two upright men other than the guardian witness the contract; and it is annulled if they consummate without it.",
+      "tr": "Nikâh akdine veli dışında iki âdil kişiyi şahit tutmak (mendubdur); şahitsiz zifafa girerlerse nikâh feshedilir.",
+      "ar": "وإشهاد عدلين غير الولي بعقده وفسخ إن دخلا بلا هو."
+     }
+    },
+    "shafii": {
+     "answer": "upright",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 206,
+       "quote": "ولا يصح إلا بحضرة شاهدين وشرطهما حرية وذكورة وعدالة وسمع وبصر وفي الأعمى وجه والأصح انعقاده بابني الزوجين وعدويهما وينعقد بمستوري العدالة على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid only in the presence of two witnesses, whose conditions are freedom, maleness, uprightness … and it is contracted with two whose uprightness is unexamined (mastūr), on the sound view.",
+      "tr": "Ancak iki şahidin huzurunda sahih olur; şartları hürriyet, erkeklik, adalettir … sahih görüşe göre adaleti örtülü (mestûr) iki kişiyle de nikâh kıyılır.",
+      "ar": "ولا يصح إلا بحضرة شاهدين وشرطهما حرية وذكورة وعدالة … وينعقد بمستوري العدالة على الصحيح."
+     }
+    },
+    "hanbali": {
+     "answer": "upright",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 65,
+       "quote": "لا نكاح إلا بولي، وشاهدي عدل» رواه الخلال. (عدلين) للخبر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Two witnesses, Muslim,) for his saying ﷺ: \"No marriage without a guardian and two upright witnesses\" (al-Khallāl); upright, by the hadith.",
+      "tr": "(İki şahit, Müslüman,) \"Velisiz ve iki âdil şahitsiz nikâh olmaz\" hadisi gereği (Hallâl); âdil, hadis gereği.",
+      "ar": "لقوله عليه الصلاة والسلام «لا نكاح إلا بولي وشاهدي عدل» رواه الخلال (عدلين) للخبر."
+     }
+    }
+   }
   }
  ]
 }

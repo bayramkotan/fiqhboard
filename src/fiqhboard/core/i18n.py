@@ -9,7 +9,7 @@ The English text IS the key: a catalog is one JSON file per language in fiqhboar
 {"English text": "translation"}. A text a catalog does not have yet is shown in English, so a half-translated
 language still works (coverage() says how much is done).
 
-Two languages, as in isnady (and isnady's fifteen interface languages): the interface (this module; menus, pages, buttons) and the content (the questions,
+Two languages, as in isnady (and nineteen interface languages): the interface (this module; menus, pages, buttons) and the content (the questions,
 answers, notes and definitions of the data, in English, Turkish or Arabic: config "content.language").
 
 What is never translated: the Arabic of the sources, the titles of the works, a school's own terms (farḍ, wājib,
@@ -46,6 +46,10 @@ LANGUAGES: dict[str, tuple[str, str, bool]] = {          # the interface languag
     "az": ("Azərbaycanca", "Azerbaijani", False),
     "uz": ("Oʻzbekcha", "Uzbek", False),
     "bn": ("বাংলা", "Bengali", False),
+    "bs": ("Bosanski", "Bosnian", False),
+    "sq": ("Shqip", "Albanian", False),
+    "kk": ("Қазақша", "Kazakh", False),
+    "sw": ("Kiswahili", "Swahili", False),
 }
 
 _current = "en"

@@ -786,6 +786,223 @@
      }
     }
    }
+  },
+  {
+   "id": "dabb",
+   "text": {
+    "en": "May the desert lizard (ḍabb) be eaten?",
+    "tr": "Çöl kertenkelesi (dabb) yenir mi?",
+    "ar": "هل يحل أكل الضب؟"
+   },
+   "answers": [
+    {
+     "id": "disliked",
+     "label": {
+      "en": "no: its eating is disliked (forbidden-leaning)",
+      "tr": "hayır: yenmesi mekruhtur",
+      "ar": "يكره أكله"
+     }
+    },
+    {
+     "id": "lawful",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يحل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 352,
+       "quote": "ويكره أكل الضبع والضب والسلحفاة والزنبور والحشرات كلها أما الضبع فلما ذكرنا، وأما الضب فلأن النبي عليه الصلاة والسلام نهى عائشة رضي الله عنها حين سألته عن أكله . وهي حجة على الشافعي في إباحته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Eating the hyena, the lizard, the tortoise, the hornet and all vermin is disliked … the lizard, because the Prophet ﷺ forbade ʿĀʾisha when she asked him about eating it — a proof against al-Shāfiʿī, who allows it.",
+      "tr": "Sırtlan, kertenkele, kaplumbağa, eşekarısı ve bütün haşeratın yenmesi mekruhtur … kertenkeleye gelince, Peygamber ﷺ Âişe ona yemesini sorduğunda onu men etmiştir — bu, onu mubah gören Şâfiî aleyhine delildir.",
+      "ar": "ويكره أكل الضبع والضب والسلحفاة والزنبور والحشرات كلها … وأما الضب فلأن النبي عليه الصلاة والسلام نهى عائشة رضي الله عنها حين سألته عن أكله وهي حجة على الشافعي في إباحته."
+     }
+    },
+    "maliki": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "kharashi",
+       "vol": 3,
+       "page": 26,
+       "quote": "ووحش لم يفترس (ش) يعني أن الوحش الذي لم يفترس أي لم يعد كحمر الوحش والغزلان والضب مباح الأكل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "\"And wild animals that do not prey\": wild animals that do not attack — like wild asses, gazelles and the lizard — are lawful to eat.",
+      "tr": "\"Saldırmayan yabani hayvanlar\": saldırmayan yabani hayvanlar — yaban eşeği, ceylan ve kertenkele gibi — yenmesi mubahtır.",
+      "ar": "ووحش لم يفترس: يعني أن الوحش الذي لم يفترس أي لم يعد كحمر الوحش والغزلان والضب مباح الأكل."
+     }
+    },
+    "shafii": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 322,
+       "quote": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Of land animals, lawful are cattle, horses, wild cows and asses, gazelles, the hyena, the lizard, the hare, the fox, the jerboa …",
+      "tr": "Kara hayvanlarından en'âm, at, yaban sığırı ve eşeği, ceylan, sırtlan, kertenkele, tavşan, tilki, araptavşanı … helâldir.",
+      "ar": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع …"
+     }
+    },
+    "hanbali": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 115,
+       "quote": "إلا اليربوع والضب لأنه أكل مائدة رسول الله صلى الله عليه وسلم وهو ينظر وقيل له أحرام هو؟ قال: لا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Forbidden is vermin the Arabs find foul, like mice) — except the jerboa and the lizard, for it was eaten at the table of the Messenger of God ﷺ while he looked on, and when he was asked, \"Is it forbidden?\" he said, \"No.\"",
+      "tr": "(Arapların iğrendiği haşerat, fare gibi, haramdır) — araptavşanı ve kertenkele hariç; çünkü kertenkele Resûlullah'ın ﷺ sofrasında, o bakarken yenmiş ve \"Haram mıdır?\" diye sorulunca \"Hayır\" demiştir.",
+      "ar": "إلا اليربوع والضب لأنه أكل مائدة رسول الله صلى الله عليه وسلم وهو ينظر وقيل له أحرام هو؟ قال: لا."
+     }
+    }
+   }
+  },
+  {
+   "id": "fox",
+   "text": {
+    "en": "May the fox be eaten?",
+    "tr": "Tilki yenir mi?",
+    "ar": "هل يحل أكل الثعلب؟"
+   },
+   "answers": [
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "no: it is a beast with a fang",
+      "tr": "hayır: azı dişli bir yırtıcıdır",
+      "ar": "يحرم لأنه ذو ناب"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is disliked",
+      "tr": "mekruhtur",
+      "ar": "يكره"
+     }
+    },
+    {
+     "id": "lawful",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يحل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 351,
+       "quote": "ومعنى التحريم والله أعلم كرامة بني آدم كي لا يعدو شيء من هذه الأوصاف الذميمة إليهم بالأكل، ويدخل فيه الضبع والثعلب، فيكون الحديث حجة على الشافعي رحمه الله في إباحتهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The Prophet ﷺ forbade eating every beast with a fang.) The reason for the ban, God knows best, is the honour of the children of Adam, lest any of these blameworthy traits pass to them by eating; the hyena and the fox fall under it, so the hadith is a proof against al-Shāfiʿī in allowing them.",
+      "tr": "(Peygamber ﷺ azı dişli her yırtıcının yenmesini yasaklamıştır.) Yasağın sebebi — Allah en iyisini bilir — Âdemoğlunun şerefidir; bu kötü vasıflardan hiçbiri yemekle onlara geçmesin diye; sırtlan ve tilki de buna girer; hadis onları mubah gören Şâfiî aleyhine delildir.",
+      "ar": "ومعنى التحريم والله أعلم كرامة بني آدم كي لا يعدو شيء من هذه الأوصاف الذميمة إليهم بالأكل ويدخل فيه الضبع والثعلب فيكون الحديث حجة على الشافعي في إباحتهما."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "kharashi",
+       "vol": 3,
+       "page": 30,
+       "quote": "والمكروه سبع وضبع وثعلب وذئب وهر وإن وحشيا (ش) هذا مفهوم قوله لم يفترس والمعنى أن السبع وما معه مكروه على المشهور وهو مذهب المدونة لقول مالك فيها لا أحب أكل السبع ولا الثعلب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "\"Disliked are the beast of prey, the hyena, the fox, the wolf and the cat, even wild\": the beast of prey and what is with it are disliked on the well-known view, the doctrine of the Mudawwana, for Mālik said in it: \"I do not like eating the beast of prey, nor the fox …\"",
+      "tr": "\"Mekruh olanlar: yırtıcı, sırtlan, tilki, kurt ve kedi, yabani olsa bile\": yırtıcı ve beraberindekiler meşhur görüşe göre mekruhtur; bu Müdevvene'nin mezhebidir, çünkü Mâlik orada \"Yırtıcıyı da tilkiyi de yemeyi sevmem\" demiştir.",
+      "ar": "والمكروه سبع وضبع وثعلب وذئب وهر وإن وحشيا: والمعنى أن السبع وما معه مكروه على المشهور وهو مذهب المدونة لقول مالك فيها لا أحب أكل السبع ولا الثعلب …"
+     }
+    },
+    "shafii": {
+     "answer": "lawful",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 322,
+       "quote": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Of land animals, lawful are cattle, horses, wild cows and asses, gazelles, the hyena, the lizard, the hare, the fox, the jerboa …",
+      "tr": "Kara hayvanlarından en'âm, at, yaban sığırı ve eşeği, ceylan, sırtlan, kertenkele, tavşan, tilki, araptavşanı … helâldir.",
+      "ar": "وحيوان البر يحل منه الأنعام والخيل وبقر وحش وحماره وظبي وضبع وضب وأرنب وثعلب ويربوع …"
+     }
+    },
+    "hanbali": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 464,
+       "quote": "ولا شيء في الثعلب؛ لأنه سبع) أي: مفترس بنابه فيحرم أكله فليس صيدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nothing is owed (by the pilgrim) for the fox, for it is a beast of prey — it attacks with its fang — so eating it is forbidden and it is not game.",
+      "tr": "(İhramlı için) tilkide bir şey gerekmez, çünkü yırtıcıdır — azı dişiyle saldırır — bu yüzden yenmesi haramdır ve av değildir.",
+      "ar": "ولا شيء في الثعلب لأنه سبع أي مفترس بنابه فيحرم أكله فليس صيدا."
+     }
+    }
+   }
   }
  ]
 }

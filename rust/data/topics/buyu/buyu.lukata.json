@@ -229,6 +229,110 @@
      }
     }
    }
+  },
+  {
+   "id": "haram",
+   "text": {
+    "en": "Is a thing found in the Sacred Precinct of Mecca treated like any other find, so that after a year's announcing the finder may take it as his own?",
+    "tr": "Mekke Harem'inde bulunan bir şey diğer buluntular gibi midir; bir yıl ilan edildikten sonra bulan onu kendine mal edebilir mi?",
+    "ar": "هل لقطة الحرم كلقطة الحل تملك بعد التعريف سنة؟"
+   },
+   "answers": [
+    {
+     "id": "same",
+     "label": {
+      "en": "yes: a find in the Precinct is like one outside it",
+      "tr": "evet: Harem'deki buluntu dışarıdakiyle aynıdır",
+      "ar": "نعم، لقطة الحل والحرم سواء"
+     }
+    },
+    {
+     "id": "never",
+     "label": {
+      "en": "no: it may never be taken to own; it is announced for good",
+      "tr": "hayır: asla mülk edinilmek için alınamaz; süresiz ilan edilir",
+      "ar": "لا تحل للتملك ويجب تعريفها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "same",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 419,
+       "quote": "ولقطة الحل والحرم سواء وقال الشافعي يجب التعريف في لقطة الحرم إلى أن يجيء صاحبها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A find outside the Precinct and one inside it are alike. Al-Shāfiʿī said: a find in the Precinct must be announced until its owner comes.",
+      "tr": "Harem dışındaki ve içindeki buluntu aynıdır. Şâfiî: Harem'deki buluntu sahibi gelinceye kadar ilan edilmelidir, dedi.",
+      "ar": "ولقطة الحل والحرم سواء وقال الشافعي يجب التعريف في لقطة الحرم إلى أن يجيء صاحبها."
+     }
+    },
+    "maliki": {
+     "answer": "same",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 216,
+       "quote": "وله حبسها بعده أو التصدق أو التملك ولو بمكة ضامنا فيهما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "After it (the year) he may keep it, give it in charity, or take it as his own — even in Mecca — liable for it in the last two.",
+      "tr": "Ondan (bir yıldan) sonra onu saklayabilir, sadaka olarak verebilir ya da kendine mal edebilir — Mekke'de bile — son ikisinde tazminle yükümlü olarak.",
+      "ar": "وله حبسها بعده أو التصدق أو التملك ولو بمكة ضامنا فيهما."
+     }
+    },
+    "shafii": {
+     "answer": "never",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 175,
+       "quote": "قلت: لا تحل لقطة الحرم للتملك على الصحيح ويجب تعريفها قطعا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(al-Nawawī:) I say: a find in the Precinct may not be taken to own, on the sound view, and announcing it is owed without question.",
+      "tr": "(Nevevî:) Derim ki: sahih görüşe göre Harem'in buluntusu mülk edinmek için alınamaz ve onu ilan etmek kesin olarak vaciptir.",
+      "ar": "قلت: لا تحل لقطة الحرم للتملك على الصحيح ويجب تعريفها قطعا."
+     }
+    },
+    "hanbali": {
+     "answer": "same",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 218,
+       "quote": "لقطة الحرم) فإنها تملك بالتعريف حكما كلقطة الحل. وروي عن ابن عمر، وابن عباس، وعائشة - رضي الله عنهم -، لعموم الأحاديث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Even if the find was found in the Precinct, it becomes his by the announcing, like a find outside it — reported from Ibn ʿUmar, Ibn ʿAbbās and ʿĀʾisha — by the general wording of the hadiths.",
+      "tr": "Buluntu Harem'de bulunmuş olsa bile, Harem dışındaki buluntu gibi ilanla hükmen onun mülkü olur — İbn Ömer, İbn Abbâs ve Âişe'den rivayet edilir — hadislerin genelliği gereği.",
+      "ar": "ولو كانت اللقطة لقطة الحرم فإنها تملك بالتعريف حكما كلقطة الحل وروي عن ابن عمر وابن عباس وعائشة لعموم الأحاديث."
+     }
+    }
+   }
   }
  ]
 }

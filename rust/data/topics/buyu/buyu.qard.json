@@ -1,0 +1,139 @@
+{
+ "id": "buyu.qard",
+ "path": {
+  "en": [
+   "Sales and dealings",
+   "Loan (qarḍ)"
+  ],
+  "tr": [
+   "Alım-satım ve muâmelât",
+   "Karz (ödünç)"
+  ],
+  "ar": [
+   "البيوع والمعاملات",
+   "القرض"
+  ]
+ },
+ "title": {
+  "en": "Loan (qarḍ): whether a term set for repaying binds the lender",
+  "tr": "Karz (ödünç): geri ödeme için konan vadenin alacaklıyı bağlayıp bağlamadığı",
+  "ar": "القرض: هل يلزم الأجل فيه؟"
+ },
+ "lead": {
+  "en": "A loan hands over property to be repaid by its like, as a kindness. The schools differ on whether a time fixed for repayment binds the lender, or whether he may ask for it back at once.",
+  "tr": "Karz, bir malı iyilik olarak, benzeriyle geri ödenmek üzere vermektir. Mezhepler, geri ödeme için belirlenen vadenin alacaklıyı bağlayıp bağlamadığında, yoksa onu hemen geri isteyebileceğinde ayrılır.",
+  "ar": "القرض دفع مال إرفاقا لمن ينتفع به ويرد بدله، ويختلفون في الأجل المشروط فيه: هل يلزم المقرض أم له المطالبة حالا."
+ },
+ "questions": [
+  {
+   "id": "term",
+   "text": {
+    "en": "A loan is made for a set time: may the lender ask for it back before the time is up?",
+    "tr": "Belirli bir vadeyle ödünç verildi: alacaklı vade dolmadan geri isteyebilir mi?",
+    "ar": "إذا أقرضه إلى أجل: هل له أن يطالبه قبل حلول الأجل؟"
+   },
+   "answers": [
+    {
+     "id": "not_binding",
+     "label": {
+      "en": "yes: a loan is due at once and the term does not bind",
+      "tr": "evet: karz hemen istenebilir, vade bağlamaz",
+      "ar": "نعم، القرض حال ولا يلزم الأجل"
+     }
+    },
+    {
+     "id": "binding",
+     "label": {
+      "en": "no: he must wait for the stipulated or customary term",
+      "tr": "hayır: şart koşulan ya da âdet olan vadeyi beklemelidir",
+      "ar": "لا، حتى يمضي الأجل المشترط أو المعتاد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "not_binding",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 60,
+       "quote": "وكل دين حال إذا أجله صاحبه صار مؤجلا ؛ لما ذكرنا إلا القرض فإن تأجيله لا يصح؛ لأنه إعارة وصلة في الابتداء حتى يصح بلفظة الإعارة، ولا يملكه من لا يملك التبرع كالوصي والصبي ومعاوضة في الانتهاء، فعلى اعتبار الابتداء لا يلزم التأجيل فيه كما في الإعارة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Every debt due now becomes deferred when its owner defers it — except a loan, whose deferment is not valid: at the start it is a lending and a gift (so it is valid with the word \"lending\", and one who may not give gifts, like a guardian or a child, cannot make it), and at the end an exchange; going by its start, deferment does not bind in it, as in lending.",
+      "tr": "Peşin olan her borç, sahibi onu ertelediğinde vadeli olur — karz hariç; onun ertelenmesi sahih değildir: karz başlangıçta bir iâre ve teberrudur (bu yüzden iâre lafzıyla sahih olur; vasi ve çocuk gibi teberru ehli olmayan onu yapamaz), sonunda ise bir mübadeledir; başlangıcına bakılınca iârede olduğu gibi onda da erteleme bağlayıcı olmaz.",
+      "ar": "وكل دين حال إذا أجله صاحبه صار مؤجلا … إلا القرض فإن تأجيله لا يصح لأنه إعارة وصلة في الابتداء … ومعاوضة في الانتهاء فعلى اعتبار الابتداء لا يلزم التأجيل فيه كما في الإعارة."
+     }
+    },
+    "maliki": {
+     "answer": "binding",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 165,
+       "quote": "وملك ولم يلزم رده إلا بشرط أو عادة"
+      },
+      {
+       "work": "kharashi",
+       "vol": 5,
+       "page": 232,
+       "quote": "يعني أن القرض يملكه المقترض بمجرد عقد القرض وإن لم يقبضه ويصير مالا من أمواله ويقضى له به وإذا قبضه فلا يلزمه رده لربه إلا إذا انتفع به عادة أمثاله مع عدم الشرط فإن مضى الأجل المشترط، أو المعتاد فيلزمه رده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khalīl: it is owned (by the borrower), and returning it is not binding except by stipulation or custom. Al-Kharashī: the borrower owns the loan by the contract itself, even before taking it … once he has taken it he need not return it to its owner until he has had the use of it that people like him customarily have, when nothing was stipulated; when the stipulated or customary term has passed, returning it binds him.",
+      "tr": "Halîl: (borçlu) ona sahip olur; geri vermesi ancak şart ya da âdetle gerekir. Haraşî: borçlu karza, teslim almasa bile akdin kendisiyle sahip olur … teslim alınca, şart yoksa benzerlerinin âdet olarak yararlandığı kadar yararlanmadıkça sahibine geri vermesi gerekmez; şart koşulan ya da âdet olan vade geçince geri vermesi gerekir.",
+      "ar": "وملك ولم يلزم رده إلا بشرط أو عادة. (الخرشي: يعني أن القرض يملكه المقترض بمجرد عقد القرض … وإذا قبضه فلا يلزمه رده لربه إلا إذا انتفع به عادة أمثاله مع عدم الشرط فإن مضى الأجل المشترط أو المعتاد فيلزمه رده)."
+     }
+    },
+    "shafii": {
+     "answer": "not_binding",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 113,
+       "quote": "ولو شرط أجلا فهو كشرط مكسر عن صحيح إن لم يكن للمقرض غرض وإن كان كزمن نهب فكشرط صحيح عن مكسر في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he stipulates a term, it is like stipulating broken coins (to be repaid) for whole ones — (an empty condition, dropped, the loan standing) — if the lender has no purpose in it; if he has one, as in a time of plunder, it is like stipulating whole coins for broken (a forbidden gain), on the sounder view. Either way the term does not bind.",
+      "tr": "Vade şart koşarsa, alacaklının bunda bir amacı yoksa bu, sağlam paraya karşılık kırık para (ödenmesini) şart koşmak gibidir — (boş bir şart, düşer, karz geçerli kalır); bir amacı varsa, yağma zamanı gibi, esah görüşe göre kırık paraya karşılık sağlam para şart koşmak gibidir (yasak bir kazanç). Her iki durumda da vade bağlayıcı değildir.",
+      "ar": "ولو شرط أجلا فهو كشرط مكسر عن صحيح إن لم يكن للمقرض غرض وإن كان كزمن نهب فكشرط صحيح عن مكسر في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "not_binding",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 316,
+       "quote": "ويثبت العوض) عن القرض (في الذمة) أي: ذمة المقترض (حالا وإن أجله) ؛ لأنه عقد منع فيه من التفاضل فمنع الأجل فيه كالصرف، إذ الحال لا يتأجل بالتأجيل وهو عدة تبرع لا يلزمه الوفاء به قال أحمد: القرض حال وينبغي أن يفي بوعده (ويحرم الإلزام بتأجيله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is owed for the loan is established in the borrower's liability as due at once, even if he deferred it — for it is a contract in which surplus is barred, so a term is barred in it, as in exchange of money; what is due does not become deferred by deferring it, and (the deferment) is a promise of kindness he need not keep. Aḥmad said: a loan is due at once, and he ought to keep his promise. Binding (the borrower) to its deferment is forbidden.",
+      "tr": "Karzın karşılığı, ertelemiş olsa bile borçlunun zimmetinde peşin olarak sabit olur — çünkü bu, fazlalığın yasak olduğu bir akittir; sarfta olduğu gibi onda vade de yasaktır; peşin olan erteleme ile vadeli olmaz ve (erteleme) yerine getirilmesi gerekmeyen bir teberru vaadidir. Ahmed: karz peşindir, sözünü tutması gerekir, dedi. Onun ertelenmesini bağlayıcı kılmak haramdır.",
+      "ar": "ويثبت العوض عن القرض في الذمة حالا وإن أجله لأنه عقد منع فيه من التفاضل فمنع الأجل فيه كالصرف … قال أحمد: القرض حال وينبغي أن يفي بوعده، ويحرم الإلزام بتأجيله."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -238,6 +238,110 @@
      }
     }
    }
+  },
+  {
+   "id": "part",
+   "text": {
+    "en": "A master frees part of his own slave — a half, say: is the whole slave freed?",
+    "tr": "Efendi kendi kölesinin bir kısmını — örneğin yarısını — azat etti: kölenin tamamı hür olur mu?",
+    "ar": "إذا أعتق المولى بعض عبده: هل يعتق كله؟"
+   },
+   "answers": [
+    {
+     "id": "that_part",
+     "label": {
+      "en": "only that part; the slave works off the value of the rest",
+      "tr": "yalnız o kısım; köle kalanın kıymetini çalışarak öder",
+      "ar": "يعتق ذلك القدر ويسعى في بقية قيمته"
+     }
+    },
+    {
+     "id": "whole",
+     "label": {
+      "en": "the whole slave is freed",
+      "tr": "kölenin tamamı hür olur",
+      "ar": "يعتق كله"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "that_part",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 301,
+       "quote": "وإذا أعتق المولى بعض عبده عتق ذلك القدر ويسعى في بقية قيمته لمولاه عند أبي حنيفة رحمه الله وقالا يعتق كله وأصله أن الإعتاق يتجزأ عنده فيقتصر على ما أعتق وعندهما لا يتجزأ وهو قول الشافعي رحمه الله فإضافته إلى البعض كإضافته إلى الكل فلهذا يعتق كله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the master frees part of his slave, that much is freed and the slave works for the rest of his value for his master, in the view of Abū Ḥanīfa; the two (Abū Yūsuf and Muḥammad) said: he is wholly freed. The root: freeing is divisible in his view, so it stops at what was freed; in theirs it is not divisible — the view of al-Shāfiʿī too — so freeing a part is freeing the whole.",
+      "tr": "Efendi kölesinin bir kısmını azat ederse, Ebû Hanîfe'ye göre o kadarı hür olur ve köle kıymetinin kalanı için efendisine çalışır; İmameyn: tamamı hür olur, dedi. Esas: azat ona göre bölünür, azat edilenle sınırlı kalır; onlara göre bölünmez — Şâfiî'nin görüşü de budur — bu yüzden bir kısmı azat etmek tamamını azat etmektir.",
+      "ar": "وإذا أعتق المولى بعض عبده عتق ذلك القدر ويسعى في بقية قيمته لمولاه عند أبي حنيفة وقالا يعتق كله وأصله أن الإعتاق يتجزأ عنده فيقتصر على ما أعتق وعندهما لا يتجزأ وهو قول الشافعي فإضافته إلى البعض كإضافته إلى الكل فلهذا يعتق كله."
+     }
+    },
+    "maliki": {
+     "answer": "whole",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 248,
+       "quote": "وبالحكم جميعه إن أعتق جزءا والباقي له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "And by the judge's ruling the whole of him (is freed) if he frees a part and the rest is his.",
+      "tr": "Bir kısmını azat eder ve kalanı da kendisinin ise, hâkimin hükmüyle tamamı (hür olur).",
+      "ar": "وبالحكم جميعه إن أعتق جزءا والباقي له."
+     }
+    },
+    "shafii": {
+     "answer": "whole",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 358,
+       "quote": "ويصح تعليقه وإضافته إلى جزء فيعتق كله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (freeing) may be made conditional, and may be pointed at a part, and then he is wholly freed.",
+      "tr": "(Azat) bir şarta bağlanabilir ve bir parçaya izafe edilebilir; o zaman tamamı hür olur.",
+      "ar": "ويصح تعليقه وإضافته إلى جزء فيعتق كله."
+     }
+    },
+    "hanbali": {
+     "answer": "whole",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 4,
+       "page": 515,
+       "quote": "ومن أعتق جزءا من رقيقه غير شعر وسن وظفر وريق ونحوه) كدمع وعرق ولبن ومني وبياض وسواد وسمع وبصر وشم ولمس وذوق (معينا) كان الجزء الذي أعتقه غير ما استثنى كيده ورجله و (كرأسه وأصبعه أو مشاعا كنصفه وعشر عشره ونحوه) كجزء من ألف جزء منه (عتق) الرقيق (كله"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever frees a part of his slave — other than hair, a tooth, a nail and the like — whether a specified part, such as his head or finger, or an undivided share, such as a half or a hundredth, the slave is wholly freed.",
+      "tr": "Kölesinin — saç, diş, tırnak ve benzeri dışında — bir parçasını azat eden kimsenin, ister başı ya da parmağı gibi belirli bir parça, ister yarısı ya da yüzde biri gibi yaygın bir pay olsun, kölesinin tamamı hür olur.",
+      "ar": "ومن أعتق جزءا من رقيقه غير شعر وسن وظفر … معينا كرأسه وأصبعه أو مشاعا كنصفه وعشر عشره … عتق الرقيق كله."
+     }
+    }
+   }
   }
  ]
 }

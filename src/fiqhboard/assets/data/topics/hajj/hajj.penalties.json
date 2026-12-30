@@ -232,6 +232,235 @@
      }
     }
    }
+  },
+  {
+   "id": "hair",
+   "text": {
+    "en": "How much hair must a pilgrim in iḥrām remove to owe the full penalty (a sheep, or its fast or feeding)?",
+    "tr": "İhramlı kimse tam cezayı (bir koyun ya da onun orucu veya yedirmesi) gerektirmek için ne kadar saç gidermelidir?",
+    "ar": "ما القدر من الشعر الذي تجب بإزالته الفدية الكاملة على المحرم؟"
+   },
+   "answers": [
+    {
+     "id": "quarter",
+     "label": {
+      "en": "a quarter of the head (or beard); less owes alms",
+      "tr": "başın (ya da sakalın) dörtte biri; daha azı sadaka gerektirir",
+      "ar": "ربع الرأس أو اللحية، وما دونه صدقة"
+     }
+    },
+    {
+     "id": "comfort",
+     "label": {
+      "en": "whatever he removes for comfort or to rid himself of harm; a hair or a few owe a handful of food",
+      "tr": "rahatlamak ya da eziyeti gidermek için giderdiği her şey; bir ya da birkaç kıl bir avuç yiyecek gerektirir",
+      "ar": "ما يترفه به أو يزيل أذى، وفي الشعرة والشعرات حفنة"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "three hairs",
+      "tr": "üç kıl",
+      "ar": "ثلاث شعرات"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "quarter",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 72,
+       "quote": "وإن حلق ربع رأسه فصاعدا فعليه دم وإن حلق أقل من الربع فعليه صدقة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he shaves a quarter of his head or more, he owes a blood offering; if he shaves less than a quarter, he owes alms.",
+      "tr": "Başının dörtte birini ya da daha fazlasını tıraş ederse kurban gerekir; dörtte birden azını tıraş ederse sadaka gerekir.",
+      "ar": "وإن حلق ربع رأسه فصاعدا فعليه دم وإن حلق أقل من الربع فعليه صدقة."
+     }
+    },
+    "maliki": {
+     "answer": "comfort",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 73,
+       "quote": "وفي الظفر الواحد لا لإماطة الأذى حفنة: كشعرة أو شعرات أو قملة أو قملات وطرحها كحلق محرم لمثله موضع الحجامة إلا أن يتحقق نفي القمل وتقريد بعيره لا كطرح علقة أو رغوث والفدية فيما يترفه به أو يزيل أذى: كقص الشارب أو ظفر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For a single nail, not to remove harm, a handful (of food), as for a hair or a few hairs, a louse or a few lice … and the penalty (fidya) is for what he takes comfort in or removes harm with, like trimming the moustache or a nail.",
+      "tr": "Eziyeti gidermek için olmayan tek tırnakta bir avuç (yiyecek) gerekir; bir kıl ya da birkaç kıl, bir bit ya da birkaç bit gibi … fidye ise rahatladığı ya da eziyet giderdiği şeydedir; bıyığı ya da tırnağı kesmek gibi.",
+      "ar": "وفي الظفر الواحد لا لإماطة الأذى حفنة كشعرة أو شعرات أو قملة أو قملات … والفدية فيما يترفه به أو يزيل أذى كقص الشارب أو ظفر."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 92,
+       "quote": "وتكمل الفدية في ثلاث شعرات أو ثلاث أظفار والأظهر أن في الشعرة مد طعام وفي الشعرتين مدين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The penalty is complete for three hairs or three nails; the more apparent view is that a single hair owes a mudd of food and two hairs two mudds.",
+      "tr": "Fidye üç kıl ya da üç tırnakta tamamlanır; ezher görüşe göre bir kılda bir müd, iki kılda iki müd yiyecek gerekir.",
+      "ar": "وتكمل الفدية في ثلاث شعرات أو ثلاث أظفار والأظهر أن في الشعرة مد طعام وفي الشعرتين مدين."
+     }
+    },
+    "hanbali": {
+     "answer": "three",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 422,
+       "quote": "فمن حلق ثلاث شعرات فصاعدا أو قلم ثلاثة أظفار فصاعدا ولو مخطئا أو ناسيا فعليه دم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever shaves three hairs or more, or cuts three nails or more — even by mistake or forgetting — owes a blood offering (a sheep, or three days' fast, or feeding six poor).",
+      "tr": "Üç ya da daha fazla kıl tıraş eden ya da üç ya da daha fazla tırnak kesen — hata ya da unutma ile bile — kurban (koyun ya da üç gün oruç ya da altı fakiri doyurmak) borçlanır.",
+      "ar": "فمن حلق ثلاث شعرات فصاعدا أو قلم ثلاثة أظفار فصاعدا ولو مخطئا أو ناسيا فعليه دم."
+     }
+    }
+   }
+  },
+  {
+   "id": "tamattu_fast",
+   "text": {
+    "en": "A pilgrim doing tamattuʿ who has no sacrificial animal has not fasted the three days before the Day of Sacrifice: what does he do?",
+    "tr": "Kurbanlığı olmayan temettu hacısı, Kurban Bayramı gününden önceki üç günü oruçlu geçirmedi: ne yapar?",
+    "ar": "المتمتع العادم للهدي إذا لم يصم الثلاثة قبل يوم النحر: ماذا يفعل؟"
+   },
+   "answers": [
+    {
+     "id": "dam_only",
+     "label": {
+      "en": "only a blood offering will do",
+      "tr": "yalnız kurban yeter",
+      "ar": "لا يجزئه إلا الدم"
+     }
+    },
+    {
+     "id": "tashriq",
+     "label": {
+      "en": "he fasts the days of Minā (tashrīq)",
+      "tr": "Minâ (teşrik) günlerinde oruç tutar",
+      "ar": "يصوم أيام منى"
+     }
+    },
+    {
+     "id": "later",
+     "label": {
+      "en": "he makes them up later, apart from the seven",
+      "tr": "onları daha sonra, yedi günden ayrı olarak kaza eder",
+      "ar": "يقضيها بعد، مفرقا بينها وبين السبعة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "dam_only",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 152,
+       "quote": "فإن فاته الصوم حتى أتى يوم النحر لم يجزه إلا الدم وقال الشافعي رحمه الله يصوم بعد هذه الأيام لأنه صوم موقت فيقضي كصوم رمضان وقال مالك رحمه الله يصوم فيها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the fast escapes him until the Day of Sacrifice comes, nothing will do but the blood offering. Al-Shāfiʿī said: he fasts after these days, for it is a fast with a set time, so it is made up like Ramadan's; Mālik said: he fasts in them.",
+      "tr": "Oruç, Kurban günü gelinceye kadar kaçarsa, ancak kurban yeter. Şâfiî: bu günlerden sonra oruç tutar, çünkü vakitli bir oruçtur, Ramazan gibi kaza edilir, dedi; Mâlik: o günlerde tutar, dedi.",
+      "ar": "فإن فاته الصوم حتى أتى يوم النحر لم يجزه إلا الدم وقال الشافعي يصوم بعد هذه الأيام لأنه صوم موقت فيقضي كصوم رمضان وقال مالك يصوم فيها."
+     }
+    },
+    "maliki": {
+     "answer": "tashriq",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 75,
+       "quote": "وصام أيام منى بنقص بحج إن تقدم على الوقوف"
+      },
+      {
+       "work": "kharashi",
+       "vol": 2,
+       "page": 378,
+       "quote": "فإن أخر الصيام إلى يوم النحر فإنه يصوم أيام التشريق وهي الأيام الثلاثة التي بعد يوم النحر وإن نهى عن صيامها في غير هذا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khalīl: he fasts the days of Minā for a deficiency in the Hajj that came before the standing. Al-Kharashī: if he put off the fast until the Day of Sacrifice, he fasts the days of tashrīq — the three days after the Day of Sacrifice — though fasting them is forbidden otherwise.",
+      "tr": "Halîl: vakfeden önce meydana gelen bir hac eksikliği için Minâ günlerinde oruç tutar. Haraşî: orucu Kurban gününe kadar ertelediyse teşrik günlerinde — Kurban gününden sonraki üç günde — oruç tutar; başka durumlarda onlarda oruç tutmak yasak olsa da.",
+      "ar": "وصام أيام منى بنقص بحج إن تقدم على الوقوف. (الخرشي: فإن أخر الصيام إلى يوم النحر فإنه يصوم أيام التشريق وهي الأيام الثلاثة التي بعد يوم النحر وإن نهى عن صيامها في غير هذا)."
+     }
+    },
+    "shafii": {
+     "answer": "later",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 91,
+       "quote": "ولو فاتته الثلاثة في الحج فالأظهر أنه يلزمه أن يفرق في قضائها بينها وبين السبعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the three escape him during the Hajj, the more apparent view is that he must separate them from the seven when he makes them up.",
+      "tr": "Üç gün hac içinde kaçarsa, ezher görüşe göre onları kaza ederken yedi günden ayırması gerekir.",
+      "ar": "ولو فاتته الثلاثة في الحج فالأظهر أنه يلزمه أن يفرق في قضائها بينها وبين السبعة."
+     }
+    },
+    "hanbali": {
+     "answer": "tashriq",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 454,
+       "quote": "فإن لم يصم الثلاثة قبل يوم النحر صام أيام منى) وهي أيام التشريق لقول ابن عمر وعائشة لم يرخص في أيام التشريق أن يصمن إلا لمن لم يجد الهدي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he did not fast the three before the Day of Sacrifice, he fasts the days of Minā — the days of tashrīq — for Ibn ʿUmar and ʿĀʾisha said: \"Fasting the days of tashrīq was allowed only to one who found no sacrificial animal\" (al-Bukhārī).",
+      "tr": "Üç günü Kurban gününden önce tutmadıysa Minâ günlerinde — teşrik günlerinde — oruç tutar; çünkü İbn Ömer ve Âişe, \"Teşrik günlerinde oruca yalnız kurbanlık bulamayana izin verildi\" demiştir (Buhârî).",
+      "ar": "فإن لم يصم الثلاثة قبل يوم النحر صام أيام منى وهي أيام التشريق لقول ابن عمر وعائشة لم يرخص في أيام التشريق أن يصمن إلا لمن لم يجد الهدي رواه البخاري."
+     }
+    }
+   }
   }
  ]
 }

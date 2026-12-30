@@ -246,6 +246,123 @@
      }
     }
    }
+  },
+  {
+   "id": "cuts",
+   "text": {
+    "en": "Which of the throat's vessels must be cut for the slaughter to be lawful?",
+    "tr": "Kesimin helâl olması için boğazdaki damar ve borulardan hangileri kesilmelidir?",
+    "ar": "ما الذي يجب قطعه من العروق في الذكاة؟"
+   },
+   "answers": [
+    {
+     "id": "any_three",
+     "label": {
+      "en": "any three of the four: windpipe, gullet and the two jugular veins",
+      "tr": "dördünden herhangi üçü: soluk borusu, yemek borusu ve iki şah damarı",
+      "ar": "ثلاثة من الأربعة أيها كان: الحلقوم والمريء والودجان"
+     }
+    },
+    {
+     "id": "windpipe_jugulars",
+     "label": {
+      "en": "the whole windpipe and both jugular veins",
+      "tr": "soluk borusunun tamamı ve iki şah damarı",
+      "ar": "تمام الحلقوم والودجين"
+     }
+    },
+    {
+     "id": "windpipe_gullet",
+     "label": {
+      "en": "the windpipe and the gullet",
+      "tr": "soluk borusu ve yemek borusu",
+      "ar": "الحلقوم والمريء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "any_three",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 348,
+       "quote": "والعروق التي تقطع في الذكاة أربعة: الحلقوم، والمريء، والودجان"
+      },
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 349,
+       "quote": "والحاصل: أن عند أبي حنيفة إذا قطع الثلاث: أي ثلاث كان يحل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The vessels cut in slaughter are four: the windpipe, the gullet and the two jugular veins … The upshot: with Abū Ḥanīfa, if he cuts three — whichever three — it is lawful.",
+      "tr": "Kesimde kesilen damarlar dörttür: soluk borusu, yemek borusu ve iki şah damarı … Sonuç: Ebû Hanîfe'ye göre üçünü — hangi üçü olursa — keserse helâl olur.",
+      "ar": "والعروق التي تقطع في الذكاة أربعة: الحلقوم والمريء والودجان … والحاصل: أن عند أبي حنيفة إذا قطع الثلاث أي ثلاث كان يحل."
+     }
+    },
+    "maliki": {
+     "answer": "windpipe_jugulars",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 78,
+       "quote": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين من المقدم بلا رفع قبل التمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Slaughter is the cutting, by a discerning person whom one may marry, of the whole windpipe and the two jugular veins, from the front, without lifting (the knife) before it is complete.",
+      "tr": "Kesim; evlenilmesi caiz, temyiz gücü olan birinin, soluk borusunun tamamını ve iki şah damarını, önden, tamamlanmadan bıçağı kaldırmaksızın kesmesidir.",
+      "ar": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين من المقدم بلا رفع قبل التمام."
+     }
+    },
+    "shafii": {
+     "answer": "windpipe_gullet",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 318,
+       "quote": "وذكاة كل حيوان قدر عليه بقطع كل الحلقوم وهو مخرج النفس والمرىء وهو مجرى الطعام ويستحب قطع الودجين وهما عرقان في صفحتي العنق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The slaughter of every animal one has in hand is by cutting all the windpipe — the passage of the breath — and the gullet — the passage of food; cutting the two jugular veins, two vessels at the sides of the neck, is recommended.",
+      "tr": "Ele geçirilmiş her hayvanın kesimi, soluk borusunun — nefes yolunun — tamamını ve yemek borusunu — yiyecek yolunu — kesmekle olur; boynun iki yanındaki iki damar olan şah damarlarını kesmek müstehaptır.",
+      "ar": "وذكاة كل حيوان قدر عليه بقطع كل الحلقوم وهو مخرج النفس والمريء وهو مجرى الطعام ويستحب قطع الودجين وهما عرقان في صفحتي العنق."
+     }
+    },
+    "hanbali": {
+     "answer": "windpipe_gullet",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 116,
+       "quote": "ويشترط في الذبح والنحر خاصة شرطان: أحدهما: أن يكون في الحلق واللبة فيقطع الحلقوم والمريء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Two conditions are laid down for slaughter by cutting the throat or stabbing at the base of the neck in particular: first, that it be at the throat or the base of the neck, so that he cuts the windpipe and the gullet.",
+      "tr": "Boğazlama ve nahr için özellikle iki şart vardır: birincisi, boğazda ya da gerdanın dibinde olması, böylece soluk borusunu ve yemek borusunu kesmesi.",
+      "ar": "ويشترط في الذبح والنحر خاصة شرطان: أحدهما أن يكون في الحلق واللبة فيقطع الحلقوم والمريء."
+     }
+    }
+   }
   }
  ]
 }

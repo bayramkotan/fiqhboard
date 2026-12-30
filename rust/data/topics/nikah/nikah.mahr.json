@@ -351,6 +351,108 @@
      }
     }
    }
+  },
+  {
+   "id": "tafwid_death",
+   "text": {
+    "en": "A man married without naming a dower and died (or she died) before intercourse and before a dower was fixed: is a dower owed?",
+    "tr": "Bir adam mehir belirtmeden evlendi ve cinsel ilişkiden ve mehir belirlenmeden önce öldü (ya da kadın öldü): mehir gerekir mi?",
+    "ar": "إذا تزوجها ولم يسم لها مهرا فمات أحدهما قبل الدخول والفرض: هل لها مهر؟"
+   },
+   "answers": [
+    {
+     "id": "mithl",
+     "label": {
+      "en": "yes: the dower of women like her",
+      "tr": "evet: emsallerinin mehri (mehr-i misil)",
+      "ar": "نعم، مهر المثل"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "no: it is earned only by intercourse",
+      "tr": "hayır: ancak cinsel ilişkiyle hak edilir",
+      "ar": "لا، إنما تستحقه بالوطء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "mithl",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 147,
+       "quote": "وإن تزوجها ولم يسم لها مهرا أو تزوجها على أن لا مهر لها فلها مهر مثلها إن دخل بها أو مات عنها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he married her without naming a dower for her, or on the condition that she have none, she has the dower of women like her if he consummates the marriage or dies leaving her.",
+      "tr": "Onunla mehir belirtmeden ya da mehri olmamak şartıyla evlenirse, zifafa girerse ya da onu bırakıp ölürse kadına mehr-i misil gerekir.",
+      "ar": "وإن تزوجها ولم يسم لها مهرا أو تزوجها على أن لا مهر لها فلها مهر مثلها إن دخل بها أو مات عنها."
+     }
+    },
+    "maliki": {
+     "answer": "none",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 107,
+       "quote": "واستحقته بالوطء لا بموت أو طلاق إلا أن يفرض وترضى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(In a marriage of entrustment) she earns it (the dower) by intercourse, not by death or divorce — unless he fixes one and she accepts.",
+      "tr": "(Tefvîz nikâhında) kadın onu (mehri) cinsel ilişkiyle hak eder; ölüm ya da talâkla değil — ancak koca bir mehir belirler ve kadın razı olursa.",
+      "ar": "واستحقته بالوطء لا بموت أو طلاق إلا أن يفرض وترضى."
+     }
+    },
+    "shafii": {
+     "answer": "mithl",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 220,
+       "quote": "وإن مات أحدهما قبلهما لم يجب مهر مثل في الأظهر. قلت: الأظهر وجوبه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If one of them dies before both (fixing and intercourse), the dower of a woman like her is not owed, on the more apparent view. (al-Nawawī:) I say: the more apparent is that it is owed.",
+      "tr": "Biri, ikisinden (mehir belirleme ve ilişki) önce ölürse, ezher görüşe göre mehr-i misil gerekmez. (Nevevî:) Derim ki: ezher olan gerekmesidir.",
+      "ar": "وإن مات أحدهما قبلهما لم يجب مهر مثل في الأظهر. قلت: الأظهر وجوبه."
+     }
+    },
+    "hanbali": {
+     "answer": "mithl",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 97,
+       "quote": "وإن مات أحدهما قبل الدخول والفرض فلها مهر نسائها لا وكس ولا شطط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If one of them dies before consummation and before a dower is fixed, she has the dower of her women, neither less nor more.",
+      "tr": "Biri zifaftan ve mehir belirlenmeden önce ölürse kadına, eksiksiz ve fazlasız, kendi kadınlarının mehri vardır.",
+      "ar": "وإن مات أحدهما قبل الدخول والفرض فلها مهر نسائها لا وكس ولا شطط."
+     }
+    }
+   }
   }
  ]
 }

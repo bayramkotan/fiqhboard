@@ -864,6 +864,452 @@
      }
     }
    }
+  },
+  {
+   "id": "spouse_witness",
+   "text": {
+    "en": "Is a husband's testimony for his wife, or a wife's for her husband, accepted?",
+    "tr": "Kocanın karısı lehine, karının kocası lehine şahitliği kabul edilir mi?",
+    "ar": "هل تقبل شهادة أحد الزوجين للآخر؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا تقبل"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "تقبل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 220,
+       "quote": "ولا تقبل شهادة أحد الزوجين للآخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The testimony of one spouse for the other is not accepted.",
+      "tr": "Eşlerden birinin diğeri lehine şahitliği kabul edilmez.",
+      "ar": "ولا تقبل شهادة أحد الزوجين للآخر."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 222,
+       "quote": "ولا متأكد القرب كأب وإن علا"
+      },
+      {
+       "work": "kharashi",
+       "vol": 7,
+       "page": 179,
+       "quote": "وكذلك لا يشهد لزوجته، ولا لابنها ولا لأبيها، ولا الزوجة لزوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khalīl: (the witness must) not (be) of close kinship, like a father however high. Al-Kharashī: likewise he does not testify for his wife, nor for her son or her father, nor the wife for her husband.",
+      "tr": "Halîl: (şahit) yakın akrabalığı kuvvetli olan (olmamalıdır), ne kadar yukarı çıkarsa çıksın baba gibi. Haraşî: aynı şekilde karısı lehine, onun oğlu ya da babası lehine şahitlik etmez; kadın da kocası lehine etmez.",
+      "ar": "ولا متأكد القرب كأب وإن علا. (الخرشي: وكذلك لا يشهد لزوجته ولا لابنها ولا لأبيها ولا الزوجة لزوجها)."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 346,
+       "quote": "وتقبل لكل من الزوجين ولأخ وصديق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(al-Nawawī:) It is accepted for each of the two spouses, and for a brother and a friend.",
+      "tr": "(Nevevî:) Eşlerin her biri lehine, kardeş ve dost lehine kabul edilir.",
+      "ar": "قلت: وتقبل لكل من الزوجين ولأخ وصديق."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 428,
+       "quote": "الثاني الزوجية فلا تقبل شهادة أحد الزوجين لصاحبه) لأنه ينتفع بشهادته لتبسط كل واحد في مال الآخر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second (bar) is marriage: the testimony of one spouse for the other is not accepted, for he gains by his testimony, each making free with the other's wealth.",
+      "tr": "İkinci (engel) evliliktir: eşlerden birinin diğeri lehine şahitliği kabul edilmez, çünkü şahitliğiyle fayda sağlar; her biri ötekinin malında rahatça tasarruf eder.",
+      "ar": "الثاني الزوجية فلا تقبل شهادة أحد الزوجين لصاحبه لأنه ينتفع بشهادته لتبسط كل واحد في مال الآخر."
+     }
+    }
+   }
+  },
+  {
+   "id": "nukul",
+   "text": {
+    "en": "The defendant refuses to take the oath: is judgment given against him for refusing, or is the oath turned back to the claimant?",
+    "tr": "Davalı yemin etmekten kaçınır: kaçınması sebebiyle aleyhine mi hüküm verilir, yoksa yemin davacıya mı döndürülür?",
+    "ar": "إذا نكل المدعى عليه عن اليمين: هل يقضى عليه بالنكول أم ترد اليمين على المدعي؟"
+   },
+   "answers": [
+    {
+     "id": "judged",
+     "label": {
+      "en": "judgment is given against him for refusing",
+      "tr": "kaçınması sebebiyle aleyhine hüküm verilir",
+      "ar": "يقضى عليه بالنكول"
+     }
+    },
+    {
+     "id": "returned",
+     "label": {
+      "en": "the oath is turned back to the claimant, who swears and is given his claim",
+      "tr": "yemin davacıya döndürülür; o yemin eder ve davası verilir",
+      "ar": "ترد اليمين على المدعي فيحلف ويستحق"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "judged",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 156,
+       "quote": "وإذا نكل المدعى عليه عن اليمين قضي عليه بالنكول وألزمه ما ادعى عليه وقال الشافعي: لا يقضى به بل يرد اليمين على المدعي، فإذا حلف يقضي به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the defendant refuses the oath, judgment is given against him for refusing and he is bound to what is claimed against him. Al-Shāfiʿī said: judgment is not given on it; rather the oath is turned back to the claimant, and if he swears, judgment is given for him.",
+      "tr": "Davalı yeminden kaçınırsa, kaçınması sebebiyle aleyhine hüküm verilir ve iddia edilen şeyle yükümlü tutulur. Şâfiî: buna göre hüküm verilmez; yemin davacıya döndürülür, o yemin ederse lehine hüküm verilir, dedi.",
+      "ar": "وإذا نكل المدعى عليه عن اليمين قضي عليه بالنكول وألزمه ما ادعى عليه وقال الشافعي: لا يقضى به بل يرد اليمين على المدعي فإذا حلف يقضي به."
+     }
+    },
+    "maliki": {
+     "answer": "returned",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "kharashi",
+       "vol": 7,
+       "page": 241,
+       "quote": "وإن نكل في مال وحقه استحق به بيمين إن حقق (ش) فاعل نكل هو من توجهت عليه اليمين، والمعنى أن من توجهت عليه اليمين في مال أو حق مالي كأجل وخيار ونكل عنها استحق الطالب الحق بالنكول مع اليمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "\"If he refuses in property or a right in property, (the claimant) earns it by it, with an oath, if he is certain\": whoever was due to swear in property or a property right, such as a term or an option, and refuses — the claimant earns the right by the refusal together with his own oath.",
+      "tr": "\"Malda ya da mali bir hakta kaçınırsa, (davacı) emin ise yeminle onu hak eder\": malda ya da vade, muhayyerlik gibi mali bir hakta yemin etmesi gereken kişi kaçınırsa, davacı hakkı kaçınma ile birlikte kendi yeminiyle hak eder.",
+      "ar": "وإن نكل في مال وحقه استحق به بيمين إن حقق: والمعنى أن من توجهت عليه اليمين في مال أو حق مالي كأجل وخيار ونكل عنها استحق الطالب الحق بالنكول مع اليمين."
+     }
+    },
+    "shafii": {
+     "answer": "returned",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 353,
+       "quote": "وإذا نكل حلف المدعي وقضى له ولا يقضي"
+      },
+      {
+       "work": "minhaj",
+       "page": 354,
+       "quote": "بنكوله والنكول أن يقول أنا ناكل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he refuses, the claimant swears and judgment is given for him; judgment is not given on his refusal (alone). Refusal is his saying \"I refuse\" …",
+      "tr": "Davalı kaçınırsa, davacı yemin eder ve lehine hüküm verilir; (yalnız) kaçınmasıyla hüküm verilmez. Kaçınma, \"kaçınıyorum\" demesidir …",
+      "ar": "وإذا نكل حلف المدعي وقضى له ولا يقضي بنكوله والنكول أن يقول أنا ناكل …"
+     }
+    },
+    "hanbali": {
+     "answer": "judged",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 338,
+       "quote": "وإن لم يحلف) المدعى عليه (قال له الحاكم إن حلفت وإلا قضيت عليك بالنكول) لأن النكول ضعيف فوجب اعتضاده بذلك"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 339,
+       "quote": "ولا ترد اليمين على المدعي) لما تقدم من حصره - صلى الله عليه وسلم - لها في جهته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the defendant does not swear, the judge says to him: \"Swear, or I will judge against you for refusing\" … The oath is not turned back to the claimant, for (the Prophet ﷺ) confined it to the defendant's side.",
+      "tr": "Davalı yemin etmezse hâkim ona: \"Yemin et, yoksa kaçınman sebebiyle aleyhine hüküm veririm\" der … Yemin davacıya döndürülmez; çünkü (Peygamber ﷺ) onu davalının tarafına hasretmiştir.",
+      "ar": "وإن لم يحلف المدعى عليه قال له الحاكم إن حلفت وإلا قضيت عليك بالنكول … ولا ترد اليمين على المدعي لما تقدم من حصره صلى الله عليه وسلم لها في جهته."
+     }
+    }
+   }
+  },
+  {
+   "id": "possessor",
+   "text": {
+    "en": "A thing is in one man's hands; another claims it as his, and each brings evidence of ownership: whose evidence wins?",
+    "tr": "Bir şey bir adamın elindedir; başkası onun kendisinin olduğunu iddia eder ve her biri mülkiyet delili getirir: kimin delili üstün gelir?",
+    "ar": "إذا كانت العين في يد أحدهما وأقام كل منهما بينة بالملك المطلق: أيهما تقدم؟"
+   },
+   "answers": [
+    {
+     "id": "outsider",
+     "label": {
+      "en": "the claimant's — the one not holding it",
+      "tr": "davacınınki — onu elinde tutmayanınki",
+      "ar": "بينة الخارج"
+     }
+    },
+    {
+     "id": "possessor",
+     "label": {
+      "en": "the possessor's",
+      "tr": "elinde tutanınki",
+      "ar": "بينة صاحب اليد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "outsider",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 3,
+       "page": 156,
+       "quote": "ولا تقبل بينة صاحب اليد في الملك المطلق، وبينة الخارج أولى . وقال الشافعي: يقضى ببينة ذي اليد لاعتضادها باليد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The possessor's evidence is not accepted for unqualified ownership; the outsider's evidence comes first. Al-Shāfiʿī said: judgment goes by the possessor's evidence, for it is backed by his possession.",
+      "tr": "Mutlak mülkiyette zilyedin delili kabul edilmez; dışarıdakinin delili önceliklidir. Şâfiî: zilyedin delili elindeki tasarrufla desteklendiği için ona göre hüküm verilir, dedi.",
+      "ar": "ولا تقبل بينة صاحب اليد في الملك المطلق وبينة الخارج أولى. وقال الشافعي: يقضى ببينة ذي اليد لاعتضادها باليد."
+     }
+    },
+    "maliki": {
+     "answer": "possessor",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 227,
+       "quote": "وبيد إن لم ترجح بينة مقابله فيحلف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Evidence is preferred …) by possession, if the other side's evidence is not preferred (on other grounds); then he swears.",
+      "tr": "(Delil …) zilyedlikle tercih edilir, karşı tarafın delili (başka sebeplerle) tercih edilmemişse; o zaman yemin eder.",
+      "ar": "وبيد إن لم ترجح بينة مقابله فيحلف."
+     }
+    },
+    "shafii": {
+     "answer": "possessor",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 354,
+       "quote": "ولو كانت بيده فأقام غيره بها بينة وهو بينة قدم صاحب اليد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it is in his hand and another brings evidence for it, and he too brings evidence, the possessor comes first.",
+      "tr": "Şey onun elindeyken başkası onun hakkında delil getirir, o da delil getirirse, zilyed öne geçer.",
+      "ar": "ولو كانت بيده فأقام غيره بها بينة وهو بينة قدم صاحب اليد."
+     }
+    },
+    "hanbali": {
+     "answer": "outsider",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 390,
+       "quote": "وإن كانت العين بيد أحدهما وكان لكل منهما بينة سمعت بينة المدعي وهو الخارج وحكم له بها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the thing is in one's hand and each has evidence, the evidence of the claimant — the outsider — is heard and judgment given for him by it.",
+      "tr": "Şey birinin elindeyse ve her birinin delili varsa, davacının — dışarıdakinin — delili dinlenir ve ona göre lehine hüküm verilir.",
+      "ar": "وإن كانت العين بيد أحدهما وكان لكل منهما بينة سمعت بينة المدعي وهو الخارج وحكم له بها."
+     }
+    }
+   }
+  },
+  {
+   "id": "qadhf_witness",
+   "text": {
+    "en": "A man flogged for false accusation of fornication repents: is his testimony accepted again?",
+    "tr": "Zina iftirası sebebiyle celde vurulan adam tövbe eder: şahitliği yeniden kabul edilir mi?",
+    "ar": "المحدود في القذف إذا تاب: هل تقبل شهادته؟"
+   },
+   "answers": [
+    {
+     "id": "never",
+     "label": {
+      "en": "no, never, even after repentance",
+      "tr": "hayır, tövbeden sonra bile asla",
+      "ar": "لا تقبل وإن تاب"
+     }
+    },
+    {
+     "id": "except_same",
+     "label": {
+      "en": "yes, except in the kind of matter he was punished for",
+      "tr": "evet, ceza aldığı türden bir konu hariç",
+      "ar": "تقبل إلا فيما حد فيه"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, after he repents",
+      "tr": "evet, tövbe ettikten sonra",
+      "ar": "تقبل بعد توبته"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "never",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 359,
+       "quote": "وإذا حد المسلم في قذف سقطت شهادته وإن تاب وقال الشافعي رحمه الله تقبل إذا تاب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When a Muslim is punished for false accusation, his testimony falls, even if he repents. Al-Shāfiʿī said: it is accepted if he repents.",
+      "tr": "Bir Müslüman kazif haddi görünce, tövbe etse bile şahitliği düşer. Şâfiî: tövbe ederse kabul edilir, dedi.",
+      "ar": "وإذا حد المسلم في قذف سقطت شهادته وإن تاب وقال الشافعي تقبل إذا تاب."
+     }
+    },
+    "maliki": {
+     "answer": "except_same",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 222,
+       "quote": "أو من حد فيما حد فيه"
+      },
+      {
+       "work": "kharashi",
+       "vol": 7,
+       "page": 142,
+       "quote": "بخلاف الشاهد فإنه لا يقبل فيما حد فيه ويقبل في غيره وفرق بأن القضاء وصف زائد يعتبر فيه ما سقط اعتباره في غيره واستناد القاضي للبينة بخلاف الشاهد فبعدت التهمة والموضوع أنه تاب من ذلك الذي حد فيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khalīl: (not accepted is the testimony) of one punished, in what he was punished for. Al-Kharashī: the witness is not accepted in what he was punished for and is accepted in other matters … the case being that he has repented of what he was punished for.",
+      "tr": "Halîl: had cezası görenin, ceza aldığı konudaki (şahitliği kabul edilmez). Haraşî: şahit, ceza aldığı konuda kabul edilmez, başka konularda kabul edilir … söz konusu olan, ceza aldığı şeyden tövbe etmiş olmasıdır.",
+      "ar": "أو من حد فيما حد فيه. (الخرشي: بخلاف الشاهد فإنه لا يقبل فيما حد فيه ويقبل في غيره … والموضوع أنه تاب من ذلك الذي حد فيه)."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 346,
+       "quote": "وتقبل شهادة غيرها بشرط اختباره بعد التوبة مدة يظن بها صدق توبته وقدرها الأكثرون بسنة ويشترط في توبة معصية قولية القول فيقول القاذف قذفي باطل وأنا نادم عليه لا أعود إليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The testimony of others (than one who repeats a rejected testimony) is accepted, provided he is tested after repentance for a time in which his repentance is thought true — most put it at a year; for repentance from a sin of speech, words are required: the accuser says, \"My accusation was false; I regret it and will not return to it\".",
+      "tr": "(Reddedilen şahitliğini tekrar edenden) başkasının şahitliği, tövbeden sonra tövbesinin doğruluğuna kanaat getirilecek bir süre denenmesi şartıyla kabul edilir — çoğunluk bunu bir yıl olarak belirlemiştir; sözlü bir günahın tövbesinde söz şarttır: iftiracı \"İftiram batıldı, pişmanım, bir daha yapmam\" der.",
+      "ar": "وتقبل شهادة غيرها بشرط اختباره بعد التوبة مدة يظن بها صدق توبته وقدرها الأكثرون بسنة ويشترط في توبة معصية قولية القول فيقول القاذف قذفي باطل وأنا نادم عليه لا أعود إليه."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 151,
+       "quote": "وتقبل شهادة القاذف وغيره بعد توبته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The testimony of the false accuser and others is accepted after his repentance.",
+      "tr": "İftiracının ve başkalarının şahitliği tövbesinden sonra kabul edilir.",
+      "ar": "وتقبل شهادة القاذف وغيره بعد توبته."
+     }
+    }
+   }
   }
  ]
 }

@@ -136,6 +136,109 @@
      }
     }
    }
+  },
+  {
+   "id": "who_swears",
+   "text": {
+    "en": "When a man is found killed and the killer is not known, who swears the fifty oaths?",
+    "tr": "Bir adam öldürülmüş bulunur ve katili bilinmezse elli yemini kim eder?",
+    "ar": "إذا وجد قتيل ولم يعلم قاتله: من يحلف أيمان القسامة الخمسين؟"
+   },
+   "answers": [
+    {
+     "id": "accused",
+     "label": {
+      "en": "fifty men of the quarter where he was found: \"By God, we did not kill him\"",
+      "tr": "bulunduğu mahalleden elli adam: \"Allah'a yemin ederiz ki onu biz öldürmedik\"",
+      "ar": "خمسون من أهل المحلة: بالله ما قتلناه"
+     }
+    },
+    {
+     "id": "claimants",
+     "label": {
+      "en": "the victim's side — his heirs or kin — swear first",
+      "tr": "maktulün tarafı — vârisleri ya da akrabası — önce yemin eder",
+      "ar": "يبدأ أولياء المقتول المدعون بالأيمان"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "accused",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 497,
+       "quote": "وإذا وجد القتيل في محلة ولا يعلم من قتله استحلف خمسون رجلا منهم. يتخيرهم الولي بالله ما قتلناه ولا علمنا له قاتلا وقال الشافعي: إذا كان هناك لوث استحلف الأولياء خمسين يمينا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When a slain man is found in a quarter and it is not known who killed him, fifty of its men, chosen by the victim's guardian, are made to swear: \"By God, we did not kill him, nor do we know who did.\" Al-Shāfiʿī said: if there is a presumption (lawth), the guardians are made to swear fifty oaths.",
+      "tr": "Bir maktul bir mahallede bulunur ve katili bilinmezse, maktulün velisinin seçtiği elli adamına \"Allah'a yemin ederiz ki onu biz öldürmedik ve katilini de bilmiyoruz\" diye yemin ettirilir. Şâfiî: bir karine (levs) varsa velilere elli yemin ettirilir, dedi.",
+      "ar": "وإذا وجد القتيل في محلة ولا يعلم من قتله استحلف خمسون رجلا منهم يتخيرهم الولي بالله ما قتلناه ولا علمنا له قاتلا وقال الشافعي إذا كان هناك لوث استحلف الأولياء خمسين يمينا."
+     }
+    },
+    "maliki": {
+     "answer": "claimants",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 235,
+       "quote": "وهي خمسون يمينا متوالية بتا وإن أعمى أو غائبا يحلفها في الخطإ من يرث المقتول وإن واحدا أو امرأة وجبرت اليمين على أكثر كسرها وإلا فعلى الجميع ولا يأخذ أحد إلا بعدها ثم حلف من حضر حصته وإن نكلوا أو بعض حلفت العاقلة فمن نكل فحصته على الأظهر ولا يحلف في العمد أقل من رجلين عصبة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "They are fifty consecutive oaths, sworn as certain, even by one blind or absent; in an accidental killing they are sworn by whoever inherits from the slain, even one, or a woman … and in a deliberate one no fewer than two men of his agnatic kin swear.",
+      "tr": "Bunlar, kesinlik ifadesiyle, art arda elli yemindir; kör ya da gaip olan da eder. Hata ile öldürmede maktule vâris olan eder, bir kişi ya da bir kadın olsa bile … kasten öldürmede ise asabesinden iki erkekten azı yemin etmez.",
+      "ar": "وهي خمسون يمينا متوالية بتا وإن أعمى أو غائبا يحلفها في الخطإ من يرث المقتول وإن واحدا أو امرأة … ولا يحلف في العمد أقل من رجلين عصبة."
+     }
+    },
+    "shafii": {
+     "answer": "claimants",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 289,
+       "quote": "وهي أن يحلف المدعي على قتل ادعاه خمسين يمينا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It (the qasāma) is that the claimant swears fifty oaths on the killing he claims.",
+      "tr": "(Kasâme), davacının iddia ettiği öldürme üzerine elli yemin etmesidir.",
+      "ar": "وهي أن يحلف المدعي على قتل ادعاه خمسين يمينا."
+     }
+    },
+    "hanbali": {
+     "answer": "claimants",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 134,
+       "quote": "أقسم الأولياء على واحد منهم خمسين يمينا واستحقوا دمه فإن لم يحلفوا حلف المدعى عليه خمسين وبرئ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(When the guardians claim against a man that he killed him, with enmity and a presumption between them, as there was between the Anṣār and the people of Khaybar,) the guardians swear fifty oaths against one of them and are entitled to his blood; if they do not swear, the accused swears fifty and is cleared.",
+      "tr": "(Veliler, aralarında düşmanlık ve karine bulunan, Ensar ile Hayber halkı arasındaki gibi, bir adamın onu öldürdüğünü iddia ederse) veliler onlardan biri aleyhine elli yemin eder ve kanına hak kazanırlar; yemin etmezlerse davalı elli yemin eder ve beraat eder.",
+      "ar": "أقسم الأولياء على واحد منهم خمسين يمينا واستحقوا دمه فإن لم يحلفوا حلف المدعى عليه خمسين وبرئ."
+     }
+    }
+   }
   }
  ]
 }

@@ -546,6 +546,212 @@
      }
     }
    }
+  },
+  {
+   "id": "stones_count",
+   "text": {
+    "en": "Cleaning oneself with stones after relieving oneself: must there be at least three wipes, even if fewer leave the place clean?",
+    "tr": "Taşla taharetlenirken (istincâ), daha azı temizlese bile en az üç silme gerekir mi?",
+    "ar": "هل يشترط في الاستجمار ثلاث مسحات ولو حصل الإنقاء بأقل؟"
+   },
+   "answers": [
+    {
+     "id": "no_number",
+     "label": {
+      "en": "no: what counts is cleanness; no number is required",
+      "tr": "hayır: önemli olan temizliktir; sayı şart değildir",
+      "ar": "لا، المقصود الإنقاء وليس فيه عدد"
+     }
+    },
+    {
+     "id": "three",
+     "label": {
+      "en": "yes: no fewer than three wipes",
+      "tr": "evet: üç silmeden az olmaz",
+      "ar": "نعم، لا يجزئ أقل من ثلاث مسحات"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no_number",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 38,
+       "quote": "يمسحه حتى ينقيه لأن المقصود هو الإنقاء فيعتبر ما هو المقصود وليس فيه عدد مسنون وقال الشافعي رحمه الله: لا بد من الثلاث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He wipes until he has cleaned it, for the aim is cleanness, so that is what counts, and there is no prescribed number. Al-Shāfiʿī said: three are required.",
+      "tr": "Temizleyinceye kadar siler; çünkü maksat temizliktir, itibar ona göredir; belirlenmiş bir sayı yoktur. Şâfiî: üç gereklidir, dedi.",
+      "ar": "يمسحه حتى ينقيه لأن المقصود هو الإنقاء فيعتبر ما هو المقصود وليس فيه عدد مسنون وقال الشافعي: لا بد من الثلاث."
+     }
+    },
+    "maliki": {
+     "answer": "no_number",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 21,
+       "quote": "فإن أنقت أجزأت كاليد ودون الثلاث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If they cleaned, they suffice — like the hand, and fewer than three.",
+      "tr": "Temizlediyse yeterlidir — el gibi, üçten az da olsa.",
+      "ar": "فإن أنقت أجزأت كاليد ودون الثلاث."
+     }
+    },
+    "shafii": {
+     "answer": "three",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 11,
+       "quote": "ويجب ثلاث مسحات ولو بأطراف حجر فإن لم ينق وجب الإنقاء وسن الإيثار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Three wipes are owed, even with the edges of one stone; if they do not clean, cleaning is owed, and an odd number is recommended.",
+      "tr": "Tek bir taşın kenarlarıyla bile olsa üç silme vaciptir; temizlemezse temizlemek vaciptir; tek sayı sünnettir.",
+      "ar": "ويجب ثلاث مسحات ولو بأطراف حجر فإن لم ينق وجب الإنقاء وسن الإيثار."
+     }
+    },
+    "hanbali": {
+     "answer": "three",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 15,
+       "quote": "ولا يجزئ أقل من ثلاث مسحات منقيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Fewer than three cleaning wipes do not suffice.",
+      "tr": "Temizleyen üç silmeden azı yetmez.",
+      "ar": "ولا يجزئ أقل من ثلاث مسحات منقية."
+     }
+    }
+   }
+  },
+  {
+   "id": "treated_wine",
+   "text": {
+    "en": "Wine is made into vinegar by putting something into it: is the vinegar pure and lawful?",
+    "tr": "Şarap içine bir şey konarak sirkeye çevrilir: sirke temiz ve helâl midir?",
+    "ar": "إذا خللت الخمر بطرح شيء فيها: هل يطهر الخل ويحل؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, as if it had turned by itself",
+      "tr": "evet, kendiliğinden dönüşmüş gibi",
+      "ar": "نعم كما لو تخللت بنفسها"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: only wine that turns by itself becomes pure",
+      "tr": "hayır: yalnız kendiliğinden dönen şarap temiz olur",
+      "ar": "لا، إنما تطهر إذا تخللت بنفسها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 4,
+       "page": 398,
+       "quote": "وإذا تخللت الخمر حلت سواء صارت خلا بنفسها أو بشيء يطرح فيها، ولا يكره تخليلها وقال الشافعي: يكره التخليل ولا يحل الخل الحاصل به إن كان التخليل بإلقاء شيء فيه قولا واحدا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "When wine turns to vinegar it becomes lawful, whether it became vinegar by itself or by something put into it, and making it vinegar is not disliked. Al-Shāfiʿī said: making it vinegar is disliked, and the vinegar so made is not lawful if it was done by putting something in it — one view only.",
+      "tr": "Şarap sirkeye dönüşünce helâl olur; ister kendiliğinden ister içine atılan bir şeyle sirke olsun; onu sirkeye çevirmek mekruh değildir. Şâfiî: sirkeye çevirmek mekruhtur ve içine bir şey atılarak yapılmışsa elde edilen sirke helâl değildir — tek görüşle, dedi.",
+      "ar": "وإذا تخللت الخمر حلت سواء صارت خلا بنفسها أو بشيء يطرح فيها ولا يكره تخليلها وقال الشافعي يكره التخليل ولا يحل الخل الحاصل به إن كان التخليل بإلقاء شيء فيه قولا واحدا."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 16,
+       "quote": "وزرع بنجس وخمر تحجر أو خلل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among pure things:) … crops grown with filth, and wine that has turned to stone or been made vinegar.",
+      "tr": "(Temiz şeyler arasında:) … necisle yetiştirilmiş ekin ve taşlaşmış ya da sirkeye çevrilmiş şarap.",
+      "ar": "وزرع بنجس وخمر تحجر أو خلل."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 15,
+       "quote": "ولا يطهر نجس العين إلا خمر تخللت وكذا إن نقلت من شمس إلى ظل وعكسه في الأصح فإن خللت بطرح شيء فلا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nothing impure in itself becomes pure except wine that turns to vinegar — and so if it is moved from sun to shade or the reverse, on the sounder view; if it is made vinegar by putting something in, then no.",
+      "tr": "Aynı necis olan hiçbir şey temiz olmaz, sirkeye dönen şarap hariç — esah görüşe göre güneşten gölgeye ya da tersine taşınırsa da; içine bir şey atılarak sirkeye çevrilirse hayır.",
+      "ar": "ولا يطهر نجس العين إلا خمر تخللت وكذا إن نقلت من شمس إلى ظل وعكسه في الأصح فإن خللت بطرح شيء فلا."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 115,
+       "quote": "وإذا تخللت الخمر طهرت وحلت وإن خللت لم تطهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If wine turns to vinegar it becomes pure and lawful; if it is made vinegar, it does not become pure.",
+      "tr": "Şarap kendiliğinden sirkeye dönerse temiz ve helâl olur; sirkeye çevrilirse temiz olmaz.",
+      "ar": "وإذا تخللت الخمر طهرت وحلت وإن خللت لم تطهر."
+     }
+    }
+   }
   }
  ]
 }

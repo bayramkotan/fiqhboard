@@ -2,6 +2,16 @@
 
 Every release of fiqhboard, newest first. The same version number is published on PyPI, npm and GitHub.
 
+## [0.0.22] — 2026-12-30
+
+- **The topics first in the sidebar**: the pages now sit in two columns and back/forward beside the name, so the topic list starts high and takes the rest of the height; its heading, its books (in bold) and its topics are larger and brighter.
+- **The interface and content languages moved to the top bar**, beside Search: at the foot of the sidebar they fell off small screens and their lists were hard to pick from. View → Interface language / Content language still offer the same.
+- **Four more interface languages: Bosnian, Albanian, Kazakh and Swahili** — nineteen in all.
+- **Three new topics: Loan (*qarḍ*), the Oath of abstinence (*īlāʾ*) and Pledge (*rahn*)**.
+- **36 more questions, every position quoted from its book with volume and page**, among them: whether a loan's term binds; what follows four months of *īlāʾ*; pledging an undivided share and whether the pledge's growth is pledged; who swears the fifty oaths of *qasāma*; the waiting of an *umm walad*; a child widow's mourning; what at Muzdalifa is obligatory; when Jamrat al-ʿAqaba may be stoned; the hair that brings the full penalty in *iḥrām*; gloves for a woman in *iḥrām*; the missed fast of *tamattuʿ*; the throat vessels cut in slaughter; water changed by something pure; chronic bleeding and wuḍūʾ; how many stones; wine made into vinegar; the opening takbīr's words; whether the follower says *samiʿa llāhu li-man ḥamidah*; forgetful intercourse in a fast; a forgetful breach of an oath; the son as guardian; the dower when one dies before it is fixed; how many wives a slave may have; sinful witnesses to a marriage; how nursing is proved, a dead woman's milk and nursing by enema; divorcing a part of the body; a master punishing his slave; the find in Mecca's Precinct; recourse after a transfer of debt; freeing part of a slave; the immediate forward sale and when its goods must exist; refusal to swear, competing evidence, and the testimony of a spouse and of a repentant false accuser; a woman's wounds; the lizard and the fox.
+- Questions found to be repeats of existing ones before release were dropped (a lease ending at death, the unauthorised sale, one man and two women witnessing).
+- 102 topics, 400 questions, 1600 positions, 12 works.
+
 ## [0.0.21] — 2026-12-30
 
 - **The books now come from the Open Islamic Repo** ([openislamicrepo.com](https://openislamicrepo.com)): when a book is opened for the first time it is downloaded from fiqhboard-data, then, if that cannot be reached, from its file in the Open Islamic Repo at the commit sources.json names, and only then from OpenITI's release. All thirteen texts are the same bytes there (checked against the repo's catalog). fiqhboard-data fetches its texts from the Open Islamic Repo too.

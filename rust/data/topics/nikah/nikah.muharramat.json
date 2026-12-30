@@ -347,6 +347,115 @@
      }
     }
    }
+  },
+  {
+   "id": "slave_four",
+   "text": {
+    "en": "How many wives may a slave have at once?",
+    "tr": "Bir köle aynı anda kaç kadınla evli olabilir?",
+    "ar": "كم يجمع العبد من الزوجات؟"
+   },
+   "answers": [
+    {
+     "id": "two",
+     "label": {
+      "en": "two",
+      "tr": "iki",
+      "ar": "اثنتان"
+     }
+    },
+    {
+     "id": "four",
+     "label": {
+      "en": "four, like a free man",
+      "tr": "hür gibi dört",
+      "ar": "أربع كالحر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "two",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 189,
+       "quote": "ولا يجوز للعبد أن يتزوج أكثر من اثنتين وقال مالك يجوز لأنه في حق النكاح بمنزلة الحر عنده حتى ملكه بغير إذن المولى. ولنا أن الرق منصف فيتزوج العبد اثنتين والحر أربعا إظهارا لشرف الحرية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A slave may not marry more than two. Mālik said it is allowed, for in marriage he is like a free man in his view, so that he may marry without his master's leave. Ours: slavery halves, so the slave marries two and the free man four, to show the honour of freedom.",
+      "tr": "Köle ikiden fazla kadınla evlenemez. Mâlik caizdir dedi, çünkü ona göre köle nikâhta hür gibidir; öyle ki efendisinin izni olmadan evlenebilir. Bizim delilimiz: kölelik yarıya indirir; köle iki, hür dört kadınla evlenir, hürriyetin şerefini göstermek için.",
+      "ar": "ولا يجوز للعبد أن يتزوج أكثر من اثنتين وقال مالك يجوز لأنه في حق النكاح بمنزلة الحر عنده حتى ملكه بغير إذن المولى. ولنا أن الرق منصف فيتزوج العبد اثنتين والحر أربعا إظهارا لشرف الحرية."
+     }
+    },
+    "maliki": {
+     "answer": "four",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 99,
+       "quote": "وجمع خمس وللعبد: الرابعة"
+      },
+      {
+       "work": "kharashi",
+       "vol": 3,
+       "page": 210,
+       "quote": "وأشار بقوله (وللعبد الرابعة) إلى المشهور وهو أن العبد يباح له تزوج ثالثة ورابعة كالحر؛ لأن النكاح من العبادات والعبد والحر فيها سواء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Khalīl: (forbidden is) gathering five; and the slave may have a fourth. Al-Kharashī: by \"and the slave may have a fourth\" he points to the well-known view: a slave may marry a third and a fourth like a free man, for marriage is among the acts of worship, in which slave and free are equal.",
+      "tr": "Halîl: beş kadını bir arada tutmak (haramdır); köleye dördüncü (caizdir). Haraşî: \"köleye dördüncü\" sözüyle meşhur görüşe işaret eder: köle, hür gibi üçüncü ve dördüncü kadınla evlenebilir, çünkü nikâh ibadetlerdendir ve bunlarda köle ile hür eşittir.",
+      "ar": "وجمع خمس وللعبد الرابعة. (الخرشي: وأشار بقوله وللعبد الرابعة إلى المشهور وهو أن العبد يباح له تزوج ثالثة ورابعة كالحر لأن النكاح من العبادات والعبد والحر فيها سواء)."
+     }
+    },
+    "shafii": {
+     "answer": "two",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 211,
+       "quote": "وللعبد امرأتان وللحر أربع فقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A slave may have two wives and a free man four only.",
+      "tr": "Kölenin iki, hürün yalnız dört karısı olabilir.",
+      "ar": "وللعبد امرأتان وللحر أربع فقط."
+     }
+    },
+    "hanbali": {
+     "answer": "two",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 91,
+       "quote": "ولا يجوز للحر أن يجمع بين أكثر من أربع نسوة ولا للعبد أن يجمع إلا اثنتين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A free man may not have more than four women at once, nor a slave more than two.",
+      "tr": "Hür, dörtten fazla kadını bir arada tutamaz; köle de ikiden fazlasını.",
+      "ar": "ولا يجوز للحر أن يجمع بين أكثر من أربع نسوة ولا للعبد أن يجمع إلا اثنتين."
+     }
+    }
+   }
   }
  ]
 }

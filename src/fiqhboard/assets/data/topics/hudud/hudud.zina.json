@@ -457,6 +457,117 @@
      }
     }
    }
+  },
+  {
+   "id": "master",
+   "text": {
+    "en": "May a master carry out the fixed punishment on his own slave, without the ruler?",
+    "tr": "Efendi, kendi kölesine haddi devlet başkanı olmadan uygulayabilir mi?",
+    "ar": "هل يقيم السيد الحد على رقيقه دون الإمام؟"
+   },
+   "answers": [
+    {
+     "id": "ruler_only",
+     "label": {
+      "en": "no: only with the ruler's leave",
+      "tr": "hayır: ancak devlet başkanının izniyle",
+      "ar": "لا إلا بإذن الإمام"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "flogging",
+     "label": {
+      "en": "yes, but flogging only",
+      "tr": "evet, ama yalnız celde",
+      "ar": "نعم بالجلد خاصة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "ruler_only",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 342,
+       "quote": "ولا يقيم المولى الحد على عبده إلا بإذن الإمام . وقال الشافعي رحمه الله له أن يقيمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The master does not carry out the fixed punishment on his slave except with the ruler's leave. Al-Shāfiʿī said: he may carry it out.",
+      "tr": "Efendi, kölesine haddi ancak devlet başkanının izniyle uygular. Şâfiî: uygulayabilir, dedi.",
+      "ar": "ولا يقيم المولى الحد على عبده إلا بإذن الإمام. وقال الشافعي له أن يقيمه."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 241,
+       "quote": "وأقامه الحاكم والسيد إن لم يتزوج بغير ملكه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The judge carries it out, and the master too, unless (the slave) is married to someone not his property.",
+      "tr": "Onu hâkim uygular, efendi de — (köle) efendinin mülkü olmayan biriyle evli değilse.",
+      "ar": "وأقامه الحاكم والسيد إن لم يتزوج بغير ملكه."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 296,
+       "quote": "ويحد الرقيق سيده أو الإمام فإن تنازعا فالأصح الإمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The slave is punished by his master or the ruler; if they dispute, the sounder view is the ruler.",
+      "tr": "Köleye haddi efendisi ya da devlet başkanı uygular; anlaşmazlığa düşerlerse esah görüşe göre devlet başkanı.",
+      "ar": "ويحد الرقيق سيده أو الإمام فإن تنازعا فالأصح الإمام."
+     }
+    },
+    "hanbali": {
+     "answer": "flogging",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 135,
+       "quote": "ولا يقيمه إلا الإمام أو نائبه إلا السيد فإن له إقامته بالجلد خاصة على رقيقه القن لقول رسول الله صلى الله عليه وسلم: إذا زنت أمة أحدكم فليجلدها 1 وليس له قطعة في السرقة ولا قتله في الردة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Only the ruler or his deputy carries it out — except the master, who may carry it out by flogging only on his full slave, for the Messenger of God ﷺ said: \"If one of you has a slave woman who commits fornication, let him flog her\"; he may not cut him for theft or kill him for apostasy.",
+      "tr": "Haddi ancak devlet başkanı ya da naibi uygular — efendi hariç; o, tam kölesine yalnız celde ile uygulayabilir, çünkü Resûlullah ﷺ \"Birinizin cariyesi zina ederse ona celde vursun\" buyurmuştur; hırsızlıkta elini kesemez, irtidatta da öldüremez.",
+      "ar": "ولا يقيمه إلا الإمام أو نائبه إلا السيد فإن له إقامته بالجلد خاصة على رقيقه القن … وليس له قطعه في السرقة ولا قتله في الردة."
+     }
+    }
+   }
   }
  ]
 }

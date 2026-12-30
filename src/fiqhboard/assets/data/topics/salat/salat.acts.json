@@ -1087,6 +1087,222 @@
      }
     }
    }
+  },
+  {
+   "id": "takbir_words",
+   "text": {
+    "en": "Must the opening takbīr be the words \"Allāhu akbar\", or will another glorification of God do?",
+    "tr": "İftitah tekbiri \"Allâhu ekber\" sözü mü olmalıdır, yoksa Allah'ı yücelten başka bir söz de yeter mi?",
+    "ar": "هل يتعين في تكبيرة الإحرام لفظ «الله أكبر» أم يجزئ غيره من التعظيم؟"
+   },
+   "answers": [
+    {
+     "id": "any_name",
+     "label": {
+      "en": "any glorification with one of God's names will do (\"Allāhu ajall\", \"Allāhu aʿẓam\")",
+      "tr": "Allah'ın isimlerinden biriyle yapılan her yüceltme yeter (\"Allâhu ecell\", \"Allâhu a'zam\")",
+      "ar": "يجزئ كل ذكر خالص لله كالله أجل أو أعظم"
+     }
+    },
+    {
+     "id": "akbar_only",
+     "label": {
+      "en": "only \"Allāhu akbar\"",
+      "tr": "yalnız \"Allâhu ekber\"",
+      "ar": "لا يجزئ إلا الله أكبر"
+     }
+    },
+    {
+     "id": "akbar_or_alakbar",
+     "label": {
+      "en": "\"Allāhu akbar\" is required, but an addition that keeps it, like \"Allāhu l-akbar\", does no harm",
+      "tr": "\"Allâhu ekber\" gereklidir; ama onu bozmayan bir ekleme, \"Allâhu'l-ekber\" gibi, zarar vermez",
+      "ar": "يتعين الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "any_name",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 48,
+       "quote": "فإن قال بدل التكبير الله أجل أو أعظم أو الرحمن أكبر أو لا إله إلا الله أو غيره من أسماء الله تعالى أجزأه عند أبي حنيفة ومحمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If instead of the takbīr he says \"God is most majestic\", or \"most mighty\", or \"the All-Merciful is greatest\", or \"there is no god but God\", or another of God's names, it suffices with Abū Ḥanīfa and Muḥammad.",
+      "tr": "Tekbir yerine \"Allâhu ecell\", \"a'zam\", \"er-Rahmânu ekber\", \"lâ ilâhe illallah\" ya da Allah'ın başka bir ismini söylerse, Ebû Hanîfe ve Muhammed'e göre yeter.",
+      "ar": "فإن قال بدل التكبير الله أجل أو أعظم أو الرحمن أكبر أو لا إله إلا الله أو غيره من أسماء الله تعالى أجزأه عند أبي حنيفة ومحمد."
+     }
+    },
+    "maliki": {
+     "answer": "akbar_only",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 31,
+       "quote": "تكبيرة الإحرام وقيام لها إلا لمسبوق فتأويلان وإنما يجزىء الله أكبر فإن عجز سقط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among the obligations of the prayer:) the opening takbīr, and standing for it … and only \"Allāhu akbar\" suffices; if he cannot say it, it lapses.",
+      "tr": "(Namazın farzları arasında:) iftitah tekbiri ve onun için kıyam … yalnız \"Allâhu ekber\" yeter; söyleyemezse düşer.",
+      "ar": "تكبيرة الإحرام وقيام لها … وإنما يجزئ الله أكبر فإن عجز سقط."
+     }
+    },
+    "shafii": {
+     "answer": "akbar_or_alakbar",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 25,
+       "quote": "الثاني: تكبيرة الإحرام ويتعين على القادر الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر وكذا الله الجليل أكبر في الأصح لا أكبر الله على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second (pillar): the opening takbīr; for one able, \"Allāhu akbar\" is required. An addition that does not take away the name does no harm, like \"Allāhu l-akbar\", and so \"Allāhu l-jalīlu akbar\" on the sounder view — not \"Akbaru llāh\", on the sound view.",
+      "tr": "İkinci (rükün): iftitah tekbiri; gücü yetene \"Allâhu ekber\" belirlenmiştir. İsmi gidermeyen bir ekleme zarar vermez, \"Allâhu'l-ekber\" gibi; esah görüşe göre \"Allâhu'l-celîlu ekber\" de — sahih görüşe göre \"Ekberullah\" değil.",
+      "ar": "الثاني: تكبيرة الإحرام ويتعين على القادر الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر وكذا الله الجليل أكبر في الأصح لا أكبر الله على الصحيح."
+     }
+    },
+    "hanbali": {
+     "answer": "akbar_only",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 330,
+       "quote": "في الفرض: الله أكبر مرتبا) متواليا وجوبا (لا يجزئه غيرها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The opening takbīr) in an obligatory prayer is \"Allāhu akbar\", in that order and without a break, necessarily; nothing else suffices.",
+      "tr": "(İftitah tekbiri) farz namazda \"Allâhu ekber\"dir; bu sırayla ve ara vermeden, vacip olarak; başkası yetmez.",
+      "ar": "في الفرض: الله أكبر مرتبا متواليا وجوبا لا يجزئه غيرها."
+     }
+    }
+   }
+  },
+  {
+   "id": "follower_tasmi",
+   "text": {
+    "en": "Does the follower also say \"Samiʿa llāhu li-man ḥamidah\" when rising from bowing, or only \"Rabbanā laka l-ḥamd\"?",
+    "tr": "Cemaat de rükûdan kalkarken \"Semi'allâhu limen hamideh\" der mi, yoksa yalnız \"Rabbenâ leke'l-hamd\" mi?",
+    "ar": "هل يقول المأموم: سمع الله لمن حمده، أم يقتصر على: ربنا لك الحمد؟"
+   },
+   "answers": [
+    {
+     "id": "praise_only",
+     "label": {
+      "en": "only \"Rabbanā laka l-ḥamd\"",
+      "tr": "yalnız \"Rabbenâ leke'l-hamd\"",
+      "ar": "يقتصر على ربنا لك الحمد"
+     }
+    },
+    {
+     "id": "both",
+     "label": {
+      "en": "both",
+      "tr": "ikisini de",
+      "ar": "يجمع بينهما"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "praise_only",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 51,
+       "quote": "هذه قسمة وإنها تنافي الشركة ولهذا لا يأتي المؤتم بالتسميع عندنا خلافا للشافعي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(\"When the imam says Samiʿa llāhu li-man ḥamidah, say Rabbanā laka l-ḥamd\") — this is a division, and division excludes sharing; so the follower does not say the tasmīʿ, in our view — against al-Shāfiʿī.",
+      "tr": "(\"İmam Semi'allâhu limen hamideh dediğinde Rabbenâ leke'l-hamd deyin\") — bu bir taksimdir ve taksim ortaklığı dışlar; bu yüzden bize göre cemaat tesmî' getirmez — Şâfiî buna muhaliftir.",
+      "ar": "هذه قسمة وإنها تنافي الشركة ولهذا لا يأتي المؤتم بالتسميع عندنا خلافا للشافعي."
+     }
+    },
+    "maliki": {
+     "answer": "praise_only",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 32,
+       "quote": "وسمع الله لمن حمده لإمام وفذ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among the sunnas:) \"Samiʿa llāhu li-man ḥamidah\" for the imam and the one praying alone.",
+      "tr": "(Sünnetler arasında:) \"Semi'allâhu limen hamideh\" imam ve yalnız kılan için.",
+      "ar": "وسمع الله لمن حمده لإمام وفذ."
+     }
+    },
+    "shafii": {
+     "answer": "both",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 63,
+       "quote": "معناه قولوا ذلك مع ما علمتموه مني من سمع الله لمن حمده … وقاعدة التأسي تحملهم على الإتيان بسمع الله لمن حمده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The hadith \"When the imam says Samiʿa llāhu li-man ḥamidah, say Rabbanā laka l-ḥamd\" means: say that along with the Samiʿa llāhu li-man ḥamidah you have learned from me — for he ﷺ said this aloud and Rabbanā laka l-ḥamd quietly; the rule of following his example leads them to say Samiʿa llāhu li-man ḥamidah.",
+      "tr": "\"İmam Semi'allâhu limen hamideh dediğinde Rabbenâ leke'l-hamd deyin\" hadisi şu anlamdadır: benden öğrendiğiniz Semi'allâhu limen hamideh ile birlikte bunu da söyleyin — çünkü o ﷺ bunu açıktan, Rabbenâ leke'l-hamd'i gizlice söylerdi; ona uyma kaidesi onları Semi'allâhu limen hamideh demeye götürür.",
+      "ar": "وخبر: إذا قال الإمام سمع الله لمن حمده فقولوا ربنا لك الحمد. معناه قولوا ذلك مع ما علمتموه مني من سمع الله لمن حمده … وقاعدة التأسي تحملهم على الإتيان بسمع الله لمن حمده."
+     }
+    },
+    "hanbali": {
+     "answer": "praise_only",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 25,
+       "quote": "ويقصر المأموم على قول ربنا ولك الحمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The follower keeps to saying \"Rabbanā wa-laka l-ḥamd\".",
+      "tr": "Cemaat \"Rabbenâ ve leke'l-hamd\" demekle yetinir.",
+      "ar": "ويقصر المأموم على قول ربنا ولك الحمد."
+     }
+    }
+   }
   }
  ]
 }

@@ -670,6 +670,109 @@
      }
     }
    }
+  },
+  {
+   "id": "body_part",
+   "text": {
+    "en": "A husband says \"Your hand is divorced\" — or names another particular part of her body: is she divorced?",
+    "tr": "Koca \"Elin boş\" der — ya da bedeninin başka belirli bir uzvunu anar: kadın boş olur mu?",
+    "ar": "إذا قال: يدك طالق، أو أضاف الطلاق إلى عضو معين منها: هل تطلق؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: a part that does not stand for the whole person is not a place of divorce",
+      "tr": "hayır: bütün kişiyi ifade etmeyen bir uzuv talâkın mahalli değildir",
+      "ar": "لا يقع"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: she is divorced",
+      "tr": "evet: boş olur",
+      "ar": "يقع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 156,
+       "quote": "وإن قال: يدك أو رجلك طالق لم يقع الطلاق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he says \"your hand\" or \"your foot is divorced\", the divorce does not fall.",
+      "tr": "\"Elin\" ya da \"ayağın boş\" derse talâk düşmez.",
+      "ar": "وإن قال: يدك أو رجلك طالق لم يقع الطلاق."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 117,
+       "quote": "وأدب المجزىء كمطلق جزء وإن كيد ولزم: بشعرك طالق أو كلامك على الأحسن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "One who divides (the divorce) is disciplined, as is one who divorces a part, even like a hand, and it binds; and \"your hair is divorced\" or \"your speech\", on the better view.",
+      "tr": "Talâkı bölen kimse te'dib edilir; el gibi olsa bile bir uzvu boşayan da öyle; talâk lâzım olur; \"saçın boş\" ya da \"konuşman boş\" demekle de, daha güzel görüşe göre.",
+      "ar": "وأدب المجزئ كمطلق جزء وإن كيد ولزم بشعرك طالق أو كلامك على الأحسن."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 232,
+       "quote": "ولو قال ربعك أو بعضك أو جزؤك أو كبدك أو شعرك أو ظفرك طالق وقع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he says \"a quarter of you\", \"some of you\", \"a part of you\", \"your liver\", \"your hair\" or \"your nail is divorced\", it falls.",
+      "tr": "\"Dörtte birin\", \"bir kısmın\", \"bir parçan\", \"ciğerin\", \"saçın\" ya da \"tırnağın boş\" derse talâk düşer.",
+      "ar": "ولو قال ربعك أو بعضك أو جزؤك أو كبدك أو شعرك أو ظفرك طالق وقع."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 265,
+       "quote": "وإن قال لزوجته نصفك أو جزء منك أو إصبعك أو يدك) ولها يد (أو دمك طالق طلقت) لأنه أضاف الطلاق إلى جزء ثابت استباحه بعقد النكاح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he says to his wife \"half of you\", \"a part of you\", \"your finger\" or \"your hand\" — and she has a hand — \"or your blood is divorced\", she is divorced: he has joined the divorce to a part of her made lawful to him by the marriage.",
+      "tr": "Karısına \"yarın\", \"bir parçan\", \"parmağın\" ya da \"elin\" — eli varsa — \"ya da kanın boş\" derse kadın boş olur; çünkü talâkı, nikâhla kendisine helâl kılınmış bir parçasına izafe etmiştir.",
+      "ar": "وإن قال لزوجته نصفك أو جزء منك أو إصبعك أو يدك ولها يد أو دمك طالق طلقت لأنه أضاف الطلاق إلى جزء ثابت استباحه بعقد النكاح."
+     }
+    }
+   }
   }
  ]
 }

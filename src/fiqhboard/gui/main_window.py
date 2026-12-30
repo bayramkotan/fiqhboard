@@ -238,14 +238,35 @@ class MainWindow(QMainWindow):
         go.setCursor(Qt.CursorShape.PointingHandCursor)
         go.clicked.connect(lambda: self.run_search(self.search_field.text()))
         lay.addWidget(go)
+        lay.addSpacing(8)
+        # The interface and content languages sit here, always in sight: at the foot of the sidebar they fell
+        # off small screens and their lists opened on the dark sidebar.
+        for title, items, current, slot, name in (
+                (t("Interface"), [(c, own) for c, (own, _e, _r) in i18n.LANGUAGES.items()],
+                 config.get("view.ui_language"), self.set_ui_language, "UiCombo"),
+                (t("Content"), list(CONTENT_NAMES.items()), self.lang, self.set_language, "ContentCombo")):
+            combo = QComboBox()
+            combo.setObjectName("TopCombo")
+            combo.setAccessibleName(title)
+            combo.setToolTip(title)
+            combo.setCursor(Qt.CursorShape.PointingHandCursor)
+            combo.setMaxVisibleItems(20)
+            if name == "UiCombo":
+                combo.addItem(f"🌐  {t('System')}", "system")
+            for code, own in items:
+                combo.addItem(("🌐  " if name == "UiCombo" else f"{title}:  ") + own, code)
+            combo.setCurrentIndex(max(0, combo.findData(current)))
+            combo.currentIndexChanged.connect(lambda _i, c=combo, sl=slot: sl(c.currentData()))
+            setattr(self, name.replace("Combo", "_combo").lower(), combo)
+            lay.addWidget(combo)
         return bar
 
     def _sidebar(self) -> QFrame:
         side = QFrame()
         side.setObjectName("Sidebar")
-        side.setFixedWidth(258)
+        side.setFixedWidth(290)
         box = QVBoxLayout(side)
-        box.setContentsMargins(0, 22, 0, 14)
+        box.setContentsMargins(0, 18, 0, 12)
         box.setSpacing(6)
 
         mark = QVBoxLayout()
@@ -254,15 +275,17 @@ class MainWindow(QMainWindow):
         word = label(APP_NAME, "Wordmark")
         word.setStyleSheet(f"QLabel#Wordmark {{ font-family: '{theme.ARABIC_FAMILY}'; font-size: 25pt; "
                            f"font-weight: 700; color: {theme.current().sidebar_ink}; }}")
-        mark.addWidget(word)
+        head = QHBoxLayout()
+        head.setSpacing(6)
+        head.addWidget(word)
+        head.addStretch(1)
+        mark.addLayout(head)
         sub = arabic("الفقه المقارن", 15, color=theme.current().gold)
         sub.setAlignment(Qt.AlignmentFlag.AlignLeading)
         mark.addWidget(sub)
         box.addLayout(mark)
 
-        arrows = QHBoxLayout()
-        arrows.setContentsMargins(22, 6, 22, 8)
-        arrows.setSpacing(6)
+        arrows = head          # back and forward beside the name: the topics get the height
         rtl = i18n.rtl()
         self.back_button = QPushButton("▶" if rtl else "◀")
         self.forward_button = QPushButton("◀" if rtl else "▶")
@@ -273,23 +296,31 @@ class MainWindow(QMainWindow):
             b.setCursor(Qt.CursorShape.PointingHandCursor)
             b.clicked.connect(slot)
             arrows.addWidget(b)
-        arrows.addStretch(1)
-        box.addLayout(arrows)
 
+        # The pages in two columns: one long column pushed the topics, the heart of the app, to the bottom.
         self.nav = QListWidget()
         self.nav.setObjectName("Nav")
-        self.nav.setFixedHeight(len(PAGES) * 44 + 8)
+        self.nav.setFlow(QListWidget.Flow.LeftToRight)
+        self.nav.setWrapping(True)
+        self.nav.setResizeMode(QListWidget.ResizeMode.Adjust)
+        self.nav.setMovement(QListWidget.Movement.Static)
+        self.nav.setUniformItemSizes(True)
+        self.nav.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
+        self.nav.setVerticalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
+        rows = (len(PAGES) + 1) // 2
+        self.nav.setFixedHeight(rows * 38 + 8)
         self.nav.setCursor(Qt.CursorShape.PointingHandCursor)
         for key, sign, text in PAGES:
-            item = QListWidgetItem(f"{sign}   {t(text)}")
+            item = QListWidgetItem(f"{sign}  {t(text)}")
             item.setData(Qt.ItemDataRole.UserRole, key)
-            item.setSizeHint(QSize(200, 42))
+            item.setToolTip(t(text))
+            item.setSizeHint(QSize(127, 36))
             self.nav.addItem(item)
         self.nav.itemClicked.connect(self._nav_clicked)
         box.addWidget(self.nav)
         self._update_saved_count()
 
-        box.addSpacing(8)
+        box.addSpacing(10)
         box.addWidget(label(t("TOPICS"), "SidebarHeading"))
         self.tree_filter = QLineEdit()
         self.tree_filter.setObjectName("TreeFilter")
@@ -300,7 +331,7 @@ class MainWindow(QMainWindow):
         self.tree = QTreeWidget()
         self.tree.setObjectName("Topics")
         self.tree.setHeaderHidden(True)
-        self.tree.setIndentation(10)
+        self.tree.setIndentation(12)
         self.tree.setRootIsDecorated(False)
         self.tree.setCursor(Qt.CursorShape.PointingHandCursor)
         self.tree.setStyleSheet("QTreeWidget#Topics { margin-left: 18px; margin-right: 12px; }")
@@ -314,6 +345,9 @@ class MainWindow(QMainWindow):
                 parent = QTreeWidgetItem([path[0]])
                 parent.setFlags(Qt.ItemFlag.ItemIsEnabled)
                 parent.setData(0, Qt.ItemDataRole.UserRole + 1, path[0])
+                bold = parent.font(0)
+                bold.setBold(True)
+                parent.setFont(0, bold)
                 self.tree.addTopLevelItem(parent)
                 books[path[0]] = parent
             title = pick(topic.title, self.lang)
@@ -330,23 +364,6 @@ class MainWindow(QMainWindow):
         self.tree.itemCollapsed.connect(lambda _i: self._label_books())
         box.addWidget(self.tree, 1)
 
-        for title, items, current, slot in (
-                (t("Interface"), [(c, own) for c, (own, _e, _r) in i18n.LANGUAGES.items()],
-                 config.get("view.ui_language"), self.set_ui_language),
-                (t("Content"), list(CONTENT_NAMES.items()), self.lang, self.set_language)):
-            combo = QComboBox()
-            combo.setObjectName("SideCombo")
-            if title == t("Interface"):
-                combo.addItem(f"{title}:  {t('System')}", "system")
-            for code, name in items:
-                combo.addItem(f"{title}:  {name}", code)
-            combo.setCurrentIndex(max(0, combo.findData(current)))
-            combo.currentIndexChanged.connect(lambda _i, c=combo, s=slot: s(c.currentData()))
-            holder = QHBoxLayout()
-            holder.setContentsMargins(18, 0, 18, 0)
-            holder.addWidget(combo)
-            box.addLayout(holder)
-
         foot = label(t("{n} questions · version {v}", n=sum(len(tp.questions) for tp in self.data.topics),
                        v=__version__), "SidebarFooter")
         foot.setContentsMargins(26, 4, 16, 0)
@@ -358,7 +375,7 @@ class MainWindow(QMainWindow):
         for i in range(self.nav.count()):
             item = self.nav.item(i)
             if item.data(Qt.ItemDataRole.UserRole) == "bookmarks":
-                item.setText(f"⭐   {t('Saved')}" + (f"  ({n})" if n else ""))
+                item.setText(f"⭐  {t('Saved')}" + (f" ({n})" if n else ""))
 
     def _bookmarks_changed(self) -> None:
         self._update_saved_count()

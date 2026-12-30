@@ -250,6 +250,117 @@
      }
     }
    }
+  },
+  {
+   "id": "minor",
+   "text": {
+    "en": "Must a widow who is still a child keep the mourning (iḥdād)?",
+    "tr": "Henüz çocuk olan dul kadın yas (ihdâd) tutar mı?",
+    "ar": "هل يجب الإحداد على الصغيرة المتوفى عنها زوجها؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: the address of the law is lifted from her",
+      "tr": "hayır: şer'î hitap ondan kalkmıştır",
+      "ar": "لا، لأن الخطاب موضوع عنها"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes: her guardian keeps her from what the mourning forbids",
+      "tr": "evet: velisi onu yasın yasakladığı şeylerden uzak tutar",
+      "ar": "نعم، ويجنبها وليها ما تجتنبه المحدة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 278,
+       "quote": "ولا حداد على كافرة لأنها غير مخاطبة بحقوق الشرع ولا على صغيرة لأن الخطاب موضوع عنها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no mourning on an unbelieving woman, for she is not addressed by the rights of the law, nor on a child, for the address is lifted from her.",
+      "tr": "Kâfir kadına yas yoktur, çünkü şer'in haklarıyla muhatap değildir; çocuğa da yoktur, çünkü hitap ondan kalkmıştır.",
+      "ar": "ولا حداد على كافرة لأنها غير مخاطبة بحقوق الشرع ولا على صغيرة لأن الخطاب موضوع عنها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 131,
+       "quote": "وتركت المتوفى عنها فقط وإن صغرت ولو كتابية ومفقودا زوجها التزين بالمصبوغ"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The widow alone — even if she is a child, even if a Jewish or Christian wife, and even one whose husband is missing — leaves off adorning herself with dyed clothes …",
+      "tr": "Yalnız kocası ölen kadın — çocuk olsa bile, Kitap ehlinden olsa bile ve kocası kayıp olan da — boyalı giysiyle süslenmeyi bırakır …",
+      "ar": "وتركت المتوفى عنها فقط وإن صغرت ولو كتابية ومفقودا زوجها التزين بالمصبوغ …"
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 8,
+       "page": 254,
+       "quote": "بأي وصف كانت للخبر"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 8,
+       "page": 255,
+       "quote": "ويلزم الولي أمر موليته به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Mourning is owed by a woman in a widow's waiting period) whatever her description, by the hadith agreed on … and the guardian must order the girl in his charge to keep it.",
+      "tr": "(Vefat iddeti bekleyen kadına yas vaciptir) vasfı ne olursa olsun, üzerinde ittifak edilen hadis gereği … ve velinin, velayeti altındaki kıza bunu emretmesi gerekir.",
+      "ar": "(ويجب الإحداد على معتدة وفاة) بأي وصف كانت للخبر … ويلزم الولي أمر موليته به."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 429,
+       "quote": "والمسلمة والذمية والمكلفة وغيرها فيه) أي الإحداد سواء لعموم الأدلة، وغير المكلفة يجنبها وليها ما يجب على المكلفة تجنبه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The Muslim woman and the dhimmī, the legally responsible and the one who is not, are alike in it (the mourning), by the general wording of the proofs; the one not yet responsible is kept by her guardian from what the responsible woman must avoid.",
+      "tr": "Müslüman ve zimmî kadın, mükellef olan ve olmayan bunda (yasta) eşittir, delillerin genelliği gereği; mükellef olmayanı velisi, mükellef kadının kaçınması gereken şeylerden uzak tutar.",
+      "ar": "والمسلمة والذمية والمكلفة وغيرها فيه سواء لعموم الأدلة، وغير المكلفة يجنبها وليها ما يجب على المكلفة تجنبه."
+     }
+    }
+   }
   }
  ]
 }

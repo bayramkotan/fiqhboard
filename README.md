@@ -11,15 +11,15 @@
 
 <p align="center">
   <a href="https://pypi.org/project/fiqhboard/">
-    <img src="https://img.shields.io/badge/PyPI-v0.0.21-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
+    <img src="https://img.shields.io/badge/PyPI-v0.0.22-1D4777?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI">
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-A47E24?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS%20(pip)-5B6878?style=for-the-badge" alt="Platform">
   <a href="https://www.npmjs.com/package/fiqhboard">
-    <img src="https://img.shields.io/badge/npm-v0.0.21-14304F?style=for-the-badge&logo=npm" alt="npm">
+    <img src="https://img.shields.io/badge/npm-v0.0.22-14304F?style=for-the-badge&logo=npm" alt="npm">
   </a>
   <a href="https://crates.io/crates/fiqhboard">
-    <img src="https://img.shields.io/badge/crates.io-v0.0.21-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
+    <img src="https://img.shields.io/badge/crates.io-v0.0.22-2E6B4F?style=for-the-badge&logo=rust" alt="crates.io">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-D6B25E?style=for-the-badge" alt="License">
 </p>
@@ -42,7 +42,7 @@
   <img src="https://raw.githubusercontent.com/bayramkotan/fiqhboard/main/assets/screenshots/matrix-light.png" alt="The obligatory acts of wudu: one question per row, the four schools in the columns, the evidence drawer on the right">
 </p>
 
-> **Pre-alpha (0.0.21).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in fifteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: ninety-eight topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — all 1432 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
+> **Pre-alpha (0.0.22).** The window works end to end — a start page with the comparison in numbers, the matrix with its evidence drawer, comparing two schools, decision diagrams, search, saved questions with notes, export to PDF, PNG and Markdown, the four schools and their sources of law, the scholars and their chains of learning drawn four ways, the glossary and the sources; Preferences; the interface in nineteen languages and the content in English, Turkish and Arabic; the data downloaded from fiqhboard-data and kept up to date, as in isnady; the books themselves to read page by page; a command line of thirty-one commands, with colour, JSON and Tab completion; portable applications for Windows and Linux (on macOS, from PyPI) — on **pilot data**: a hundred and two topics across seventeen sections of the books, with drawings at the head of seven of them (wuḍūʾ, the postures of the prayer, tayammum, the prayer times and the shadow, the funeral prayer, the thresholds of zakat, the days of the Hajj) — purity, the prayer, zakat, fasting and iʿtikāf, the Hajj, the sacrifice, oaths and vows, food and hunting, sales, marriage, divorce, inheritance, crimes, the fixed punishments, judgement, war and peace, and the freeing of slaves; each cell gives the volume and page of its edition and quotes the passage — all 1600 positions checked against the text, the diagrams still drafts; more chapters of the books follow, and reach every copy through the data download. For learning, not fatwa.
 
 ---
 
@@ -830,26 +830,26 @@ Shafi'i  (150–204 AH)
   followed today in: Egypt, Yemen, East Africa, Southeast Asia, the Kurdish lands, Dagestan
 
 How often it gives the same answer as
-  Hanafi      ████████░░░░░░░░░░░░░░░░░░░░░░  25%  91/358
-  Maliki      █████████████░░░░░░░░░░░░░░░░░  45%  161/358
-  Hanbali     ██████████████████░░░░░░░░░░░░  60%  215/358
+  Hanafi      ███████░░░░░░░░░░░░░░░░░░░░░░░  24%  97/400
+  Maliki      █████████████░░░░░░░░░░░░░░░░░  44%  177/400
+  Hanbali     ██████████████████░░░░░░░░░░░░  60%  239/400
 
 Its works quoted here
-  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  334 positions  oir-000088
-  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  29 positions  oir-000115
+  Minhāj al-Ṭālibīn — al-Nawawī (d. 676)  373 positions  oir-000088
+  Tuḥfat al-Muḥtāj — Ibn Ḥajar al-Haytamī (d. 974)  33 positions  oir-000115
 
-Stands alone in 23 of 358 questions:  fqb alone shafii
+Stands alone in 28 of 400 questions:  fqb alone shafii
 Its own terms: al-aṣaḥḥ, farḍ, istiḥsān, qawl al-ṣaḥābī, sunna, wājib
 ```
 
 ```text
 $ fqb tree --book prayer
-Prayer  20 topics · 78 questions · the four agree in 0
+Prayer  20 topics · 80 questions · the four agree in 0
 ├─ Conditions of the prayer: impurity, covering, the Kaʿb… ░░░░░░░░░░░░  0/6  salat.conditions
 ├─ The prayer times: the end of noon, the best time for d… ░░░░░░░░░░░░  0/3  salat.times
 ├─ The call to prayer and the iqāma                        ░░░░░░░░░░░░  0/3  salat.adhan
 ├─ Standing and recitation in the prayer: the takbīr, the… ░░░░░░░░░░░░  0/7  salat.recitation
-├─ What the prayer stands on: its pillars, owed acts and … ░░░░░░░░░░░░  0/10 salat.acts
+├─ What the prayer stands on: its pillars, owed acts and … ░░░░░░░░░░░░  0/12 salat.acts
 ├─ What spoils the prayer: eating out of forgetfulness, a… ░░░░░░░░░░░░  0/2  salat.invalidators
 ├─ The witr and the Eid prayers: how binding, how many ra… ░░░░░░░░░░░░  0/6  salat.witr
 ├─ Voluntary prayer: the night prayers of Ramadan (tarāwī… ░░░░░░░░░░░░  0/1  salat.nafl
@@ -877,22 +877,22 @@ Qur'an, al-Ma'ida 5:6  quran:5:6  14 question(s)
 $ fqb today --date 2027-01-01
 The question of 2027-01-01
 
-Fixed punishments › False accusation of fornication › False accusation (qadhf): pardon, and the heirs
-Does the punishment for false accusation fall away if the accused pardons it?
-hudud.qadhf pardon   they differ
+Sales › Partnership › Partnerships: in labour, on reputation, and the silent partnership's expenses
+Is a partnership in labour (sharikat al-abdān) valid?
+buyu.partnership labour   they differ
 
-  Hanafi   no                                                al-muftā bihi
-  Maliki   yes before it reaches the ruler, and after only to keep a matter covered  al-mashhūr
-  Shafi'i  yes                                               al-aṣaḥḥ
-  Hanbali  yes                                               al-madhhab
+  Hanafi   yes    al-muftā bihi
+  Maliki   yes    al-mashhūr
+  Shafi'i  no     al-aṣaḥḥ
+  Hanbali  yes    al-madhhab
 
-  Hanafi  no
-    Among the consequences: pardon — the pardon of the accused is not valid with us, and is valid
-    with al-Shāfiʿī.
-    al-Marghīnānī, al-Hidāya, 2/357
-    « ومنها العفو فإنه لا يصح عفو المقذوف عندنا ويصح عنده »
+  Hanafi  yes
+    Two tailors or dyers who take on work together and share the earnings: allowed.
+    al-Qudūrī, al-Mukhtaṣar, p. 111
+    « وأما شركة الصنائع فالخياطان والصباغان يشتركان على أن يتقبلا الأعمال ويكون اكسب بينهما فيجوز ذلك »
 
-  Maliki  yes before it reaches the ruler, and after only to keep a matter covered
+  Maliki  yes
+    Allowed if the work is one craft or linked, they contribute about equally, and they help each
 …
 ```
 

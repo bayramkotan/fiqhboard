@@ -128,6 +128,333 @@
      }
     }
    }
+  },
+  {
+   "id": "proof",
+   "text": {
+    "en": "How is a nursing that forbids marriage proved — will women's word alone do?",
+    "tr": "Evliliği haram kılan emzirme nasıl ispatlanır — yalnız kadınların sözü yeter mi?",
+    "ar": "بم يثبت الرضاع المحرم؟ وهل تقبل فيه النساء منفردات؟"
+   },
+   "answers": [
+    {
+     "id": "men",
+     "label": {
+      "en": "only by two men, or a man and two women",
+      "tr": "yalnız iki erkek ya da bir erkek ve iki kadınla",
+      "ar": "برجلين أو رجل وامرأتين فقط"
+     }
+    },
+    {
+     "id": "two_women_known",
+     "label": {
+      "en": "also by two women, if the nursing was talked of before the marriage",
+      "tr": "nikâhtan önce yayılmışsa iki kadınla da",
+      "ar": "وبامرأتين إن فشا قبل العقد"
+     }
+    },
+    {
+     "id": "four_women",
+     "label": {
+      "en": "also by four women",
+      "tr": "dört kadınla da",
+      "ar": "وبأربع نسوة"
+     }
+    },
+    {
+     "id": "one_woman",
+     "label": {
+      "en": "even by one woman of good standing",
+      "tr": "tek bir güvenilir kadınla bile",
+      "ar": "بامرأة واحدة مرضية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "men",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 220,
+       "quote": "ولا تقبل في الرضاع شهادة النساء منفردات وإنما تثبت بشهادة رجلين أو رجل وامرأتين وقال مالك رحمه الله تثبت بشهادة امرأة واحدة إذا كانت موصوفة بالعدالة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Women's testimony alone is not accepted for nursing; it is proved only by the testimony of two men, or a man and two women. Mālik said: it is proved by the testimony of one woman, if she is known to be upright.",
+      "tr": "Emzirmede yalnız kadınların şahitliği kabul edilmez; ancak iki erkeğin ya da bir erkekle iki kadının şahitliğiyle sabit olur. Mâlik: âdil olarak bilinen tek bir kadının şahitliğiyle sabit olur, dedi.",
+      "ar": "ولا تقبل في الرضاع شهادة النساء منفردات وإنما تثبت بشهادة رجلين أو رجل وامرأتين وقال مالك تثبت بشهادة امرأة واحدة إذا كانت موصوفة بالعدالة."
+     }
+    },
+    "maliki": {
+     "answer": "two_women_known",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 135,
+       "quote": "ويثبت برجل وامرأة وبامرأتين إن فشا قبل العقد وهل تشجرط العدالة مع الفشو؟ تردد وبرجلين لا بامرأة ولو فشا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is proved by a man and a woman, and by two women if it was talked of before the contract — whether uprightness is needed along with its being known there is hesitation — and by two men; not by one woman, even if it was talked of.",
+      "tr": "Bir erkek ve bir kadınla, akitten önce yayılmışsa iki kadınla sabit olur — yayılmışlıkla birlikte adaletin şart olup olmadığında tereddüt vardır — iki erkekle de; tek kadınla, yayılmış olsa bile, sabit olmaz.",
+      "ar": "ويثبت برجل وامرأة وبامرأتين إن فشا قبل العقد وهل تشترط العدالة مع الفشو؟ تردد وبرجلين لا بامرأة ولو فشا."
+     }
+    },
+    "shafii": {
+     "answer": "four_women",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 261,
+       "quote": "ويثبت بشهادة رجلين أو رجل وامرأتين وبأربع نسوة والإقرار به شرطه رجلان وتقبل شهادة المرضعة إن لم تطلب أجرة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is proved by the testimony of two men, or a man and two women, and by four women … and the nurse's own testimony is accepted if she asks no wage.",
+      "tr": "İki erkeğin ya da bir erkek ve iki kadının şahitliğiyle ve dört kadınla sabit olur … emziren kadın ücret istemiyorsa onun şahitliği de kabul edilir.",
+      "ar": "ويثبت بشهادة رجلين أو رجل وامرأتين وبأربع نسوة … وتقبل شهادة المرضعة إن لم تطلب أجرة."
+     }
+    },
+    "hanbali": {
+     "answer": "one_woman",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 456,
+       "quote": "وإن شهد به) أي الرضاع (امرأة واحدة مرضية على فعلها) بأن شهدت أنها أرضعته خمسا في الحولين (أو) شهدت امرأة مرضية على (فعل غيرها) بأن شهدت أن فلانة أرضعته خمسا في الحولين (أو) شهد بذلك (رجل واحد ثبت) الرضاع (بذلك ولا يمين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If one woman of good standing testifies to it — about her own act, that she nursed him five times within the two years, or about another's — or one man, the nursing is proved, with no oath.",
+      "tr": "Güvenilir tek bir kadın buna — kendi fiili hakkında, onu iki yıl içinde beş kez emzirdiğine, ya da başkasının fiili hakkında — ya da tek bir erkek şahitlik ederse emzirme yeminsiz sabit olur.",
+      "ar": "وإن شهد به امرأة واحدة مرضية على فعلها … أو فعل غيرها … أو رجل واحد ثبت الرضاع بذلك ولا يمين."
+     }
+    }
+   }
+  },
+  {
+   "id": "dead_milk",
+   "text": {
+    "en": "Milk drawn from a woman after her death is given to a baby: does it make the nursing that forbids marriage?",
+    "tr": "Ölümünden sonra bir kadından sağılan süt bir bebeğe verilir: evliliği haram kılan emzirme olur mu?",
+    "ar": "إذا حلب لبن المرأة بعد موتها فأوجر الصبي: هل يحرم؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم يحرم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no: only the milk of a living woman counts",
+      "tr": "hayır: yalnız diri kadının sütü sayılır",
+      "ar": "لا، إنما يثبت بلبن امرأة حية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 219,
+       "quote": "وإذا حلب لبن المرأة بعد موتها فأوجر الصبي تعلق به التحريم خلافا للشافعي رحمه الله هو يقول الأصل في ثبوت الحرمة إنما هو المرأة ثم تتعدى إلى غيرها بواسطتها وبالموت لم تبق محلا لها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a woman's milk is drawn after her death and poured into the child's mouth, it forbids — against al-Shāfiʿī, who says: the root of the bar is the woman, from whom it passes to others, and by death she is no longer a place for it.",
+      "tr": "Bir kadının sütü ölümünden sonra sağılıp çocuğun ağzına akıtılırsa haramlık doğar — Şâfiî buna muhaliftir; o der ki: haramlığın aslı kadındır, ondan başkalarına geçer; ölümle kadın onun mahalli olmaktan çıkmıştır.",
+      "ar": "وإذا حلب لبن المرأة بعد موتها فأوجر الصبي تعلق به التحريم خلافا للشافعي هو يقول الأصل في ثبوت الحرمة إنما هو المرأة ثم تتعدى إلى غيرها بواسطتها وبالموت لم تبق محلا لها."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 135,
+       "quote": "حصول لبن امرة وإن ميتة وصغيرة بوجور أو سعوط أو حقنة تكون غذاء أو خلط لا غلب ولا كماء أصفر وبهيمة واكتحال به: محرم إن حصل في الحولين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The arrival of a woman's milk — even a dead woman's, or a young girl's — by pouring into the mouth, the nose or an enema, being nourishment … forbids, if it happens within the two years.",
+      "tr": "Bir kadının sütünün — ölü ya da küçük kız olsa bile — ağza, burna akıtma ya da lavmanla, gıda olarak ulaşması … iki yıl içinde olursa haramlık doğurur.",
+      "ar": "حصول لبن امرأة وإن ميتة وصغيرة بوجور أو سعوط أو حقنة تكون غذاء … محرم إن حصل في الحولين."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 259,
+       "quote": "إنما يثبت بلبن امرأة حية بلغت تسع سنين ولو حلبت فأوجر بعد موتها حرم في الأصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is established only by the milk of a living woman who has reached nine years; if she was milked (while alive) and it was poured in after her death, it forbids, on the sounder view.",
+      "tr": "Ancak dokuz yaşına ulaşmış diri bir kadının sütüyle sabit olur; (diriyken) sağılıp ölümünden sonra ağza akıtılırsa esah görüşe göre haramlık doğurur.",
+      "ar": "إنما يثبت بلبن امرأة حية بلغت تسع سنين ولو حلبت فأوجر بعد موتها حرم في الأصح."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 93,
+       "quote": "أن يكون لبن امرأة بكرا كانت أو ثيبا في حياتها أو بعد موتها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Its conditions are three:) first, that it be a woman's milk, virgin or not, in her life or after her death.",
+      "tr": "(Şartları üçtür:) birincisi, bir kadının sütü olması; bakire ya da dul, hayatında ya da ölümünden sonra.",
+      "ar": "أحدها: أن يكون لبن امرأة بكرا كانت أو ثيبا في حياتها أو بعد موتها."
+     }
+    }
+   }
+  },
+  {
+   "id": "enema",
+   "text": {
+    "en": "A woman's milk reaches a baby's body by an enema: does it make the nursing that forbids marriage?",
+    "tr": "Bir kadının sütü bebeğin vücuduna lavmanla ulaşır: evliliği haram kılan emzirme olur mu?",
+    "ar": "إذا احتقن الصبي باللبن: هل تثبت به حرمة الرضاع؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no: nourishment comes in from above",
+      "tr": "hayır: beslenme yukarıdan gelir",
+      "ar": "لا يتعلق به التحريم"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if it nourishes",
+      "tr": "evet, besliyorsa",
+      "ar": "نعم إذا كان غذاء"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 219,
+       "quote": "وإذا احتقن الصبي باللبن لم يتعلق به التحريم وعن محمد رحمه الله أنه تثبت به الحرمة كما يفسد به الصوم ووجه الفرق على الظاهر أن المفسد في الصوم إصلاح البدن ويوجد ذلك في الدواء فأما المحرم في الرضاع فمعنى النشوء ولا يوجد ذلك في الاحتقان لأن المغذى وصوله من الأعلى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the child is given the milk by enema, no bar attaches to it; from Muḥammad: the bar is established by it, as the fast is broken by it. The distinction, on the plain doctrine: what breaks the fast is setting the body right, which a medicine does; what forbids in nursing is growth, and that is not in an enema, for what nourishes is what arrives from above.",
+      "tr": "Çocuğa süt lavmanla verilirse haramlık doğmaz; Muhammed'den: bununla haramlık sabit olur, orucun bununla bozulması gibi. Zâhir rivayete göre fark: orucu bozan, bedeni düzeltmektir ve bu ilaçta vardır; emzirmede haram kılan ise büyümedir ve bu lavmanda yoktur, çünkü besleyen yukarıdan ulaşandır.",
+      "ar": "وإذا احتقن الصبي باللبن لم يتعلق به التحريم وعن محمد أنه تثبت به الحرمة كما يفسد به الصوم ووجه الفرق على الظاهر أن المفسد في الصوم إصلاح البدن ويوجد ذلك في الدواء فأما المحرم في الرضاع فمعنى النشوء ولا يوجد ذلك في الاحتقان لأن المغذى وصوله من الأعلى."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 135,
+       "quote": "حصول لبن امرة وإن ميتة وصغيرة بوجور أو سعوط أو حقنة تكون غذاء أو خلط لا غلب ولا كماء أصفر وبهيمة واكتحال به: محرم إن حصل في الحولين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The arrival of a woman's milk … by pouring into the mouth, the nose, or an enema that serves as nourishment … forbids, if it happens within the two years.",
+      "tr": "Bir kadının sütünün … ağza ya da burna akıtma veya gıda yerine geçen bir lavmanla ulaşması … iki yıl içinde olursa haramlık doğurur.",
+      "ar": "حصول لبن امرأة … بوجور أو سعوط أو حقنة تكون غذاء … محرم إن حصل في الحولين."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 259,
+       "quote": "ويحرم إيجار وكذا إسعاط على المذهب لا حقنة في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Pouring into the mouth forbids, and so does into the nose, on the established doctrine; an enema does not, on the more apparent view.",
+      "tr": "Ağza akıtmak haramlık doğurur, yerleşik görüşe göre buruna akıtmak da; ezher görüşe göre lavman doğurmaz.",
+      "ar": "ويحرم إيجار وكذا إسعاط على المذهب لا حقنة في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 445,
+       "quote": "الثاني أن يصل اللبن إلى جوفه من حلقه فإن وصل) اللبن (إلى فمه ثم مجه) أي ألقاه (أو احتقن به أو وصل إلى جوف لا يغذي كالذكر والمثانة لم ينشر الحرمة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second (condition) is that the milk reach his insides through his throat; if it reached his mouth and he spat it out, or he was given it by enema, or it reached a cavity that does not nourish, such as the penis or the bladder, it does not spread the bar.",
+      "tr": "İkinci (şart), sütün boğazından içine ulaşmasıdır; ağzına ulaşıp tükürdüyse, ya da ona lavmanla verildiyse, ya da penis veya mesane gibi beslemeyen bir boşluğa ulaştıysa haramlık yaymaz.",
+      "ar": "الثاني أن يصل اللبن إلى جوفه من حلقه فإن وصل اللبن إلى فمه ثم مجه أو احتقن به أو وصل إلى جوف لا يغذي كالذكر والمثانة لم ينشر الحرمة."
+     }
+    }
+   }
   }
  ]
 }

@@ -1019,6 +1019,236 @@
      }
     }
    }
+  },
+  {
+   "id": "muzdalifa",
+   "text": {
+    "en": "What at Muzdalifa is obligatory, so that leaving it out costs a blood offering?",
+    "tr": "Müzdelife'de vacip olan, terk edilince kurban gerektiren şey nedir?",
+    "ar": "ما الواجب بمزدلفة الذي يلزم بتركه دم؟"
+   },
+   "answers": [
+    {
+     "id": "wuquf",
+     "label": {
+      "en": "the standing (wuqūf) there",
+      "tr": "orada vakfe",
+      "ar": "الوقوف بها"
+     }
+    },
+    {
+     "id": "nuzul",
+     "label": {
+      "en": "stopping there; spending the night is recommended",
+      "tr": "orada konaklamak (inmek); geceyi geçirmek mendubdur",
+      "ar": "النزول بها، والمبيت مندوب"
+     }
+    },
+    {
+     "id": "second_half",
+     "label": {
+      "en": "being there in the second half of the night",
+      "tr": "gecenin ikinci yarısında orada bulunmak",
+      "ar": "الكون بها في النصف الثاني من الليل"
+     }
+    },
+    {
+     "id": "till_midnight",
+     "label": {
+      "en": "spending the night there until midnight",
+      "tr": "gece yarısına kadar orada gecelemek",
+      "ar": "المبيت بها إلى نصف الليل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "wuquf",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 163,
+       "quote": "ومن ترك الوقوف بالمزدلفة فعليه دم لأنه من الواجبات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever leaves out the standing at Muzdalifa owes a blood offering, for it is one of the obligations (wājibāt).",
+      "tr": "Müzdelife'deki vakfeyi terk edene kurban gerekir, çünkü vaciplerdendir.",
+      "ar": "ومن ترك الوقوف بالمزدلفة فعليه دم لأنه من الواجبات."
+     }
+    },
+    "maliki": {
+     "answer": "nuzul",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 70,
+       "quote": "وصلاته بمزدلفة العشاءين وبياته بها وإن لم ينزل فالدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among what is recommended:) his praying the two evening prayers at Muzdalifa and his spending the night there; and if he does not stop there, a blood offering.",
+      "tr": "(Mendublar arasında:) akşam ve yatsıyı Müzdelife'de kılması ve orada gecelemesi; orada konaklamazsa kurban gerekir.",
+      "ar": "وصلاته بمزدلفة العشاءين وبياته بها وإن لم ينزل فالدم."
+     }
+    },
+    "shafii": {
+     "answer": "second_half",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 89,
+       "quote": "ومن لم يكن بها في النصف الثاني أراق دما وفي وجوبه القولان"
+      },
+      {
+       "work": "tuhfa",
+       "vol": 4,
+       "page": 114,
+       "quote": "السابقان فيمن فارق عرفة قبل الغروب ولم يعد لكن الأصح هنا الوجوب حيث لا عذر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Al-Minhāj: whoever is not there in the second half (of the night) sheds blood, and on whether it is obligatory there are the two views. Ibn Ḥajar: the two views given before on one who leaves ʿArafa before sunset and does not come back — but the sounder here is that it is obligatory, where there is no excuse.",
+      "tr": "Minhâc: gecenin ikinci yarısında orada bulunmayan kurban keser; bunun vacip olup olmadığında iki görüş vardır. İbn Hacer: güneş batmadan Arafat'tan ayrılıp dönmeyen hakkında daha önce geçen iki görüş — ancak burada esah olan, bir özür yoksa vacip olmasıdır.",
+      "ar": "ومن لم يكن بها في النصف الثاني أراق دما وفي وجوبه القولان. (التحفة: السابقان فيمن فارق عرفة قبل الغروب ولم يعد لكن الأصح هنا الوجوب حيث لا عذر)."
+     }
+    },
+    "hanbali": {
+     "answer": "till_midnight",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 50,
+       "quote": "والمبيت بمزدلفة إلى نصف الليل والسعي والمبيت بمنى والرمي والحلق وطواف الوداع. وأركان العمرة والطواف وواجباتها الإحرام والسعي والحلق. فمن ترك ركنا لم يتم نسكه إلا به ومن ترك واجبا جبره بدم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Its obligations are …) spending the night at Muzdalifa until midnight … whoever leaves out an obligation makes it good with a blood offering.",
+      "tr": "(Haccın vacipleri …) gece yarısına kadar Müzdelife'de gecelemek … bir vacibi terk eden onu kurbanla telafi eder.",
+      "ar": "والمبيت بمزدلفة إلى نصف الليل … ومن ترك واجبا جبره بدم."
+     }
+    }
+   }
+  },
+  {
+   "id": "aqaba_time",
+   "text": {
+    "en": "From when may the pilgrim stone Jamrat al-ʿAqaba on the Day of Sacrifice?",
+    "tr": "Kurban günü Akabe cemresine taş atmanın vakti ne zaman başlar?",
+    "ar": "متى يدخل وقت رمي جمرة العقبة يوم النحر؟"
+   },
+   "answers": [
+    {
+     "id": "dawn",
+     "label": {
+      "en": "from the break of dawn",
+      "tr": "tan yerinin ağarmasından itibaren",
+      "ar": "من طلوع الفجر"
+     }
+    },
+    {
+     "id": "midnight",
+     "label": {
+      "en": "from the middle of the night of the Day of Sacrifice",
+      "tr": "Kurban gecesinin yarısından itibaren",
+      "ar": "من نصف ليلة النحر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "dawn",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 147,
+       "quote": "فأما يوم النحر فأول وقت الرمي فيه من وقت طلوع الفجر وقال الشافعي أوله بعد نصف الليل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On the Day of Sacrifice the first time for stoning is from the break of dawn. Al-Shāfiʿī said: its first time is after midnight.",
+      "tr": "Kurban gününde taş atmanın ilk vakti tan yerinin ağarmasından itibarendir. Şâfiî: ilk vakti gece yarısından sonradır, dedi.",
+      "ar": "فأما يوم النحر فأول وقت الرمي فيه من وقت طلوع الفجر وقال الشافعي أوله بعد نصف الليل."
+     }
+    },
+    "maliki": {
+     "answer": "dawn",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "kharashi",
+       "vol": 2,
+       "page": 334,
+       "quote": "ويأتي أن وقتها يدخل بطلوع الفجر ويمتد وقت أدائها إلى غروب الشمس والليل قضاء على المشهور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its time comes in with the break of dawn, and the time for doing it on time lasts until sunset; at night it is a make-up, on the well-known view.",
+      "tr": "Vakti tan yerinin ağarmasıyla girer ve edâ vakti güneş batana kadar sürer; gece ise meşhur görüşe göre kazadır.",
+      "ar": "ويأتي أن وقتها يدخل بطلوع الفجر ويمتد وقت أدائها إلى غروب الشمس والليل قضاء على المشهور."
+     }
+    },
+    "shafii": {
+     "answer": "midnight",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 89,
+       "quote": "ويدخل وقتها بنصف ليلة النحر ويبقى وقت الرمي آخر يوم النحر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The stoning, sacrifice, shaving and circuit) — their time comes in at the middle of the night of the Day of Sacrifice, and the time for stoning lasts to the end of the Day of Sacrifice.",
+      "tr": "(Taş atma, kurban, tıraş ve tavaf) — vakitleri Kurban gecesinin yarısında girer; taş atma vakti Kurban gününün sonuna kadar sürer.",
+      "ar": "ويدخل وقتها بنصف ليلة النحر ويبقى وقت الرمي آخر يوم النحر."
+     }
+    },
+    "hanbali": {
+     "answer": "midnight",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 242,
+       "quote": "بعد نصف الليل) لأن معظمه قد ذهب وبذلك يخرج وقت العشاء المختار ويدخل وقت الدفع من مزدلفة ورمي جمرة العقبة وطواف الإفاضة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The call to the dawn prayer is allowed) after midnight, for most of the night has gone; with that the chosen time of the night prayer ends and the time comes in for leaving Muzdalifa, stoning Jamrat al-ʿAqaba and the visiting circuit.",
+      "tr": "(Sabah ezanı) gece yarısından sonra (caizdir), çünkü gecenin çoğu geçmiştir; bununla yatsının muhtar vakti çıkar ve Müzdelife'den ayrılma, Akabe cemresine taş atma ve ifâza tavafı vakti girer.",
+      "ar": "فيباح الأذان لها بعد نصف الليل لأن معظمه قد ذهب وبذلك يخرج وقت العشاء المختار ويدخل وقت الدفع من مزدلفة ورمي جمرة العقبة وطواف الإفاضة."
+     }
+    }
+   }
   }
  ]
 }
