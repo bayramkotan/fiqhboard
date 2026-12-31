@@ -1089,118 +1089,6 @@
    }
   },
   {
-   "id": "takbir_words",
-   "text": {
-    "en": "Must the opening takbīr be the words \"Allāhu akbar\", or will another glorification of God do?",
-    "tr": "İftitah tekbiri \"Allâhu ekber\" sözü mü olmalıdır, yoksa Allah'ı yücelten başka bir söz de yeter mi?",
-    "ar": "هل يتعين في تكبيرة الإحرام لفظ «الله أكبر» أم يجزئ غيره من التعظيم؟"
-   },
-   "answers": [
-    {
-     "id": "any_name",
-     "label": {
-      "en": "any glorification with one of God's names will do (\"Allāhu ajall\", \"Allāhu aʿẓam\")",
-      "tr": "Allah'ın isimlerinden biriyle yapılan her yüceltme yeter (\"Allâhu ecell\", \"Allâhu a'zam\")",
-      "ar": "يجزئ كل ذكر خالص لله كالله أجل أو أعظم"
-     }
-    },
-    {
-     "id": "akbar_only",
-     "label": {
-      "en": "only \"Allāhu akbar\"",
-      "tr": "yalnız \"Allâhu ekber\"",
-      "ar": "لا يجزئ إلا الله أكبر"
-     }
-    },
-    {
-     "id": "akbar_or_alakbar",
-     "label": {
-      "en": "\"Allāhu akbar\" is required, but an addition that keeps it, like \"Allāhu l-akbar\", does no harm",
-      "tr": "\"Allâhu ekber\" gereklidir; ama onu bozmayan bir ekleme, \"Allâhu'l-ekber\" gibi, zarar vermez",
-      "ar": "يتعين الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر"
-     }
-    }
-   ],
-   "terms": [],
-   "evidence": [],
-   "positions": {
-    "hanafi": {
-     "answer": "any_name",
-     "term": null,
-     "basis": "mufta_bihi",
-     "sources": [
-      {
-       "work": "hidaya",
-       "vol": 1,
-       "page": 48,
-       "quote": "فإن قال بدل التكبير الله أجل أو أعظم أو الرحمن أكبر أو لا إله إلا الله أو غيره من أسماء الله تعالى أجزأه عند أبي حنيفة ومحمد"
-      }
-     ],
-     "status": "reviewed",
-     "note": {
-      "en": "If instead of the takbīr he says \"God is most majestic\", or \"most mighty\", or \"the All-Merciful is greatest\", or \"there is no god but God\", or another of God's names, it suffices with Abū Ḥanīfa and Muḥammad.",
-      "tr": "Tekbir yerine \"Allâhu ecell\", \"a'zam\", \"er-Rahmânu ekber\", \"lâ ilâhe illallah\" ya da Allah'ın başka bir ismini söylerse, Ebû Hanîfe ve Muhammed'e göre yeter.",
-      "ar": "فإن قال بدل التكبير الله أجل أو أعظم أو الرحمن أكبر أو لا إله إلا الله أو غيره من أسماء الله تعالى أجزأه عند أبي حنيفة ومحمد."
-     }
-    },
-    "maliki": {
-     "answer": "akbar_only",
-     "term": null,
-     "basis": "mashhur",
-     "sources": [
-      {
-       "work": "khalil",
-       "page": 31,
-       "quote": "تكبيرة الإحرام وقيام لها إلا لمسبوق فتأويلان وإنما يجزىء الله أكبر فإن عجز سقط"
-      }
-     ],
-     "status": "reviewed",
-     "note": {
-      "en": "(Among the obligations of the prayer:) the opening takbīr, and standing for it … and only \"Allāhu akbar\" suffices; if he cannot say it, it lapses.",
-      "tr": "(Namazın farzları arasında:) iftitah tekbiri ve onun için kıyam … yalnız \"Allâhu ekber\" yeter; söyleyemezse düşer.",
-      "ar": "تكبيرة الإحرام وقيام لها … وإنما يجزئ الله أكبر فإن عجز سقط."
-     }
-    },
-    "shafii": {
-     "answer": "akbar_or_alakbar",
-     "term": null,
-     "basis": "asahh",
-     "sources": [
-      {
-       "work": "minhaj",
-       "page": 25,
-       "quote": "الثاني: تكبيرة الإحرام ويتعين على القادر الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر وكذا الله الجليل أكبر في الأصح لا أكبر الله على الصحيح"
-      }
-     ],
-     "status": "reviewed",
-     "note": {
-      "en": "The second (pillar): the opening takbīr; for one able, \"Allāhu akbar\" is required. An addition that does not take away the name does no harm, like \"Allāhu l-akbar\", and so \"Allāhu l-jalīlu akbar\" on the sounder view — not \"Akbaru llāh\", on the sound view.",
-      "tr": "İkinci (rükün): iftitah tekbiri; gücü yetene \"Allâhu ekber\" belirlenmiştir. İsmi gidermeyen bir ekleme zarar vermez, \"Allâhu'l-ekber\" gibi; esah görüşe göre \"Allâhu'l-celîlu ekber\" de — sahih görüşe göre \"Ekberullah\" değil.",
-      "ar": "الثاني: تكبيرة الإحرام ويتعين على القادر الله أكبر ولا تضر زيادة لا تمنع الاسم كالله الأكبر وكذا الله الجليل أكبر في الأصح لا أكبر الله على الصحيح."
-     }
-    },
-    "hanbali": {
-     "answer": "akbar_only",
-     "term": null,
-     "basis": "madhhab",
-     "sources": [
-      {
-       "work": "kashshaf",
-       "vol": 1,
-       "page": 330,
-       "quote": "في الفرض: الله أكبر مرتبا) متواليا وجوبا (لا يجزئه غيرها"
-      }
-     ],
-     "status": "reviewed",
-     "note": {
-      "en": "(The opening takbīr) in an obligatory prayer is \"Allāhu akbar\", in that order and without a break, necessarily; nothing else suffices.",
-      "tr": "(İftitah tekbiri) farz namazda \"Allâhu ekber\"dir; bu sırayla ve ara vermeden, vacip olarak; başkası yetmez.",
-      "ar": "في الفرض: الله أكبر مرتبا متواليا وجوبا لا يجزئه غيرها."
-     }
-    }
-   }
-  },
-  {
    "id": "follower_tasmi",
    "text": {
     "en": "Does the follower also say \"Samiʿa llāhu li-man ḥamidah\" when rising from bowing, or only \"Rabbanā laka l-ḥamd\"?",
@@ -1300,6 +1188,337 @@
       "en": "The follower keeps to saying \"Rabbanā wa-laka l-ḥamd\".",
       "tr": "Cemaat \"Rabbenâ ve leke'l-hamd\" demekle yetinir.",
       "ar": "ويقصر المأموم على قول ربنا ولك الحمد."
+     }
+    }
+   }
+  },
+  {
+   "id": "index_finger",
+   "text": {
+    "en": "In the tashahhud, what does one do with the right index finger?",
+    "tr": "Teşehhütte sağ elin şehadet parmağı ile ne yapılır?",
+    "ar": "ما صفة الإشارة بالسبابة في التشهد؟"
+   },
+   "answers": [
+    {
+     "id": "at_negation",
+     "label": {
+      "en": "raise it at \"lā ilāha\" and lower it at \"illā llāh\"",
+      "tr": "\"lâ ilâhe\"de kaldırıp \"illallah\"ta indirmek",
+      "ar": "يرفعها عند النفي ويضعها عند الإثبات"
+     }
+    },
+    {
+     "id": "keep_moving",
+     "label": {
+      "en": "keep moving it the whole time",
+      "tr": "sürekli hareket ettirmek",
+      "ar": "يحركها دائما"
+     }
+    },
+    {
+     "id": "at_affirmation",
+     "label": {
+      "en": "raise it at \"illā llāh\" and not move it",
+      "tr": "\"illallah\"ta kaldırıp hareket ettirmemek",
+      "ar": "يرفعها عند قوله إلا الله ولا يحركها"
+     }
+    },
+    {
+     "id": "each_mention",
+     "label": {
+      "en": "point with it at each mention of God, again and again",
+      "tr": "Allah her anıldığında tekrar tekrar işaret etmek",
+      "ar": "يشير بها عند ذكر الله مرارا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "at_negation",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 509,
+       "quote": "الصحيح أنه يشير بمسبحته وحدها، يرفعها عند النفي ويضعها عند الإثبات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The sound view is that he points with his index finger alone, raising it at the negation and lowering it at the affirmation.",
+      "tr": "Sahih olan, yalnız şehadet parmağıyla işaret etmesi; onu nefiyde (lâ ilâhe) kaldırıp ispatta (illallah) indirmesidir.",
+      "ar": "الصحيح أنه يشير بمسبحته وحدها يرفعها عند النفي ويضعها عند الإثبات."
+     }
+    },
+    "maliki": {
+     "answer": "keep_moving",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "وعقده يمناه في تشهديه الثلاث مادا السبابة والإبهام وتحريكهما دائما"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended:) closing the three (other fingers) of the right hand in both tashahhuds, stretching out the index finger and the thumb, and moving them the whole time.",
+      "tr": "(Mendup:) her iki teşehhütte sağ elin üç parmağını kapamak, şehadet parmağını ve başparmağı uzatmak ve onları sürekli hareket ettirmek.",
+      "ar": "وعقده يمناه في تشهديه الثلاث مادا السبابة والإبهام وتحريكهما دائما."
+     }
+    },
+    "shafii": {
+     "answer": "at_affirmation",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 28,
+       "quote": "ويقبض من يمناه الخنصر والبنصر وكذا الوسطى في الأظهر ويرسل المسبحة ويرفعها عند قوله إلا الله ولا يحركها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He closes the little and ring fingers of his right hand — and the middle finger too, on the most evident view — leaves the index finger free, raises it when he says \"illā llāh\", and does not move it.",
+      "tr": "Sağ elinin serçe ve yüzük parmağını — en zâhir görüşe göre orta parmağı da — kapar, şehadet parmağını serbest bırakır, \"illallah\" deyince onu kaldırır ve hareket ettirmez.",
+      "ar": "ويقبض من يمناه الخنصر والبنصر وكذا الوسطى في الأظهر ويرسل المسبحة ويرفعها عند قوله إلا الله ولا يحركها."
+     }
+    },
+    "hanbali": {
+     "answer": "each_mention",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 25,
+       "quote": "ويحلق الإبهام مع الوسطى ويشير بالسبابة في تشهده مرارا"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 392,
+       "quote": "ويحلق إبهامها مع الوسطى، ويشير بسبابتها) عند ذكر الله تعالى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He makes a ring of the thumb with the middle finger and points with the index finger again and again in his tashahhud — (al-Kashshāf:) pointing with it at each mention of God.",
+      "tr": "Başparmakla orta parmağı halka yapar ve teşehhüdünde şehadet parmağıyla tekrar tekrar işaret eder — (Keşşâf:) Allah anıldıkça onunla işaret ederek.",
+      "ar": "ويحلق الإبهام مع الوسطى ويشير بالسبابة في تشهده مرارا … ويشير بسبابتها عند ذكر الله تعالى."
+     }
+    }
+   }
+  },
+  {
+   "id": "knees_first",
+   "text": {
+    "en": "Going down into prostration, does one put the knees down first, or the hands?",
+    "tr": "Secdeye inerken önce dizler mi konur, eller mi?",
+    "ar": "هل يقدم المصلي ركبتيه أم يديه عند الهوي إلى السجود؟"
+   },
+   "answers": [
+    {
+     "id": "knees",
+     "label": {
+      "en": "the knees, then the hands",
+      "tr": "önce dizler, sonra eller",
+      "ar": "ركبتيه ثم يديه"
+     }
+    },
+    {
+     "id": "hands",
+     "label": {
+      "en": "the hands, then the knees",
+      "tr": "önce eller, sonra dizler",
+      "ar": "يديه ثم ركبتيه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "knees",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 498,
+       "quote": "لكن الذي في الخزائن واضعا ركبتيه ثم يديه إلا أن يعسر عليه لأجل خف أو غيره فيبدأ باليدين ويقدم اليمنى. اه. ومثله في البدائع والتتارخانية والمعراج والبحر وغيرها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What is in al-Khazāʾin is: putting down his knees, then his hands — unless that is hard for him because of a leather sock or the like, then he begins with the hands; and the same is in al-Badāʾiʿ, al-Tatārkhāniyya, al-Miʿrāj, al-Baḥr and others.",
+      "tr": "Hazâin'de olan şudur: önce dizlerini sonra ellerini koyar — mest gibi bir sebeple bu ona zor gelirse ellerle başlar; Bedâi', Tatarhâniyye, Mi'rac, Bahr ve başkalarında da böyledir.",
+      "ar": "لكن الذي في الخزائن واضعا ركبتيه ثم يديه إلا أن يعسر عليه لأجل خف أو غيره فيبدأ باليدين … ومثله في البدائع والتتارخانية والمعراج والبحر وغيرها."
+     }
+    },
+    "maliki": {
+     "answer": "hands",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "وتقديم يديه في سجوده وتأخيرهما عند القيام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended:) putting the hands down first when prostrating, and lifting them last when rising.",
+      "tr": "(Mendup:) secdeye inerken ellerini önce koymak, kalkarken de sonra kaldırmak.",
+      "ar": "وتقديم يديه في سجوده وتأخيرهما عند القيام."
+     }
+    },
+    "shafii": {
+     "answer": "knees",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 27,
+       "quote": "وأكمله يكبر لهويه بلا رفع ويضع ركبتيه ثم يديه ثم جبهته وأنفه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its most complete form: he says the takbīr as he goes down, without raising the hands, and puts down his knees, then his hands, then his forehead and nose.",
+      "tr": "En kâmil şekli: inerken elleri kaldırmadan tekbir getirir; önce dizlerini, sonra ellerini, sonra alnını ve burnunu koyar.",
+      "ar": "وأكمله يكبر لهويه بلا رفع ويضع ركبتيه ثم يديه ثم جبهته وأنفه."
+     }
+    },
+    "hanbali": {
+     "answer": "knees",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 350,
+       "quote": "فيضع ركبتيه ثم يديه) لما روى وائل بن حجر قال «رأيت النبي - صلى الله عليه وسلم - إذا سجد وضع ركبتيه قبل يديه، وإذا نهض رفع يديه قبل ركبتيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He puts down his knees, then his hands — Wāʾil ibn Ḥujr related: \"I saw the Prophet ﷺ, when he prostrated, put his knees down before his hands, and when he rose, lift his hands before his knees.\"",
+      "tr": "Önce dizlerini, sonra ellerini koyar — Vâil b. Hucr rivayet etti: \"Peygamber'i ﷺ secde ederken dizlerini ellerinden önce koyarken, kalkarken de ellerini dizlerinden önce kaldırırken gördüm.\"",
+      "ar": "فيضع ركبتيه ثم يديه لما روى وائل بن حجر قال: رأيت النبي صلى الله عليه وسلم إذا سجد وضع ركبتيه قبل يديه وإذا نهض رفع يديه قبل ركبتيه."
+     }
+    }
+   }
+  },
+  {
+   "id": "hands_in_prostration",
+   "text": {
+    "en": "In prostration, where are the hands placed: by the face (near the ears) or level with the shoulders?",
+    "tr": "Secdede eller nereye konur: yüzün yanına (kulaklara yakın) mı, omuz hizasına mı?",
+    "ar": "أين يضع المصلي يديه في السجود: حذو أذنيه أم حذو منكبيه؟"
+   },
+   "answers": [
+    {
+     "id": "by_face",
+     "label": {
+      "en": "by the face, the face between the palms, near the ears",
+      "tr": "yüzün yanına, yüz iki avucun arasında, kulaklara yakın",
+      "ar": "يضع وجهه بين كفيه حذو أذنيه"
+     }
+    },
+    {
+     "id": "shoulders",
+     "label": {
+      "en": "level with the shoulders",
+      "tr": "omuz hizasına",
+      "ar": "حذو منكبيه"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "by_face",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 27,
+       "quote": "وسجد واعتمد بيديه على الأرض ووضع وجهه بين كفيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He prostrates, leaning on his hands on the ground, and puts his face between his palms.",
+      "tr": "Secde eder, ellerini yere dayar ve yüzünü iki avucunun arasına koyar.",
+      "ar": "وسجد واعتمد بيديه على الأرض ووضع وجهه بين كفيه."
+     }
+    },
+    "maliki": {
+     "answer": "by_face",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 33,
+       "quote": "ووضع يديه على ركبتيه بركوعه ووضعهما حذو أذنيه أو قربهما بسجود"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended:) placing his hands on his knees when bowing, and placing them level with his ears, or near them, when prostrating.",
+      "tr": "(Mendup:) rükûda ellerini dizlerine koymak, secdede de onları kulak hizasına ya da yakınına koymak.",
+      "ar": "ووضع يديه على ركبتيه بركوعه ووضعهما حذو أذنيه أو قربهما بسجود."
+     }
+    },
+    "shafii": {
+     "answer": "shoulders",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 28,
+       "quote": "ويضع يديه حذو منكبيه وينشر أصابعه مضمومة للقبلة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He places his hands level with his shoulders and spreads his fingers, held together, towards the qibla.",
+      "tr": "Ellerini omuz hizasına koyar, parmaklarını bitişik olarak kıbleye doğru yayar.",
+      "ar": "ويضع يديه حذو منكبيه وينشر أصابعه مضمومة للقبلة."
+     }
+    },
+    "hanbali": {
+     "answer": "shoulders",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 25,
+       "quote": "ويجافي عضديه عن جنبيه وبطنه عن فخذيه ويجعل يديه حذو منكبيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He keeps his upper arms away from his sides and his belly away from his thighs, and puts his hands level with his shoulders.",
+      "tr": "Pazularını yanlarından, karnını uyluklarından uzak tutar ve ellerini omuz hizasına koyar.",
+      "ar": "ويجافي عضديه عن جنبيه وبطنه عن فخذيه ويجعل يديه حذو منكبيه."
      }
     }
    }

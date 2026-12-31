@@ -246,6 +246,213 @@
      }
     }
    }
+  },
+  {
+   "id": "jizya_islam",
+   "text": {
+    "en": "A non-Muslim subject owes poll-tax (jizya) for past years and then becomes Muslim: is it dropped?",
+    "tr": "Geçmiş yıllardan cizye borcu olan zimmî Müslüman olursa bu borç düşer mi?",
+    "ar": "من أسلم وعليه جزية لما مضى، هل تسقط عنه؟"
+   },
+   "answers": [
+    {
+     "id": "dropped",
+     "label": {
+      "en": "yes, it is dropped",
+      "tr": "evet, düşer",
+      "ar": "تسقط"
+     }
+    },
+    {
+     "id": "owed",
+     "label": {
+      "en": "no, it is still owed",
+      "tr": "hayır, borç olarak kalır",
+      "ar": "لا تسقط"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "dropped",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 237,
+       "quote": "ومن أسلم وعليه جزية سقطت عنه وإن اجتمع حولان تداخلت الجزية"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever becomes Muslim while owing poll-tax, it is dropped; and if two years accumulate, the poll-tax merges into one.",
+      "tr": "Cizye borcu varken Müslüman olanın cizyesi düşer; iki yıl birikirse cizyeler birbirine dahil olur.",
+      "ar": "ومن أسلم وعليه جزية سقطت عنه وإن اجتمع حولان تداخلت الجزية."
+     }
+    },
+    "maliki": {
+     "answer": "dropped",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 92,
+       "quote": "وسقطتا بالإسلام: كأرزاق المسلمين وإضافة المجتاز ثلاثا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Both (kinds of poll-tax) are dropped by becoming Muslim, as are the provisions for Muslims and the three days' hospitality for travellers passing through.",
+      "tr": "İki cizye de Müslüman olmakla düşer; Müslümanlara verilen erzak ve yoldan geçene üç gün misafirlik de öyle.",
+      "ar": "وسقطتا بالإسلام كأرزاق المسلمين وإضافة المجتاز ثلاثا."
+     }
+    },
+    "shafii": {
+     "answer": "owed",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 313,
+       "quote": "ولو أسلم ذمي أو مات بعد سنين أخذت جزيتهن من تركته مقدمة على الوصايا ويسوى بينها وبين دين آدمي على المذهب أو في خلال سنة فقط وفي قول لا شيء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a non-Muslim subject becomes Muslim or dies after some years, the poll-tax for them is taken from his estate, ahead of bequests and equal with debts owed to people (the school's view); if it happens in the middle of a year, only that much is due — in one view, nothing.",
+      "tr": "Zimmî birkaç yıl sonra Müslüman olur ya da ölürse o yılların cizyesi terekesinden alınır, vasiyetlerden önce gelir ve insanlara olan borçlarla eşit tutulur (mezhep); yılın ortasında olursa yalnız o kadarı — bir görüşte hiçbir şey.",
+      "ar": "ولو أسلم ذمي أو مات بعد سنين أخذت جزيتهن من تركته مقدمة على الوصايا ويسوى بينها وبين دين آدمي على المذهب أو في خلال سنة فقط وفي قول لا شيء."
+     }
+    },
+    "hanbali": {
+     "answer": "dropped",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 122,
+       "quote": "ومن أسلم) منهم (بعد الحول سقطت عنه الجزية) لعموم قوله تعالى {قل للذين كفروا إن ينتهوا يغفر لهم ما قد سلف} [الأنفال: 38] وقوله - صلى الله عليه وسلم - «الإسلام يجب ما قبله»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever of them becomes Muslim after the year has passed, the poll-tax is dropped from him — for God said: \"Tell the unbelievers that if they desist, what is past will be forgiven them,\" and the Prophet ﷺ said: \"Islam wipes out what came before it.\"",
+      "tr": "Onlardan yıl dolduktan sonra Müslüman olanın cizyesi düşer — çünkü Allah \"İnkâr edenlere söyle: vazgeçerlerse geçmişleri bağışlanır\" buyurdu, Peygamber ﷺ de \"İslâm kendinden öncesini siler\" dedi.",
+      "ar": "ومن أسلم منهم بعد الحول سقطت عنه الجزية لعموم قوله تعالى: {قل للذين كفروا إن ينتهوا يغفر لهم ما قد سلف} وقوله صلى الله عليه وسلم: «الإسلام يجب ما قبله»."
+     }
+    }
+   }
+  },
+  {
+   "id": "prisoner_release",
+   "text": {
+    "en": "May the ruler set captured enemy fighters free without ransom?",
+    "tr": "Devlet başkanı esir alınan düşman savaşçılarını fidyesiz serbest bırakabilir mi?",
+    "ar": "هل يجوز للإمام المن على الأسرى بإطلاقهم بلا فداء؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا يجوز"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if it is best for the Muslims",
+      "tr": "evet, Müslümanlar için en yararlısı buysa",
+      "ar": "يجوز إن كان الأصلح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 2,
+       "page": 385,
+       "quote": "ولا يجوز المن عليهم أي على الأسارى خلافا للشافعي رحمه الله فإنه يقول من رسول الله عليه الصلاة والسلام على بعض الأسارى يوم بدر ولنا قوله تعالى: {فاقتلوا المشركين حيث وجدتموهم}"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Setting them — the captives — free without ransom is not allowed, against al-Shāfiʿī, who cites the Prophet ﷺ freeing some captives at Badr; our proof is God's word: \"Slay the idolaters wherever you find them.\"",
+      "tr": "Esirleri fidyesiz salıvermek caiz değildir; Şâfiî buna muhaliftir, o Peygamber'in ﷺ Bedir'de bazı esirleri salıvermesini delil getirir; bizim delilimiz \"Müşrikleri bulduğunuz yerde öldürün\" âyetidir.",
+      "ar": "ولا يجوز المن عليهم أي على الأسارى خلافا للشافعي رحمه الله فإنه يقول من رسول الله عليه الصلاة والسلام على بعض الأسارى يوم بدر ولنا قوله تعالى: {فاقتلوا المشركين حيث وجدتموهم}."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 89,
+       "quote": "كالنظر في الأسرى: بقتل أو من أو فداء أو جزية أو استرقاق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The ruler must choose what is best,) as in deciding about captives: killing, release without ransom, ransom, poll-tax, or enslavement.",
+      "tr": "(Devlet başkanı en uygununu seçmelidir,) esirler hakkında karar verirken olduğu gibi: öldürme, fidyesiz salıverme, fidye, cizye ya da köleleştirme.",
+      "ar": "كالنظر في الأسرى بقتل أو من أو فداء أو جزية أو استرقاق."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 309,
+       "quote": "ويجتهد الإمام في الأحرار الكاملين ويفعل الأحظ للمسلمين من قتل ومن فداء بأسرى أو مال واسترقاق فإن خفي الأحظ حبسهم حتى يظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "For free adult men the ruler uses his judgement and does what is most beneficial for the Muslims: killing, release without ransom, ransom for captives or money, or enslavement; if the best course is unclear, he holds them until it becomes clear.",
+      "tr": "Hür ve kâmil erkekler hakkında devlet başkanı içtihat eder ve Müslümanlar için en yararlı olanı yapar: öldürme, fidyesiz salıverme, esir ya da mal karşılığı fidye veya köleleştirme; en yararlısı belli değilse belli olana kadar onları hapseder.",
+      "ar": "ويجتهد الإمام في الأحرار الكاملين ويفعل الأحظ للمسلمين من قتل ومنّ وفداء بأسرى أو مال واسترقاق فإن خفي الأحظ حبسهم حتى يظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 108,
+       "quote": "كأسير) يخير فيه الإمام بين قتل ورق ومن وفداء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(He is treated) like a captive, about whom the ruler chooses between killing, enslavement, release without ransom, and ransom.",
+      "tr": "Esir gibi muamele görür: devlet başkanı onun hakkında öldürme, köleleştirme, fidyesiz salıverme ve fidye arasında seçim yapar.",
+      "ar": "كأسير يخير فيه الإمام بين قتل ورق ومن وفداء."
+     }
+    }
+   }
   }
  ]
 }

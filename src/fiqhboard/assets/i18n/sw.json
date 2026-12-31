@@ -189,7 +189,6 @@
  "Reset": "Rejesha",
  "System": "Mfumo",
  "Project page": "Ukurasa wa mradi",
- "isnady — the hadith behind the evidence": "isnady — hadithi iliyo nyuma ya dalili",
  "Downloading the newest data…": "Inapakua data mpya zaidi…",
  "The data was brought up to date: {n} file(s), built {built}": "Data imesasishwa: faili {n}, imejengwa {built}",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "Kila nakala ya fiqhboard kwenye kompyuta hii, na ipi kila amri inaanzisha.",
@@ -381,5 +380,6 @@
  "fiqhboard is not installed with npm here.": "fiqhboard haijasakinishwa kwa npm hapa.",
  "PyPI": "PyPI",
  "npm": "npm",
- "What is new in {version}:": "Mapya katika {version}:"
+ "What is new in {version}:": "Mapya katika {version}:",
+ "More from Kotan Tech": "Zaidi kutoka Kotan Tech"
 }

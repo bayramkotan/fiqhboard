@@ -659,6 +659,218 @@
      }
     }
    }
+  },
+  {
+   "id": "group",
+   "text": {
+    "en": "If several people together kill one man deliberately, are they all killed in retaliation?",
+    "tr": "Birkaç kişi birlikte bir kişiyi kasten öldürürse hepsine kısas uygulanır mı?",
+    "ar": "هل تقتل الجماعة بالواحد؟"
+   },
+   "answers": [
+    {
+     "id": "all",
+     "label": {
+      "en": "yes, all of them",
+      "tr": "evet, hepsine",
+      "ar": "نعم، يقتلون جميعا"
+     }
+    },
+    {
+     "id": "not_all",
+     "label": {
+      "en": "no — the others owe blood-money",
+      "tr": "hayır — diğerleri diyet öder",
+      "ar": "لا، وعلى الباقين الدية"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "all",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 185,
+       "quote": "وإذا قتل جماعة واحدا عمدا اقتض من جميعهم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If a group kill one man deliberately, retaliation is taken from all of them.",
+      "tr": "Bir topluluk bir kişiyi kasten öldürürse hepsinden kısas alınır.",
+      "ar": "وإذا قتل جماعة واحدا عمدا اقتص من جميعهم."
+     }
+    },
+    "maliki": {
+     "answer": "all",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 229,
+       "quote": "ويقتل الجمع بواحد والمتمالئون وإن بسوط سوط"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A group is killed for one man, and so are those who acted in concert, even if each struck only one lash.",
+      "tr": "Bir kişi için topluluk öldürülür; birlikte hareket edenler de — her biri yalnız bir kamçı vurmuş olsa bile.",
+      "ar": "ويقتل الجمع بواحد والمتمالئون وإن بسوط سوط."
+     }
+    },
+    "shafii": {
+     "answer": "all",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 272,
+       "quote": "ويقتل الجمع بواحد وللولي العفو عن بعضهم على حصته من الدية باعتبار الرؤس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A group is killed for one man, and the next of kin may pardon some of them for their share of the blood-money, counted by heads.",
+      "tr": "Bir kişi için topluluk öldürülür; velî bazılarını, kişi sayısına göre diyetten düşen payları karşılığında affedebilir.",
+      "ar": "ويقتل الجمع بواحد وللولي العفو عن بعضهم على حصته من الدية باعتبار الرؤوس."
+     }
+    },
+    "hanbali": {
+     "answer": "all",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 514,
+       "quote": "فصل وتقتل الجماعة بالواحد إذا كان فعل كل واحد منهم صالحا للقتل به) وانفرد لقوله تعالى {ولكم في القصاص حياة}"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A group is killed for one man if what each of them did would have killed him on its own — God said: \"In retaliation there is life for you.\"",
+      "tr": "Her birinin fiili tek başına öldürmeye elverişliyse bir kişi için topluluk öldürülür — Allah \"Kısasta sizin için hayat vardır\" buyurdu.",
+      "ar": "وتقتل الجماعة بالواحد إذا كان فعل كل واحد منهم صالحا للقتل به وانفرد لقوله تعالى: {ولكم في القصاص حياة}."
+     }
+    }
+   }
+  },
+  {
+   "id": "man_woman_limbs",
+   "text": {
+    "en": "A man deliberately cuts off a woman's hand: is his hand cut in retaliation?",
+    "tr": "Bir erkek bir kadının elini kasten keserse kısas olarak eli kesilir mi?",
+    "ar": "هل يجري القصاص بين الرجل والمرأة فيما دون النفس؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no — there is no retaliation between man and woman below life; blood-money is owed",
+      "tr": "hayır — candan aşağısında erkekle kadın arasında kısas yoktur; diyet gerekir",
+      "ar": "لا قصاص بينهما فيما دون النفس"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — as he would be killed for her, so he is retaliated against for her limbs",
+      "tr": "evet — onun için öldürüldüğü gibi uzuvlarında da kısas olunur",
+      "ar": "نعم، كما يقتل بها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 185,
+       "quote": "ولا قصاص بين الرجل والمرأة فيما دون النفس ولا بين الحر والعبد ولا بين العبدين ويجب القصاص في الأطراف بين المسلم والكافر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no retaliation between a man and a woman below life, nor between a free man and a slave, nor between two slaves; retaliation for limbs is owed between a Muslim and a non-Muslim.",
+      "tr": "Candan aşağısında erkekle kadın arasında, hür ile köle arasında ve iki köle arasında kısas yoktur; Müslüman ile gayrimüslim arasında uzuvlarda kısas vaciptir.",
+      "ar": "ولا قصاص بين الرجل والمرأة فيما دون النفس ولا بين الحر والعبد ولا بين العبدين ويجب القصاص في الأطراف بين المسلم والكافر."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 230,
+       "quote": "والجرح: كالنفس في الفعل والفاعل والمفعول إلا ناقصا جرح كاملا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Wounding is like killing in the act, the one who does it and the one it is done to — except a lesser person wounding a fuller one.",
+      "tr": "Yaralama; fiil, fail ve mef'ûl bakımından öldürme gibidir — ancak noksan olanın kâmil olanı yaralaması müstesna.",
+      "ar": "والجرح كالنفس في الفعل والفاعل والمفعول إلا ناقصا جرح كاملا."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 273,
+       "quote": "يشترط لقصاص الطرف والجرح ما شرط للنفس"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Retaliation for a limb or a wound has the same conditions as retaliation for a life.",
+      "tr": "Uzuv ve yara kısasının şartları can kısasının şartlarıyla aynıdır.",
+      "ar": "يشترط لقصاص الطرف والجرح ما شرط للنفس."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 547,
+       "quote": "كل من أقيد بغيره في النفس أقيد به فيما دونها من حر وعبد) ؛ لأن من أقيد به في النفس إنما أقيد به لحصول المساواة المعتبرة للقود فوجب أن يقاد به فيما دونها"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 523,
+       "quote": "ويقتل الذكر بالأنثى ولا يعطى أولياؤه شيئا) لقوله تعالى: {وكتبنا عليهم فيها أن النفس بالنفس}"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever is retaliated against for another's life is retaliated against for what is below it, free or slave — the equality needed for retaliation in life is there, so he is retaliated against below it. And the male is killed for the female, and nothing is paid to his kin, for God said: \"We prescribed for them therein: a life for a life.\"",
+      "tr": "Can için başkasına kısas olunan, candan aşağısı için de ona kısas olunur, hür olsun köle olsun — canda gereken denklik vardır, öyleyse aşağısında da kısas olunur. Erkek kadın için öldürülür ve velîlerine bir şey verilmez; Allah \"Orada onlara cana can diye yazdık\" buyurdu.",
+      "ar": "كل من أقيد بغيره في النفس أقيد به فيما دونها من حر وعبد … فوجب أن يقاد به فيما دونها … ويقتل الذكر بالأنثى ولا يعطى أولياؤه شيئا لقوله تعالى: {وكتبنا عليهم فيها أن النفس بالنفس}."
+     }
+    }
+   }
   }
  ]
 }

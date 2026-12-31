@@ -189,7 +189,6 @@
  "Reset": "Reset",
  "System": "System",
  "Project page": "Project page",
- "isnady — the hadith behind the evidence": "isnady — the hadith behind the evidence",
  "Downloading the newest data…": "Downloading the newest data…",
  "The data was brought up to date: {n} file(s), built {built}": "The data was brought up to date: {n} file(s), built {built}",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "Every copy of fiqhboard on this computer, and which one each command starts.",
@@ -381,5 +380,6 @@
  "fiqhboard is not installed with npm here.": "fiqhboard is not installed with npm here.",
  "PyPI": "PyPI",
  "npm": "npm",
- "What is new in {version}:": "What is new in {version}:"
+ "What is new in {version}:": "What is new in {version}:",
+ "More from Kotan Tech": "More from Kotan Tech"
 }

@@ -189,7 +189,6 @@
  "Reset": "Қалпына келтіру",
  "System": "Жүйе",
  "Project page": "Жоба беті",
- "isnady — the hadith behind the evidence": "isnady — дәлелдің артындағы хадис",
  "Downloading the newest data…": "Ең жаңа деректер жүктелуде…",
  "The data was brought up to date: {n} file(s), built {built}": "Деректер жаңартылды: {n} файл, құрастырылған {built}",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "Осы компьютердегі fiqhboard-тың әр көшірмесі және әр команда қайсысын іске қосатыны.",
@@ -381,5 +380,6 @@
  "fiqhboard is not installed with npm here.": "fiqhboard мұнда npm арқылы орнатылмаған.",
  "PyPI": "PyPI",
  "npm": "npm",
- "What is new in {version}:": "{version} нұсқасында не жаңа:"
+ "What is new in {version}:": "{version} нұсқасында не жаңа:",
+ "More from Kotan Tech": "Kotan Tech-тің басқалары"
 }

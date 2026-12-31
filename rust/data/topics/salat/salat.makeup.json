@@ -233,6 +233,122 @@
      }
     }
    }
+  },
+  {
+   "id": "unconscious",
+   "text": {
+    "en": "Must someone who was unconscious for a day or more make up the prayers he missed?",
+    "tr": "Bir gün ya da daha uzun süre baygın kalan, kaçırdığı namazları kaza etmek zorunda mıdır?",
+    "ar": "هل يقضي المغمى عليه ما فاته من الصلوات؟"
+   },
+   "answers": [
+    {
+     "id": "up_to_five",
+     "label": {
+      "en": "only if he missed five prayers or fewer",
+      "tr": "yalnız beş ya da daha az vakit kaçırdıysa",
+      "ar": "يقضي إن كانت خمسا فما دونها"
+     }
+    },
+    {
+     "id": "none",
+     "label": {
+      "en": "no — like menstruation, it drops the prayer",
+      "tr": "hayır — hayız gibi namazı düşürür",
+      "ar": "لا يقضي"
+     }
+    },
+    {
+     "id": "all",
+     "label": {
+      "en": "yes, all of them",
+      "tr": "evet, hepsini",
+      "ar": "يقضي الجميع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "up_to_five",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 36,
+       "quote": "ومن أغمي عليه خمس صلوات فما دونها قضاها إذا صح فإن فاتته بالإغماء أكثر من ذلك لم يقض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever is unconscious for five prayers or fewer makes them up when he recovers; if more than that pass while he is unconscious, he does not make them up.",
+      "tr": "Beş vakit ya da daha az baygın kalan, iyileşince onları kaza eder; baygınlıkla bundan fazlası geçerse kaza etmez.",
+      "ar": "ومن أغمي عليه خمس صلوات فما دونها قضاها إذا صح فإن فاتته بالإغماء أكثر من ذلك لم يقض."
+     }
+    },
+    "maliki": {
+     "answer": "none",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 27,
+       "quote": "وأسقط عذر حصل غير نوم ونسيان: المدرك"
+      },
+      {
+       "work": "kharashi",
+       "vol": 1,
+       "page": 221,
+       "quote": "ومثل الحيض الإغماء والجنون، وأما الصبا فلا يتأتى لأنه لا يطرأ وأخرج النائم والناسي فلا يسقطان المدرك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "An excuse that occurs — other than sleep and forgetting — cancels the prayer whose time it catches. (al-Kharashī:) Like menstruation are unconsciousness and madness; sleep and forgetting are left out: they do not cancel the prayer whose time they catch.",
+      "tr": "Uyku ve unutma dışında ortaya çıkan özür, vaktine yetiştiği namazı düşürür. (Haraşî:) Baygınlık ve delilik hayız gibidir; uyku ve unutma bunun dışındadır: vaktine yetiştikleri namazı düşürmezler.",
+      "ar": "وأسقط عذر حصل غير نوم ونسيان المدرك … ومثل الحيض الإغماء والجنون … وأخرج النائم والناسي فلا يسقطان المدرك."
+     }
+    },
+    "shafii": {
+     "answer": "none",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 22,
+       "quote": "إنما تجب الصلاة على كل مسلم بالغ عاقل طاهر ولا قضاء على كافر إلا المرتد ولا الصبي ويؤمر بها لسبع ويضرب عليها لعشر ولا ذي حيض أو جنون أو إغماء بخلاف السكر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Prayer is owed only by every Muslim who is of age, sane and pure; there is no making up for an unbeliever except an apostate, nor for a child … nor for one who was menstruating, mad or unconscious — unlike drunkenness.",
+      "tr": "Namaz yalnız buluğa ermiş, akıllı ve temiz her Müslümana vaciptir; mürted dışında kâfire kaza yoktur, çocuğa da … hayızlıya, deliye ve baygına da yoktur — sarhoşluk ise böyle değildir.",
+      "ar": "إنما تجب الصلاة على كل مسلم بالغ عاقل طاهر ولا قضاء على كافر إلا المرتد ولا الصبي … ولا ذي حيض أو جنون أو إغماء بخلاف السكر."
+     }
+    },
+    "hanbali": {
+     "answer": "all",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 29,
+       "quote": "وعليه قضاء ما فاته من الصلوات في إغمائه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He must make up the prayers he missed while unconscious.",
+      "tr": "Baygınlığında kaçırdığı namazları kaza etmesi gerekir.",
+      "ar": "وعليه قضاء ما فاته من الصلوات في إغمائه."
+     }
+    }
+   }
   }
  ]
 }

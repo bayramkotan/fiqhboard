@@ -189,7 +189,6 @@
  "Reset": "Rivendos",
  "System": "Sistemi",
  "Project page": "Faqja e projektit",
- "isnady — the hadith behind the evidence": "isnady — hadithi pas provës",
  "Downloading the newest data…": "Duke shkarkuar të dhënat më të reja…",
  "The data was brought up to date: {n} file(s), built {built}": "Të dhënat u përditësuan: {n} skedar(ë), ndërtuar {built}",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "Çdo kopje e fiqhboard në këtë kompjuter dhe cilën nis secila komandë.",
@@ -381,5 +380,6 @@
  "fiqhboard is not installed with npm here.": "fiqhboard nuk është instaluar me npm këtu.",
  "PyPI": "PyPI",
  "npm": "npm",
- "What is new in {version}:": "Çfarë ka të re në {version}:"
+ "What is new in {version}:": "Çfarë ka të re në {version}:",
+ "More from Kotan Tech": "Më shumë nga Kotan Tech"
 }

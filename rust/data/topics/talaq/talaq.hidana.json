@@ -260,6 +260,109 @@
      }
     }
    }
+  },
+  {
+   "id": "non_muslim_mother",
+   "text": {
+    "en": "Has a non-Muslim mother the right to raise her Muslim child?",
+    "tr": "Gayrimüslim annenin Müslüman çocuğunu büyütme (hidâne) hakkı var mıdır?",
+    "ar": "هل للأم الكافرة حضانة ولدها المسلم؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 174,
+       "quote": "والذمية أحق بولدها المسلم ما لم يعقل الأديان ويخاف أن يألف الكفر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A non-Muslim subject (dhimmī) mother has the better right to her Muslim child, until he understands religions and it is feared he will grow used to unbelief.",
+      "tr": "Zimmî anne, çocuk dinleri anlayana ve küfre alışmasından korkulana kadar Müslüman çocuğuna daha çok hak sahibidir.",
+      "ar": "والذمية أحق بولدها المسلم ما لم يعقل الأديان ويخاف أن يألف الكفر."
+     }
+    },
+    "maliki": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 139,
+       "quote": "وشرط الحاضن العقل والكفاية لا: كمسنة وحرز المكان في البنت يخاف عليها والأمانة وأثبتها وعدم كجذام مضر ورشد لا إسلام وضمت إن خيف لمسلمين وإن مجوسية أسلم زوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The conditions for the one who raises the child are sanity and competence … not Islam — though she is placed among Muslims if harm is feared, even a Magian whose husband has become Muslim.",
+      "tr": "Çocuğu büyütenin şartları akıl ve yeterliliktir … İslâm değil — ancak zarardan korkulursa Müslümanların yanına yerleştirilir, kocası Müslüman olan Mecusi kadın bile.",
+      "ar": "وشرط الحاضن العقل والكفاية … لا إسلام وضمت إن خيف لمسلمين وإن مجوسية أسلم زوجها."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 267,
+       "quote": "ولا حضانة لرقيق ومجنون وفاسق وكافر على مسلم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "There is no right to raise a child for a slave, a madman, a sinner, or an unbeliever over a Muslim.",
+      "tr": "Köle, deli, fâsık ve Müslüman üzerinde kâfir için hidâne hakkı yoktur.",
+      "ar": "ولا حضانة لرقيق ومجنون وفاسق وكافر على مسلم."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 498,
+       "quote": "ولا) حضانة أيضا (لكافر على مسلم) بل ضرره أعظم؛ لأنه يفتنه عن دينه ويخرجه عن الإسلام بتعليمه الكفر وتربيته عليه، وفي ذلك كله ضرر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Nor has an unbeliever the right to raise a Muslim — the harm is greater still: he would turn him from his religion and take him out of Islam by teaching him unbelief and raising him on it, and all of that is harm.",
+      "tr": "Kâfirin Müslüman üzerinde hidâne hakkı da yoktur — zararı daha büyüktür: onu dininden döndürür, ona küfrü öğretip onunla yetiştirerek İslâm'dan çıkarır; bunların hepsi zarardır.",
+      "ar": "ولا حضانة أيضا لكافر على مسلم بل ضرره أعظم لأنه يفتنه عن دينه ويخرجه عن الإسلام بتعليمه الكفر وتربيته عليه وفي ذلك كله ضرر."
+     }
+    }
+   }
   }
  ]
 }

@@ -249,6 +249,111 @@
      }
     }
    }
+  },
+  {
+   "id": "second",
+   "text": {
+    "en": "After the appointed imam has led the prayer in a mosque, may a second congregation pray it there?",
+    "tr": "Bir mescitte görevli imam namazı kıldırdıktan sonra orada ikinci bir cemaat kılınabilir mi?",
+    "ar": "هل تكره إعادة الجماعة في المسجد بعد صلاة إمامه الراتب؟"
+   },
+   "answers": [
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is disliked",
+      "tr": "mekruhtur",
+      "ar": "تكره"
+     }
+    },
+    {
+     "id": "not_disliked",
+     "label": {
+      "en": "it is not disliked",
+      "tr": "mekruh değildir",
+      "ar": "لا تكره"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 552,
+       "quote": "ويكره تكرار الجماعة بأذان وإقامة في مسجد محلة لا في مسجد طريق أو مسجد لا إمام له ولا مؤذن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Repeating the congregation with a call and iqāma in a neighbourhood mosque is disliked — not in a mosque on a road, or one with no imam and no muezzin.",
+      "tr": "Mahalle mescidinde ezan ve kametle cemaati tekrarlamak mekruhtur — yol mescidinde ya da imamı ve müezzini olmayan mescitte değil.",
+      "ar": "ويكره تكرار الجماعة بأذان وإقامة في مسجد محلة لا في مسجد طريق أو مسجد لا إمام له ولا مؤذن."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 41,
+       "quote": "وإعادة جماعة بعد الراتب وإن أذن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Disliked:) repeating a congregation after the appointed imam, even with his permission.",
+      "tr": "(Mekruh:) görevli imamdan sonra cemaati tekrarlamak, izin verse bile.",
+      "ar": "وكره … إعادة جماعة بعد الراتب وإن أذن."
+     }
+    },
+    "shafii": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 253,
+       "quote": "تكره إقامة جماعة بمسجد غير مطروق له إمام راتب بغير إذنه قبله أو معه أو بعده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Holding a congregation in a mosque that is not on a thoroughfare and has an appointed imam, without his permission, is disliked — before him, with him or after him.",
+      "tr": "Gelip geçilen bir yerde olmayan ve görevli imamı bulunan bir mescitte, onun izni olmadan — ondan önce, onunla ya da ondan sonra — cemaat kılmak mekruhtur.",
+      "ar": "تكره إقامة جماعة بمسجد غير مطروق له إمام راتب بغير إذنه قبله أو معه أو بعده."
+     }
+    },
+    "hanbali": {
+     "answer": "not_disliked",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 458,
+       "quote": "ولا تكره إعادة الجماعة) أي إذا صلى إمام الحي ثم حضر جماعة أخرى، استحب لهم أن يصلوا جماعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Repeating the congregation is not disliked: if the imam of the quarter has prayed and another group comes, it is recommended that they pray in congregation.",
+      "tr": "Cemaati tekrarlamak mekruh değildir: mahallenin imamı kıldırdıktan sonra başka bir topluluk gelirse cemaatle kılmaları müstehaptır.",
+      "ar": "ولا تكره إعادة الجماعة، أي إذا صلى إمام الحي ثم حضر جماعة أخرى استحب لهم أن يصلوا جماعة."
+     }
+    }
+   }
   }
  ]
 }

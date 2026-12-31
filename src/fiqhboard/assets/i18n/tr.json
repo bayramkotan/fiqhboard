@@ -72,7 +72,6 @@
  "Reset": "Sıfırla",
  "System": "Sistem",
  "Project page": "Proje sayfası",
- "isnady — the hadith behind the evidence": "isnady — delillerin arkasındaki hadisler",
  "Back / Forward": "Geri / İleri",
  "The previous / next row of a topic": "Konunun önceki / sonraki satırı",
  "Close the row": "Satırı kapat",
@@ -381,5 +380,6 @@
  "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Kopyalayıp bir terminalde çalıştırın: bu kopyayı ya da bilgisayarı değiştirir veya bir kitap indirir.",
  "THOSE WHO LEARNED FROM HIM": "ONDAN ÖĞRENENLER",
  "STUDENTS": "TALEBELERİ",
- "TEACHERS": "HOCALARI"
+ "TEACHERS": "HOCALARI",
+ "More from Kotan Tech": "Kotan Tech'ten diğerleri"
 }

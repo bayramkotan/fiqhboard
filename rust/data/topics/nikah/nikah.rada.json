@@ -455,6 +455,109 @@
      }
     }
    }
+  },
+  {
+   "id": "mixed_milk",
+   "text": {
+    "en": "A woman's milk is mixed into water so much that the water overwhelms it, and a baby drinks it all: does it make her his foster-mother?",
+    "tr": "Bir kadının sütü suya karıştırılır, su ona galip gelir ve bebek hepsini içerse süt annelik meydana gelir mi?",
+    "ar": "إذا خلط لبن المرأة بماء غلب عليه فشربه الرضيع، هل يتعلق به التحريم؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no — milk overwhelmed by water does not make the bond",
+      "tr": "hayır — suya yenik düşen süt bağ kurmaz",
+      "ar": "لا يحرم إذا غلب الماء"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, if he drinks all of it",
+      "tr": "evet, hepsini içerse",
+      "ar": "يحرم إن شرب الكل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 152,
+       "quote": "اختلط اللبن بالماء واللبن هو الغالب تعلق به التحريم وإن غلب الماء لم يتعلق به التحريم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the milk is mixed with water and the milk is the greater, it makes the bond; if the water is greater, it does not.",
+      "tr": "Süt suya karışır ve süt galip olursa haramlık bağı doğar; su galip olursa doğmaz.",
+      "ar": "وإذا اختلط اللبن بالماء واللبن هو الغالب تعلق به التحريم وإن غلب الماء لم يتعلق به التحريم."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 135,
+       "quote": "حصول لبن امرة وإن ميتة وصغيرة بوجور أو سعوط أو حقنة تكون غذاء أو خلط لا غلب ولا كماء أصفر وبهيمة واكتحال به: محرم إن حصل في الحولين"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A woman's milk reaching (the child) — even from a dead woman or a young girl, by pouring into the mouth, sniffing, or an enema that nourishes, or mixed in, but not when it is overwhelmed … — makes the bond if it happens within the two years.",
+      "tr": "Bir kadının sütünün (çocuğa) ulaşması — ölü ya da küçük kızdan bile olsa, ağza dökme, burna çekme ya da besleyen bir lavmanla veya karıştırılmış olarak, ama yenik düştüğünde değil … — iki yıl içinde olursa haramlık doğurur.",
+      "ar": "حصول لبن امرأة وإن ميتة وصغيرة بوجور أو سعوط أو حقنة تكون غذاء أو خلط لا غلب … محرم إن حصل في الحولين."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 259,
+       "quote": "ولو خلط بمائع حرم إن غلب فإن غلب وشرب الكل قيل: أو البعض حرم في الأظهر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If it is mixed with a liquid it makes the bond if it is the greater; if it is overwhelmed and he drinks all of it — some say even part of it — it makes the bond, on the most evident view.",
+      "tr": "Bir sıvıyla karıştırılırsa galip olduğunda haramlık doğurur; yenik düşer ve çocuk hepsini içerse — bazıları bir kısmını da der — en zâhir görüşe göre yine haramlık doğurur.",
+      "ar": "ولو خلط بمائع حرم إن غلب فإن غلب وشرب الكل قيل أو البعض حرم في الأظهر."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 447,
+       "quote": "ويحرم اللبن المشوب) وهو المخلط بغيره من طعام أو شراب أو غيرهما لأن ما تعلق الحكم به لم يفرق بين خالصه ومشوبه كالنجاسة في الماء والنجاسة الخالصة و (ك) اللبن (المخيض) وفي نسخ كالمحض أي الخالص (إن كانت صفاته) أي المشوب (باقية) وهي اللون والطعم والريح فلو صبه في ماء كثير لم يتغير به لم يثبت التحريم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Mixed milk — milk mixed with food, drink or anything else — makes the bond like pure milk, if its qualities remain: colour, taste and smell. If it is poured into a lot of water that it does not change, the bond is not made.",
+      "tr": "Karışık süt — yemek, içecek ya da başka bir şeyle karıştırılmış süt — nitelikleri (rengi, tadı, kokusu) kalmışsa saf süt gibi haramlık doğurur. Değiştiremeyeceği kadar çok suya dökülürse haramlık sabit olmaz.",
+      "ar": "ويحرم اللبن المشوب وهو المخلط بغيره من طعام أو شراب أو غيرهما … كاللبن المحض إن كانت صفاته باقية وهي اللون والطعم والريح فلو صبه في ماء كثير لم يتغير به لم يثبت التحريم."
+     }
+    }
+   }
   }
  ]
 }

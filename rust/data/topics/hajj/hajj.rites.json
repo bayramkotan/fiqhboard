@@ -1249,6 +1249,212 @@
      }
     }
    }
+  },
+  {
+   "id": "pebbles",
+   "text": {
+    "en": "Must the pebbles thrown at the jamarāt be stone, or will clay and earth do?",
+    "tr": "Cemrelere atılan taşların taş olması mı şarttır, yoksa çamur ve toprak da olur mu?",
+    "ar": "هل يشترط في الرمي أن يكون بالحجر أم يجزئ كل ما كان من جنس الأرض؟"
+   },
+   "answers": [
+    {
+     "id": "any_earth",
+     "label": {
+      "en": "anything of the earth will do, even clay",
+      "tr": "yer cinsinden olan her şey olur, çamur bile",
+      "ar": "يجزئ بكل ما كان من أجزاء الأرض"
+     }
+    },
+    {
+     "id": "stone",
+     "label": {
+      "en": "it must be stone",
+      "tr": "taş olmalıdır",
+      "ar": "لا يجزئ إلا الحجر"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "any_earth",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 144,
+       "quote": "ويجوز الرمي بكل ما كان من أجزاء الأرض عندنا خلافا للشافعي رحمه الله لأن المقصود فعل الرمي وذلك يحصل بالطين كما يحصل بالحجر بخلاف ما إذا رمى بالذهب أو الفضة لأنه يسمى نثرا لا رميا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Throwing with anything that is part of the earth is valid in our school, against al-Shāfiʿī: the aim is the act of throwing, and it is achieved with clay as with stone — unlike throwing gold or silver, which is called scattering, not throwing.",
+      "tr": "Bizce yer parçası olan her şeyle atmak caizdir; Şâfiî buna muhaliftir: maksat atma fiilidir, bu da taşla olduğu gibi çamurla da olur — altın veya gümüşle atmak ise böyle değildir, ona atma değil saçma denir.",
+      "ar": "ويجوز الرمي بكل ما كان من أجزاء الأرض عندنا خلافا للشافعي لأن المقصود فعل الرمي وذلك يحصل بالطين كما يحصل بالحجر بخلاف ما إذا رمى بالذهب أو الفضة لأنه يسمى نثرا لا رميا."
+     }
+    },
+    "maliki": {
+     "answer": "stone",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 71,
+       "quote": "وصحته بحجر كحصى الخزف ورمى وإن بمتنجس على الجمرة وإن أصابت غيرها إن ذهبت بقوة لا دونها وإن أطارت غيرها لها ولا طين ومعدن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is valid with a stone like the pebbles one flicks with the fingers … not with clay or metal ore.",
+      "tr": "Parmakla fırlatılan çakıl gibi bir taşla sahihtir … çamur ve maden cevheriyle değil.",
+      "ar": "وصحته بحجر كحصى الخذف … لا طين ومعدن."
+     }
+    },
+    "shafii": {
+     "answer": "stone",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 90,
+       "quote": "ويشترط رمي السبع واحدة واحدة وترتيب الجمرات وكون المرمى حجرا وأن يسمى رميا فلا يكفي الوضع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is required to throw the seven one by one, to keep the order of the jamarāt, that what is thrown be stone, and that it count as throwing — placing is not enough.",
+      "tr": "Yedi taşı birer birer atmak, cemrelerin sırasına uymak, atılanın taş olması ve buna atma denmesi şarttır — koymak yetmez.",
+      "ar": "ويشترط رمي السبع واحدة واحدة وترتيب الجمرات وكون المرمى حجرا وأن يسمى رميا فلا يكفي الوضع."
+     }
+    },
+    "hanbali": {
+     "answer": "stone",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 501,
+       "quote": "فإن رمى بذهب أو فضة أو) رمى ب (غير الحصا من الجواهر المنطبعة والفيروزج والياقوت والطين والمدر) وهو التراب الملبد (أو) رمى (بغير جنس الأرض) كالحديد والنحاس والرصاص والخشب لم يجزئه؛ لأنه - صلى الله عليه وسلم - رمى بالحصى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he throws gold or silver, or anything other than pebbles — malleable ores, turquoise, rubies, clay or packed earth — or something not of the earth, like iron, copper, lead or wood, it does not count, because the Prophet ﷺ threw pebbles.",
+      "tr": "Altın veya gümüş ya da çakıldan başka bir şey — dövülebilen madenler, firuze, yakut, çamur, kesek — veya demir, bakır, kurşun, tahta gibi yer cinsinden olmayan bir şey atarsa yetmez; çünkü Peygamber ﷺ çakılla attı.",
+      "ar": "فإن رمى بذهب أو فضة أو رمى بغير الحصا من الجواهر المنطبعة والفيروزج والياقوت والطين والمدر أو رمى بغير جنس الأرض كالحديد والنحاس والرصاص والخشب لم يجزئه لأنه صلى الله عليه وسلم رمى بالحصى."
+     }
+    }
+   }
+  },
+  {
+   "id": "talbiya_end",
+   "text": {
+    "en": "When does the pilgrim stop saying the talbiya?",
+    "tr": "Hacı telbiyeyi ne zaman keser?",
+    "ar": "متى يقطع الحاج التلبية؟"
+   },
+   "answers": [
+    {
+     "id": "first_pebble",
+     "label": {
+      "en": "with the first pebble thrown at Jamrat al-ʿAqaba",
+      "tr": "Akabe cemresine atılan ilk taşla",
+      "ar": "مع أول حصاة من جمرة العقبة"
+     }
+    },
+    {
+     "id": "arafa",
+     "label": {
+      "en": "when he goes to the place of prayer at ʿArafa",
+      "tr": "Arafat'taki namaz yerine giderken",
+      "ar": "عند الرواح إلى مصلى عرفة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "first_pebble",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 68,
+       "quote": "ويقطع التلبية مع أول حصاة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He stops the talbiya with the first pebble.",
+      "tr": "Telbiyeyi ilk taşla keser.",
+      "ar": "ويقطع التلبية مع أول حصاة."
+     }
+    },
+    "maliki": {
+     "answer": "arafa",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 69,
+       "quote": "وعاودها بعد سعي وإن بالمسجد لرواج مصلى عرفة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He takes it up again after the saʿy, even in the mosque, until he sets off for the place of prayer at ʿArafa.",
+      "tr": "Sa'yden sonra, mescitte bile olsa, Arafat'taki namaz yerine gidene kadar telbiyeye devam eder.",
+      "ar": "وعاودها بعد سعي وإن بالمسجد لرواح مصلى عرفة."
+     }
+    },
+    "shafii": {
+     "answer": "first_pebble",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 89,
+       "quote": "ويقطع التلبية عند ابتداء الرمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He stops the talbiya when he begins the stoning.",
+      "tr": "Taş atmaya başlayınca telbiyeyi keser.",
+      "ar": "ويقطع التلبية عند ابتداء الرمي."
+     }
+    },
+    "hanbali": {
+     "answer": "first_pebble",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 49,
+       "quote": "ويقطع التلبية بابتداء الرمي"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He stops the talbiya when the stoning begins.",
+      "tr": "Taş atma başlayınca telbiyeyi keser.",
+      "ar": "ويقطع التلبية بابتداء الرمي."
+     }
+    }
+   }
   }
  ]
 }

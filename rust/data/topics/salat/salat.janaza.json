@@ -671,6 +671,319 @@
      }
     }
    }
+  },
+  {
+   "id": "hands",
+   "text": {
+    "en": "In the funeral prayer, are the hands raised at every takbīr or only at the first?",
+    "tr": "Cenaze namazında eller her tekbirde mi kaldırılır, yalnız ilkinde mi?",
+    "ar": "هل ترفع اليدان في صلاة الجنازة مع كل تكبيرة أم في الأولى فقط؟"
+   },
+   "answers": [
+    {
+     "id": "first",
+     "label": {
+      "en": "only at the first takbīr",
+      "tr": "yalnız ilk tekbirde",
+      "ar": "في التكبيرة الأولى فقط"
+     }
+    },
+    {
+     "id": "every",
+     "label": {
+      "en": "at every takbīr",
+      "tr": "her tekbirde",
+      "ar": "مع كل تكبيرة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "first",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 52,
+       "quote": "ولا يرفع يديه إلا في التكبيرة الأولى"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not raise his hands except at the first takbīr.",
+      "tr": "Ellerini yalnız ilk tekbirde kaldırır.",
+      "ar": "ولا يرفع يديه إلا في التكبيرة الأولى."
+     }
+    },
+    "maliki": {
+     "answer": "first",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 50,
+       "quote": "ومشي مشيع وإسراعه وتقدمه وتأخر راكب ومرأة وسترها بقبة ورفع اليدين بأولى التكبير"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended:) that those following the bier walk, hurry and go ahead of it … and that the hands be raised at the first takbīr.",
+      "tr": "(Mendup:) cenazeyi uğurlayanın yürümesi, acele etmesi ve önünde gitmesi … ve ellerin ilk tekbirde kaldırılması.",
+      "ar": "ومشي مشيع وإسراعه وتقدمه … ورفع اليدين بأولى التكبير."
+     }
+    },
+    "shafii": {
+     "answer": "every",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 3,
+       "page": 138,
+       "quote": "ويسن رفع يديه في) كل من (التكبيرات) الأربع حذو منكبيه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is sunna to raise the hands at each of the four takbīrs, level with the shoulders.",
+      "tr": "Dört tekbirin her birinde elleri omuz hizasına kaldırmak sünnettir.",
+      "ar": "ويسن رفع يديه في كل من التكبيرات الأربع حذو منكبيه."
+     }
+    },
+    "hanbali": {
+     "answer": "every",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 116,
+       "quote": "ويرفع يديه مع كل تكبيرة) رواه الشافعي عن ابن عمر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He raises his hands with every takbīr — al-Shāfiʿī related it from Ibn ʿUmar.",
+      "tr": "Her tekbirle ellerini kaldırır — Şâfiî bunu İbn Ömer'den rivayet etmiştir.",
+      "ar": "ويرفع يديه مع كل تكبيرة، رواه الشافعي عن ابن عمر."
+     }
+    }
+   }
+  },
+  {
+   "id": "walking",
+   "text": {
+    "en": "Is it better to walk in front of the bier or behind it?",
+    "tr": "Cenazenin önünde mi yürümek daha iyidir, arkasında mı?",
+    "ar": "هل الأفضل المشي أمام الجنازة أم خلفها؟"
+   },
+   "answers": [
+    {
+     "id": "behind",
+     "label": {
+      "en": "behind it",
+      "tr": "arkasında",
+      "ar": "خلفها"
+     }
+    },
+    {
+     "id": "in_front",
+     "label": {
+      "en": "in front of it",
+      "tr": "önünde",
+      "ar": "أمامها"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "behind",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 232,
+       "quote": "وندب المشي خلفها) لأنها متبوعة إلا أن يكون خلفها نساء فالمشي أمامها أحسن"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Walking behind it is recommended, since it is the one followed — unless there are women behind it, then walking in front is better.",
+      "tr": "Arkasında yürümek mendup­tur, çünkü uyulan odur — arkasında kadınlar varsa önünde yürümek daha iyidir.",
+      "ar": "وندب المشي خلفها لأنها متبوعة إلا أن يكون خلفها نساء فالمشي أمامها أحسن."
+     }
+    },
+    "maliki": {
+     "answer": "in_front",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 50,
+       "quote": "ومشي مشيع وإسراعه وتقدمه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Recommended:) that the one following the bier walk, hurry, and go ahead of it.",
+      "tr": "(Mendup:) cenazeyi uğurlayanın yürümesi, acele etmesi ve önüne geçmesi.",
+      "ar": "ومشي مشيع وإسراعه وتقدمه."
+     }
+    },
+    "shafii": {
+     "answer": "in_front",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 58,
+       "quote": "والمشي أمامها بقربها أفضل"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Walking in front of it, close to it, is better.",
+      "tr": "Önünde, ona yakın yürümek daha faziletlidir.",
+      "ar": "والمشي أمامها بقربها أفضل."
+     }
+    },
+    "hanbali": {
+     "answer": "in_front",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 129,
+       "quote": "ويستحب كون المشاة أمامها) قال ابن المنذر: ثبت «أن النبي - صلى الله عليه وسلم - وأبا بكر وعمر كانوا يمشون أمام الجنازة» رواه أحمد عن ابن عمر ولأنهم شفعاء والشفيع يتقدم المشفوع له"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is recommended that those on foot walk in front of it: Ibn al-Mundhir said it is established that the Prophet ﷺ, Abū Bakr and ʿUmar walked in front of the bier — and they are intercessors, and the intercessor goes ahead of the one he intercedes for.",
+      "tr": "Yaya olanların önünde yürümesi müstehaptır: İbnü'l-Münzir, Peygamber ﷺ, Ebû Bekir ve Ömer'in cenazenin önünde yürüdüğünün sabit olduğunu söyledi; onlar şefaatçidir, şefaatçi de şefaat ettiğinin önüne geçer.",
+      "ar": "ويستحب كون المشاة أمامها، قال ابن المنذر: ثبت أن النبي صلى الله عليه وسلم وأبا بكر وعمر كانوا يمشون أمام الجنازة … ولأنهم شفعاء والشفيع يتقدم المشفوع له."
+     }
+    }
+   }
+  },
+  {
+   "id": "fifth_takbir",
+   "text": {
+    "en": "If the imam of a funeral prayer says a fifth takbīr, does the follower follow him?",
+    "tr": "Cenaze namazında imam beşinci tekbiri alırsa cemaat ona uyar mı?",
+    "ar": "إذا كبر إمام الجنازة خمسا، هل يتابعه المأموم؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no",
+      "tr": "hayır",
+      "ar": "لا يتابعه"
+     }
+    },
+    {
+     "id": "up_to_seven",
+     "label": {
+      "en": "yes, up to seven",
+      "tr": "evet, yediye kadar",
+      "ar": "يتابعه إلى سبع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 90,
+       "quote": "ولو كبر الإمام خمسا لم يتابعه المؤتم خلافا لزفر لأنه منسوخ لما روينا وينتظر تسليمة الإمام في رواية وهو المختار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the imam says five takbīrs the follower does not follow him — against Zufar — because it has been abrogated, as we related; he waits for the imam's salām, in one report, and that is the chosen view.",
+      "tr": "İmam beş tekbir alırsa cemaat ona uymaz — Züfer buna muhaliftir — çünkü rivayet ettiğimiz gibi bu neshedilmiştir; bir rivayete göre imamın selâmını bekler, tercih edilen de budur.",
+      "ar": "ولو كبر الإمام خمسا لم يتابعه المؤتم خلافا لزفر لأنه منسوخ لما روينا وينتظر تسليمة الإمام في رواية وهو المختار."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 49,
+       "quote": "وركنها النية وأربع تكبيرات وإن زاد لم ينتظر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its pillars are the intention and four takbīrs; if (the imam) adds more, he is not waited for.",
+      "tr": "Rükünleri niyet ve dört tekbirdir; (imam) fazla alırsa beklenmez.",
+      "ar": "وركنها النية وأربع تكبيرات وإن زاد لم ينتظر."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 59,
+       "quote": "الثاني: أربع تكبيرات فإن خمس لم تبطل في الأصح ولو خمس إمامه لم يتابعه في الأصح بل يسلم أو ينتظره ليسلم معه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The second (pillar): four takbīrs. If he says five, the prayer is not void, on the soundest view; and if his imam says five, he does not follow him, on the soundest view — rather he says his salām, or waits for him to say it with him.",
+      "tr": "İkinci (rükün): dört tekbir. Beş tekbir alırsa en sahih görüşe göre namaz bâtıl olmaz; imamı beş tekbir alırsa en sahih görüşe göre ona uymaz — ya selâm verir ya da onunla selâm vermek için bekler.",
+      "ar": "الثاني: أربع تكبيرات فإن خمس لم تبطل في الأصح ولو خمس إمامه لم يتابعه في الأصح بل يسلم أو ينتظره ليسلم معه."
+     }
+    },
+    "hanbali": {
+     "answer": "up_to_seven",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 118,
+       "quote": "ن زاد إمام) على أربعة (تابعه مأموم) لعموم قوله: - صلى الله عليه وسلم - «إنما جعل الإمام ليؤتم به فلا تختلفوا عليه» (إلى سبع) لما تقدم عن أحمد أنه أكثر ما جاء فيه (ما لم تظن بدعته) أي: الإمام (أو رفضه فلا يتابع) على ما زاد على أربع لما في متابعته من إظهار شعارهم. (ولا يدعو بعد) التكبيرة (الرابعة في المتابعة أيضا) أي: كما لا يدعو لو كان يسلم عقبها (ولا يتابع) الإمام (فيما زاد على السبع) تكبيرات"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If the imam goes beyond four, the follower follows him — for the Prophet ﷺ said: \"The imam is there to be followed, so do not differ from him\" — up to seven, as Aḥmad said that is the most reported, unless the imam is thought to hold a heresy … and he does not follow the imam beyond seven takbīrs.",
+      "tr": "İmam dördü geçerse cemaat ona uyar — çünkü Peygamber ﷺ \"İmam, kendisine uyulsun diye konmuştur; ona muhalefet etmeyin\" buyurdu — yediye kadar, çünkü Ahmed bunun rivayet edilenin en çoğu olduğunu söyledi; imamın bid'at ehli olduğu sanılmadıkça … yedi tekbirden fazlasında imama uymaz.",
+      "ar": "وإن زاد إمام على أربعة تابعه مأموم لعموم قوله صلى الله عليه وسلم: «إنما جعل الإمام ليؤتم به فلا تختلفوا عليه» إلى سبع لما تقدم عن أحمد أنه أكثر ما جاء فيه ما لم تظن بدعته … ولا يتابع الإمام فيما زاد على السبع تكبيرات."
+     }
+    }
+   }
   }
  ]
 }

@@ -44,10 +44,10 @@ from fiqhboard.gui.scholars_page import ScholarsPage
 from fiqhboard.gui.schools_page import SchoolsPage
 from fiqhboard.gui.search_page import SearchPage
 from fiqhboard.gui.topic_page import TopicPage
+from fiqhboard.gui.about import FAMILY, AboutDialog, family_icon
 from fiqhboard.gui.widgets import arabic, label
 
 HOME = "https://github.com/bayramkotan/fiqhboard"
-ISNADY = "https://isnady.net"
 PAGES = [("home", "🏠", N_("Home")), ("topics", "⚖️", N_("Compare")), ("diagrams", "🌳", N_("Diagrams")),
          ("schools", "🕌", N_("Schools")), ("scholars", "🕸️", N_("Scholars")), ("glossary", "📖", N_("Glossary")), ("sources", "📚", N_("Sources")),
          ("books", "📜", N_("Books")), ("cli", "⌨️", N_("Command line")),
@@ -703,10 +703,14 @@ class MainWindow(QMainWindow):
         check.triggered.connect(self.check_installation)
         help_menu.addAction(check)
         help_menu.addSeparator()
-        for text, url in ((t("Project page"), HOME), (t("isnady — the hadith behind the evidence"), ISNADY)):
-            action = QAction(text, self)
-            action.triggered.connect(lambda _=False, u=url: QDesktopServices.openUrl(QUrl(u)))
-            help_menu.addAction(action)
+        project = QAction(t("Project page"), self)
+        project.triggered.connect(lambda: QDesktopServices.openUrl(QUrl(HOME)))
+        help_menu.addAction(project)
+        family = help_menu.addMenu(t("More from Kotan Tech"))      # the sister sites, each with its icon
+        for name, domain, icon in FAMILY:
+            action = QAction(family_icon(icon), f"{name}  ·  {domain}", self)
+            action.triggered.connect(lambda _=False, d=domain: QDesktopServices.openUrl(QUrl(f"https://{d}")))
+            family.addAction(action)
         about = QAction(t("About {app}", app=APP_NAME), self)
         about.triggered.connect(self.about)
         help_menu.addAction(about)
@@ -900,12 +904,4 @@ class MainWindow(QMainWindow):
         QMessageBox.information(self, t("Keyboard shortcuts"), f"<table>{html}</table>")
 
     def about(self) -> None:
-        QMessageBox.about(
-            self, t("About {app}", app=APP_NAME),
-            f"<h3>{APP_NAME} {__version__}</h3>"
-            + "<p>" + t("Comparative fiqh of the four Sunni schools: one question per row, each school in its own "
-                        "terms, every position with its source and its evidence.") + "</p>"
-            + "<p>" + t("The data in this version is a pilot: every cell names the volume and page of its edition "
-                        "and quotes the passage. For learning, not fatwa.") + "</p>"
-            + "<p>" + t("By Kotan Tech.") + "</p>"
-            + f'<p><a href="{HOME}">{HOME}</a><br>' + t("MIT License · Amiri font: SIL Open Font License") + "</p>")
+        AboutDialog(self).exec()

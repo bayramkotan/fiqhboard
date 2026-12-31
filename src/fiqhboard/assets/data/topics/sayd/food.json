@@ -1003,6 +1003,109 @@
      }
     }
    }
+  },
+  {
+   "id": "insects",
+   "text": {
+    "en": "May insects and small creeping creatures — beetles, worms and the like — be eaten?",
+    "tr": "Böcekler ve küçük sürüngenler — kınkanatlılar, kurtçuklar ve benzerleri — yenir mi?",
+    "ar": "هل تؤكل الحشرات وخشاش الأرض؟"
+   },
+   "answers": [
+    {
+     "id": "forbidden",
+     "label": {
+      "en": "no, they are forbidden",
+      "tr": "hayır, haramdır",
+      "ar": "تحرم"
+     }
+    },
+    {
+     "id": "allowed",
+     "label": {
+      "en": "yes, they are allowed",
+      "tr": "evet, helâldir",
+      "ar": "تباح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 206,
+       "quote": "ويكره أكل الضبع والضب والحشرات كلها ولا يجوز أكل لحم الحمر الأهلية والبغال"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Eating the hyena, the dabb lizard and all insects is disliked (i.e. forbidden), and the meat of domestic donkeys and mules may not be eaten.",
+      "tr": "Sırtlan, keler ve bütün haşerelerin yenmesi mekruhtur (haram anlamında); ehlî eşek ve katır eti de yenmez.",
+      "ar": "ويكره أكل الضبع والضب والحشرات كلها ولا يجوز أكل لحم الحمر الأهلية والبغال."
+     }
+    },
+    "maliki": {
+     "answer": "allowed",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 80,
+       "quote": "كيربوع وخلد ووبر وأرنب وقنفذ وضربوب وحية أمن سمها وخشاش أرض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Permitted:) such as the jerboa, the mole-rat, the hyrax, the hare, the hedgehog, the porcupine, a snake whose poison is safe, and the small creeping creatures of the earth.",
+      "tr": "(Mubah:) arap tavşanı, kör fare, kaya tavşanı, tavşan, kirpi, oklu kirpi, zehrinden emin olunan yılan ve yerin küçük sürüngenleri gibi.",
+      "ar": "والمباح … كيربوع وخلد ووبر وأرنب وقنفذ وضربوب وحية أمن سمها وخشاش أرض."
+     }
+    },
+    "shafii": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 322,
+       "quote": "ولا خطاف ونحل وذباب وحشرات كخنفساء"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Not lawful:) the swallow, the bee, the fly, and insects such as the beetle.",
+      "tr": "(Helâl değildir:) kırlangıç, arı, sinek ve kınkanatlı gibi haşereler.",
+      "ar": "ولا خطاف ونحل وذباب وحشرات كخنفساء."
+     }
+    },
+    "hanbali": {
+     "answer": "forbidden",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 191,
+       "quote": "والحشرات كلها كديدان وجعلان وبنات وردان) نحو الخنفساء حمراء اللون. وأكثر ما تكون في الحمامات والكنف (وخنافس وأوزاع وصراصر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Forbidden:) all insects and small creatures, such as worms, dung beetles and wood-lice, … beetles, geckos and cockroaches.",
+      "tr": "(Haram:) bütün haşereler; kurtçuklar, bok böcekleri, tespih böcekleri … kınkanatlılar, kertenkeleler ve hamamböcekleri gibi.",
+      "ar": "ويحرم … والحشرات كلها كديدان وجعلان وبنات وردان … وخنافس وأوزاع وصراصر."
+     }
+    }
+   }
   }
  ]
 }

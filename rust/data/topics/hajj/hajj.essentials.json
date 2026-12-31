@@ -691,6 +691,110 @@
      }
     }
    }
+  },
+  {
+   "id": "enter_mecca",
+   "text": {
+    "en": "Someone not going for hajj or ʿumra comes to Mecca from beyond the mīqāt: must he enter in iḥrām?",
+    "tr": "Hac ya da umre niyeti olmadan mîkâtın dışından Mekke'ye gelen kişi ihramlı girmek zorunda mıdır?",
+    "ar": "من أراد دخول مكة لغير نسك من وراء الميقات هل يلزمه الإحرام؟"
+   },
+   "answers": [
+    {
+     "id": "obliged",
+     "label": {
+      "en": "yes, he may not pass the mīqāt without iḥrām",
+      "tr": "evet, mîkâtı ihramsız geçemez",
+      "ar": "يلزمه، ولا يجاوز الميقات إلا محرما"
+     }
+    },
+    {
+     "id": "recommended",
+     "label": {
+      "en": "no, iḥrām is only recommended",
+      "tr": "hayır, ihram yalnız müstehaptır",
+      "ar": "يستحب ولا يجب"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "obliged",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 133,
+       "quote": "والمواقيت التي لا يجوز أن يجاوزها الإنسان إلا محرما خمسة لأهل المدينة ذو الحليفة ولأهل العراق ذات عرق ولأهل الشام الجحفة ولأهل نجد قرن ولأهل اليمن يلملم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The mīqāts that no one may pass except in iḥrām are five: for the people of Medina Dhū l-Ḥulayfa, for Iraq Dhāt ʿIrq, for Syria al-Juḥfa, for Najd Qarn, for Yemen Yalamlam.",
+      "tr": "İhramsız geçilmesi caiz olmayan mîkâtlar beştir: Medineliler için Zülhuleyfe, Iraklılar için Zâtüırk, Şamlılar için Cuhfe, Necidliler için Karn, Yemenliler için Yelemlem.",
+      "ar": "والمواقيت التي لا يجوز أن يجاوزها الإنسان إلا محرما خمسة: لأهل المدينة ذو الحليفة ولأهل العراق ذات عرق ولأهل الشام الجحفة ولأهل نجد قرن ولأهل اليمن يلملم."
+     }
+    },
+    "maliki": {
+     "answer": "obliged",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 68,
+       "quote": "والمار به إن لم يرد مكة أو كعبد فلا إحرام عليه ولا دم وإن أحرم إلا الضرورة المستطيع فتأويلان ومريدها إن تردد أو عادلها لأمر فكذلك وإلا وجب الإحرام وأساء تاركه ولا دم إن لم يقصد نسكا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever passes it (the mīqāt) not intending Mecca, or a slave and the like, owes no iḥrām and no blood-offering … One who intends Mecca: if he comes and goes often, or is drawn there for some business, the same; otherwise iḥrām is obligatory and whoever leaves it does wrong — though there is no blood-offering if he did not intend a rite.",
+      "tr": "Mîkâttan Mekke'yi kastetmeden geçen ya da köle gibi olan kimseye ihram da dem de yoktur … Mekke'yi kastedene gelince: sık gidip geliyorsa ya da bir iş için oraya yönelmişse yine öyle; aksi halde ihram vaciptir, terk eden kötü etmiş olur — bir ibadet kastetmemişse dem yoktur.",
+      "ar": "والمار به إن لم يرد مكة أو كعبد فلا إحرام عليه ولا دم … ومريدها إن تردد أو عادلها لأمر فكذلك وإلا وجب الإحرام وأساء تاركه ولا دم إن لم يقصد نسكا."
+     }
+    },
+    "shafii": {
+     "answer": "recommended",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 86,
+       "quote": "ومن قصد مكة لا لنسك استحب له أن يحرم بحج أو عمرة وفي قول يجب إلا أن يتكرر دخوله كحطاب وصياد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever heads for Mecca not for a rite is recommended to enter iḥrām for hajj or ʿumra; one view makes it obligatory — unless he enters often, like a woodcutter or a hunter.",
+      "tr": "Mekke'ye bir ibadet için değil de giden kimsenin hac ya da umre için ihrama girmesi müstehaptır; bir görüşe göre vaciptir — oduncu ve avcı gibi sık girip çıkan hariç.",
+      "ar": "ومن قصد مكة لا لنسك استحب له أن يحرم بحج أو عمرة وفي قول يجب إلا أن يتكرر دخوله كحطاب وصياد."
+     }
+    },
+    "hanbali": {
+     "answer": "obliged",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 402,
+       "quote": "ولا يجوز لمن أراد دخول مكة أو دخول (الحرم أو) أراد (نسكا: تجاوز الميقات بغير إحرام) لأنه - صلى الله عليه وسلم - وقت المواقيت ولم ينقل عنه ولا عن أحد من أصحابه أنهم تجاوزوها بغير إحرام وعن ابن عباس مرفوعا «لا يدخل أحد مكة إلا بإحرام»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever wishes to enter Mecca or the sanctuary, or intends a rite, may not pass the mīqāt without iḥrām: the Prophet ﷺ set the mīqāts, and it is not reported of him or any of his Companions that they passed them without iḥrām; and from Ibn ʿAbbās, raised to the Prophet: \"No one enters Mecca except in iḥrām.\"",
+      "tr": "Mekke'ye ya da Harem'e girmek isteyen ya da bir ibadet kastedenin mîkâtı ihramsız geçmesi caiz değildir: mîkâtları Peygamber ﷺ belirledi, ne ondan ne de ashabından birinin onları ihramsız geçtiği nakledilmedi; İbn Abbâs'tan merfû olarak: \"Hiç kimse Mekke'ye ihramsız girmez.\"",
+      "ar": "ولا يجوز لمن أراد دخول مكة أو دخول الحرم أو أراد نسكا تجاوز الميقات بغير إحرام لأنه صلى الله عليه وسلم وقت المواقيت ولم ينقل عنه ولا عن أحد من أصحابه أنهم تجاوزوها بغير إحرام، وعن ابن عباس مرفوعا: «لا يدخل أحد مكة إلا بإحرام»."
+     }
+    }
+   }
   }
  ]
 }

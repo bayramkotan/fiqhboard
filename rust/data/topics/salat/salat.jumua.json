@@ -451,6 +451,110 @@
      }
     }
    }
+  },
+  {
+   "id": "before_noon",
+   "text": {
+    "en": "May the Friday prayer be held before noon (before the sun passes its zenith)?",
+    "tr": "Cuma namazı zevalden (güneşin tepe noktasını geçmesinden) önce kılınabilir mi?",
+    "ar": "هل تصح صلاة الجمعة قبل الزوال؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no, its time is the time of noon prayer",
+      "tr": "hayır, vakti öğle vaktidir",
+      "ar": "لا، وقتها وقت الظهر"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes, its time begins with the time of the Eid prayer",
+      "tr": "evet, vakti bayram namazı vaktiyle başlar",
+      "ar": "نعم، أول وقتها أول وقت صلاة العيد"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 82,
+       "quote": "ومن شرائطها الوقت فتصح في وقت الظهر ولا تصح بعده لقوله عليه الصلاة والسلام إذا مالت الشمس فصل بالناس الجمعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Among its conditions is the time: it is valid in the time of the noon prayer and not after it, for the Prophet ﷺ said: \"When the sun has declined, lead the people in the Friday prayer.\"",
+      "tr": "Şartlarından biri vakittir: öğle vaktinde sahihtir, ondan sonra sahih değildir; çünkü Peygamber ﷺ \"Güneş zeval bulunca insanlara cumayı kıldır\" buyurdu.",
+      "ar": "ومن شرائطها الوقت فتصح في وقت الظهر ولا تصح بعده لقوله عليه الصلاة والسلام: إذا مالت الشمس فصل بالناس الجمعة."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 44,
+       "quote": "شروط صحة الجمعة: وقوع كلها بالخطبة وقت الظهر للغروب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Conditions of the Friday prayer's validity: that all of it, with the sermon, fall between the time of the noon prayer and sunset.",
+      "tr": "Cumanın sıhhat şartları: hutbesiyle birlikte tamamının öğle vakti ile güneşin batışı arasında olması.",
+      "ar": "شروط صحة الجمعة: وقوع كلها بالخطبة وقت الظهر للغروب."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 47,
+       "quote": "ولصحتها مع شرط غيرها شروط: أحدها: وقت الظهر فلا تقضي جمعة فلو ضاق عنها صلوا ظهرا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Besides the conditions of other prayers, its validity has conditions. The first: the time of the noon prayer — it is not made up as a Friday prayer, and if the time is too short for it they pray the noon prayer.",
+      "tr": "Diğer namazların şartlarıyla birlikte sıhhatinin şartları vardır. Birincisi: öğle vakti — cuma olarak kaza edilmez, vakit ona yetmezse öğleyi kılarlar.",
+      "ar": "ولصحتها مع شرط غيرها شروط: أحدها: وقت الظهر فلا تقضى جمعة فلو ضاق عنها صلوا ظهرا."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 26,
+       "quote": "وأوله) أي أول وقت الجمعة (أول وقت صلاة العيد نصا) لقول عبد الله بن سيدان السلمي قال شهدت الجمعة مع أبي بكر، فكانت خطبته وصلاته قبل نصف النهار"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The beginning of the Friday prayer's time is the beginning of the time of the Eid prayer — stated by Aḥmad — for ʿAbd Allāh ibn Sīdān said: I attended the Friday prayer with Abū Bakr, and his sermon and prayer were before midday.",
+      "tr": "Cuma vaktinin başı bayram namazı vaktinin başıdır — Ahmed'in nassı; çünkü Abdullah b. Sîdân \"Ebû Bekir'le cumada bulundum; hutbesi ve namazı gün ortasından önceydi\" dedi.",
+      "ar": "وأوله أي أول وقت الجمعة أول وقت صلاة العيد نصا لقول عبد الله بن سيدان السلمي: شهدت الجمعة مع أبي بكر فكانت خطبته وصلاته قبل نصف النهار."
+     }
+    }
+   }
   }
  ]
 }

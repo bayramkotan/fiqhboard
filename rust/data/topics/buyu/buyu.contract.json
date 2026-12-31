@@ -677,6 +677,110 @@
      }
     }
    }
+  },
+  {
+   "id": "unripe_fruit",
+   "text": {
+    "en": "May fruit on the tree be sold on its own before it ripens, without a condition that it be cut at once?",
+    "tr": "Ağaçtaki meyve olgunlaşmadan, hemen koparılması şartı konmadan tek başına satılabilir mi?",
+    "ar": "هل يصح بيع الثمرة قبل بدو صلاحها مطلقا من غير شرط القطع؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes — the sale is valid and the buyer must cut it at once",
+      "tr": "evet — satış sahihtir, alıcı hemen koparmalıdır",
+      "ar": "يصح ويجب على المشتري قطعها في الحال"
+     }
+    },
+    {
+     "id": "condition",
+     "label": {
+      "en": "no — only with a condition that it be cut",
+      "tr": "hayır — yalnız koparma şartıyla",
+      "ar": "لا يصح إلا بشرط القطع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 79,
+       "quote": "ومن باع ثمرة لم يبد صلاحها أو قد بدا جاز البيع ووجب على المشتري قطعها في الحال فإن شرط تركها على النخل فسد البيع"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever sells fruit whose ripeness has not appeared, or has, the sale is valid and the buyer must cut it at once; if he stipulates that it be left on the palm, the sale is void.",
+      "tr": "Olgunluğu belirmemiş ya da belirmiş meyveyi satanın satışı caizdir, alıcının onu hemen koparması gerekir; hurma ağacında bırakılmasını şart koşarsa satış fasit olur.",
+      "ar": "ومن باع ثمرة لم يبد صلاحها أو قد بدا جاز البيع ووجب على المشتري قطعها في الحال فإن شرط تركها على النخل فسد البيع."
+     }
+    },
+    "maliki": {
+     "answer": "condition",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 3,
+       "page": 176,
+       "quote": "و ) صح بيع ما ذكر ( قبله ) أي قبل بدو صلاحه في ثلاث مسائل وهي بيعه ( مع أصله ) كبلح صغير مع نخلة وزرع مع أرضه ( أو ) بيع أصله من نخل أو أرض ثم بعد ذلك بقرب أو بعد ( ألحق ) الزرع أو الثمر ( به ) أي بأصله المبيع قبله ( أو ) بيع ما ذكر منفردا قبل بدو صلاحه ( على ) شرط ( قطعه ) في الحال أو قريبا منه بحيث لا يزيد ولا ينتقل عن طوره إلى طور آخر فيجوز بشروط ثلاثة ( إن نفع ) أي بلغ حد الانتفاع به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling it before its ripeness appears is valid in three cases: with its root — like young dates with the palm, or crops with the land; when the root was sold first and the crop is then joined to it; or sold on its own on condition that it be cut at once or soon after … and this is allowed on three conditions, first that it be usable.",
+      "tr": "Olgunluğu belirmeden satışı üç durumda sahihtir: aslıyla birlikte — hurma ağacıyla küçük hurma ya da tarlasıyla ekin gibi; asıl önce satılıp ürün sonra ona katılırsa; ya da tek başına, hemen veya kısa süre içinde koparılması şartıyla … bu da üç şartla caizdir, ilki işe yarar olmasıdır.",
+      "ar": "وصح بيع ما ذكر قبله أي قبل بدو صلاحه في ثلاث مسائل وهي بيعه مع أصله … أو بيع أصله … ثم ألحق الزرع أو الثمر به … أو بيع ما ذكر منفردا قبل بدو صلاحه على شرط قطعه في الحال أو قريبا منه … فيجوز بشروط ثلاثة إن نفع."
+     }
+    },
+    "shafii": {
+     "answer": "condition",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 107,
+       "quote": "وقبل إصلاح إن بيع منفردا عن الشجرة لا يجوز إلا بشرط القطع وأن يكون المقطوع منتفعا به"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Before ripeness, if it is sold separately from the tree it is not allowed except with a condition that it be cut, and the cut fruit must be of some use.",
+      "tr": "Olgunlaşmadan önce ağaçtan ayrı satılırsa ancak koparma şartıyla caizdir; koparılan da işe yarar olmalıdır.",
+      "ar": "وقبل الصلاح إن بيع منفردا عن الشجرة لا يجوز إلا بشرط القطع وأن يكون المقطوع منتفعا به."
+     }
+    },
+    "hanbali": {
+     "answer": "condition",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 3,
+       "page": 281,
+       "quote": "ولا يصح بيع الثمرة قبل بدو صلاحها) لحديث ابن عمر قال «نهى النبي - صلى الله عليه وسلم - عن بيع الثمار قبل بدو صلاحها، نهى البائع والمبتاع» متفق عليه والنهي يقتضي الفساد. (ولا) يصح بيع (الزرع قبل اشتداد حبه) لحديث ابن عمر «أن النبي - صلى الله عليه وسلم - نهى عن بيع السنبل حتى يبيض ويأمن العاهة» رواه مسلم. وعن أنس مرفوعا «أنه نهى عن بيع الحب حتى يشتد» رواه أحمد والحاكم وقال على شرط مسلم (إلا) إذا باع الثمرة قبل بدو صلاحها والزرع قبل اشتداد حبه (بشرط القطع في الحال) فيصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Selling fruit before its ripeness appears is not valid — Ibn ʿUmar said the Prophet ﷺ forbade selling fruit before its ripeness appears, forbidding seller and buyer … — unless he sells it on condition that it be cut at once; then it is valid.",
+      "tr": "Meyveyi olgunluğu belirmeden satmak sahih değildir — İbn Ömer, Peygamber'in ﷺ meyveyi olgunluğu belirmeden satmayı yasakladığını, satıcıyı da alıcıyı da men ettiğini söyledi … — ancak hemen koparılması şartıyla satarsa sahihtir.",
+      "ar": "ولا يصح بيع الثمرة قبل بدو صلاحها لحديث ابن عمر: نهى النبي صلى الله عليه وسلم عن بيع الثمار قبل بدو صلاحها نهى البائع والمبتاع … إلا إذا باع الثمرة قبل بدو صلاحها … بشرط القطع في الحال فيصح."
+     }
+    }
+   }
   }
  ]
 }

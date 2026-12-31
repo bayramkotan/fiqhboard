@@ -72,7 +72,6 @@
  "Reset": "إعادة الضبط",
  "System": "النظام",
  "Project page": "صفحة المشروع",
- "isnady — the hadith behind the evidence": "isnady — الأحاديث وراء الأدلة",
  "Back / Forward": "رجوع / تقدم",
  "The previous / next row of a topic": "الصف السابق / التالي في الموضوع",
  "Close the row": "إغلاق الصف",
@@ -381,5 +380,6 @@
  "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "انسخه وشغّله في الطرفية: فهو يغيّر هذه النسخة أو الحاسوب، أو ينزّل كتابًا.",
  "THOSE WHO LEARNED FROM HIM": "الذين أخذوا عنه",
  "STUDENTS": "تلاميذه",
- "TEACHERS": "شيوخه"
+ "TEACHERS": "شيوخه",
+ "More from Kotan Tech": "المزيد من Kotan Tech"
 }

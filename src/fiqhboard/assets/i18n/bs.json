@@ -189,7 +189,6 @@
  "Reset": "Vrati",
  "System": "Sistem",
  "Project page": "Stranica projekta",
- "isnady — the hadith behind the evidence": "isnady — hadis iza dokaza",
  "Downloading the newest data…": "Preuzimanje najnovijih podataka…",
  "The data was brought up to date: {n} file(s), built {built}": "Podaci su ažurirani: {n} datoteka, izgrađeno {built}",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "Svaka kopija fiqhboarda na ovom računaru i koju pokreće svaka komanda.",
@@ -381,5 +380,6 @@
  "fiqhboard is not installed with npm here.": "fiqhboard ovdje nije instaliran pomoću npm-a.",
  "PyPI": "PyPI",
  "npm": "npm",
- "What is new in {version}:": "Šta je novo u {version}:"
+ "What is new in {version}:": "Šta je novo u {version}:",
+ "More from Kotan Tech": "Još od Kotan Tech"
 }

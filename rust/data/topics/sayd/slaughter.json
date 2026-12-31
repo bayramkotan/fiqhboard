@@ -363,6 +363,115 @@
      }
     }
    }
+  },
+  {
+   "id": "magian",
+   "text": {
+    "en": "Is an animal slaughtered by a Magian (Zoroastrian) lawful to eat?",
+    "tr": "Bir Mecusînin kestiği hayvan yenir mi?",
+    "ar": "هل تحل ذبيحة المجوسي؟"
+   },
+   "answers": [
+    {
+     "id": "no",
+     "label": {
+      "en": "no — the slaughterer must be a Muslim or of the People of the Book",
+      "tr": "hayır — kesen Müslüman ya da Ehl-i kitaptan olmalıdır",
+      "ar": "لا، يشترط أن يكون الذابح مسلما أو كتابيا"
+     }
+    },
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "no",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 206,
+       "quote": "وذبيحة المسلم والكتابي حلال ولا تؤكل ذبيحة المجوسي والمرتد والوثني والمحرم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "What a Muslim or one of the People of the Book slaughters is lawful; what a Magian, an apostate, an idolater or a pilgrim in iḥrām (slaughtering game) slaughters is not eaten.",
+      "tr": "Müslümanın ve Ehl-i kitabın kestiği helâldir; Mecusînin, mürtedin, putperestin ve ihramlının (avı) kestiği yenmez.",
+      "ar": "وذبيحة المسلم والكتابي حلال ولا تؤكل ذبيحة المجوسي والمرتد والوثني والمحرم."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 78,
+       "quote": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين من المقدم بلا رفع قبل التمام وفي النحر طعن بلبة وشهر أيضا الاكتفاء بنصف الحلقوم والودجين وإن سامريا أو مجوسيا تنصر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Slaughter is the cutting, by a discerning person whose women may be married (by Muslims), of the whole windpipe and the two jugular veins … even if he is a Samaritan, or a Magian who has become a Christian.",
+      "tr": "Kesim; kadınlarıyla (Müslümanların) evlenebildiği temyiz sahibi birinin, gırtlağın tamamını ve iki şah damarını kesmesidir … Sâmirî ya da Hristiyan olmuş bir Mecusî olsa bile.",
+      "ar": "الذكاة قطع مميز يناكح تمام الحلقوم والودجين … وإن سامريا أو مجوسيا تنصر."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 317,
+       "quote": "وشرط ذابح وصائد حل مناكحته وتحل ذكاة أمة كتابية ولو شارك مجوسي مسلما في ذبح أو اصطياد حرم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The condition for the slaughterer and the hunter is that (a Muslim) may marry from among them; the slaughter of a slave woman of the People of the Book is lawful; and if a Magian joins a Muslim in slaughtering or hunting, it is forbidden.",
+      "tr": "Kesen ve avlayan için şart, (Müslümanın) onlarla evlenebilmesidir; Ehl-i kitaptan cariyenin kesimi helâldir; bir Mecusî bir Müslümana kesimde ya da avda ortak olursa haram olur.",
+      "ar": "وشرط ذابح وصائد حل مناكحته وتحل ذكاة أمة كتابية ولو شارك مجوسي مسلما في ذبح أو اصطياد حرم."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 205,
+       "quote": "مسلما كان الذابح أو كتابيا ولو حربيا أو من نصارى بني تغلب) لقوله تعالى {وطعام الذين أوتوا الكتاب حل لكم} [المائدة: 5] قال البخاري: قال ابن عباس: طعامهم ذبائحهم"
+      },
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 205,
+       "quote": "ولا تباح ذبيحة من أحد أبويه كافر غير كتابي) كولد مجوسية من كتابي فلا تحل ذبيحته تغليبا للتحريم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(The slaughterer must be) a Muslim or one of the People of the Book — even at war with us, or of the Christians of Banū Taghlib — for God said: \"The food of those given the Book is lawful for you,\" and Ibn ʿAbbās said: their food is what they slaughter. … And the slaughter of one whose father or mother is an unbeliever without a Book — like the child of a Magian woman by a man of the Book — is not lawful, the prohibition prevailing.",
+      "tr": "(Kesen) Müslüman ya da Ehl-i kitaptan olmalıdır — bizimle savaşan ya da Benî Tağlib Hristiyanlarından olsa bile — çünkü Allah \"Kitap verilenlerin yiyeceği size helâldir\" buyurdu, İbn Abbâs da \"yiyecekleri kestikleridir\" dedi. … Anne ya da babası Kitapsız kâfir olanın — Kitap ehli bir erkekten Mecusî kadının çocuğu gibi — kestiği helâl değildir; haramlık ağır basar.",
+      "ar": "مسلما كان الذابح أو كتابيا ولو حربيا أو من نصارى بني تغلب لقوله تعالى: {وطعام الذين أوتوا الكتاب حل لكم} قال البخاري: قال ابن عباس: طعامهم ذبائحهم … ولا تباح ذبيحة من أحد أبويه كافر غير كتابي كولد مجوسية من كتابي فلا تحل ذبيحته تغليبا للتحريم."
+     }
+    }
+   }
   }
  ]
 }

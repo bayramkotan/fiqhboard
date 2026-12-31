@@ -137,7 +137,6 @@
  "Reset": "Tiklash",
  "System": "Tizim",
  "Project page": "Loyiha sahifasi",
- "isnady — the hadith behind the evidence": "isnady — dalillar ortidagi hadislar",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "Bu kompyuterdagi har bir fiqhboard nusxasi va har bir buyruq qaysi birini ishga tushirishi.",
  "Home, Compare, Diagrams, Schools, Scholars, Glossary, Sources, Saved": "Bosh sahifa, Solishtirish, Diagrammalar, Mazhablar, Olimlar, Lug‘at, Manbalar, Saqlangan",
  "Back / Forward": "Orqaga / Oldinga",
@@ -381,5 +380,6 @@
  "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "Nusxalab terminalda ishga tushiring: u bu nusxani yoki kompyuterni o‘zgartiradi yoki kitob yuklab oladi.",
  "THOSE WHO LEARNED FROM HIM": "UNDAN O‘RGANGANLAR",
  "STUDENTS": "SHOGIRDLARI",
- "TEACHERS": "USTOZLARI"
+ "TEACHERS": "USTOZLARI",
+ "More from Kotan Tech": "Kotan Tech'dan boshqalari"
 }

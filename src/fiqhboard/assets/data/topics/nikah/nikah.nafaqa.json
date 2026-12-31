@@ -442,6 +442,114 @@
      }
     }
    }
+  },
+  {
+   "id": "brother",
+   "text": {
+    "en": "Must a well-off man maintain his poor brother?",
+    "tr": "Hâli vakti yerinde olan kişi fakir kardeşinin nafakasını vermek zorunda mıdır?",
+    "ar": "هل تجب على الموسر نفقة أخيه الفقير؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "نعم"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no — only parents and children (and their lines)",
+      "tr": "hayır — yalnız anne-baba ve çocuklar (ve onların soyu)",
+      "ar": "لا، وإنما تجب للأصول والفروع"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 174,
+       "quote": "والنفقة لكل ذي رحم محرم إذا كان صغيرا فقيرا أو كانت امرأة بالغة فقيرة أو كان ذكرا زمنا أو أعمى فقيرا ويجب ذلك على مقدار الميراث"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Maintenance is owed to every relative within the forbidden degrees (dhū raḥim maḥram) who is a poor minor, a poor adult woman, or a poor man who is crippled or blind; it is owed in proportion to inheritance. So a brother is maintained if he is a child, or crippled or blind, and poor.",
+      "tr": "Nafaka, evlenmesi haram olan her kan hısmına vaciptir: fakir küçük, fakir yetişkin kadın ya da kötürüm veya kör fakir erkek ise; miras oranında vacip olur. Buna göre kardeş, küçük ya da kötürüm veya kör ve fakir ise nafaka alır.",
+      "ar": "والنفقة لكل ذي رحم محرم إذا كان صغيرا فقيرا أو كانت امرأة بالغة فقيرة أو كان ذكرا زمنا أو أعمى فقيرا ويجب ذلك على مقدار الميراث. فيستحق الأخ النفقة إن كان صغيرا أو زمنا أو أعمى فقيرا."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 138,
+       "quote": "وبالقرابة على الموسر: نفقة الوالدين المعسرين وأثبتا العدم لا بيمين وهل الابن إذا طولب بالنفقة محمول على الهلاء أو العدم؟ قولان وخادمهما وخادم زوجة الأب وإعفافه بزوجة واحدة ولا تتعدد إن كانت إحداهما أمة على ظاهرها لا زوج أمه وجد وولد ابن"
+      },
+      {
+       "work": "khalil",
+       "page": 138,
+       "quote": "ونفقة الولد الذكر حتى يبلغ عاقلا قادرا على الكسب والأنثى حتى يدخل زوجها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "By kinship, the well-off owes the maintenance of his poor parents … not of his mother's husband, a grandfather or a son's child; and the maintenance of a son until he is of age, sane and able to earn, and of a daughter until her husband consummates the marriage. Maintenance by kinship is limited to parents and children: if even the grandfather and the grandchild are left out, a brother is not owed it.",
+      "tr": "Akrabalık sebebiyle varlıklı kişiye fakir anne-babasının nafakası düşer … annesinin kocası, dede ve oğul çocuğu için değil; erkek çocuğun nafakası akıllı ve kazanmaya güçlü olarak buluğa erene kadar, kızınki de kocası gerdeğe girene kadardır. Akrabalık nafakası anne-baba ve çocuklarla sınırlıdır: dede ve torun bile dışarıda kalınca kardeşe vacip değildir.",
+      "ar": "وبالقرابة على الموسر نفقة الوالدين المعسرين … لا زوج أمه وجد وولد ابن … ونفقة الولد الذكر حتى يبلغ عاقلا قادرا على الكسب والأنثى حتى يدخل زوجها. النفقة بالقرابة مقصورة على الوالدين والأولاد، فلا تجب للأخ."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 265,
+       "quote": "يلزمه نفقة الوالد وإن علا والولد وإن سفل وإن اختلف دينهما بشرط يسار المنفق"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He must maintain his parent, however far up, and his child, however far down, even if their religions differ — provided the one paying is well-off. Kinship maintenance is owed only along the direct line; a brother is outside it.",
+      "tr": "Ne kadar yukarı çıksa da anne-babasının, ne kadar aşağı insede çocuğunun nafakası ona lazımdır, dinleri farklı olsa bile — nafaka verenin varlıklı olması şartıyla. Akrabalık nafakası yalnız usûl ve fürûa vaciptir; kardeş bunun dışındadır.",
+      "ar": "يلزمه نفقة الوالد وإن علا والولد وإن سفل وإن اختلف دينهما بشرط يسار المنفق. تجب للأصول والفروع فقط، والأخ خارج عنهما."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 481,
+       "quote": "ويلزمه) أيضا (نفقة كل من يرثه بفرض أو تعصيب ممن سواه) أي: سوى عمودي النسب سواء ورثه الآخر كأخيه (أو لا كعمته وعتيقه وبنت أخيه ونحوه) كبنت عمه لقوله تعالى: {وعلى الوارث مثل ذلك}"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He must also maintain everyone he would inherit from by a fixed share or as residuary, besides the direct line — whether or not the other would inherit from him, such as his brother, his paternal aunt, his freed slave or his brother's daughter — for God said: \"And on the heir the like of that.\"",
+      "tr": "Usûl ve fürû dışında, farz ya da asabe yoluyla mirasçısı olacağı herkesin nafakası da ona lazımdır — öteki ona mirasçı olsun olmasın: kardeşi, halası, azatlısı, kardeşinin kızı gibi; çünkü Allah \"Mirasçıya da bunun benzeri düşer\" buyurdu.",
+      "ar": "ويلزمه أيضا نفقة كل من يرثه بفرض أو تعصيب ممن سواه أي سوى عمودي النسب سواء ورثه الآخر كأخيه أو لا كعمته وعتيقه وبنت أخيه ونحوه … لقوله تعالى: {وعلى الوارث مثل ذلك}."
+     }
+    }
+   }
   }
  ]
 }

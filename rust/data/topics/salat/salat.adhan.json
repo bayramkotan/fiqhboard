@@ -340,6 +340,132 @@
      }
     }
    }
+  },
+  {
+   "id": "stand_at_iqama",
+   "text": {
+    "en": "At what point of the iqāma do the imam and those praying stand up for the prayer?",
+    "tr": "Kamette imam ve cemaat namaza ne zaman kalkar?",
+    "ar": "متى يقوم الإمام والمصلون إلى الصلاة عند الإقامة؟"
+   },
+   "answers": [
+    {
+     "id": "falah",
+     "label": {
+      "en": "at \"ḥayya ʿalā l-falāḥ\"",
+      "tr": "\"hayye ale'l-felâh\" denildiğinde",
+      "ar": "عند قوله: حي على الفلاح"
+     }
+    },
+    {
+     "id": "no_limit",
+     "label": {
+      "en": "no fixed point: during or after it, as each is able",
+      "tr": "belirli bir an yok: kamet sırasında ya da sonrasında, gücü yettiğince",
+      "ar": "لا تحديد: معها أو بعدها بقدر الطاقة"
+     }
+    },
+    {
+     "id": "after_end",
+     "label": {
+      "en": "only once the muezzin has finished the iqāma",
+      "tr": "müezzin kameti bitirdikten sonra",
+      "ar": "إذا فرغ المؤذن من الإقامة"
+     }
+    },
+    {
+     "id": "qad_qamat",
+     "label": {
+      "en": "at \"qad qāmati ṣ-ṣalāh\"",
+      "tr": "\"kad kâmeti's-salâh\" denildiğinde",
+      "ar": "عند قوله: قد قامت الصلاة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "falah",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 479,
+       "quote": "والقيام) لإمام ومؤتم (حين قيل حي على الفلاح) خلافا لزفر"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Among the manners of prayer is) standing, for imam and follower, when \"ḥayya ʿalā l-falāḥ\" is said, against Zufar.",
+      "tr": "(Namazın âdabındandır:) imam ve cemaatin \"hayye ale'l-felâh\" denildiğinde kalkması; Züfer buna muhaliftir.",
+      "ar": "والقيام لإمام ومؤتم حين قيل حي على الفلاح خلافا لزفر."
+     }
+    },
+    "maliki": {
+     "answer": "no_limit",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 28,
+       "quote": "وليقم معها أو بعدها بقدر الطاقة"
+      },
+      {
+       "work": "kharashi",
+       "vol": 1,
+       "page": 237,
+       "quote": "يعني أنه لا تحديد في وقت قيام المصلين للصلاة حال الإقامة كما يقول غيرنا ولكن على قدر طاقة الناس فمنهم القوي ومنهم الضعيف"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Let him stand with it or after it, as he is able: there is no fixed time for those praying to stand during the iqāma, as others hold; it goes by people's strength, some strong and some weak.",
+      "tr": "Kametle birlikte ya da ondan sonra gücü yettiğince kalksın: başkalarının dediği gibi kalkmanın belirli bir vakti yoktur; insanların gücüne göredir, kimi güçlü kimi zayıftır.",
+      "ar": "وليقم معها أو بعدها بقدر الطاقة، يعني أنه لا تحديد في وقت قيام المصلين كما يقول غيرنا."
+     }
+    },
+    "shafii": {
+     "answer": "after_end",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 41,
+       "quote": "ولا يقوم حتى يفرغ المؤذن من الإقامة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not stand until the muezzin has finished the iqāma.",
+      "tr": "Müezzin kameti bitirinceye kadar kalkmaz.",
+      "ar": "ولا يقوم حتى يفرغ المؤذن من الإقامة."
+     }
+    },
+    "hanbali": {
+     "answer": "qad_qamat",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 327,
+       "quote": "يسن أن يقوم إمام) عند قول المؤذن: قد قامت الصلاة (فمأموم غير مقيم إلى الصلاة) يقوم (عند قول المؤذن: قد قامت الصلاة) كذا في الكافي وغيره لأن النبي - صلى الله عليه وسلم - كان يفعل ذلك رواه ابن أبي أوفى ولأنه دعاء إلى الصلاة فاستحبت المبادرة إليها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is sunna for the imam, then the follower, to stand when the muezzin says \"qad qāmati ṣ-ṣalāh\", since the Prophet did so, and because it is a call to the prayer, so hastening to it is recommended.",
+      "tr": "İmamın, sonra cemaatin, müezzin \"kad kâmeti's-salâh\" dediğinde kalkması sünnettir; çünkü Peygamber böyle yapardı ve bu namaza bir davettir, ona koşmak müstehaptır.",
+      "ar": "يسن أن يقوم إمام فمأموم عند قول المؤذن: قد قامت الصلاة، لأن النبي صلى الله عليه وسلم كان يفعل ذلك."
+     }
+    }
+   }
   }
  ]
 }

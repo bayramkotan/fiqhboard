@@ -241,6 +241,117 @@
      }
     }
    }
+  },
+  {
+   "id": "deathbed_heir",
+   "text": {
+    "en": "A man in his final illness acknowledges a debt to one of his heirs: is the acknowledgement valid?",
+    "tr": "Ölüm hastalığındaki kişi mirasçılarından birine borcu olduğunu ikrar ederse bu ikrar geçerli midir?",
+    "ar": "هل يصح إقرار المريض مرض الموت لوارثه بدين؟"
+   },
+   "answers": [
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no — unless the other heirs confirm it",
+      "tr": "hayır — diğer mirasçılar doğrulamadıkça",
+      "ar": "لا يصح إلا أن يصدقه بقية الورثة"
+     }
+    },
+    {
+     "id": "unsuspected",
+     "label": {
+      "en": "yes, when he cannot be suspected of favouring that heir",
+      "tr": "evet, o mirasçıyı kayırmakla itham edilemiyorsa",
+      "ar": "يصح إن لم يتهم"
+     }
+    },
+    {
+     "id": "valid",
+     "label": {
+      "en": "yes",
+      "tr": "evet",
+      "ar": "يصح"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "quduri",
+       "page": 100,
+       "quote": "وإقرار المريض لوارثه باطل إلا أن يصدقه فيه بقية الورثة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A sick man's acknowledgement in favour of his heir is void, unless the rest of the heirs confirm it.",
+      "tr": "Hastanın mirasçısı lehine ikrarı bâtıldır; ancak diğer mirasçılar onu doğrularsa geçerlidir.",
+      "ar": "وإقرار المريض لوارثه باطل إلا أن يصدقه فيه بقية الورثة."
+     }
+    },
+    "maliki": {
+     "answer": "unsuspected",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 184,
+       "quote": "يؤاخذ المكلف بلا حجر بإقراره لأهل لم يكذبه ولم يتهم كالعبد في غير المال وأخرس ومريض إن ورثه ولد لأبعد أو لملاطفه أو لمن لم يرثه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A legally capable person not under interdiction is held to his acknowledgement in favour of one able to own, who does not deny it and where he is not suspected — … and a sick man, if a child inherits from him and he acknowledges to a more distant (heir), or to one he is fond of, or to one who does not inherit from him.",
+      "tr": "Hacir altında olmayan mükellef, mülk edinmeye ehil olan, onu yalanlamayan ve kendisinin itham edilmediği kişi lehine ikrarıyla bağlıdır — … hasta da: kendisine çocuğu mirasçı olurken daha uzak (bir mirasçı) lehine, ya da sevdiği biri lehine, ya da mirasçısı olmayan biri lehine ikrar ederse.",
+      "ar": "يؤاخذ المكلف بلا حجر بإقراره لأهل لم يكذبه ولم يتهم … ومريض إن ورثه ولد لأبعد أو لملاطفه أو لمن لم يرثه."
+     }
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 139,
+       "quote": "ويصح إقرار المريض مرض الموت لأجنبي وكذا الوارث على المذهب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The acknowledgement of a man in his final illness is valid in favour of a stranger, and likewise of an heir, on the school's view.",
+      "tr": "Ölüm hastalığındaki kişinin ikrarı bir yabancı lehine geçerlidir; mezhebe göre bir mirasçı lehine de öyle.",
+      "ar": "ويصح إقرار المريض مرض الموت لأجنبي وكذا الوارث على المذهب."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 6,
+       "page": 455,
+       "quote": "إلا في إقراره بمال لوارث فلا يقبل إلا ببينة أو إجازة) من باقي الورثة لأنه إيصال المال إلى وارثه بقوله في مرض موته فلم يصح بغير رضا بقية ورثته كهبته"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(His acknowledgement in his final illness is like one made in health,) except his acknowledgement of property to an heir: it is not accepted except with evidence or the consent of the other heirs, because by his word in his final illness he passes property to his heir, so it is not valid without the consent of the rest of his heirs, like a gift to him.",
+      "tr": "(Ölüm hastalığındaki ikrarı sağlıktaki gibidir,) ancak bir mirasçıya mal ikrarı hariç: bu ancak delille ya da diğer mirasçıların izniyle kabul edilir; çünkü ölüm hastalığında sözüyle malı mirasçısına geçirmektedir, öyleyse diğer mirasçıların rızası olmadan sahih olmaz, ona hibesi gibi.",
+      "ar": "إلا في إقراره بمال لوارث فلا يقبل إلا ببينة أو إجازة من باقي الورثة لأنه إيصال المال إلى وارثه بقوله في مرض موته فلم يصح بغير رضا بقية ورثته كهبته."
+     }
+    }
+   }
   }
  ]
 }

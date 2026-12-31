@@ -137,7 +137,6 @@
  "Reset": "পুনরায় সেট করুন",
  "System": "সিস্টেম",
  "Project page": "প্রকল্প পাতা",
- "isnady — the hadith behind the evidence": "isnady — দলিলের পেছনের হাদিস",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "এই কম্পিউটারে fiqhboard-এর প্রতিটি কপি, এবং প্রতিটি কমান্ড কোনটি চালু করে।",
  "Home, Compare, Diagrams, Schools, Scholars, Glossary, Sources, Saved": "প্রথম পাতা, তুলনা, চিত্র, মাযহাব, আলেমগণ, পরিভাষা, উৎস, সংরক্ষিত",
  "Back / Forward": "পেছনে / সামনে",
@@ -381,5 +380,6 @@
  "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "কপি করে টার্মিনালে চালান: এটি এই কপি বা কম্পিউটার বদলায়, অথবা একটি বই নামায়।",
  "THOSE WHO LEARNED FROM HIM": "যাঁরা তাঁর কাছে শিখেছেন",
  "STUDENTS": "ছাত্ররা",
- "TEACHERS": "শিক্ষকগণ"
+ "TEACHERS": "শিক্ষকগণ",
+ "More from Kotan Tech": "Kotan Tech-এর আরও"
 }

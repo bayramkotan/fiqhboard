@@ -230,6 +230,110 @@
      }
     }
    }
+  },
+  {
+   "id": "profession",
+   "text": {
+    "en": "Does the husband's trade count in his equality (kafāʾa) with the bride?",
+    "tr": "Kocanın mesleği, gelinle denkliğinde (kefâet) dikkate alınır mı?",
+    "ar": "هل تعتبر الحرفة في الكفاءة؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — a man of a lowly trade is no match for the daughter of a man of a high one",
+      "tr": "evet — düşük meslek sahibi, yüksek meslek sahibinin kızına denk değildir",
+      "ar": "نعم، فلا يكون صاحب حرفة دنيئة كفئا لبنت صاحب حرفة رفيعة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no — equality is in religion and soundness only",
+      "tr": "hayır — denklik yalnız dinde ve kusursuzluktadır",
+      "ar": "لا، الكفاءة الدين والحال"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 3,
+       "page": 90,
+       "quote": "وحرفة) فمثل حائك غير كفء لمثل خياط ولا خياط لبزاز وتاجر ولا هما لعالم وقاض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Equality is also in) trade: a weaver is no match for (the daughter of) a tailor, nor a tailor for a cloth-merchant or trader, nor either of them for a scholar or a judge.",
+      "tr": "(Denklik) meslekte de (aranır): dokumacı terzinin (kızına) denk değildir, terzi kumaşçıya ya da tüccara, ikisi de âlime ya da kadıya denk değildir.",
+      "ar": "وحرفة فمثل حائك غير كفء لمثل خياط ولا خياط لبزاز وتاجر ولا هما لعالم وقاض."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 99,
+       "quote": "والكفاءة الدين والحال ولها وللولي تركها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Equality is in religion and soundness (freedom from defects); she and the guardian may waive it.",
+      "tr": "Denklik din ve hâldedir (kusurlardan uzak olmak); kadın ve velî ondan vazgeçebilir.",
+      "ar": "والكفاءة الدين والحال ولها وللولي تركها."
+     }
+    },
+    "shafii": {
+     "answer": "yes",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 209,
+       "quote": "وحرفة فصاحب حرفة دنيئة ليس كفء أرفع منه فكناس وحجام وحارس وراع وقيم الحمام ليس كفء بنت خياط ولا خياط بنت تاجر أو بزاز ولا هما بنت عالم وقاض"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Equality counts) trade: the man of a lowly trade is no match for one of a higher — a sweeper, cupper, watchman, shepherd or bath-attendant is no match for a tailor's daughter, nor a tailor for a merchant's or cloth-seller's, nor either of them for the daughter of a scholar or judge.",
+      "tr": "(Denklikte) meslek de vardır: düşük meslek sahibi daha yüksek olana denk değildir — çöpçü, hacamatçı, bekçi, çoban ve hamamcı terzinin kızına, terzi tüccarın ya da kumaşçının kızına, ikisi de âlimin ya da kadının kızına denk değildir.",
+      "ar": "وحرفة فصاحب حرفة دنيئة ليس كفء أرفع منه فكناس وحجام وحارس وراع وقيم الحمام ليس كفء بنت خياط ولا خياط بنت تاجر أو بزاز ولا هما بنت عالم وقاض."
+     }
+    },
+    "hanbali": {
+     "answer": "yes",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 5,
+       "page": 68,
+       "quote": "الرابع الصناعة فلا يكون صاحب صناعة دنيئة كالحجام والحائك والكساح والزبال والفقاط كفئا لبنت من هو صاحب صناعة جليلة كالتاجر والبزاز)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The fourth (of the five things in equality) is trade: a man of a lowly trade — a cupper, weaver, sweeper, refuse-collector — is no match for the daughter of a man of a respected trade, like a merchant or cloth-seller.",
+      "tr": "(Denkliğin beş şeyinden) dördüncüsü meslektir: düşük meslek sahibi — hacamatçı, dokumacı, süpürücü, çöpçü — saygın meslek sahibinin, tüccarın ya da kumaşçının kızına denk değildir.",
+      "ar": "الرابع الصناعة فلا يكون صاحب صناعة دنيئة كالحجام والحائك والكساح والزبال والفقاط كفئا لبنت من هو صاحب صناعة جليلة كالتاجر والبزاز."
+     }
+    }
+   }
   }
  ]
 }

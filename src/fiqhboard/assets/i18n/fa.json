@@ -137,7 +137,6 @@
  "Reset": "بازنشانی",
  "System": "سیستم",
  "Project page": "صفحهٔ پروژه",
- "isnady — the hadith behind the evidence": "isnady — حدیث‌های پشت دلیل‌ها",
  "Every copy of fiqhboard on this computer, and which one each command starts.": "هر نسخهٔ fiqhboard روی این رایانه، و اینکه هر فرمان کدام را اجرا می‌کند.",
  "Home, Compare, Diagrams, Schools, Scholars, Glossary, Sources, Saved": "خانه، مقایسه، نمودارها، مذاهب، عالمان، واژه‌نامه، منابع، ذخیره‌شده‌ها",
  "Back / Forward": "بازگشت / پیش‌رفت",
@@ -381,5 +380,6 @@
  "Copy it and run it in a terminal: it changes this copy or the computer, or downloads a book.": "آن را کپی کنید و در ترمینال اجرا کنید: این نسخه یا رایانه را تغییر می‌دهد یا کتابی دانلود می‌کند.",
  "THOSE WHO LEARNED FROM HIM": "کسانی که از او آموختند",
  "STUDENTS": "شاگردان",
- "TEACHERS": "استادان"
+ "TEACHERS": "استادان",
+ "More from Kotan Tech": "بیشتر از Kotan Tech"
 }

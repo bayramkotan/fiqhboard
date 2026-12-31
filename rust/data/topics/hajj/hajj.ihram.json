@@ -363,6 +363,214 @@
      }
     }
    }
+  },
+  {
+   "id": "before_miqat",
+   "text": {
+    "en": "Is it better to enter iḥrām before reaching the mīqāt — from one's home, say — or at the mīqāt itself?",
+    "tr": "İhrama mîkâta varmadan önce — mesela evinden — girmek mi daha iyidir, yoksa mîkâtta mı?",
+    "ar": "هل الأفضل تقديم الإحرام على الميقات أم الإحرام منه؟"
+   },
+   "answers": [
+    {
+     "id": "before",
+     "label": {
+      "en": "before it is better",
+      "tr": "önce girmek daha iyidir",
+      "ar": "التقديم أفضل"
+     }
+    },
+    {
+     "id": "at_miqat",
+     "label": {
+      "en": "at the mīqāt — earlier is disliked or less good",
+      "tr": "mîkâtta — öncesi mekruh ya da daha az faziletli",
+      "ar": "من الميقات، ويكره التقديم أو هو خلاف الأفضل"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "before",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 134,
+       "quote": "فإن قدم الإحرام على هذه المواقيت جاز لقوله تعالى: {وأتموا الحج والعمرة لله} [البقرة: 196] وإتمامهما أن يحرم بهما من دويرة أهله كذا قاله علي وابن مسعود رضي الله عنهما والأفضل التقديم عليه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he enters iḥrām before these mīqāts it is allowed, for God said: \"Complete the hajj and the ʿumra for God,\" and completing them is to enter iḥrām for them from one's home — so said ʿAlī and Ibn Masʿūd — and going ahead of it is better.",
+      "tr": "Bu mîkâtlardan önce ihrama girerse caizdir; çünkü Allah \"Haccı ve umreyi Allah için tamamlayın\" buyurdu, onları tamamlamak da evinden ihrama girmektir — Ali ve İbn Mesud böyle dedi — ve önce girmek daha faziletlidir.",
+      "ar": "فإن قدم الإحرام على هذه المواقيت جاز لقوله تعالى: {وأتموا الحج والعمرة لله} وإتمامهما أن يحرم بهما من دويرة أهله كذا قاله علي وابن مسعود رضي الله عنهما والأفضل التقديم عليه."
+     }
+    },
+    "maliki": {
+     "answer": "at_miqat",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 67,
+       "quote": "ووقته للحج شوال لآخر الحجة وكره قبله كمكانه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its time for hajj is from Shawwāl to the end of Dhū l-Ḥijja; entering it before that is disliked — and likewise before its place.",
+      "tr": "Hac için vakti Şevval'den Zilhicce sonuna kadardır; ondan önce girmek mekruhtur — mekânından önce girmek de öyle.",
+      "ar": "ووقته للحج شوال لآخر الحجة وكره قبله كمكانه."
+     }
+    },
+    "shafii": {
+     "answer": "at_miqat",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 84,
+       "quote": "والأفضل أن يحرم من دويرة أهله وفي قول من الميقات قلت: الميقات أظهر وهو الموافق للأحاديث الصحيحة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is better to enter iḥrām from one's home — in one view, from the mīqāt. I say: the mīqāt is the more evident view, and it agrees with the sound ḥadīths.",
+      "tr": "Evinden ihrama girmek daha faziletlidir — bir görüşe göre mîkâttan. Derim ki: mîkât daha zâhir görüştür ve sahih hadislere uygundur.",
+      "ar": "والأفضل أن يحرم من دويرة أهله وفي قول من الميقات قلت الميقات أظهر وهو الموافق للأحاديث الصحيحة."
+     }
+    },
+    "hanbali": {
+     "answer": "at_miqat",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 404,
+       "quote": "ويكره أن يحرم قبل الميقات) المكاني لما روى الحسن أن عمران بن حصين أحرم من مصر فبلغ ذلك عمر فغضب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is disliked to enter iḥrām before the mīqāt of place: al-Ḥasan related that ʿImrān ibn Ḥuṣayn entered iḥrām from his city, and when ʿUmar heard of it he was angry.",
+      "tr": "Mekân mîkâtından önce ihrama girmek mekruhtur: Hasan, İmrân b. Husayn'ın şehrinden ihrama girdiğini, Ömer'in bunu duyunca kızdığını rivayet etti.",
+      "ar": "ويكره أن يحرم قبل الميقات المكاني لما روى الحسن أن عمران بن حصين أحرم من مصر فبلغ ذلك عمر فغضب."
+     }
+    }
+   }
+  },
+  {
+   "id": "before_months",
+   "text": {
+    "en": "Someone enters iḥrām for hajj before the months of hajj (before Shawwāl): what has he entered?",
+    "tr": "Biri hac aylarından önce (Şevval'den önce) hac için ihrama girerse neye girmiş olur?",
+    "ar": "من أحرم بالحج قبل أشهره، فما حكم إحرامه؟"
+   },
+   "answers": [
+    {
+     "id": "hajj",
+     "label": {
+      "en": "a hajj iḥrām — valid, though disliked",
+      "tr": "hac ihramına — sahihtir, mekruh olsa da",
+      "ar": "ينعقد حجا مع الكراهة"
+     }
+    },
+    {
+     "id": "umra",
+     "label": {
+      "en": "it becomes an iḥrām for ʿumra",
+      "tr": "umre ihramına dönüşür",
+      "ar": "ينعقد عمرة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "hajj",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 155,
+       "quote": "لأن الإحرام عندنا شرط فيصح تقديمه على أشهر الحج وإنما يعتبر أداء الأفعال فيها"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Because in our school iḥrām is a condition, so it may validly come before the months of hajj; what counts is that the acts are performed in them.",
+      "tr": "Çünkü bizce ihram bir şarttır, bu yüzden hac aylarından önce olması sahihtir; itibar, fiillerin o aylarda yapılmasınadır.",
+      "ar": "لأن الإحرام عندنا شرط فيصح تقديمه على أشهر الحج وإنما يعتبر أداء الأفعال فيها."
+     }
+    },
+    "maliki": {
+     "answer": "hajj",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 67,
+       "quote": "ووقته للحج شوال لآخر الحجة وكره قبله كمكانه"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its time for hajj is from Shawwāl to the end of Dhū l-Ḥijja; entering it before that is disliked — and likewise before its place.",
+      "tr": "Hac için vakti Şevval'den Zilhicce sonuna kadardır; ondan önce girmek mekruhtur — mekânından önce de öyle.",
+      "ar": "ووقته للحج شوال لآخر الحجة وكره قبله كمكانه."
+     }
+    },
+    "shafii": {
+     "answer": "umra",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 83,
+       "quote": "فلو أحرم به في غير وقته انعقد عمرة على الصحيح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he enters iḥrām for it outside its time, it becomes an ʿumra, on the sound view.",
+      "tr": "Vakti dışında onun için ihrama girerse, sahih görüşe göre umre olarak bağlanır.",
+      "ar": "فلو أحرم به في غير وقته انعقد عمرة على الصحيح."
+     }
+    },
+    "hanbali": {
+     "answer": "hajj",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 405,
+       "quote": "و) يكره أن يحرم (بالحج قبل أشهره) لقول ابن عباس من السنة: «أن لا يحرم بالحج إلا في أشهر الحج» رواه البخاري؛ ولأنه أحرم بالعبادة قبل وقتها فأشبه ما لو أحرم قبل الميقات المكاني (فإن فعل) بأن أحرم قبل الميقات المكاني أو الزماني (فهو محرم)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is disliked to enter iḥrām for hajj before its months — Ibn ʿAbbās said it is the sunna to enter iḥrām for hajj only in its months … — but if he does, entering iḥrām before the mīqāt of place or of time, he is in iḥrām.",
+      "tr": "Hac için aylarından önce ihrama girmek mekruhtur — İbn Abbâs, hac için yalnız hac aylarında ihrama girmenin sünnet olduğunu söyledi … — ama yaparsa, mekân ya da zaman mîkâtından önce ihrama girmişse, muhrimdir.",
+      "ar": "ويكره أن يحرم بالحج قبل أشهره لقول ابن عباس من السنة أن لا يحرم بالحج إلا في أشهر الحج … فإن فعل بأن أحرم قبل الميقات المكاني أو الزماني فهو محرم."
+     }
+    }
+   }
   }
  ]
 }

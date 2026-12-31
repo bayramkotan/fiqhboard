@@ -353,6 +353,122 @@
      }
     }
    }
+  },
+  {
+   "id": "minimum",
+   "text": {
+    "en": "What is the least length of a voluntary iʿtikāf?",
+    "tr": "Nafile itikâfın en az süresi nedir?",
+    "ar": "ما أقل الاعتكاف المسنون؟"
+   },
+   "answers": [
+    {
+     "id": "short_stay",
+     "label": {
+      "en": "a short stay: an hour, or whatever counts as staying",
+      "tr": "kısa bir kalış: bir saat ya da kalmak denebilecek kadar",
+      "ar": "لبث يسير: ساعة أو ما يسمى عكوفا"
+     }
+    },
+    {
+     "id": "day",
+     "label": {
+      "en": "a day (with its night, on another report)",
+      "tr": "bir gün (bir rivayete göre gecesiyle birlikte)",
+      "ar": "يوم (وقيل: يوم وليلة)"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "short_stay",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 2,
+       "page": 31,
+       "quote": "أما على ظاهر الرواية من أن أقله ساعة فلا يلزم، بل ينتهي بالخروج من المسجد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "On the manifest report (ẓāhir al-riwāya) its least is an hour, so it does not become binding once begun but ends when he leaves the mosque; fixing voluntary iʿtikāf at a day is the weak report.",
+      "tr": "Zâhirü'r-rivâyeye göre en azı bir saattir; bu yüzden başlamakla bağlayıcı olmaz, mescitten çıkınca sona erer. Nafile itikâfı bir günle sınırlamak zayıf rivayettir.",
+      "ar": "أما على ظاهر الرواية من أن أقله ساعة فلا يلزم، بل ينتهي بالخروج من المسجد."
+     }
+    },
+    "maliki": {
+     "answer": "day",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 64,
+       "quote": "ولزم يوم إن نذر ليلة لا بعض يوم"
+      },
+      {
+       "work": "kharashi",
+       "vol": 2,
+       "page": 271,
+       "quote": "مع أن أقل الاعتكاف يوم وليلة"
+      },
+      {
+       "work": "kharashi",
+       "vol": 2,
+       "page": 277,
+       "quote": "بناء على أن أقل الاعتكاف يوم، وأما على أن أقله يوم وليلة فلا بد أن يدخل قبل الغروب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "A day is binding if he vows a night, not part of a day; the commentary gives the least as a day and a night, and also explains entering before dawn as valid on the view that the least is a day.",
+      "tr": "Bir gece adarsa bir gün lâzım olur, günün bir kısmı değil; şerh en azını bir gün bir gece olarak verir ve fecirden önce girmenin geçerliliğini en azın bir gün olduğu görüşüne dayandırır.",
+      "ar": "ولزم يوم إن نذر ليلة لا بعض يوم، مع أن أقل الاعتكاف يوم وليلة، وصح إن دخل قبل الفجر بناء على أن أقله يوم."
+     }
+    },
+    "shafii": {
+     "answer": "short_stay",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 80,
+       "quote": "والأصح أنه يشترط في الاعتكاف لبث قدر يسمى عكوفا وقيل: يكفي مرور بلا لبث وقيل: يشترط مكث نحو يوم"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "The soundest view: a stay long enough to be called iʿtikāf is required; it is also said passing through without stopping suffices, and that about a day is required.",
+      "tr": "En sahih görüş: itikâf denebilecek kadar kalmak şarttır; kalmadan geçmenin yeteceği ve yaklaşık bir gün gerektiği de söylenmiştir.",
+      "ar": "والأصح أنه يشترط في الاعتكاف لبث قدر يسمى عكوفا، وقيل: يكفي مرور بلا لبث، وقيل: يشترط مكث نحو يوم."
+     }
+    },
+    "hanbali": {
+     "answer": "short_stay",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 2,
+       "page": 347,
+       "quote": "وأقله) أي: الاعتكاف (ساعة) قال في الإنصاف: أقله إذا كان تطوعا أو نذرا مطلقا: ما يسمى به معتكفا لابثا قال في الفروع: ظاهره ولو لحظة … ويستحب أن لا ينقص الاعتكاف عن يوم وليلة) خروجا من خلاف من يقول: أقله ذلك"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Its least is an hour, apparently even a moment, though merely passing through does not count; it is recommended that it be no less than a day and a night, to avoid the dispute with those who make that the least.",
+      "tr": "En azı bir saattir, görünüşe göre bir an bile olabilir; ama sadece geçmek sayılmaz. En azını bir gün bir gece sayanların ihtilafından çıkmak için bundan az olmaması müstehaptır.",
+      "ar": "وأقله ساعة، قال في الفروع: ظاهره ولو لحظة، ويستحب أن لا ينقص الاعتكاف عن يوم وليلة خروجا من خلاف من يقول: أقله ذلك."
+     }
+    }
+   }
   }
  ]
 }

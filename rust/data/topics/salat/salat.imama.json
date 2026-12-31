@@ -658,6 +658,214 @@
      }
     }
    }
+  },
+  {
+   "id": "ahead",
+   "text": {
+    "en": "Is the prayer of a follower who stands ahead of the imam valid?",
+    "tr": "İmamın önünde duran cemaatin namazı sahih midir?",
+    "ar": "هل تصح صلاة المأموم إذا تقدم على إمامه؟"
+   },
+   "answers": [
+    {
+     "id": "invalid",
+     "label": {
+      "en": "no, it is invalid",
+      "tr": "hayır, bâtıldır",
+      "ar": "لا تصح"
+     }
+    },
+    {
+     "id": "disliked",
+     "label": {
+      "en": "it is valid but disliked without need",
+      "tr": "sahihtir, ama ihtiyaç yokken mekruhtur",
+      "ar": "تصح مع الكراهة بلا ضرورة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 436,
+       "quote": "لأنه إذا تقدم على إمامه لم يجز سواء علم بذلك حالة الأداء أو بعده"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he stood ahead of his imam it is not valid, whether he knew it during the prayer or afterwards.",
+      "tr": "İmamının önüne geçmişse, bunu namaz sırasında da sonra da öğrense caiz olmaz.",
+      "ar": "لأنه إذا تقدم على إمامه لم يجز سواء علم بذلك حالة الأداء أو بعده."
+     }
+    },
+    "maliki": {
+     "answer": "disliked",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 40,
+       "quote": "وصلاة بين الأساطين أو أمام الإمام بلا ضرورة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Disliked:) praying between the pillars, or ahead of the imam without need.",
+      "tr": "(Mekruh:) sütunlar arasında ya da zaruret yokken imamın önünde namaz kılmak.",
+      "ar": "وكره … وصلاة بين الأساطين أو أمام الإمام بلا ضرورة."
+     }
+    },
+    "shafii": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 40,
+       "quote": "لا يتقدم على إمامه في الموقف فإن تقدم بطلت في الجديد ولا تضر مساواته ويندب تخلفه قليلا والإعتبار بالعقب"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not stand ahead of his imam; if he does, his prayer is void (the new view). Standing level does no harm, and standing a little behind is recommended; it is the heel that counts.",
+      "tr": "İmamının önüne geçmez; geçerse namazı bâtıl olur (yeni görüş). Aynı hizada durmak zarar vermez, biraz geride durmak menduptur; ölçü topuktur.",
+      "ar": "لا يتقدم على إمامه في الموقف فإن تقدم بطلت في الجديد ولا تضر مساواته ويندب تخلفه قليلا والاعتبار بالعقب."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "umda",
+       "page": 29,
+       "quote": "وإن كانوا جماعة وقفوا خلفه فإن وقفوا عن يمينه أو عن جانبيه صح فإن وقفوا قدامه أو عن يساره لم تصح"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If they are a group they stand behind him; if they stand at his right or on both his sides it is valid, but if they stand ahead of him or at his left it is not valid.",
+      "tr": "Cemaat birden fazlaysa arkasında dururlar; sağında ya da iki yanında durmaları sahihtir, önünde ya da solunda durmaları sahih değildir.",
+      "ar": "وإن كانوا جماعة وقفوا خلفه فإن وقفوا عن يمينه أو عن جانبيه صح فإن وقفوا قدامه أو عن يساره لم تصح."
+     }
+    }
+   }
+  },
+  {
+   "id": "alone_behind_row",
+   "text": {
+    "en": "Is the prayer of a man who prays alone behind the row valid?",
+    "tr": "Saffın arkasında tek başına namaz kılanın namazı sahih midir?",
+    "ar": "هل تصح صلاة المنفرد خلف الصف؟"
+   },
+   "answers": [
+    {
+     "id": "valid",
+     "label": {
+      "en": "valid, though disliked without excuse",
+      "tr": "sahihtir, özürsüz ise mekruhtur",
+      "ar": "تصح مع الكراهة لغير عذر"
+     }
+    },
+    {
+     "id": "invalid",
+     "label": {
+      "en": "invalid if he prays a whole rakʿa so",
+      "tr": "bir rekât böyle kılarsa sahih değildir",
+      "ar": "لا تصح إن صلى ركعة كذلك"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "radd",
+       "vol": 1,
+       "page": 568,
+       "quote": "ولو وقف منفردا بغير عذر تصح صلاته عندنا خلافا لأحمد"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he stands alone without excuse, his prayer is valid in our school — against Aḥmad.",
+      "tr": "Özürsüz tek başına durursa namazı bizce sahihtir — Ahmed buna muhaliftir.",
+      "ar": "ولو وقف منفردا بغير عذر تصح صلاته عندنا خلافا لأحمد."
+     }
+    },
+    "maliki": {
+     "answer": "valid",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "sharh_kabir",
+       "vol": 1,
+       "page": 334,
+       "quote": "صلاة منفرد خلف صف ) إن تعسر عليه الدخول فيه وإلا كره ويحصل له فضل الجماعة مطلقا"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "(Allowed:) a man praying alone behind a row if it is hard for him to enter it — otherwise it is disliked — and he gains the merit of congregation in any case.",
+      "tr": "(Caizdir:) saffa girmesi zorsa saffın arkasında tek başına kılmak — değilse mekruhtur — ve her hâlde cemaat sevabını alır.",
+      "ar": "وجاز صلاة منفرد خلف صف إن تعسر عليه الدخول فيه وإلا كره ويحصل له فضل الجماعة مطلقا."
+     }
+    },
+    "shafii": {
+     "answer": "valid",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "minhaj",
+       "page": 40,
+       "quote": "ويكره وقوف المأموم فردا بل يدخل الصف إن وجد سعة وإلا فليجر شخصا بعد الإحرام وليساعده المجرور"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "It is disliked for a follower to stand alone: he enters the row if he finds room; otherwise, after the opening takbīr, he draws someone back, and the one drawn should help him.",
+      "tr": "Cemaatin tek başına durması mekruhtur: yer bulursa saffa girer; bulamazsa iftitah tekbirinden sonra birini geri çeker, çekilen de ona yardım etsin.",
+      "ar": "ويكره وقوف المأموم فردا بل يدخل الصف إن وجد سعة وإلا فليجر شخصا بعد الإحرام وليساعده المجرور."
+     }
+    },
+    "hanbali": {
+     "answer": "invalid",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 490,
+       "quote": "فإن صلى فذا ركعة ولو امرأة خلف امرأة) لم تصح لما روى علي بن شيبان أن النبي - صلى الله عليه وسلم - قال «لا صلاة لفرد خلف الصف»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "If he prays a rakʿa alone (behind the row) — even a woman behind a woman — it is not valid, for the Prophet ﷺ said: \"There is no prayer for one alone behind the row.\"",
+      "tr": "(Saffın arkasında) bir rekât tek başına kılarsa — kadının arkasındaki kadın bile olsa — sahih değildir; çünkü Peygamber ﷺ \"Saffın arkasında tek başına olanın namazı yoktur\" buyurdu.",
+      "ar": "فإن صلى فذا ركعة ولو امرأة خلف امرأة لم تصح لما روى علي بن شيبان أن النبي صلى الله عليه وسلم قال: «لا صلاة لفرد خلف الصف»."
+     }
+    }
+   }
   }
  ]
 }

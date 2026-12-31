@@ -27,10 +27,11 @@ from fiqhboard.gui.widgets import clear, label
 MONO = '"JetBrains Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace'
 RUNNABLE_GROUPS = {"read", "compare", "learn"}
 RUNNABLE = {"sources", "scholar", "info", "help"}
-PACKAGES = [("PyPI", "https://pypi.org/project/fiqhboard/"), ("crates.io", "https://crates.io/crates/fiqhboard"),
-            ("npm", "https://www.npmjs.com/package/fiqhboard"), ("GitHub", "https://github.com/bayramkotan/fiqhboard"),
-            ("fiqhboard.com", "https://fiqhboard.com/cli.html")]
-INSTALL = ["pip install fiqhboard", "pipx install fiqhboard", "cargo install fiqhboard"]
+# the packages in the order of the install lines: Python, Rust, then JavaScript last
+PACKAGES = [("GitHub", "https://github.com/bayramkotan/fiqhboard"), ("fiqhboard.com", "https://fiqhboard.com/cli.html"),
+            ("PyPI", "https://pypi.org/project/fiqhboard/"), ("crates.io", "https://crates.io/crates/fiqhboard"),
+            ("npm", "https://www.npmjs.com/package/fiqhboard")]
+INSTALL = ["pip install fiqhboard", "cargo install fiqhboard", "npm install fiqhboard"]
 
 
 def _xterm(n: int) -> str:

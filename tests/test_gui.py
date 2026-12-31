@@ -196,3 +196,28 @@ def test_books_page_opens_a_book_at_a_cited_page(app, window, tmp_path, monkeypa
     page._search()
     assert "1/3" in page.text.toPlainText()
     assert window.stack.currentWidget() is page
+
+
+def test_about_shows_the_kotan_tech_family_with_icons(window):
+    """About and Help → More from Kotan Tech: the six sister sites, each with its icon shipped in the package."""
+    from PySide6.QtWidgets import QToolButton
+
+    from fiqhboard.gui.about import FAMILY, FAMILY_DIR, AboutDialog
+
+    assert [d for _, d, _ in FAMILY] == ["kotan.tech", "openislamicrepo.com", "isnady.net", "qurany.dev", "lugaty.app", "dictz.net"]
+    for _, _, icon in FAMILY:
+        assert (FAMILY_DIR / icon).is_file(), icon
+    dialog = AboutDialog(window)
+    tiles = dialog.findChildren(QToolButton)
+    assert len(tiles) == len(FAMILY) and all(not b.icon().isNull() for b in tiles)
+    from fiqhboard.core.i18n import t
+    menus = [a.menu() for top in window.menuBar().actions() if top.menu() for a in top.menu().actions() if a.menu()]
+    family = next(m for m in menus if m.title() == t("More from Kotan Tech"))
+    assert [a.text().split()[-1] for a in family.actions()] == [d for _, d, _ in FAMILY]
+
+
+def test_command_line_page_installs_pip_cargo_then_npm():
+    from fiqhboard.gui.cli_page import INSTALL, PACKAGES
+
+    assert INSTALL == ["pip install fiqhboard", "cargo install fiqhboard", "npm install fiqhboard"]
+    assert PACKAGES[-1][0] == "npm" and not any("pipx" in c for c in INSTALL)

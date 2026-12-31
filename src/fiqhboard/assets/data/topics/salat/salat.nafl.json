@@ -127,6 +127,111 @@
      }
     }
    }
+  },
+  {
+   "id": "dawn_sunna_iqama",
+   "text": {
+    "en": "The iqāma for the dawn prayer has begun and a man has not yet prayed its two sunna rakʿas: may he pray them first?",
+    "tr": "Sabah namazının kameti başladı ve kişi henüz iki rekât sünnetini kılmadı: önce onları kılabilir mi?",
+    "ar": "إذا أقيمت صلاة الفجر ولم يصل ركعتي الفجر، فهل يصليهما؟"
+   },
+   "answers": [
+    {
+     "id": "yes",
+     "label": {
+      "en": "yes — by the mosque door, if he can still catch a rakʿa with the imam",
+      "tr": "evet — imamla bir rekâta yetişebilecekse mescidin kapısında",
+      "ar": "نعم عند باب المسجد إن رجا إدراك ركعة"
+     }
+    },
+    {
+     "id": "no",
+     "label": {
+      "en": "no — once the iqāma has begun he starts no voluntary prayer",
+      "tr": "hayır — kamet başladıktan sonra nafileye başlanmaz",
+      "ar": "لا يبتدئ نافلة بعد الإقامة"
+     }
+    }
+   ],
+   "terms": [],
+   "evidence": [],
+   "positions": {
+    "hanafi": {
+     "answer": "yes",
+     "term": null,
+     "basis": "mufta_bihi",
+     "sources": [
+      {
+       "work": "hidaya",
+       "vol": 1,
+       "page": 71,
+       "quote": "ومن انتهى إلى الإمام في صلاة الفجر وهو لم يصل ركعتي الفجر إن خشي أن تفوته ركعة ويدرك الأخرى يصلي ركعتي الفجر عند باب المسجد ثم يدخل لأنه أمكنه الجمع بين الفضيلتين وإن خشي فوتهما دخل مع الإمام"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Whoever reaches the imam in the dawn prayer without having prayed the two rakʿas of dawn: if he fears missing one rakʿa but can catch the other, he prays the two rakʿas of dawn by the mosque door and then goes in, since he can have both merits; if he fears missing both, he joins the imam.",
+      "tr": "Sabah namazında imama yetişen ve sabahın iki rekâtını kılmamış olan kişi: bir rekâtı kaçırmaktan korkar da diğerine yetişebilirse, sabahın iki rekâtını mescidin kapısında kılar sonra girer, çünkü iki fazileti birleştirebilir; ikisini de kaçırmaktan korkarsa imamla namaza girer.",
+      "ar": "ومن انتهى إلى الإمام في صلاة الفجر وهو لم يصل ركعتي الفجر إن خشي أن تفوته ركعة ويدرك الأخرى يصلي ركعتي الفجر عند باب المسجد ثم يدخل لأنه أمكنه الجمع بين الفضيلتين وإن خشي فوتهما دخل مع الإمام."
+     }
+    },
+    "maliki": {
+     "answer": "no",
+     "term": null,
+     "basis": "mashhur",
+     "sources": [
+      {
+       "work": "khalil",
+       "page": 40,
+       "quote": "ولا تبتدأ صلاة بعد الإقامة وإن أقيمت وهو في صلاة قطع إن خشي فوات ركعة"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "No prayer is begun after the iqāma; and if it is called while he is in a prayer, he breaks it off if he fears missing a rakʿa.",
+      "tr": "Kametten sonra namaza başlanmaz; kendisi bir namazdayken kamet getirilirse bir rekâtı kaçırmaktan korkarsa namazı bozar.",
+      "ar": "ولا تبتدأ صلاة بعد الإقامة وإن أقيمت وهو في صلاة قطع إن خشي فوات ركعة."
+     }
+    },
+    "shafii": {
+     "answer": "no",
+     "term": null,
+     "basis": "asahh",
+     "sources": [
+      {
+       "work": "tuhfa",
+       "vol": 2,
+       "page": 322,
+       "quote": "ولا يبتدئ نفلا) ومثله الطواف كما هو ظاهر (بعد شروعه) أي المقيم (فيها) أي الإقامة وكذا عند قرب شروعه فيها أي يكره لمن أراد الصلاة معهم ذلك كراهة تنزيه للخبر الصحيح «إذا أقيمت الصلاة فلا صلاة إلا المكتوبة»"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "He does not begin a voluntary prayer — nor, evidently, a circumambulation — once the one calling the iqāma has begun it, or is about to: it is mildly disliked for one who means to pray with them, because of the sound ḥadīth: \"When the prayer has been called, there is no prayer but the obligatory one.\"",
+      "tr": "Kamet getiren başladıktan sonra — ya da başlamak üzereyken — nafileye başlamaz; tavaf da öyle, açıkça görüldüğü gibi: onlarla kılmak isteyen için tenzihen mekruhtur; sahih hadis: \"Kamet getirildiğinde farzdan başka namaz yoktur.\"",
+      "ar": "ولا يبتدئ نفلا ومثله الطواف كما هو ظاهر بعد شروعه أي المقيم فيها أي الإقامة وكذا عند قرب شروعه فيها أي يكره لمن أراد الصلاة معهم ذلك كراهة تنزيه للخبر الصحيح: «إذا أقيمت الصلاة فلا صلاة إلا المكتوبة»."
+     }
+    },
+    "hanbali": {
+     "answer": "no",
+     "term": null,
+     "basis": "madhhab",
+     "sources": [
+      {
+       "work": "kashshaf",
+       "vol": 1,
+       "page": 459,
+       "quote": "فلا صلاة إلا المكتوبة، فلا يشرع في نفل مطلق، ولا راتبة) من سنة فجر أو غيرها (في المسجد أو غيره ولو ببيته) لعموم قوله - صلى الله عليه وسلم - «إذا أقيمت الصلاة فلا صلاة إلا المكتوبة» متفق عليه (فإن فعل) أي شرع في نافلة بعد الشروع في الإقامة (لم تنعقد)"
+      }
+     ],
+     "status": "reviewed",
+     "note": {
+      "en": "Then there is no prayer but the obligatory one: he does not begin a voluntary prayer, nor a sunna prayer — the sunna of dawn or any other — in the mosque or elsewhere, even at home, because of the general word of the Prophet ﷺ: \"When the prayer has been called, there is no prayer but the obligatory one\"; and if he does begin a voluntary prayer after the iqāma has started, it does not even begin.",
+      "tr": "O zaman farzdan başka namaz yoktur: ne nafileye ne de sünnete — sabahın sünneti olsun başkası olsun — başlar; mescitte de başka yerde de, evinde bile; Peygamber'in ﷺ genel sözü sebebiyle: \"Kamet getirildiğinde farzdan başka namaz yoktur\"; kamet başladıktan sonra nafileye başlarsa namazı hiç bağlanmaz.",
+      "ar": "فلا صلاة إلا المكتوبة فلا يشرع في نفل مطلق ولا راتبة من سنة فجر أو غيرها في المسجد أو غيره ولو ببيته لعموم قوله صلى الله عليه وسلم: «إذا أقيمت الصلاة فلا صلاة إلا المكتوبة» فإن فعل أي شرع في نافلة بعد الشروع في الإقامة لم تنعقد."
+     }
+    }
+   }
   }
  ]
 }
