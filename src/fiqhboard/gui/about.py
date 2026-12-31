@@ -15,14 +15,16 @@ from fiqhboard.gui import theme
 
 HOME = "https://github.com/bayramkotan/fiqhboard"
 FAMILY_DIR = theme.ICON_DIR / "family"
-# name, domain, icon file in assets/icons/family
+# name, domain, icon file in assets/icons/family, Google Play page (None: not on Google Play yet)
+PLAY_KOTAN_TECH = "https://play.google.com/store/apps/dev?id=8066040586028920085"
+PLAY_ISNADY = "https://play.google.com/store/apps/details?id=tech.kotan.isnady"
 FAMILY = [
-    ("Kotan Tech", "kotan.tech", "kotan-tech.png"),
-    ("openislamicrepo", "openislamicrepo.com", "openislamicrepo.png"),
-    ("isnady", "isnady.net", "isnady.png"),
-    ("qurany", "qurany.dev", "qurany.png"),
-    ("lugaty", "lugaty.app", "lugaty.png"),
-    ("dictz", "dictz.net", "dictz.png"),
+    ("Kotan Tech", "kotan.tech", "kotan-tech.png", PLAY_KOTAN_TECH),
+    ("openislamicrepo", "openislamicrepo.com", "openislamicrepo.png", None),
+    ("isnady", "isnady.net", "isnady.png", PLAY_ISNADY),
+    ("qurany", "qurany.dev", "qurany.png", None),
+    ("lugaty", "lugaty.app", "lugaty.png", None),
+    ("dictz", "dictz.net", "dictz.png", None),
 ]
 
 
@@ -66,7 +68,7 @@ class AboutDialog(QDialog):
         box.addWidget(heading)
         grid = QGridLayout()
         grid.setSpacing(8)
-        for i, (name, domain, icon) in enumerate(FAMILY):
+        for i, (name, domain, icon, play) in enumerate(FAMILY):
             tile = QToolButton()
             tile.setIcon(family_icon(icon))
             tile.setIconSize(QSize(40, 40))
@@ -81,7 +83,27 @@ class AboutDialog(QDialog):
                 f" background: {tk.surface}; color: {tk.ink}; }}"
                 f"QToolButton:hover {{ border-color: {tk.gold}; background: {tk.lapis_soft}; }}")
             tile.clicked.connect(lambda _=False, d=domain: QDesktopServices.openUrl(QUrl(f"https://{d}")))
-            grid.addWidget(tile, i // 2, i % 2)
+            if play:
+                # the Google Play page beside the site: the app itself (isnady), or every Kotan Tech app (the maker)
+                cell = QHBoxLayout()
+                cell.setSpacing(4)
+                cell.addWidget(tile, 1)
+                store = QToolButton()
+                store.setObjectName("play")
+                store.setText("\u25B6\nGoogle Play")
+                store.setCursor(Qt.CursorShape.PointingHandCursor)
+                store.setToolTip(play)
+                store.setMinimumHeight(58)
+                store.setFixedWidth(84)
+                store.setStyleSheet(
+                    f"QToolButton {{ padding: 4px 8px; border: 1px solid {tk.border}; border-radius: 10px;"
+                    f" background: {tk.surface}; color: {tk.gold}; font-size: 8pt; font-weight: 600; }}"
+                    f"QToolButton:hover {{ border-color: {tk.gold}; background: {tk.lapis_soft}; }}")
+                store.clicked.connect(lambda _=False, u=play: QDesktopServices.openUrl(QUrl(u)))
+                cell.addWidget(store, 0)
+                grid.addLayout(cell, i // 2, i % 2)
+            else:
+                grid.addWidget(tile, i // 2, i % 2)
         box.addLayout(grid)
 
         foot = QLabel(f'<a href="{HOME}">{HOME}</a><br>' + t("By Kotan Tech.") + " "

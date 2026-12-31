@@ -408,4 +408,11 @@ html[dir="rtl"] .timeline .tick { transform: translateX(50%); }
 .foot-family span { display: flex; flex-direction: column; line-height: 1.25; direction: ltr; text-align: left; }
 .foot-family b { font-size: 1.02rem; font-weight: 700; color: #F1F4F8; }
 .foot-family small { font-size: .86rem; color: var(--on-deep2); }
+/* a site that is also on Google Play carries the store beside its card: isnady, and Kotan Tech for all its apps */
+.foot-family .fam-pair { display: inline-flex; align-items: center; gap: 4px; flex-direction: row; }
+.foot-family .fam-play { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .16); color: #E9D9A8; font-size: .8rem; font-weight: 600; white-space: nowrap;
+  transition: background .15s, border-color .15s; }
+.foot-family .fam-play:hover { text-decoration: none; background: rgba(255, 255, 255, .06); border-color: #E9D9A8; }
+.foot-family .fam-play svg { flex: none; }
 .work-oir { margin-top: 4px; font-size: .82rem; font-family: var(--ui); color: var(--brand); align-self: flex-start; }

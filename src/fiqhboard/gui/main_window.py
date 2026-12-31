@@ -707,10 +707,16 @@ class MainWindow(QMainWindow):
         project.triggered.connect(lambda: QDesktopServices.openUrl(QUrl(HOME)))
         help_menu.addAction(project)
         family = help_menu.addMenu(t("More from Kotan Tech"))      # the sister sites, each with its icon
-        for name, domain, icon in FAMILY:
+        for name, domain, icon, _play in FAMILY:
             action = QAction(family_icon(icon), f"{name}  ·  {domain}", self)
             action.triggered.connect(lambda _=False, d=domain: QDesktopServices.openUrl(QUrl(f"https://{d}")))
             family.addAction(action)
+        family.addSeparator()                                        # and those on Google Play
+        for name, _domain, icon, play in FAMILY:
+            if play:
+                action = QAction(family_icon(icon), f"{name}  ·  Google Play", self)
+                action.triggered.connect(lambda _=False, u=play: QDesktopServices.openUrl(QUrl(u)))
+                family.addAction(action)
         about = QAction(t("About {app}", app=APP_NAME), self)
         about.triggered.connect(self.about)
         help_menu.addAction(about)

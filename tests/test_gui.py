@@ -199,21 +199,30 @@ def test_books_page_opens_a_book_at_a_cited_page(app, window, tmp_path, monkeypa
 
 
 def test_about_shows_the_kotan_tech_family_with_icons(window):
-    """About and Help → More from Kotan Tech: the six sister sites, each with its icon shipped in the package."""
+    """About and Help → More from Kotan Tech: the six sister sites, each with its icon shipped in the package, and
+    the Google Play pages of isnady and of Kotan Tech."""
     from PySide6.QtWidgets import QToolButton
 
-    from fiqhboard.gui.about import FAMILY, FAMILY_DIR, AboutDialog
+    from fiqhboard.gui.about import FAMILY, FAMILY_DIR, PLAY_ISNADY, PLAY_KOTAN_TECH, AboutDialog
 
-    assert [d for _, d, _ in FAMILY] == ["kotan.tech", "openislamicrepo.com", "isnady.net", "qurany.dev", "lugaty.app", "dictz.net"]
-    for _, _, icon in FAMILY:
+    assert [d for _, d, _, _ in FAMILY] == ["kotan.tech", "openislamicrepo.com", "isnady.net", "qurany.dev", "lugaty.app", "dictz.net"]
+    assert {n: p for n, _, _, p in FAMILY if p} == {"Kotan Tech": PLAY_KOTAN_TECH, "isnady": PLAY_ISNADY}
+    assert PLAY_ISNADY == "https://play.google.com/store/apps/details?id=tech.kotan.isnady"
+    assert PLAY_KOTAN_TECH == "https://play.google.com/store/apps/dev?id=8066040586028920085"
+    for _, _, icon, _ in FAMILY:
         assert (FAMILY_DIR / icon).is_file(), icon
     dialog = AboutDialog(window)
-    tiles = dialog.findChildren(QToolButton)
+    buttons = dialog.findChildren(QToolButton)
+    tiles = [b for b in buttons if b.objectName() != "play"]
+    stores = [b for b in buttons if b.objectName() == "play"]
     assert len(tiles) == len(FAMILY) and all(not b.icon().isNull() for b in tiles)
+    assert sorted(b.toolTip() for b in stores) == sorted([PLAY_ISNADY, PLAY_KOTAN_TECH])
     from fiqhboard.core.i18n import t
     menus = [a.menu() for top in window.menuBar().actions() if top.menu() for a in top.menu().actions() if a.menu()]
     family = next(m for m in menus if m.title() == t("More from Kotan Tech"))
-    assert [a.text().split()[-1] for a in family.actions()] == [d for _, d, _ in FAMILY]
+    texts = [a.text() for a in family.actions() if not a.isSeparator()]
+    assert [x.split()[-1] for x in texts[:len(FAMILY)]] == [d for _, d, _, _ in FAMILY]
+    assert texts[len(FAMILY):] == ["Kotan Tech  ·  Google Play", "isnady  ·  Google Play"]
 
 
 def test_command_line_page_installs_pip_cargo_then_npm():
