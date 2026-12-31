@@ -93,6 +93,10 @@ def main() -> None:
     (OUT / "img").mkdir(exist_ok=True)
     shutil.copyfile(ROOT / "packaging" / "fiqhboard.png", OUT / "img" / "icon.png")
     shutil.copyfile(ROOT / "packaging" / "fiqhboard.ico", OUT / "favicon.ico")
+    # the screenshots before the stamping, so they get their ?v= too: browsers keep pictures a month (.htaccess), and
+    # without it fiqhboard.com went on showing the old window after new screenshots were uploaded
+    for name in SHOTS:
+        shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)
     for page in OUT.rglob("*.html"):
         page.write_text(stamp(page.read_text(encoding="utf-8").replace("{{VERSION}}", __version__)), encoding="utf-8")
     # the accounts (site.php, app/*.php, 0.0.19) carry the version too: the stylesheet links and the footer
@@ -131,9 +135,6 @@ def main() -> None:
                 "sessions": [{"command": x["command"], "html": cli_docs.ansi_html(x["output"])}
                              for x in cli_docs.sessions(colour=True)]}
     (OUT / "data" / "cli.json").write_text(json.dumps(cli_page, ensure_ascii=False), encoding="utf-8")
-    (OUT / "img").mkdir(exist_ok=True)
-    for name in SHOTS:
-        shutil.copyfile(ROOT / "assets" / "screenshots" / name, OUT / "img" / name)
     (OUT / "fonts").mkdir(exist_ok=True)
     for name in ("Amiri-Regular.ttf", "Amiri-Bold.ttf", "OFL.txt"):
         shutil.copyfile(ROOT / "src" / "fiqhboard" / "assets" / "fonts" / name, OUT / "fonts" / name)
