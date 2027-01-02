@@ -95,6 +95,19 @@ def test_schools_preferences_and_start(app, window, tmp_path):
     dialog.changed.connect(seen.append)
     dialog._set("view.arabic_scale", 1.2)
     assert seen == ["view.arabic_scale"] and config.get("view.arabic_scale") == 1.2
+    for row in range(dialog.nav.count()):                    # every section of Preferences opens
+        dialog.nav.setCurrentRow(row)
+        assert dialog.stack.currentIndex() == row
+    from fiqhboard.gui import theme
+
+    dialog._set("view.theme", "coffee")
+    dialog._set("colors.dark.lapis", "#FF8800")
+    assert theme.current().lapis == "#FF8800" and theme.current().window == theme.COFFEE.window
+    dialog._set("view.answer_palette", "colorblind")
+    assert theme.answer_color(0) == theme.ANSWER_PALETTES["colorblind"][True][0]
+    dialog._set("arabic.family", "Amiri")
+    config.reset("appearance")
+    theme.apply(app)
     dialog.close()
     window.navigate(("topic", "salat.recitation", "amin"))
     window.topics.select("amin")

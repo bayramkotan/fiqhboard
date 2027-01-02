@@ -18,7 +18,12 @@ import uuid
 from contextlib import contextmanager
 from pathlib import Path
 
-THEMES = ("system", "light", "dark", "paper", "slate", "emerald", "midnight", "contrast")
+THEMES = ("system", "light", "dark", "paper", "slate", "emerald", "midnight", "contrast",
+          "sand", "rose", "ocean", "olive", "coffee", "ink")
+DARK_THEMES = ("dark", "midnight", "contrast", "coffee", "ink")   # gui/theme.py's dark ones; the rest are light
+ANSWER_PALETTES = ("classic", "colorblind", "soft", "mono")
+# the colours a reader may set for every light theme and for every dark one (Preferences → Colours, as isnady's)
+COLOR_TOKENS = ("window", "surface", "border", "ink", "muted", "lapis", "gold", "sidebar", "sidebar_ink")
 CONTENT_LANGUAGES = ("en", "tr", "ar")
 UI_LANGUAGES = ("system", "en", "tr", "ar", "fa", "ur", "de", "fr", "es", "pt", "ru", "id", "ms", "az", "uz", "bn", "bs", "sq", "kk", "sw")
 
@@ -31,7 +36,23 @@ DEFAULTS = {
     "view.arabic_scale": 1.0,            # Arabic text relative to the rest (Amiri reads small at the same size)
     "view.start": "home",                # what the window opens on: "home" or "last" (the last row read)
     "state.last": "",                    # the last topic/question read, for view.start = last
+    "view.theme_light": "light",         # with view.theme = system: the theme while the desktop is light …
+    "view.theme_dark": "dark",           # … and while it is dark
+    "view.answer_palette": "classic",    # the colours of the answers in a row (colorblind: told apart without red/green)
+    "ui.family": "",                     # the interface font ("" = the system's)
+    "ui.size": 0,                        # its size in points (0 = the system's)
+    "reading.family": "",                # questions, answers, notes, definitions ("" = the interface font)
+    "arabic.family": "Amiri",            # every Arabic text: terms, verses, hadith, the books
+    "reading.book_size": 17,             # a book's Arabic text in the reader, in points (12–30)
+    "reading.book_line": 170,            # its line height, in percent (120–240)
+    "window.maximized": False,           # open the window maximized
+    "window.remember": True,             # open it where and as large as it was closed
+    "window.geometry": "",               # (kept by the window: its place and size when it was closed)
+    "data.auto_update": True,            # fetch the newest data from fiqhboard-data on start (at most once a day)
 }
+for _scheme in ("light", "dark"):
+    for _token in COLOR_TOKENS:
+        DEFAULTS[f"colors.{_scheme}.{_token}"] = ""      # "" = the theme's own colour
 
 
 class StoreError(OSError):
@@ -221,6 +242,53 @@ def validate(key: str, value):
         if not (path / "catalog.json").is_file():
             raise ConfigError(f"{key}: {path} has no catalog.json (a fiqhboard data folder has one)")
         return str(path.resolve())
+    if key in ("view.theme_light", "view.theme_dark"):
+        allowed = DARK_THEMES if key == "view.theme_dark" else tuple(k for k in THEMES[1:] if k not in DARK_THEMES)
+        if value not in allowed:
+            raise ConfigError(f"{key} must be one of: {', '.join(allowed)}")
+        return value
+    if key == "view.answer_palette":
+        if value not in ANSWER_PALETTES:
+            raise ConfigError(f"{key} must be one of: {', '.join(ANSWER_PALETTES)}")
+        return value
+    if key in ("ui.family", "reading.family", "arabic.family", "window.geometry"):
+        text = str(value or "").strip()
+        if key != "window.geometry" and len(text) > 80:
+            raise ConfigError(f"{key} is a font name (at most 80 characters)")
+        return text or ("Amiri" if key == "arabic.family" else "")
+    if key == "ui.size":
+        try:
+            number = int(float(value))
+        except (TypeError, ValueError):
+            raise ConfigError(f"{key} must be a whole number") from None
+        if number != 0 and not 7 <= number <= 16:
+            raise ConfigError(f"{key} must be 0 (the system's size) or between 7 and 16")
+        return number
+    if key in ("reading.book_size", "reading.book_line"):
+        low, high = (12, 30) if key == "reading.book_size" else (120, 240)
+        try:
+            number = int(float(value))
+        except (TypeError, ValueError):
+            raise ConfigError(f"{key} must be a whole number") from None
+        if not low <= number <= high:
+            raise ConfigError(f"{key} must be between {low} and {high}")
+        return number
+    if key in ("window.maximized", "window.remember", "data.auto_update"):
+        if isinstance(value, bool):
+            return value
+        text = str(value).strip().lower()
+        if text in ("1", "true", "yes", "on"):
+            return True
+        if text in ("0", "false", "no", "off"):
+            return False
+        raise ConfigError(f"{key} must be true or false")
+    if key.startswith("colors."):
+        text = str(value or "").strip()
+        if text in ("", "default"):
+            return ""
+        if len(text) == 7 and text[0] == "#" and all(c in "0123456789abcdefABCDEF" for c in text[1:]):
+            return text.upper()
+        raise ConfigError(f"{key} must be a colour as #RRGGBB, or default")
     if key == "content.language":
         if value not in CONTENT_LANGUAGES:
             raise ConfigError(f"{key} must be one of: {', '.join(CONTENT_LANGUAGES)}")
@@ -273,3 +341,61 @@ def set(key: str, value) -> None:    # noqa: A001 — the natural name for a set
         else:
             data[key] = value
         _write(data)
+
+
+# The groups Preferences resets with one button each ("Reset appearance", as isnady's), and `fqb config --reset GROUP`.
+GROUPS = {
+    "appearance": ("view.theme", "view.theme_light", "view.theme_dark", "view.answer_palette", "view.text_scale",
+                   "view.arabic_scale", "ui.family", "ui.size", "reading.family", "arabic.family",
+                   "reading.book_size", "reading.book_line", *[k for k in DEFAULTS if k.startswith("colors.")]),
+    "colors": tuple(k for k in DEFAULTS if k.startswith("colors.")),
+    "fonts": ("ui.family", "ui.size", "reading.family", "arabic.family", "view.text_scale", "view.arabic_scale",
+              "reading.book_size", "reading.book_line"),
+    "window": ("window.maximized", "window.remember", "window.geometry", "view.start"),
+}
+_PRIVATE = ("state.last", "window.geometry", "data.folder")     # kept out of an exported file: they belong to one computer
+
+
+def reset(keys) -> list[str]:
+    """Back to the defaults: the given keys, a group name from GROUPS, or "all". Returns the keys reset."""
+    if isinstance(keys, str):
+        keys = tuple(DEFAULTS) if keys == "all" else GROUPS.get(keys, (keys,))
+    keys = list(dict.fromkeys(k for k in keys if k in DEFAULTS))
+    with locked(settings_path()):
+        data = _read(strict=True)
+        for key in keys:
+            data.pop(key, None)
+        _write(data)
+    return keys
+
+
+def export_settings(path) -> int:
+    """Write the settings that differ from the defaults to a JSON file (not the ones tied to this computer)."""
+    data = {k: get(k) for k in DEFAULTS if k not in _PRIVATE and get(k) != DEFAULTS[k]}
+    Path(path).write_text(json.dumps({"fiqhboard-settings": 1, "settings": data}, ensure_ascii=False, indent=2) + "\n",
+                          encoding="utf-8")
+    return len(data)
+
+
+def import_settings(path) -> list[str]:
+    """Read a file written by export_settings. Every value is checked first; if one is wrong nothing is changed."""
+    try:
+        raw = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        raise ConfigError(f"{path}: cannot be read ({error})") from None
+    if not isinstance(raw, dict) or raw.get("fiqhboard-settings") != 1 or not isinstance(raw.get("settings"), dict):
+        raise ConfigError(f"{path}: not a fiqhboard settings file")
+    checked = {}
+    for key, value in raw["settings"].items():
+        if key in _PRIVATE:
+            continue
+        checked[key] = validate(key, value)          # raises ConfigError, naming the key, before anything is written
+    with locked(settings_path()):
+        data = _read(strict=True)
+        for key, value in checked.items():
+            if value == DEFAULTS[key]:
+                data.pop(key, None)
+            else:
+                data[key] = value
+        _write(data)
+    return list(checked)

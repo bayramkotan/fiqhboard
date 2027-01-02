@@ -3,12 +3,15 @@
 Lapis blue for structure, gold for the accent, as in illuminated manuscripts. Arabic is set in Amiri
 (bundled, SIL OFL), a naskh in the Bulaq press tradition; interface chrome keeps the system font.
 
-Seven named themes; "system" follows the light or dark scheme of the desktop.
+Thirteen named themes; "system" follows the light or dark scheme of the desktop, with a light theme and a dark theme
+of the reader's choice (Preferences → Look). Every colour of a theme can be overridden, separately for the light
+themes and the dark ones (Preferences → Colours, as in isnady); the fonts of the interface, of the reading text and
+of Arabic are the reader's too (Preferences → Fonts).
 Answer colours: each answer of a row gets its own colour, so the eye sees who stands with whom. The words are
 always written as well; the colour only helps.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from PySide6.QtCore import Qt
@@ -20,7 +23,7 @@ from fiqhboard import config
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 FONT_DIR = ASSETS / "fonts"
 ICON_DIR = ASSETS / "icons"
-ARABIC_FAMILY = "Amiri"
+ARABIC_FAMILY = "Amiri"          # the bundled face; the reader may choose another (config "arabic.family")
 
 
 @dataclass(frozen=True)
@@ -84,6 +87,42 @@ CONTRAST = Tokens(
     sidebar="#000000", sidebar_ink="#FFFFFF", sidebar_muted="#D4D4D4", sidebar_selected="#262626",
     pill="#1A1A1A",
 )
+SAND = Tokens(
+    dark=False, window="#F4EFE6", surface="#FFFDF9", border="#E4DACA", ink="#2A2118", muted="#7A6B58",
+    lapis="#2E5E7E", lapis_soft="#E2ECF1", gold="#B4812E", gilt="#F4E3BE",
+    sidebar="#E9DFCF", sidebar_ink="#2A2118", sidebar_muted="#7A6B58", sidebar_selected="#DCCDB5",
+    pill="#EFE7DA",
+)
+ROSE = Tokens(
+    dark=False, window="#F7F1F2", surface="#FFFFFF", border="#E8D9DC", ink="#2A1C20", muted="#7D6468",
+    lapis="#8E2F4A", lapis_soft="#F5E1E7", gold="#A8742A", gilt="#F4E1BC",
+    sidebar="#3B1B26", sidebar_ink="#F8EDF0", sidebar_muted="#C29AA6", sidebar_selected="#58293A",
+    pill="#F2E8EA",
+)
+OCEAN = Tokens(
+    dark=False, window="#EDF3F7", surface="#FFFFFF", border="#D2E0EA", ink="#0F2230", muted="#557083",
+    lapis="#0A6A9A", lapis_soft="#DDEEF7", gold="#C08A1E", gilt="#F7E6B8",
+    sidebar="#0B3A55", sidebar_ink="#EAF4FA", sidebar_muted="#8FB6CD", sidebar_selected="#145170",
+    pill="#E5EEF4",
+)
+OLIVE = Tokens(
+    dark=False, window="#F1F1E8", surface="#FFFFFA", border="#DADBC8", ink="#22241A", muted="#6A6D57",
+    lapis="#55622A", lapis_soft="#E8EBD5", gold="#A86F22", gilt="#F2DFB4",
+    sidebar="#2F3519", sidebar_ink="#F2F3E6", sidebar_muted="#AFB58D", sidebar_selected="#444C26",
+    pill="#EAEBDD",
+)
+COFFEE = Tokens(
+    dark=True, window="#17120E", surface="#211A14", border="#3A2E24", ink="#EDE3D6", muted="#A8988A",
+    lapis="#D9A066", lapis_soft="#35281C", gold="#E6C277", gilt="#4A3816",
+    sidebar="#100C09", sidebar_ink="#EDE3D6", sidebar_muted="#8F7E6E", sidebar_selected="#2C2118",
+    pill="#2A2119",
+)
+INK = Tokens(
+    dark=True, window="#12131A", surface="#1A1C25", border="#2E3140", ink="#E7E8F0", muted="#9094A8",
+    lapis="#A49AF5", lapis_soft="#262640", gold="#E8B960", gilt="#463714",
+    sidebar="#0C0D12", sidebar_ink="#E7E8F0", sidebar_muted="#7E8296", sidebar_selected="#20223A",
+    pill="#232532",
+)
 THEMES = {   # key: (name, description, tokens)
     "light": ("Lapis", "Lapis and gold of illuminated manuscripts", LIGHT),
     "dark": ("Lapis Night", "The same, by night", DARK),
@@ -92,13 +131,52 @@ THEMES = {   # key: (name, description, tokens)
     "emerald": ("Emerald", "Green and gold", EMERALD),
     "midnight": ("Midnight", "Deep dark with teal", MIDNIGHT),
     "contrast": ("High Contrast", "Black, white and yellow, for low vision", CONTRAST),
+    "sand": ("Sand", "Desert sand with a light sidebar", SAND),
+    "rose": ("Rose", "Deep rose and gold", ROSE),
+    "ocean": ("Ocean", "Sea blue and sunlit gold", OCEAN),
+    "olive": ("Olive", "Olive green of Andalusian gardens", OLIVE),
+    "coffee": ("Coffee", "Warm brown by night", COFFEE),
+    "ink": ("Ink", "Violet ink by night", INK),
 }
+LIGHT_THEMES = tuple(k for k, v in THEMES.items() if not v[2].dark)
+DARK_THEMES = tuple(k for k, v in THEMES.items() if v[2].dark)
 
-# One colour per answer of a row, in the row's answer order: (strong, soft background).
-ANSWER_COLORS = {
-    False: [("#1D6B4F", "#E1F1EA"), ("#9A3B2E", "#F6E3DF"), ("#8A6512", "#F5EBCF"), ("#4A3F8C", "#E8E5F6")],
-    True: [("#7FD0A8", "#173328"), ("#EE9A8B", "#3A1F1B"), ("#E5C46A", "#3A2F12"), ("#AFA4F0", "#26223F")],
+# The colours a reader may override (Preferences → Colours): token, label, what it paints.
+COLOR_TOKENS = (
+    ("window", "Background", "behind the pages"),
+    ("surface", "Cards", "rows, cards, fields"),
+    ("border", "Borders", "lines around cards and fields"),
+    ("ink", "Text", "the main text"),
+    ("muted", "Quiet text", "hints, notes, labels"),
+    ("lapis", "Accent", "buttons, links, selection"),
+    ("gold", "Gold", "headings, the selected row, marks"),
+    ("sidebar", "Sidebar", "the navigation on the left"),
+    ("sidebar_ink", "Sidebar text", "the words in the sidebar"),
+)
+
+# One colour per answer of a row, in the row's answer order: (strong, soft background). Four palettes (config
+# "view.answer_palette"): classic; colorblind (Okabe–Ito hues: told apart without red/green); soft; mono (one hue,
+# the words alone tell the answers apart).
+ANSWER_PALETTES = {
+    "classic": {
+        False: [("#1D6B4F", "#E1F1EA"), ("#9A3B2E", "#F6E3DF"), ("#8A6512", "#F5EBCF"), ("#4A3F8C", "#E8E5F6")],
+        True: [("#7FD0A8", "#173328"), ("#EE9A8B", "#3A1F1B"), ("#E5C46A", "#3A2F12"), ("#AFA4F0", "#26223F")],
+    },
+    "colorblind": {
+        False: [("#005A8E", "#DCEBF5"), ("#A65400", "#F8E6D3"), ("#6B4A8A", "#ECE3F3"), ("#00705A", "#D8F0EA")],
+        True: [("#56B4E9", "#12283A"), ("#E69F00", "#3A2A0C"), ("#CC79A7", "#35202E"), ("#2FC8A4", "#10302A")],
+    },
+    "soft": {
+        False: [("#3F6E5C", "#EAF3EE"), ("#8A5149", "#F6ECEA"), ("#7E6A3A", "#F4EFE2"), ("#5C5684", "#EEEDF5")],
+        True: [("#A6CDB9", "#1C2B24"), ("#E0B3AC", "#2F2321"), ("#D8C794", "#2E2A1C"), ("#C1BCE6", "#24223A")],
+    },
+    "mono": {
+        False: [("#1D4777", "#E3EBF5"), ("#34577F", "#EAF0F6"), ("#4D6886", "#EEF2F6"), ("#5F738A", "#F1F3F6")],
+        True: [("#A9CBEF", "#1B2939"), ("#93B6DB", "#1D2A38"), ("#7FA0C4", "#1F2A36"), ("#6E8CAD", "#212A34")],
+    },
 }
+ANSWER_PALETTE_NAMES = {"classic": "Classic", "colorblind": "Colour-blind safe", "soft": "Soft", "mono": "One colour"}
+ANSWER_COLORS = ANSWER_PALETTES["classic"]
 
 # A question whose answers form a scale (any part < a quarter < the whole head) is shaded in one hue, light to deep,
 # so the eye reads "more" and not "another".
@@ -115,8 +193,13 @@ def current() -> Tokens:
     return _current
 
 
+def answer_palette() -> str:
+    value = config.get("view.answer_palette")
+    return value if value in ANSWER_PALETTES else "classic"
+
+
 def answer_color(index: int) -> tuple[str, str]:
-    palette = ANSWER_COLORS[_current.dark]
+    palette = ANSWER_PALETTES[answer_palette()][_current.dark]
     return palette[index % len(palette)]
 
 
@@ -161,8 +244,28 @@ def arabic_scale() -> float:
     return float(config.get("view.arabic_scale"))
 
 
+def arabic_family() -> str:
+    """The face every Arabic text is set in: the reader's choice (Preferences → Fonts), Amiri by default."""
+    return config.get("arabic.family") or ARABIC_FAMILY
+
+
+def reading_family() -> str:
+    """The face of the reading text (questions, answers, notes, definitions); "" = the interface font."""
+    return config.get("reading.family") or ""
+
+
+def book_size() -> float:
+    """The point size of a book's text in the reader (Preferences → Reading), times the reader's text size."""
+    return round(float(config.get("reading.book_size")) * text_scale(), 1)
+
+
+def book_line() -> int:
+    """The line height of a book's text, in percent of the font size."""
+    return int(config.get("reading.book_line"))
+
+
 def arabic_font(point_size: float, bold: bool = False) -> QFont:
-    font = QFont(ARABIC_FAMILY)
+    font = QFont(arabic_family())
     font.setPointSizeF(round(pt(point_size) * arabic_scale(), 1))
     font.setBold(bold)
     return font
@@ -210,6 +313,9 @@ def stylesheet(t: Tokens) -> str:
     chevron = _icon("chevron", t)
     on_lapis = t.surface if not t.dark else t.window
     s = text_scale()
+    arabic = arabic_family()
+    body = reading_family()
+    reading = f"font-family: '{body}';" if body else ""
     return f"""
     QMainWindow, QWidget#Page {{ background: {t.window}; }}
     QMenuBar {{ background: {t.window}; color: {t.ink}; border-bottom: 1px solid {t.border}; padding: 2px 6px; }}
@@ -248,11 +354,11 @@ def stylesheet(t: Tokens) -> str:
 
     /* page head */
     QLabel#Crumbs {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; font-weight: 600; letter-spacing: 0.4px; }}
-    QLabel#PageTitle {{ color: {t.ink}; font-family: '{ARABIC_FAMILY}'; font-size: {24 * s:.1f}pt; font-weight: 700; }}
-    QLabel#Section {{ color: {t.ink}; font-family: '{ARABIC_FAMILY}'; font-size: {15 * s:.1f}pt; font-weight: 700; }}
+    QLabel#PageTitle {{ color: {t.ink}; font-family: '{arabic}'; font-size: {24 * s:.1f}pt; font-weight: 700; }}
+    QLabel#Section {{ color: {t.ink}; font-family: '{arabic}'; font-size: {15 * s:.1f}pt; font-weight: 700; }}
     QLabel#Hint {{ color: {t.muted}; font-size: {9 * s:.1f}pt; }}
     QLabel#PageTitleArabic {{ color: {t.gold}; }}
-    QLabel#Lead {{ color: {t.muted}; font-size: {10.5 * s:.1f}pt; }}
+    QLabel#Lead {{ color: {t.muted}; {reading} font-size: {10.5 * s:.1f}pt; }}
     QFrame#Draft {{ background: {t.gilt}; border: 1px solid {t.gold}; border-radius: 9px; }}
     QFrame#Draft QLabel {{ color: {t.ink}; background: transparent; font-size: {9 * s:.1f}pt; }}
 
@@ -282,7 +388,7 @@ def stylesheet(t: Tokens) -> str:
     QFrame#Row:hover {{ border-color: {t.lapis}; }}
     QFrame#Row[selected="true"] {{ border: 2px solid {t.gold}; }}
     QFrame#Row QLabel {{ background: transparent; }}
-    QLabel#Question {{ color: {t.ink}; font-weight: 600; font-size: {10.5 * s:.1f}pt; }}
+    QLabel#Question {{ color: {t.ink}; {reading} font-weight: 600; font-size: {10.5 * s:.1f}pt; }}
     QLabel#Agree {{ color: {t.lapis}; background: {t.lapis_soft}; border-radius: 8px; padding: 1px 9px;
                    font-size: {8.5 * s:.1f}pt; font-weight: 700; }}
     QLabel#Differ {{ color: {t.gold}; border: 1px solid {t.gold}; border-radius: 8px; padding: 1px 9px;
@@ -298,7 +404,7 @@ def stylesheet(t: Tokens) -> str:
     QLabel#DrawerTitle {{ color: {t.ink}; font-weight: 700; font-size: {12 * s:.1f}pt; }}
     QLabel#DrawerHeading {{ color: {t.gold}; font-weight: 700; font-size: {8.5 * s:.1f}pt; letter-spacing: 0.6px;
                            margin-top: 8px; }}
-    QLabel#DrawerText {{ color: {t.ink}; font-size: {10 * s:.1f}pt; }}
+    QLabel#DrawerText {{ color: {t.ink}; {reading} font-size: {10 * s:.1f}pt; }}
     QLabel#DrawerMuted {{ color: {t.muted}; font-size: {9 * s:.1f}pt; }}
     QFrame#Quote {{ border: none; border-left: 3px solid {t.gold}; background: {t.window}; border-radius: 4px; }}
     QFrame#Passage {{ border: none; border-right: 2px solid {t.border}; background: {t.window}; border-radius: 3px; }}
@@ -308,7 +414,7 @@ def stylesheet(t: Tokens) -> str:
     QFrame#Card {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 12px; }}
     QFrame#Card QLabel {{ background: transparent; }}
     QLabel#CardTitle {{ color: {t.lapis}; font-weight: 700; font-size: {11 * s:.1f}pt; }}
-    QLabel#CardText {{ color: {t.ink}; font-size: {10 * s:.1f}pt; }}
+    QLabel#CardText {{ color: {t.ink}; {reading} font-size: {10 * s:.1f}pt; }}
     QLabel#Pill {{ background: {t.pill}; color: {t.ink}; border-radius: 7px; padding: 2px 10px; font-size: 8.5pt; }}
 
     /* the top bar */
@@ -353,7 +459,7 @@ def stylesheet(t: Tokens) -> str:
     /* the start page */
     QFrame#Tile {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 14px; }}
     QFrame#Tile QLabel {{ background: transparent; }}
-    QLabel#TileValue {{ color: {t.lapis}; font-family: '{ARABIC_FAMILY}'; font-size: {24 * s:.1f}pt; font-weight: 700; }}
+    QLabel#TileValue {{ color: {t.lapis}; font-family: '{arabic}'; font-size: {24 * s:.1f}pt; font-weight: 700; }}
     QLabel#TileLabel {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; font-weight: 600; }}
     QFrame#TopicCard {{ background: {t.surface}; border: 1px solid {t.border}; border-radius: 14px; }}
     QFrame#TopicCard:hover {{ border-color: {t.gold}; }}
@@ -363,7 +469,7 @@ def stylesheet(t: Tokens) -> str:
                     border-radius: 14px; }}
     QFrame#Today QLabel {{ background: transparent; }}
     QLabel#TodayKicker {{ color: {t.gold}; font-size: {9 * s:.1f}pt; font-weight: 800; }}
-    QLabel#TodayQuestion {{ color: {t.ink}; }}
+    QLabel#TodayQuestion {{ color: {t.ink}; {reading} }}
     QLabel#TodaySchool {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; font-weight: 700; }}
     QPushButton#Chip {{ background: transparent; color: {t.muted}; border: 1px solid {t.border}; border-radius: 13px;
                         padding: 4px 12px; }}
@@ -381,6 +487,25 @@ def stylesheet(t: Tokens) -> str:
     QLineEdit#Note {{ background: {t.window}; border: 1px dashed {t.border}; border-radius: 8px; padding: 5px 10px; }}
     QLineEdit#Note:focus {{ border: 1.5px solid {t.lapis}; background: {t.surface}; }}
     QLabel#Empty {{ color: {t.muted}; font-size: {11 * s:.1f}pt; }}
+
+    /* Preferences (preferences.py): a section list on the left, one page per section */
+    QFrame#PrefSide {{ background: {t.surface}; border: none; border-right: 1px solid {t.border}; }}
+    QLabel#PrefHead {{ color: {t.ink}; font-family: '{arabic}'; font-size: {17 * s:.1f}pt; font-weight: 700;
+                       padding: 0 6px 6px 6px; }}
+    QLabel#PrefNote {{ color: {t.muted}; font-size: {8.5 * s:.1f}pt; padding: 0 4px; }}
+    QListWidget#PrefNav {{ background: transparent; border: none; outline: none; }}
+    QListWidget#PrefNav::item {{ color: {t.muted}; padding-left: 12px; margin: 1px 0; border-radius: 9px;
+                                 font-size: {10 * s:.1f}pt; font-weight: 600; }}
+    QListWidget#PrefNav::item:hover {{ background: {t.pill}; color: {t.ink}; }}
+    QListWidget#PrefNav::item:selected {{ background: {t.lapis_soft}; color: {t.lapis}; border-left: 3px solid {t.gold}; }}
+    QSlider::groove:horizontal {{ height: 6px; background: {t.pill}; border: 1px solid {t.border}; border-radius: 3px; }}
+    QSlider::sub-page:horizontal {{ background: {t.lapis}; border-radius: 3px; }}
+    QSlider::handle:horizontal {{ background: {t.surface}; border: 2px solid {t.lapis}; width: 14px; height: 14px;
+                                  margin: -6px 0; border-radius: 9px; }}
+    QSlider::handle:horizontal:hover {{ border-color: {t.gold}; }}
+    QComboBox QAbstractItemView {{ background: {t.surface}; color: {t.ink}; border: 1px solid {t.border};
+                                   selection-background-color: {t.lapis_soft}; selection-color: {t.ink}; outline: none; }}
+    QPushButton#Ghost:disabled, QPushButton:disabled {{ color: {t.muted}; }}
 
     QSplitter::handle {{ background: {t.border}; }}
     QScrollBar:vertical {{ background: transparent; width: 11px; margin: 2px; }}
@@ -419,13 +544,79 @@ def stylesheet(t: Tokens) -> str:
     """
 
 
+def _mix(a: str, b: str, amount: float) -> str:
+    """Colour a moved `amount` (0…1) of the way towards colour b."""
+    ca, cb = QColor(a), QColor(b)
+    parts = [round(x + (y - x) * amount) for x, y in
+             ((ca.red(), cb.red()), (ca.green(), cb.green()), (ca.blue(), cb.blue()))]
+    return "#{:02X}{:02X}{:02X}".format(*parts)
+
+
+def overrides(dark: bool) -> dict[str, str]:
+    """The reader's own colours for the light themes or the dark ones ({token: "#RRGGBB"}; empty = none)."""
+    scheme = "dark" if dark else "light"
+    found = {}
+    for token, _label, _what in COLOR_TOKENS:
+        value = config.get(f"colors.{scheme}.{token}")
+        if value:
+            found[token] = value
+    return found
+
+
+def customized(t: Tokens) -> Tokens:
+    """The theme with the reader's colours laid over it. The soft colours that go with an overridden one (the
+    selection behind the accent, the gilt behind the gold, the sidebar's quiet text and selection) follow it."""
+    own = overrides(t.dark)
+    if not own:
+        return t
+    t = replace(t, **own)
+    derived = {}
+    if "lapis" in own or "surface" in own:
+        derived["lapis_soft"] = _mix(t.surface, t.lapis, 0.16 if not t.dark else 0.22)
+    if "gold" in own or "surface" in own:
+        derived["gilt"] = _mix(t.surface, t.gold, 0.3)
+    if "sidebar" in own or "sidebar_ink" in own:
+        derived["sidebar_muted"] = _mix(t.sidebar, t.sidebar_ink, 0.6)
+        derived["sidebar_selected"] = _mix(t.sidebar, t.sidebar_ink, 0.12)
+    if "window" in own or "surface" in own:
+        derived["pill"] = _mix(t.surface, t.window, 0.7)
+    return replace(t, **derived) if derived else t
+
+
+def resolve(mode: str | None = None) -> str:
+    """The theme key in use: the one chosen, or for "system" the light or dark theme chosen for the desktop's scheme."""
+    mode = mode or theme_mode()
+    if mode in THEMES:
+        return mode
+    key = config.get("view.theme_dark" if _is_dark_scheme() else "view.theme_light")
+    return key if key in THEMES else ("dark" if _is_dark_scheme() else "light")
+
+
+def interface_font(app: QApplication) -> QFont:
+    """The system font, with the reader's face and size (Preferences → Fonts) where they chose one."""
+    global _system_font
+    if _system_font is None:
+        _system_font = QFont(app.font())
+    font = QFont(_system_font)
+    family, size = config.get("ui.family"), int(config.get("ui.size") or 0)
+    if family:
+        font.setFamily(family)
+    if size:
+        font.setPointSize(size)
+    return font
+
+
+_system_font: QFont | None = None
+
+
 def apply(app: QApplication, mode: str | None = None) -> Tokens:
-    """Apply the chosen theme (default: the saved choice; "system" follows the desktop)."""
+    """Apply the chosen theme (default: the saved choice; "system" follows the desktop), the reader's colours over it
+    and the reader's interface font."""
     global _current
     if "Fusion" in QStyleFactory.keys() and app.style().name().lower() != "fusion":
         app.setStyle("Fusion")
-    mode = mode or theme_mode()
-    _current = THEMES[mode][2] if mode in THEMES else (DARK if _is_dark_scheme() else LIGHT)
+    _current = customized(THEMES[resolve(mode)][2])
+    app.setFont(interface_font(app))
     app.setPalette(_palette(_current))
     app.setStyleSheet(stylesheet(_current))
     return _current

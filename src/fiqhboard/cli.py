@@ -129,7 +129,10 @@ COMMANDS_DOC = {
                 ("fqb export wudu.obligatory niyya -f md -o -", "one question as Markdown on the screen")]),
     "config": ("yours", "show or change a setting",
                "The settings the window uses: theme, languages, text size …",
-               [("fqb config", "every setting"), ("fqb config view.theme dark", "change one")]),
+               [("fqb config", "every setting"), ("fqb config view.theme dark", "change one"),
+                ("fqb config colors.light.lapis '#1D4777'", "your own accent colour"),
+                ("fqb config --reset appearance", "themes, colours and fonts back to the defaults"),
+                ("fqb config --export my-settings.json", "take your settings to another computer")]),
     "info": ("data", "this copy: version, data, counts, folders",
              "The version, the data in use and where it came from, what it holds, and where settings, saved questions "
              "and books are kept.", [("fqb info", "everything at a glance")]),
@@ -334,6 +337,10 @@ def build_parser() -> argparse.ArgumentParser:
     p = cmd("config")
     p.add_argument("key", nargs="?", help=", ".join(config.DEFAULTS))
     p.add_argument("value", nargs="?")
+    p.add_argument("--reset", metavar="WHAT", help="back to the default: a setting, a group (" + ", ".join(config.GROUPS)
+                   + ") or all")
+    p.add_argument("--export", metavar="FILE", help="write your settings to a file")
+    p.add_argument("--import", dest="import_file", metavar="FILE", help="read settings from a file written by --export")
     p = cmd("info")
     p.add_argument("--json", action="store_true", help="JSON instead of text")
     p = cmd("data")
@@ -517,6 +524,18 @@ def cmd_sources(args) -> int:
 
 def cmd_config(args) -> int:
     try:
+        if getattr(args, "reset", None):
+            done = config.reset(args.reset)
+            if not done:
+                raise config.ConfigError(f"unknown setting or group: {args.reset}")
+            print(f"back to the default: {len(done)} setting(s)")
+            return 0
+        if getattr(args, "export", None):
+            print(f"{config.export_settings(args.export)} setting(s) written to {args.export}")
+            return 0
+        if getattr(args, "import_file", None):
+            print(f"{len(config.import_settings(args.import_file))} setting(s) read from {args.import_file}")
+            return 0
         if args.key is None:
             for key in config.DEFAULTS:
                 print(f"{key} = {config.get(key)}")
@@ -525,6 +544,8 @@ def cmd_config(args) -> int:
             print(config.get(args.key))
         else:
             value = float(args.value) if args.key in ("view.text_scale", "view.arabic_scale") else args.value
+            if args.value in ("default", "") and args.key in config.DEFAULTS and not args.key.startswith("colors."):
+                value = config.DEFAULTS[args.key]
             config.set(args.key, value)
             print(f"{args.key} = {config.get(args.key)}")
     except (config.ConfigError, config.StoreError, ValueError) as error:

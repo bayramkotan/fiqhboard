@@ -105,7 +105,7 @@ class BooksPage(QWidget):
         self.toc.setObjectName("Toc")
         self.toc.setHeaderHidden(True)
         self.toc.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
-        self.toc.setStyleSheet(f"QTreeWidget#Toc {{ font-family: '{theme.ARABIC_FAMILY}'; font-size: 12pt; }}")
+        self.toc.setStyleSheet(f"QTreeWidget#Toc {{ font-family: '{theme.arabic_family()}'; font-size: 12pt; }}")
         self.toc.itemClicked.connect(lambda item, _c: self.go(item.data(0, Qt.ItemDataRole.UserRole)))
         cbox.addWidget(self.toc, 1)
         split.addWidget(contents)
@@ -416,8 +416,8 @@ class BooksPage(QWidget):
                 parts.append(f"<p style='margin:0 0 10px 0'>{body}</p>")
         v, p, _s, _e = self.book.pages[index]
         foot = (f"<p style='color:{tm.muted}; text-align:center; font-size:10pt'>— {v}/{p} —</p>")
-        self.text.setHtml(f"<div dir='rtl' style=\"font-family:'{theme.ARABIC_FAMILY}'; font-size:17pt; "
-                          f"line-height:170%; color:{tm.ink}\">{''.join(parts)}{foot}</div>")
+        self.text.setHtml(f"<div dir='rtl' style=\"font-family:'{theme.arabic_family()}'; "
+                          f"font-size:{theme.book_size():.1f}pt; line-height:{theme.book_line()}%; color:{tm.ink}\">{''.join(parts)}{foot}</div>")
         if mark and mark[0] == index:
             QTimer.singleShot(0, self._scroll_to_mark)
         else:
@@ -479,7 +479,7 @@ class BooksPage(QWidget):
         for i, snippet in hits:
             rows.append(f"<p style='margin:0 0 12px 0'><a href='page:{i}' style='color:{tm.lapis}; "
                         f"text-decoration:none'><b>{self.book.label(i)}</b></a>&nbsp;&nbsp;"
-                        f"<span style=\"font-family:'{theme.ARABIC_FAMILY}'; font-size:14pt\">"
+                        f"<span style=\"font-family:'{theme.arabic_family()}'; font-size:14pt\">"
                         f"…{html.escape(snippet)}…</span></p>")
         count = t("{n} places", n=len(hits)) + (" (" + t("the first {n}", n=150) + ")" if len(hits) >= 150 else "")
         self.text.setHtml(f"<div dir='rtl'><p style='color:{tm.muted}'>{html.escape(count)}</p>{''.join(rows)}</div>")

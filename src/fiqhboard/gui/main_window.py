@@ -56,7 +56,8 @@ STACK = ["home", "topics", "glossary", "sources", "bookmarks", "search", "diagra
 CONTENT_NAMES = {"en": "English", "tr": "Türkçe", "ar": "العربية"}
 THEME_NAMES = {"system": N_("Follow the system"), "light": N_("Lapis"), "dark": N_("Lapis Night"),
                "paper": N_("Paper"), "slate": N_("Slate"), "emerald": N_("Emerald"), "midnight": N_("Midnight"),
-               "contrast": N_("High Contrast")}
+               "contrast": N_("High Contrast"), "sand": N_("Sand"), "rose": N_("Rose"), "ocean": N_("Ocean"),
+               "olive": N_("Olive"), "coffee": N_("Coffee"), "ink": N_("Ink")}
 
 
 def apply_interface_language(app: QApplication) -> str:
@@ -104,6 +105,7 @@ class MainWindow(QMainWindow):
         super().__init__()
         self.setWindowTitle(APP_NAME)
         self.resize(1440, 900)
+        self._restore_geometry()
         self.data = core_data.load()
         self.lang = config.get("content.language")
         self.history: list[tuple] = []
@@ -122,6 +124,30 @@ class MainWindow(QMainWindow):
         hints = QGuiApplication.styleHints()
         if hasattr(hints, "colorSchemeChanged"):
             hints.colorSchemeChanged.connect(lambda _s: theme.theme_mode() == "system" and self.retheme())
+
+    # ---------------------------------------------------------------- the window's place and size
+    def _restore_geometry(self) -> None:
+        """Where and as large as the window was closed (Preferences → Window: "Open where it was closed")."""
+        saved = config.get("window.geometry") if config.get("window.remember") else ""
+        if saved:
+            from PySide6.QtCore import QByteArray
+
+            self.restoreGeometry(QByteArray.fromBase64(saved.encode("ascii")))
+
+    def show_as_chosen(self) -> None:
+        """Show the window maximized when the reader asked for it (Preferences → Window), as it was otherwise."""
+        if config.get("window.maximized"):
+            self.showMaximized()
+        else:
+            self.show()
+
+    def closeEvent(self, event) -> None:      # noqa: N802 — Qt's name
+        if config.get("window.remember"):
+            try:
+                config.set("window.geometry", bytes(self.saveGeometry().toBase64()).decode("ascii"))
+            except (config.ConfigError, config.StoreError):
+                pass
+        super().closeEvent(event)
 
     # ---------------------------------------------------------------- layout
     def _build(self) -> None:
@@ -160,7 +186,7 @@ class MainWindow(QMainWindow):
         if config.get("data.folder"):
             self.statusBar().showMessage(t("Reading the data in {folder}", folder=self.data.folder))
             return
-        if not os.environ.get("FIQHBOARD_NO_SYNC") and sync.due():
+        if not os.environ.get("FIQHBOARD_NO_SYNC") and config.get("data.auto_update") and sync.due():
             QTimer.singleShot(1500, self.sync_data)      # once a day, as in isnady: the newest data, quietly
         totals = stats.totals(self.data)
         self.statusBar().showMessage(t("{n} questions in {topics} topics · {checked} of {positions} positions "
@@ -843,8 +869,14 @@ class MainWindow(QMainWindow):
                 return
             self.history, self.position, self.state = [], -1, ("home",)
             self.rebuild()
-        elif key in ("view.theme", "view.text_scale", "view.arabic_scale"):
+        elif key in ("view.theme", "view.text_scale", "view.arabic_scale", "view.theme_light", "view.theme_dark",
+                     "view.answer_palette", "ui.family", "ui.size", "reading.family", "arabic.family",
+                     "reading.book_size", "reading.book_line", "appearance") or key.startswith("colors."):
             self._redraw.start()            # a slider sends many values: draw once it rests
+        elif key == "settings":                 # a settings file was read: everything may have changed
+            apply_interface_language(QApplication.instance())
+            self.lang = config.get("content.language")
+            self.retheme()
 
     def check_updates(self) -> None:
         from fiqhboard.gui.update_dialog import UpdateDialog

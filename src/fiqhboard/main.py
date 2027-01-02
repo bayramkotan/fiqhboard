@@ -61,7 +61,7 @@ def gui_main() -> int:
         QMessageBox.critical(None, APP_NAME, f"The data cannot be read.\n\n{error}")
         return 2
     _report_store_errors()
-    window.show()
+    window.show_as_chosen()
     return app.exec()
 
 

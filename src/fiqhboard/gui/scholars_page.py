@@ -79,7 +79,7 @@ def mono(size: float, bold: bool = False) -> QFont:
 
 
 def amiri(size: float, bold: bool = False) -> QFont:
-    f = QFont(theme.ARABIC_FAMILY)
+    f = QFont(theme.arabic_family())
     f.setPointSizeF(theme.pt(size))
     f.setBold(bold)
     return f
@@ -130,7 +130,7 @@ class PersonItem(QGraphicsItem):
         s, lang = page.s, page.lang
         p = s.people[pid]
         died = f"† {p['died']}" if p.get("died") is not None else ""
-        self.setToolTip(f"<b>{s.name(pid, lang, honor=True)}</b><br><span style='font-family:{theme.ARABIC_FAMILY};"
+        self.setToolTip(f"<b>{s.name(pid, lang, honor=True)}</b><br><span style='font-family:{theme.arabic_family()};"
                         f"font-size:14pt'>{s.arabic(pid)}</span><br>{died} {t('AH')}<br><br>{pick(p['life'], lang)}")
 
     def boundingRect(self) -> QRectF:     # noqa: N802

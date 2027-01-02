@@ -617,3 +617,47 @@ def test_help_completion_and_colour(capsys, monkeypatch):
     assert "\033[" in capsys.readouterr().out
     assert cli.main(["alone", "maliki", "--no-color"]) == 0
     assert "\033[" not in capsys.readouterr().out
+
+
+def test_detailed_settings_reset_export_import(tmp_path):
+    """Preferences as isnady's: every new setting is checked, groups reset together, and a settings file carries
+    them to another computer — without the ones tied to this one."""
+    from fiqhboard import cli, config
+
+    config.set("colors.light.lapis", "#1d4777")
+    assert config.get("colors.light.lapis") == "#1D4777"
+    for key, bad in (("colors.dark.gold", "gold"), ("ui.size", 40), ("view.theme_dark", "light"),
+                     ("reading.book_line", 90), ("view.answer_palette", "rainbow"), ("window.maximized", "maybe")):
+        with pytest.raises(config.ConfigError):
+            config.set(key, bad)
+    config.set("view.theme", "olive")
+    config.set("arabic.family", "Scheherazade New")
+    config.set("window.maximized", "yes")
+    config.set("data.folder", "")
+    config.set("window.geometry", "AAAA")
+    out = tmp_path / "mine.json"
+    assert config.export_settings(out) == 4                      # lapis, theme, arabic face, maximized
+    assert "window.geometry" not in out.read_text(encoding="utf-8")
+    assert config.reset("appearance")
+    assert config.get("view.theme") == "system" and config.get("colors.light.lapis") == ""
+    assert config.get("window.maximized") is True                # not an appearance setting
+    assert config.import_settings(out)
+    assert config.get("view.theme") == "olive" and config.get("arabic.family") == "Scheherazade New"
+    bad = tmp_path / "bad.json"
+    bad.write_text('{"fiqhboard-settings": 1, "settings": {"view.theme": "olive", "ui.size": 99}}', encoding="utf-8")
+    config.set("view.theme", "paper")
+    with pytest.raises(config.ConfigError):
+        config.import_settings(bad)
+    assert config.get("view.theme") == "paper"                   # one wrong value: nothing changed
+    assert cli.main(["config", "--reset", "all"]) == 0
+    assert config.get("view.theme") == "system" and config.get("window.maximized") is False
+    assert cli.main(["config", "--reset", "nothing-like-this"]) == 2
+
+
+def test_dark_theme_list_matches_the_gui():
+    pytest.importorskip("PySide6")
+    from fiqhboard import config
+    from fiqhboard.gui import theme
+
+    assert set(theme.DARK_THEMES) == set(config.DARK_THEMES)
+    assert set(theme.THEMES) == set(config.THEMES[1:])

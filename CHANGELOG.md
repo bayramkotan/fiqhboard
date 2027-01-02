@@ -4,6 +4,15 @@ Every release of fiqhboard, newest first. The same version number is published o
 
 ## [Unreleased]
 
+- **Preferences, as detailed as isnady's** (Edit → Preferences, Ctrl+,): a section list on the left — Look, Colours, Fonts and reading, Languages, Window, Data, Settings file — every change saved at once, every row with its own Default.
+  - **Thirteen themes**: six new ones — Sand, Rose, Ocean and Olive (light), Coffee and Ink (dark) — beside Lapis, Lapis Night, Paper, Slate, Emerald, Midnight and High Contrast. **Follow the system** now changes between a light and a dark theme of your choice.
+  - **Colours**: every colour of the window (background, cards, borders, text, quiet text, accent, gold, sidebar, sidebar text) can be your own, once for the light themes and once for the dark ones, with a live preview; the soft colours that go with one follow it.
+  - **Colours of the answers**: Classic, Colour-blind safe (told apart without red and green), Soft, or One colour.
+  - **Fonts and reading**: the interface font and size, a reading font for questions, answers, notes and definitions, the Arabic font (Amiri, or any font on the computer that writes Arabic), text and Arabic size, and the size and line height of a book in the reader — with a live preview.
+  - **Window**: open maximized, open where it was closed, keep the data up to date (the daily download can be turned off), and Create desktop shortcut.
+  - **Settings file**: export your settings to a JSON file and import them on another computer (the data folder and the window's place stay behind); Reset appearance, Reset colours, Reset fonts, Reset every setting.
+  - The same settings on the command line: `fqb config` lists all of them, `fqb config colors.light.lapis '#1D4777'`, `fqb config --reset appearance|colors|fonts|window|all`, `fqb config --export FILE`, `fqb config --import FILE`.
+
 - **The topics first in the sidebar**: the pages now sit in two columns and back/forward beside the name, so the topic list starts high and takes the rest of the height; its heading, its books (in bold) and its topics are larger and brighter.
 - **The interface and content languages moved to the top bar**, beside Search: at the foot of the sidebar they fell off small screens and their lists were hard to pick from. View → Interface language / Content language still offer the same.
 - **Four more interface languages: Bosnian, Albanian, Kazakh and Swahili** — nineteen in all.
